@@ -27,6 +27,7 @@ Check each downloaded model against the SHA-256 value in the manifest.
 - [related-passages-v1](https://github.com/mmccray/open-antiquity/releases/tag/related-passages-v1): links between related and parallel Bible passages (CC BY-SA 4.0); current release: `channels/related.json`.
 - [who-is-he-v1](https://github.com/mmccray/open-antiquity/releases/tag/who-is-he-v1): links from verbs and pronouns to what they refer to (CC BY 4.0); current release: `channels/referents.json`.
 - [rashi-v1](https://github.com/mmccray/open-antiquity/releases/tag/rashi-v1): Rashi's commentary on the Hebrew Bible (public domain and CC0 1.0) and links to the words it discusses (CC BY-SA 4.0); current release: channels/rashi.json.
+- [field-guide-v1](https://github.com/mmccray/open-antiquity/releases/tag/field-guide-v1): articles on animals, plants and objects in the Bible (CC BY-SA 4.0); current release: channels/field-guide.json.
 
 ## Manifest
 
