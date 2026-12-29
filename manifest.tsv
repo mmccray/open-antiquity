@@ -1,0 +1,56 @@
+slug	pack	strongs	lemmas	file	title	url	sha256	size	author	license	source_url
+ram	animals	H352	אַיִל	ram.usdz	Ram	ram.usdz	3f35533a821531504fcf7064e20eab1464a399cb283d2e24340a807b4afc3d46	2915839	rt699448	CC BY 4.0	https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2
+ewe	animals	H7716	שֶׂה	ewe.usdz	Ewe	ewe.usdz	25623dade7ea94d58f284c011ae2a3a5f1f626fbe2c4fc85bec9e424fc836477	2888950	rt699448	CC BY 4.0	https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca
+lamb	animals	H3532	כֶּבֶשׂ	lamb.usdz	Lamb	lamb.usdz	0ef9c1dd3b7532ae78187751dd5b4c0570b2c2d51a1f849e74d2be7aae3b8d3f	2693050	victorberdugo1	CC BY 4.0	https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf
+goat	animals	H5795	עֵז	goat.usdz	Goat	goat.usdz	de71180f6c7e25ca42d65d9704d87072ffa8a7254466ffde25fe35a9fc805119	2638568	GerardoA400	CC BY 4.0	https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59
+sheep	animals	H6629	צֹאן	sheep.usdz	Sheep	sheep.usdz	ec967051ed962ead729a583aa11b30a3ff75fccfaa503c4ece1c51b938b93f70	2880330	rt699448, victorberdugo1, GerardoA400	CC BY 4.0	https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2 https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59
+bull	animals	H6499	פָּר	bull.usdz	Bull	bull.usdz	cb9c1ef380a8271cdd58a2307268268c3050ade47f490dbfbb499f1f97ae1074	2543217	stealth86	CC BY 4.0	https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b
+cow	animals	H6510	פָּרָה	cow.usdz	Cow	cow.usdz	01ded931e75c8b5acb804b960a7dc8ebc77e14353174e53f92c2312010531086	2670974	Asheraf	CC BY 4.0	https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943
+calf	animals	H5695	עֵגֶל	calf.usdz	Calf	calf.usdz	fac1e91151741810c8f990a9b4da0373005d376784aba5585c07e6c8b1cd4bdc	2328520	shikimika	CC BY 4.0	https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d
+cattle	animals	H1241	בָּקָר	cattle.usdz	Cattle	cattle.usdz	c65cf2e0b06c917bddfeb80a7d51344a80792dece33a25c54fb30b92a7a5702f	2727357	stealth86, Asheraf, shikimika	CC BY 4.0	https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943 https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d
+donkey	animals	H2543	חֲמוֹר	donkey.usdz	Donkey	donkey.usdz	eb193fe468784aeba26c5c185ff4945159eda1571c7ba19805a1abbd9ff3ba0a	2502951	triaz686	CC BY 4.0	https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9
+horse	animals	H5483	סוּס	horse.usdz	Horse	horse.usdz	043300bcbb6ce78e22805b3fb4bc10ec32934461a67937a566bdc206ddb72fd8	2518307	SleepyPineapple	CC BY 4.0	https://sketchfab.com/3d-models/horse-e9f1f7d5684c4e8881eb24a1d57e71b3
+camel	animals	H1581	גָּמָל	camel.usdz	Camel	camel.usdz	9f580651b0cc4718939c357a89db5e3a247cf3b31a09afb968a6a4e4ea4d7529	2357823	omarme37	CC BY 4.0	https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98
+lion	animals	H738	אַרְיֵה	lion.usdz	Lion	lion.usdz	09268f50304153dc8fdd777b17884d187d489a86828742210459d2be3f736f28	2594404	kenchoo	CC BY 4.0	https://sketchfab.com/3d-models/lion-66be3258e2d64f32af2b73b2ecd47637
+vulture	animals	H5404	נֶשֶׁר	vulture.usdz	Vulture	vulture.usdz	ae0723e05b7afcad8247ff601734cd9cd57a88b878ae665342edff989fb2ff47	2110049	CeDRI	CC BY 4.0	https://sketchfab.com/3d-models/griffon-vulture-gyps-fulvus-2af94d00d668444b82ef2289c9d45dc6
+bear	animals	H1677	דֹּב	bear.usdz	Bear	bear.usdz	4a37f780a3dd32e852314d9ee3604a6fa39a7e06dd8d6daa3e53821462b3bbfc	2361990	WildMesh_3D	CC BY 4.0	https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1
+frog	animals	H6854	צְפַרְדֵּעַ	frog.usdz	Frog	frog.usdz	7cbad921b020962a6220c2c6316977b61d261b58ceaf0d648b4cf93e9dcf7c48	2043918	hafil.favas	CC BY 4.0	https://sketchfab.com/3d-models/realistic-green-frog-3d-model-cf509cdd94194a779898282f896915b6
+fox	animals	H7776	שׁוּעָל	fox.usdz	Fox	fox.usdz	48fd62a01d7fafe34b9f1b18011798d8782fe3e678c4ceffc6bd29a0262d33be	2071002	raven-woods	CC BY 4.0	https://sketchfab.com/3d-models/red-fox-3513a82e241f4033acc86b54c2e64bdf
+raven	animals	H6158	עֹרֵב	raven.usdz	Raven	raven.usdz	e733e05f84644e5c750324224a03c2cd625e855c0b6315a526307218f47e258f	1666379	clintonabbott.art	CC BY 4.0	https://sketchfab.com/3d-models/low-poly-crow-2e24c954890d4616adc990ba2fdf6c62
+dog	animals	H3611	כֶּלֶב	dog.usdz	Dog	dog.usdz	1e4590600f365867a6bee853490ac15147cdb9fc568d365ed7ff0215f271de72	2331127	Tim0	CC BY 4.0	https://sketchfab.com/3d-models/dog-a89b49b3d9c647a8805d8d5287f47f48
+dove	animals	H3123	יוֹנָה	dove.usdz	Dove	dove.usdz	2e12736c3e173893d467555815e87d538b6b681db767cac178de4aef8b49a487	1636585	nmcbc	CC BY 4.0	https://sketchfab.com/3d-models/pigeon-1-640af0b61ea9454da08d4b75cb6bb6ae
+hand	body_parts	H3027	יָד	hand.usdz	Hand	hand.usdz	be9949d8abe10404e4d519a7792d74b8bd7330d3dc727240e05309a2c4bb3554	2205529	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+foot	body_parts	H7272	רֶגֶל	foot.usdz	Foot	foot.usdz	daa535de58badae2120c358de7245d665cf802c5c2b531dc80ecc9037c67a0c7	2219977	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+head	body_parts	H7218	רֹאשׁ	head.usdz	Head	head.usdz	ee07ff8738dfc537c6a580cf18d41ec2dc3146a1bb2b838f67eb527c39697960	2758865	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+eye	body_parts	H5869	עַיִן	eye.usdz	Eye	eye.usdz	b1130ab5a2f727f79c42098d01b58374aeae94d7014b60054f5e20a0b11ee17f	2231079	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+ear	body_parts	H241	אֹזֶן	ear.usdz	Ear	ear.usdz	f5014eaf1dc4322872ea620a887e9e47b96a172ff8f7a53b0143691b728ee8fa	2353283	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+mouth	body_parts	H6310	פֶּה	mouth.usdz	Mouth	mouth.usdz	c8c3cf9ce4de33711c43320664a509edd0146ffecd22ee2fbe3c47490d9e2d45	2516328	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+heart	body_parts	H3820	לֵב	heart.usdz	Heart	heart.usdz	5cf176f8d0002de8b31fd8fee19161ae1cae1f92621eb7884b597777ade619f3	2498813	tinkerlane_studio	CC BY 4.0	https://sketchfab.com/3d-models/human-heart-realistic-anatomical-model-adb2c91ec8194b24b7ba431aa573a906
+bone	body_parts	H6106	עֶצֶם	bone.usdz	Bone	bone.usdz	c96a52ba4fd1f8589a32a9efb8f8a7474b378f9b96b43ada6bce4c9ffb652d3e	1929841	sebaualde	CC BY 4.0	https://sketchfab.com/3d-models/femur-ebeaa853101a46529556ac7782d23296
+arm	body_parts	H2220	זְרוֹעַ	arm.usdz	Arm	arm.usdz	6e8039af915f8a6430618f10774ef6eef15e280c4af5eb7c96be8a4e4b3d7b49	2238769	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+road	landscapes	H1870	דֶּרֶךְ	road.usdz	Road	road.usdz	ac7c903f3856912b23d26705d0396693089c4103455b83b0dde133a3f2e3ec88	2099250	ANE Visual Dictionary	CC BY 4.0	
+field	landscapes	H7704	שָׂדֶה	field.usdz	Field	field.usdz	24c1597425d0d2614009a3928633e67ee3babe5c606b3e0e85e55589e00526a7	2124109	ANE Visual Dictionary	CC BY 4.0	
+sea	landscapes	H3220	יָם	sea.usdz	Sea	sea.usdz	9c5b588962978aff756b78939e9625c6205d6c44991ca5332a1fb37ef772e884	2056217	ANE Visual Dictionary	CC BY 4.0	
+wilderness	landscapes	H4057	מִדְבָּר	wilderness.usdz	Wilderness	wilderness.usdz	e32b27df699242aaf032f35b040308bdbe3b32f983b23616899bbf2a4ee884b6	2618351	ANE Visual Dictionary	CC BY 4.0	
+plain	landscapes	H3603	כִּכָּר	plain.usdz	Plain	plain.usdz	649ace9f15c636305010709d018e0f576f42e83e6db6cdd0da8520cb16dc4523	2513394	ANE Visual Dictionary	CC BY 4.0	
+hill	landscapes	H1389	גִּבְעָה	hill.usdz	Hill	hill.usdz	59de51e0a8c0ae897e239e11350ca2ea7116e3c9d2196b1ced71759db2c56de6	2395832	ANE Visual Dictionary	CC BY 4.0	
+river	landscapes	H5104	נָהָר	river.usdz	River	river.usdz	1db8a45675e177980d1d984085883dd67ebc5be569d1341a85f6946eeeb07364	2456857	ANE Visual Dictionary	CC BY 4.0	
+garden	landscapes	H1588	גַּן	garden.usdz	Garden	garden.usdz	8220a63c856bcfdb3ae6e8506d98b4327c3998a1c6241d10a54b9dfc7c63dc45	2884277	ANE Visual Dictionary	CC BY 4.0	
+vineyard	landscapes	H3754	כֶּרֶם	vineyard.usdz	Vineyard	vineyard.usdz	f2de057ee86374df2e705e1c702d5fb5d6a1e3e259e75c143e0453c1f0783744	2882709	ANE Visual Dictionary	CC BY 4.0	
+valley	landscapes	H6010	עֵמֶק	valley.usdz	Valley	valley.usdz	4dac72d5c808bb6acb12b7e9e818281c369521c87bf744cd38db7e4690a56cc3	2563612	ANE Visual Dictionary	CC BY 4.0	
+tent	objects	H168	אֹהֶל	tent.usdz	Tent	tent.usdz	24d8b553b3818df2da02905ab589fa2e10ebbe7498b4eb4361db931c2cfd4a08	2417125	ANE Visual Dictionary	CC BY 4.0	
+oil_lamp	objects	H5216	נֵר	oil_lamp.usdz	Oil lamp	oil_lamp.usdz	7b9bf3bb8978caabeb9913bc721166058687eb433267e447ebe792d78dbddbe3	1803522	ANE Visual Dictionary	CC BY 4.0	
+water_jar	objects	H3537	כַּד	water_jar.usdz	Water jar	water_jar.usdz	50c894940d32994f3f68e54abf51b05091a2b26289f7ee4772f4a68890e0a494	1445902	ANE Visual Dictionary	CC BY 4.0	
+bread	objects	H3899	לֶחֶם	bread.usdz	Bread	bread.usdz	1ad0e79454ed0baebc91b27445fd9c5ee47ceaa5af79b5ed89adaee4e5d7b174	2309927	ANE Visual Dictionary	CC BY 4.0	
+sword	objects	H2719	חֶרֶב	sword.usdz	Sword	sword.usdz	42b258fee576640b2de1b1ffc214eeed5a3db7376e97ebcc900b4eb837a48527	1186163	ANE Visual Dictionary	CC BY 4.0	
+bow	objects	H7198	קֶשֶׁת	bow.usdz	Bow	bow.usdz	f87f50ae0cad14f180e10e9a37f134ebeef909f7e8d6a05b8b8d697b8a73c7a0	1358343	ANE Visual Dictionary	CC BY 4.0	
+horned_altar	objects	H4196	מִזְבֵּחַ	horned_altar.usdz	Horned altar	horned_altar.usdz	37dc885ab3a838aec0a03c8e08caaefd44fe8b9d9fbbe8b6fe7ae3dfe28b25d6	2053408	ANE Visual Dictionary	CC BY 4.0	
+ark	objects	H8392	תֵּבָה	ark.usdz	Ark	ark.usdz	95736eae3793eccf422b3b373873594e01647b01c5bda4f51f191558ca23ba39	2578407	ANE Visual Dictionary	CC BY 4.0	
+lyre	objects	H3658	כִּנּוֹר	lyre.usdz	Lyre	lyre.usdz	38bb5bc38081f0401769f0bfc387e333e0fca04ceeab36773b1ec968a825f5b2	1599400	ANE Visual Dictionary	CC BY 4.0	
+sandal	objects	H5275	נַעַל	sandal.usdz	Sandals	sandal.usdz	dc4548c12ca49822edf366fdd5bc2eaadf209e59ace9077c185841d5299f4139	1777074	ANE Visual Dictionary	CC BY 4.0	
+cup	objects	H3563	כּוֹס	cup.usdz	Cup	cup.usdz	6ff081b155e6bf7ebe20b96b321a97480186e4da56dce8e8b5dc87faf6c35b58	1491224	ANE Visual Dictionary	CC BY 4.0	
+wheel	objects	H212	אוֹפָן	wheel.usdz	Chariot wheel	wheel.usdz	97b661180430339301b154dcb47b3a70f97fbc84ef92ef7c0093182b8f3977bd	1327212	ANE Visual Dictionary	CC BY 4.0	
+signet_ring	objects	H2885	טַבַּעַת	signet_ring.usdz	Signet ring	signet_ring.usdz	eac50325d1a92cc95a4ef8bf3b00ed888dc19bb53bec06f32c8eda18bf49faa7	1032266	ANE Visual Dictionary	CC BY 4.0	
+scroll	objects	H4039	מְגִלָּה	scroll.usdz	Scroll	scroll.usdz	f0c953504137d8f4ad88787ea96454fb37427e15a2afdcdfb590304d2a84c3df	746129	ANE Visual Dictionary	CC BY 4.0	
+shofar	objects	H7782	שׁוֹפָר	shofar.usdz	Shofar	shofar.usdz	496457298a13d93049582de76859ffc898f1835a5b7693b3c009892ad31a96e5	1305152	ANE Visual Dictionary	CC BY 4.0	
+throne	objects	H3678	כִּסֵּא	throne.usdz	Throne	throne.usdz	41b75b0cc891d778ddeeb8d79b1687f283a5ad8c7102af4d7eb22a5cb593a06f	2112254	ANE Visual Dictionary	CC BY 4.0	
