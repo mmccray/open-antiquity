@@ -47,6 +47,42 @@ For `models-v1`, the download URL of a relative entry is:
 https://github.com/mmccray/open-antiquity/releases/download/models-v1/<url>
 ```
 
+## Latest release
+
+[`channels/models.json`](channels/models.json) always names the current models release. Apps read it from one stable address, so they need no release number of their own:
+
+```text
+https://raw.githubusercontent.com/mmccray/open-antiquity/main/channels/models.json
+```
+
+| Field | Meaning |
+|---|---|
+| `schema` | Version of this file's format and of the manifest's columns, currently `1`. Readers ignore a schema they do not know. |
+| `channel` | Always `models` in this file |
+| `release` | Whole number that goes up by at least one with every release. Readers ignore a number lower than the one they have. |
+| `base_url` | Download address of the release, without a final slash. Relative `url` values in the manifest are appended to it. |
+| `manifest` | Name of the manifest file in that release |
+| `manifest_size` | Size of the manifest in bytes |
+| `manifest_sha256` | Lowercase SHA-256 checksum of the manifest |
+
+New fields may be added without a new `schema`; readers ignore fields they do not know.
+
+### Publishing a new models release
+
+1. Upload every model, `manifest.tsv`, `manifest.json`, `ATTRIBUTION.md`, and `LICENSES.txt` to a **new** tag such as `models-v2`. Each release is complete: include the unchanged models too. Never change, rename, or delete the assets of a published release, because older readers still download from it.
+2. Keep each model's `slug` from release to release, and never give one model's `file` name to another. Models may be added, changed, or left out, and a new `pack` id is allowed.
+3. Download the published `manifest.tsv` and take its size and checksum:
+
+   ```sh
+   curl -fLO https://github.com/mmccray/open-antiquity/releases/download/models-v2/manifest.tsv
+   wc -c manifest.tsv
+   shasum -a 256 manifest.tsv
+   ```
+
+4. Only when all assets are up, edit `channels/models.json`: raise `release`, and set `base_url`, `manifest_size`, and `manifest_sha256`. Update the root `manifest.tsv` and `manifest.json` in the same commit and push to `main`. The new address can take a few minutes to appear everywhere.
+
+To go back to an earlier release, point `base_url` and the manifest fields at it and still raise `release`.
+
 ## Licenses
 
 There is no single license for everything in this repository. Each asset keeps its own license, such as CC BY 4.0, CC BY-SA, or CC0 1.0. Adapted assets retain the license of their source material. Our original contributions, including this README and the manifests, are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
