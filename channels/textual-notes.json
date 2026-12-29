@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "textual-notes",
+  "release": 1,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/textual-notes-v1",
+  "manifest": "manifest.tsv",
+  "manifest_size": 311,
+  "manifest_sha256": "7f1412bc1eca487952abcc8ab4dbde864e8adf51f4733f6cced2ecb12b1d9ff9"
+}
