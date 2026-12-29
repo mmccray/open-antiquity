@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "rashi",
+  "release": 1,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/rashi-v1",
+  "manifest": "manifest.tsv",
+  "manifest_size": 559,
+  "manifest_sha256": "d9018cba3a488490e4f58a72024b89f6fc381c2bbb0ce945c676c30b7f6bd997"
+}
