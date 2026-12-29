@@ -22,6 +22,11 @@ gh release download models-v1 --repo mmccray/open-antiquity --pattern '*.usdz'
 
 Check each downloaded model against the SHA-256 value in the manifest.
 
+### Other text packs
+
+- [related-passages-v1](https://github.com/mmccray/open-antiquity/releases/tag/related-passages-v1): links between related and parallel Bible passages (CC BY-SA 4.0); current release: `channels/related.json`.
+- [who-is-he-v1](https://github.com/mmccray/open-antiquity/releases/tag/who-is-he-v1): links from verbs and pronouns to what they refer to (CC BY 4.0); current release: `channels/referents.json`.
+
 ## Manifest
 
 `manifest.tsv` is a UTF-8, tab-separated file with a header row and one row per model. `manifest.json` contains the same records in a `models` array, along with a `version` and a `packs` list giving each pack's `id`, `title`, `count`, and total `size` in bytes.

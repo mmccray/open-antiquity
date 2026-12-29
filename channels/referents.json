@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "referents",
+  "release": 1,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/who-is-he-v1",
+  "manifest": "manifest.tsv",
+  "manifest_size": 304,
+  "manifest_sha256": "a48489f89624f180025895d8ea9bd2d5473cdcb67a07a2e0be536982027264b4"
+}
