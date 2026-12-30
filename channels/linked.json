@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "linked",
-  "release": 1,
-  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/linked-v1",
+  "release": 2,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/linked-v2",
   "manifest": "manifest.tsv",
-  "manifest_size": 302,
-  "manifest_sha256": "8ac467106ccbb68e6b734bdeff45f6ac503342cbe5179720896638e270c2473f"
+  "manifest_size": 9262,
+  "manifest_sha256": "72934fe83328a5f289148dfdddd6497652f1d46a481c4e80d9938c227f189f14"
 }

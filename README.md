@@ -30,6 +30,7 @@ Check each downloaded model against the SHA-256 value in the manifest.
 - [field-guide-v1](https://github.com/mmccray/open-antiquity/releases/tag/field-guide-v1): articles on animals, plants and objects in the Bible (CC BY-SA 4.0); current release: channels/field-guide.json.
 - [textual-notes-v1](https://github.com/mmccray/open-antiquity/releases/tag/textual-notes-v1): alternative readings and confidence ratings for difficult passages in the Hebrew Bible (CC BY-SA 4.0); current release: channels/textual-notes.json.
 - [linked-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-v1): linked word studies, starting with Jonah (CC BY-SA 4.0); current release: channels/linked.json.
+- [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2): linked word studies for all 39 books of the Hebrew Bible (CC BY-SA 4.0); current release: channels/linked.json.
 
 ## Manifest
 
