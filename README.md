@@ -6,6 +6,8 @@ Open data for studying the ancient world and its languages. The collection is no
 
 The first release, [models-v1](https://github.com/mmccray/open-antiquity/releases/tag/models-v1), contains 55 models in USDZ format, grouped into Animals, Body Parts, Landscapes, and Objects. The model files are stored as release assets, not in git.
 
+[models-v2](https://github.com/mmccray/open-antiquity/releases/tag/models-v2) contains 281 3D models in USDZ format, licensed CC BY 4.0 or CC0 1.0. The models channel remains on the first release for compatibility with older apps.
+
 Open the release and download individual files under Assets, or download a model with curl:
 
 ```sh
