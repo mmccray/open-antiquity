@@ -2422,10 +2422,132 @@
    }
   }
  },
+ "bsb-v1": {
+  "sources": [
+   {
+    "id": "bsb.txt",
+    "title": "Berean Standard Bible, plain text",
+    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://bereanbible.com/bsb.txt",
+    "version": "retrieved 2026-12-31",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "pins": [
+     {
+      "name": "bsb.txt",
+      "url": "https://bereanbible.com/bsb.txt",
+      "sha256": "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96"
+     }
+    ]
+   },
+   {
+    "id": "bsb_tables.tsv",
+    "title": "BSB Translation Tables",
+    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://bereanbible.com/bsb_tables.tsv",
+    "version": "retrieved 2026-12-31",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "pins": [
+     {
+      "name": "bsb_tables.tsv",
+      "url": "https://bereanbible.com/bsb_tables.tsv",
+      "sha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60"
+     }
+    ]
+   },
+   {
+    "id": "bsb_usfm.zip",
+    "title": "Berean Standard Bible, USFM",
+    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://bereanbible.com/bsb_usfm.zip",
+    "version": "retrieved 2026-12-31",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "pins": [
+     {
+      "name": "bsb_usfm.zip",
+      "url": "https://bereanbible.com/bsb_usfm.zip",
+      "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+     }
+    ]
+   }
+  ],
+  "files": {
+   "bsb.sqlite.xz": {
+    "books": 66,
+    "verses": 31102,
+    "links": {
+     "published": 386063,
+     "automatic": 475310
+    },
+    "sources": [
+     "bsb.txt",
+     "bsb_tables.tsv",
+     "bsb_usfm.zip"
+    ]
+   }
+  }
+ },
  "hexapla-v1": {
   "sources": [],
   "files": {
    "hexapla.sqlite.xz": {}
+  }
+ },
+ "kjv-v1": {
+  "sources": [
+   {
+    "id": "eng-kjv2006_usfm.zip",
+    "title": "King James (Authorized) Version, USFM",
+    "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+    "version": "retrieved 2026-12-31",
+    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+    "pins": [
+     {
+      "name": "eng-kjv2006_usfm.zip",
+      "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+      "sha256": "66d1480f2ce891547d0006cde812eafca759876d74d928b161770475a1e2e56e"
+     }
+    ]
+   },
+   {
+    "id": "eng-kjv2006_vpl.zip",
+    "title": "King James (Authorized) Version, one verse a line",
+    "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+    "version": "retrieved 2026-12-31",
+    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+    "pins": [
+     {
+      "name": "eng-kjv2006_vpl.zip",
+      "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+      "sha256": "888b477b2945dacfd531d87a03bb32ece14b3992e133513e9033c47db904dcd3"
+     }
+    ]
+   }
+  ],
+  "files": {
+   "kjv.sqlite.xz": {
+    "books": 66,
+    "verses": 31102,
+    "links": {
+     "automatic": 31100,
+     "ai": 115
+    },
+    "sources": [
+     "eng-kjv2006_usfm.zip",
+     "eng-kjv2006_vpl.zip"
+    ]
+   }
   }
  },
  "parallels-v1": {

@@ -35,7 +35,7 @@ The release description was corrected on December 30, 2026 to ODbL 1.0 with Open
 
 ## 7. Releases without a channel
 
-No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is on purpose. `linked-v1` has been replaced by `linked-v2`.
+No channel points at `new-testament-v1`, `models-v2`, `bsb-v1` or `kjv-v1`. For all but the first this is on purpose. `linked-v1` has been replaced by `linked-v2`.
 
 ## 8. Field's Hexapla
 
@@ -57,7 +57,30 @@ Points about the source at commit `7d1ceb0`. The text was left as it is.
 - **Verse numbers.** The table from the edition's numbers to the Hebrew ones was written for this import. A program compared the 1,768 verses that the pack names, by their words, with the Greek that stands beside the same Hebrew verse in Miqra: 1,720 agree, and the other 48 are missing numbers, passages in another order, misprints or loosely divided verses. That comparison put right Exodus 21:16-17, 25:6-34 and Deuteronomy 14:14-28. No person has checked the table.
 - **Vertical bars** (`|`) stand in 37 sections. The source does not explain them.
 
-## 10. Words of `maps-gazetteer-v1` that name one place and are linked to another
+## 10. Berean Standard Bible
+
+- **License.** Confirmed on December 31, 2026 from the publisher's own [terms](https://berean.bible/terms.htm) and [licensing](https://berean.bible/licensing.htm) pages: public domain since April 30, 2023, the translation tables included. The quotations and checksums are in `tools/english/sources.json`. The publisher asks that works which vary from the official text not use the Berean name; the words here do not vary.
+- **Two files of the publisher differ.** In 1,395 verses the USFM and `bsb.txt` have the same words but other signs or blanks. Most are blanks beside dashes; some are slips of the conversion, such as `goodbye .`. The verses here are those of `bsb.txt`, and the USFM is kept whole beside them. In Deuteronomy 32:43 and 1 Chronicles 1:17 the USFM has brackets that `bsb.txt` lacks.
+- **Sixteen verses are empty** in `bsb.txt`, such as Matthew 17:21. The BSB gives their words in footnotes only. They are kept as empty verses.
+- **The tables' slips are kept.** 11 cells hold bits of HTML or a lone bracket. The tables have no cell for "of silver" in Exodus 38:28 and "Then she tightened it" in Judges 16:14.
+- **627 of 443,626 source words have no link**, because the edition behind the tables has a word that Miqra's text lacks, or the reverse (255 words). 593 of them are in the New Testament, where the tables follow other editions than the SBLGNT in places.
+- **No person has checked the links.** A program made them by the letters and the order of the words.
+
+## 11. King James Version
+
+- **United Kingdom.** The King James Version is in the public domain in most of the world. In the United Kingdom the Crown holds perpetual rights in it under letters patent, and printing it there, or importing printed copies, needs permission. eBible.org says so on its license page, and the pack says so in `ATTRIBUTION.md`, `LICENSES.txt` and its table `meta`. Nobody has given an opinion on whether a digital copy offered to readers there is affected. **To settle:** ask someone who knows that law before an app offers the pack in the United Kingdom.
+- **License of the electronic edition.** eBible.org marks `eng-kjv2006` as public domain without conditions (read on December 31, 2026).
+- **Strong's numbers left out.** The edition ties them to words. They are not part of the translation, and their terms are not stated apart from the text's.
+- **Some notes look later than 1611 or 1769.** Most are the translators' own from the margin. A few explain things in a modern way, such as `leviathan: probably an extinct animal of some kind` (Job 41:1), the note on behemoth (Job 40:15), and `selvedge: an edge of cloth so woven that it cannot unravel` (Exodus 26:4, 36:11). The source calls the whole edition public domain and does not say who wrote them. They stay as they are. **To settle:** compare the notes with a scan of an old printing.
+- **59 verses were placed by an AI.** Claude read them beside the Hebrew and Greek, because the King James Version divides them in another place than the BSB. They are in `tools/english/kjv-verses.tsv`. No person has checked them.
+
+## 12. English verse numbers
+
+- **Verses that cannot be parted.** In 4 verses of the BSB (Matthew 25:16, Romans 3:25, Ephesians 2:15, Hebrews 3:9) and 6 of the King James Version (Mark 7:21, Acts 3:1 and 24:18, Ephesians 2:15, 1 Thessalonians 1:3 and 2:11) the words of two Greek verses are mixed. Both verses are named, without a place.
+- **21 verses in each are placed by number alone**, because one side has no words there to compare: Joshua 21:36-37, 16 verses of the Received Text such as Matthew 17:21, and Romans 16:25-27.
+- **Nehemiah 7:68** is not in the Hebrew text that Miqra shows. It is kept and marked `absent`.
+
+## 13. Words of `maps-gazetteer-v1` that name one place and are linked to another
 
 **Datasets:** `places-v1`, `places-mam-v1`. The links follow OpenBible.info and STEPBible's TIPNR, which agree on each, and are kept as they give them.
 
@@ -67,7 +90,7 @@ Points about the source at commit `7d1ceb0`. The text was left as it is.
 
 An app should not show such a Hebrew word as the place's own name. **To settle:** say in a later release, on the link itself, that the reading is not the Hebrew text's.
 
-## 11. Names of peoples and places in `maps-gazetteer-v1`
+## 14. Names of peoples and places in `maps-gazetteer-v1`
 
 **Datasets:** `places-v1`, `places-mam-v1`. Every form and link the sources give is kept. The questions are only about which name is marked as preferred. What names a people and what names a place is read from STEPBible's grammar tags.
 
@@ -75,7 +98,7 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 - **Ethiopia and Nineveh in the Greek New Testament:** only Αἰθίοψ (Acts 8:27) and Νινευίτης (Luke 11:32) are linked, both names of people. Neither is preferred.
 - **Libya, Hebrew:** STEPBible tags לוּב as a people. Its other word for the place, כּוּב (Ezekiel 30:5), is therefore the preferred name of the `tipnr` edition, though it is rare and debated.
 - **Zela (Joshua 18:28):** the word linked in the Westminster text is הָאֶלֶף, which many read as a separate town, Haeleph. The link is kept as sourced, but the word is not preferred.
-- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 10), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
+- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 13), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
 - **A name STEPBible cuts short:** מָרוֹ for `maroth`; Micah 1:12 has מָרוֹת. It is kept as the source gives it, and is that edition's only name, so it is preferred there. The names from the texts have it whole.
 - **Parts of names in STEPBible's list:** עֶגְלַת for `eglath-shelishiyah` (Isaiah 15:5 and Jeremiah 48:34 have עֶגְלַת שְׁלִשִׁיָּה) and מִפְקָד for `muster-gate` (Nehemiah 3:31 has שַׁעַר הַמִּפְקָד). They are kept, but are not preferred. The `wlc` edition has both names whole.
 - **Names without their word for mount, valley or waters:** STEPBible lists עֵיבָל for `mount-ebal`, שָׁוֵה for `valley-of-shaveh` and מֵרוֹם for `waters-of-merom`. Such a word is preferred in the `tipnr` edition where no other place of the list has it as its name.
@@ -83,7 +106,7 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 
 **To settle:** a person who reads Hebrew and Greek should check these preferred names.
 
-## 12. River points in `maps-gazetteer-v1`
+## 15. River points in `maps-gazetteer-v1`
 
 **Dataset:** `places-v1`. OpenBible.info and Wikidata give many rivers and wadis only the point where they end. Those 35 now have a point along their course instead, which is only representative: Natural Earth's line nearest to a place the river runs by, a site or structure on it, or a point up the wadi's bed traced in NASA's heights. `source_id` says whose point it is.
 

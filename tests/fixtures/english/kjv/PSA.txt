@@ -1,0 +1,20 @@
+\id PSA Psalms 
+\h Psalms 
+\toc1 The Book of Psalms 
+\toc2 Psalms 
+\toc3 Psa 
+\mt1 The Book of Psalms  
+\c 3  
+\d A Psalm of David, when he fled from Absalom his son.  
+\q1
+\v 1  \nd LORD\nd*, how are they increased that trouble me! many \add are\add* they that rise up against me.   
+\q1
+\v 2 Many \add there be\add* which say of my soul, \add There is\add* no help for him in God. Selah.   
+\c 11  
+\d To the chief Musician, \add A Psalm\add* of David.  
+\q1
+\v 1 In the \nd LORD\nd* put I my trust: how say ye to my soul, Flee \add as\add* a bird to your mountain?   
+\c 119  
+\s1 \tl  ב BETH.\tl*  
+\q1
+\v 9 Wherewithal shall a young man cleanse his way? by taking heed \add thereto\add* according to thy word.   

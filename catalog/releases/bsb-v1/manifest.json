@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "bsb",
+      "title": "Berean Standard Bible",
+      "file": "bsb.sqlite.xz",
+      "url": "bsb.sqlite.xz",
+      "sha256": "f28e13fa4715802f916f64623181e25bc513f9044e3856844716e16ff8f40629",
+      "size": 11278140,
+      "unpacked_sha256": "7920d17831ed6e1d405179fddb8c9ae36a3da95fc2f8454a2c7279715b6bc8b0",
+      "unpacked": 53911552,
+      "license": "Public domain; tags CC BY-SA 4.0"
+    }
+  ]
+}

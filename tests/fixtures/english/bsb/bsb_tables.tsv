@@ -1,0 +1,285 @@
+Heb Sort	Greek Sort	BSB Sort	Verse	Language	WLC / Nestle Base TR RP WH NE NA SBL	WLC / Nestle Base {TR} ⧼RP⧽ (WH) 〈NE〉 [NA] ‹SBL› [[ECM]]	Translit	Parsing	Parsing	Str Heb	Str Grk	VerseId	Hdg	Crossref	Par	Space	begQ	 BSB version 	pnc	endQ	footnotes	End text
+1	0	1	1	Hebrew	בְּרֵאשִׁ֖ית	בְּרֵאשִׁ֖ית	bə·rê·šîṯ	Prep-b | N-fs	Preposition-b | Noun - feminine singular	7225		Genesis 1:1	<p class=|hdg|>The Creation	<br /><span class=|cross|>(<a href =|../john/1.htm|>John 1:1–5</a>; <a href =|../hebrews/11.htm|>Hebrews 11:1–3</a>)</span>	<p class=|reg|>			 In the beginning 				
+3	0	2	1	Hebrew	אֱלֹהִ֑ים	אֱלֹהִ֑ים	’ĕ·lō·hîm	N-mp	Noun - masculine plural	430								 God 				
+4	0	3	1	Hebrew	אֵ֥ת	אֵ֥ת	’êṯ	DirObjM	Direct object marker	853								 - 				
+2	0	4	1	Hebrew	בָּרָ֣א	בָּרָ֣א	bā·rā	V-Qal-Perf-3ms	Verb - Qal - Perfect - third person masculine singular	1254								 created 				
+5	0	5	1	Hebrew	הַשָּׁמַ֖יִם	הַשָּׁמַ֖יִם	haš·šā·ma·yim	Art | N-mp	Article | Noun - masculine plural	8064								 the heavens 				
+6	0	6	1	Hebrew	וְאֵ֥ת	וְאֵ֥ת	wə·’êṯ	Conj-w | DirObjM	Conjunctive waw | Direct object marker	853								 and 				
+7	0	7	1	Hebrew	הָאָֽרֶץ׃	הָאָֽרֶץ׃	hā·’ā·reṣ	Art | N-fs	Article | Noun - feminine singular	776								 the earth 	.			
+43	0	42	3	Hebrew	אֱלֹהִ֖ים	אֱלֹהִ֖ים	’ĕ·lō·hîm	N-mp	Noun - masculine plural	430		Genesis 1:3	<p class=|subhdg|>The First Day		<p class=|tab1stline|>			 And God 				
+42	0	43	3	Hebrew	וַיֹּ֥אמֶר	וַיֹּ֥אמֶר	way·yō·mer	Conj-w | V-Qal-ConsecImperf-3ms	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine singular	559								 said 	,			
+44	0	44	3	Hebrew	יְהִ֣י	יְהִ֣י	yə·hî	V-Qal-Imperf.Jus-3ms	Verb - Qal - Imperfect Jussive - third person masculine singular	1961							“	 Let there be 				
+45	0	45	3	Hebrew	א֑וֹר	א֑וֹר	’ō·wr	N-cs	Noun - common singular	216								 light 	,	” 	Cited in 2 Corinthians 4:6	
+46	0	46	3	Hebrew	וַֽיְהִי־	וַֽיְהִי־	way·hî-	Conj-w | V-Qal-ConsecImperf-3ms	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine singular	1961								 and there was 				
+47	0	47	3	Hebrew	אֽוֹר׃	אֽוֹר׃	’ō·wr	N-cs	Noun - common singular	216								 light 	.			
+4701	0	4659	201	Hebrew	הוֹצֵא	הוֹצֵא	hō·ṣē	V-Hifil-Imp-ms	Verb - Hifil - Imperative - masculine singular	3318		Genesis 8:17						 Bring out 				
+4703	0	4660	201	Hebrew	אִתָּ֑ךְ	אִתָּ֑ךְ	’it·tāḵ	Prep | 2ms	Preposition | second person masculine singular	854								 . . . 				
+4686	0	4661	201	Hebrew	כָּל־	כָּל־	kāl-	N-msc	Noun - masculine singular construct	3605								 all 				
+4687	0	4662	201	Hebrew	הַחַיָּ֨ה	הַחַיָּ֨ה	ha·ḥay·yāh	Art | N-fs	Article | Noun - feminine singular	2416								 the living creatures 				
+4690	0	4663	201	Hebrew	מִכָּל־	מִכָּל־	mik·kāl	Prep-m | N-msc	Preposition-m | Noun - masculine singular construct	3605								 . . . 				
+4691	0	4664	201	Hebrew	בָּשָׂ֗ר	בָּשָׂ֗ר	bā·śār	N-ms	Noun - masculine singular	1320								 . . . 				
+4688	0	4665	201	Hebrew	אֲשֶֽׁר־	אֲשֶֽׁר־	’ă·šer-	Pro-r	Pronoun - relative	834								 that 				
+4689	0	4666	201	Hebrew	אִתְּךָ֜	אִתְּךָ֜	’it·tə·ḵā	Prep | 2ms	Preposition | second person masculine singular	854								 are with you 				—
+4692	0	4667	201	Hebrew	בָּע֧וֹף	בָּע֧וֹף	bā·‘ō·wp̄	Prep-b, Art | N-ms	Preposition-b, Article | Noun - masculine singular	5775								 birds 	,			
+4693	0	4668	201	Hebrew	וּבַבְּהֵמָ֛ה	וּבַבְּהֵמָ֛ה	ū·ḇab·bə·hê·māh	Conj-w, Prep-b, Art | N-fs	Conjunctive waw, Preposition-b, Article | Noun - feminine singular	929								 livestock 	,			
+4694	0	4669	201	Hebrew	וּבְכָל־	וּבְכָל־	ū·ḇə·ḵāl	Conj-w, Prep-b | N-msc	Conjunctive waw, Preposition-b | Noun - masculine singular construct	3605								 and everything 				
+4695	0	4670	201	Hebrew	הָרֶ֛מֶשׂ	הָרֶ֛מֶשׂ	hā·re·meś	Art | N-ms	Article | Noun - masculine singular	7431								 - 				
+4696	0	4671	201	Hebrew	הָרֹמֵ֥שׂ	הָרֹמֵ֥שׂ	hā·rō·mêś	Art | V-Qal-Prtcpl-ms	Article | Verb - Qal - Participle - masculine singular	7430								 that crawls 				
+4697	0	4672	201	Hebrew	עַל־	עַל־	‘al-	Prep	Preposition	5921								 upon 				
+4698	0	4673	201	Hebrew	הָאָ֖רֶץ	הָאָ֖רֶץ	hā·’ā·reṣ	Art | N-fs	Article | Noun - feminine singular	776								 the ground 	—			
+4704	0	4674	201	Hebrew	וְשָֽׁרְצ֣וּ	וְשָֽׁרְצ֣וּ	wə·šā·rə·ṣū	Conj-w | V-Qal-ConjPerf-3cp	Conjunctive waw | Verb - Qal - Conjunctive perfect - third person common plural	8317								 so that they can spread out 				
+4705	0	4675	201	Hebrew	בָאָ֔רֶץ	בָאָ֔רֶץ	ḇā·’ā·reṣ	Prep-b, Art | N-fs	Preposition-b, Article | Noun - feminine singular	776								 over the earth 				
+4706	0	4676	201	Hebrew	וּפָר֥וּ	וּפָר֥וּ	ū·p̄ā·rū	Conj-w | V-Qal-ConjPerf-3cp	Conjunctive waw | Verb - Qal - Conjunctive perfect - third person common plural	6509								 and be fruitful 				
+4707	0	4677	201	Hebrew	וְרָב֖וּ	וְרָב֖וּ	wə·rā·ḇū	Conj-w | V-Qal-ConjPerf-3cp	Conjunctive waw | Verb - Qal - Conjunctive perfect - third person common plural	7235								 and multiply 				
+4708	0	4678	201	Hebrew	עַל־	עַל־	‘al-	Prep	Preposition	5921								 upon 				
+4709	0	4679	201	Hebrew	הָאָֽרֶץ׃	הָאָֽרֶץ׃	hā·’ā·reṣ	Art | N-fs	Article | Noun - feminine singular	776								 [it] 	.	”		
+49232	0	49022	2064	Hebrew	כַּבֵּ֥ד	כַּבֵּ֥ד	kab·bêḏ	V-Piel-Imp-ms	Verb - Piel - Imperative - masculine singular	3513		Exodus 20:12			<p class=|list1|>			 Honor 				
+49233	0	49023	2064	Hebrew	אֶת־	אֶת־	’eṯ-	DirObjM	Direct object marker	853								 - 				
+49234	0	49024	2064	Hebrew	אָבִ֖יךָ	אָבִ֖יךָ	’ā·ḇî·ḵā	N-msc | 2ms	Noun - masculine singular construct | second person masculine singular	1								 your father 				
+49235	0	49025	2064	Hebrew	וְאֶת־	וְאֶת־	wə·’eṯ-	Conj-w | DirObjM	Conjunctive waw | Direct object marker	853								 - 				
+49236	0	49026	2064	Hebrew	אִמֶּ֑ךָ	אִמֶּ֑ךָ	’im·me·ḵā	N-fsc | 2ms	Noun - feminine singular construct | second person masculine singular	517								 and mother 	,			
+49237	0	49027	2064	Hebrew	לְמַ֙עַן֙	לְמַ֙עַן֙	lə·ma·‘an	Conj	Conjunction	4616								 so that 				
+49239	0	49028	2064	Hebrew	יָמֶ֔יךָ	יָמֶ֔יךָ	yā·me·ḵā	N-mpc | 2ms	Noun - masculine plural construct | second person masculine singular	3117								 your days 				
+49238	0	49029	2064	Hebrew	יַאֲרִכ֣וּן	יַאֲרִכ֣וּן	ya·’ă·ri·ḵūn	V-Hifil-Imperf-3mp | Pn	Verb - Hifil - Imperfect - third person masculine plural | Paragogic nun	748								 may be long 				
+49240	0	49030	2064	Hebrew	עַ֚ל	עַ֚ל	‘al	Prep	Preposition	5921								 in 				
+49241	0	49031	2064	Hebrew	הָאֲדָמָ֔ה	הָאֲדָמָ֔ה	hā·’ă·ḏā·māh	Art | N-fs	Article | Noun - feminine singular	127								 the land 				
+49242	0	49032	2064	Hebrew	אֲשֶׁר־	אֲשֶׁר־	’ă·šer-	Pro-r	Pronoun - relative	834								 that 				
+49243	0	49033	2064	Hebrew	יְהוָ֥ה	יְהוָ֥ה	Yah·weh	N-proper-ms	Noun - proper - masculine singular	3068								 the LORD 				
+49244	0	49034	2064	Hebrew	אֱלֹהֶ֖יךָ	אֱלֹהֶ֖יךָ	’ĕ·lō·he·ḵā	N-mpc | 2ms	Noun - masculine plural construct | second person masculine singular	430								 your God 				
+49245	0	49035	2064	Hebrew	נֹתֵ֥ן	נֹתֵ֥ן	nō·ṯên	V-Qal-Prtcpl-ms	Verb - Qal - Participle - masculine singular	5414								 is giving 				
+49246	0	49036	2064	Hebrew	לָֽךְ׃ס	לָֽךְ׃ס	lāḵ	Prep | 2ms	Preposition | second person masculine singular									 you 	.		Cited in Matthew 15:4, Matthew 19:19, Mark 7:10, Luke 18:20, and Ephesians 6:2–3	
+49258	0	49047	2065	Hebrew	לֹ֥֖א	לֹ֥֖א	lō	Adv-NegPrt	Adverb - Negative particle	3808		Exodus 20:13			<p class=|list1|>			 You shall not 				
+49259	0	49048	2065	Hebrew	תִּֿרְצָֽ֖ח׃ס	תִּֿרְצָֽ֖ח׃ס	tir·ṣå̄ḥ	V-Qal-Imperf-2ms	Verb - Qal - Imperfect - second person masculine singular	7523								 murder 	.		Cited in Matthew 5:21, Matthew 19:18, Mark 10:19, Luke 18:20, Romans 13:9, and James 2:11	
+49271	0	49059	2066	Hebrew	לֹ֣֖א	לֹ֣֖א	lō	Adv-NegPrt	Adverb - Negative particle	3808		Exodus 20:14			<p class=|list1|>			 You shall not 				
+49272	0	49060	2066	Hebrew	תִּֿנְאָֽ֑ף׃ס	תִּֿנְאָֽ֑ף׃ס	tin·ʾå̄p̄	V-Qal-Imperf-2ms	Verb - Qal - Imperfect - second person masculine singular	5003								 commit adultery 	.		Cited in Matthew 5:27, Matthew 19:18, Mark 10:19, Luke 18:20, Romans 13:9, and James 2:11	
+49284	0	49071	2067	Hebrew	לֹ֣֖א	לֹ֣֖א	lō	Adv-NegPrt	Adverb - Negative particle	3808		Exodus 20:15			<p class=|list1|>			 You shall not 				
+49285	0	49072	2067	Hebrew	תִּֿגְנֹֽ֔ב׃ס	תִּֿגְנֹֽ֔ב׃ס	tiḡ·nōḇ	V-Qal-Imperf-2ms	Verb - Qal - Imperfect - second person masculine singular	1589								 steal 	.		Cited in Matthew 19:18, Mark 10:19, Luke 18:20, and Romans 13:9	
+49297	0	49083	2068	Hebrew	לֹֽא־	לֹֽא־	lō-	Adv-NegPrt	Adverb - Negative particle	3808		Exodus 20:16			<p class=|list1|>			 You shall not 				
+49298	0	49084	2068	Hebrew	תַעֲנֶ֥ה	תַעֲנֶ֥ה	ṯa·‘ă·neh	V-Qal-Imperf-2ms	Verb - Qal - Imperfect - second person masculine singular	6030								 bear 				
+49301	0	49085	2068	Hebrew	שָֽׁקֶר׃ס	שָֽׁקֶר׃ס	šā·qer	N-ms	Noun - masculine singular	8267								 false 				
+49300	0	49086	2068	Hebrew	עֵ֥ד	עֵ֥ד	‘êḏ	N-msc	Noun - masculine singular construct	5707								 witness 				
+49299	0	49087	2068	Hebrew	בְרֵעֲךָ֖	בְרֵעֲךָ֖	ḇə·rê·‘ă·ḵā	Prep-b | N-msc | 2ms	Preposition-b | Noun - masculine singular construct | second person masculine singular	7453								 against your neighbor 	.		Cited in Matthew 19:18, Mark 10:19, and Luke 18:20	
+49313	0	49098	2069	Hebrew	לֹ֥א	לֹ֥א	lō	Adv-NegPrt	Adverb - Negative particle	3808		Exodus 20:17			<p class=|list1|>			 You shall not 				
+49314	0	49099	2069	Hebrew	תַחְמֹ֖ד	תַחְמֹ֖ד	ṯaḥ·mōḏ	V-Qal-Imperf-2ms	Verb - Qal - Imperfect - second person masculine singular	2530								 covet 			Cited in Romans 7:7 and Romans 13:9	
+49316	0	49100	2069	Hebrew	רֵעֶ֑ךָ	רֵעֶ֑ךָ	rê·‘e·ḵā	N-msc | 2ms	Noun - masculine singular construct | second person masculine singular	7453								 your neighbor’s 				
+49315	0	49101	2069	Hebrew	בֵּ֣ית	בֵּ֣ית	bêṯ	N-msc	Noun - masculine singular construct	1004								 house 	.			
+49317	0	49102	2069	Hebrew	לֹֽא־	לֹֽא־	lō-	Adv-NegPrt	Adverb - Negative particle	3808								 You shall not 				
+49318	0	49103	2069	Hebrew	תַחְמֹ֞ד	תַחְמֹ֞ד	ṯaḥ·mōḏ	V-Qal-Imperf-2ms	Verb - Qal - Imperfect - second person masculine singular	2530								 covet 				
+49320	0	49104	2069	Hebrew	רֵעֶ֗ךָ	רֵעֶ֗ךָ	rê·‘e·ḵā	N-msc | 2ms	Noun - masculine singular construct | second person masculine singular	7453								 your neighbor’s 				
+49319	0	49105	2069	Hebrew	אֵ֣שֶׁת	אֵ֣שֶׁת	’ê·šeṯ	N-fsc	Noun - feminine singular construct	802								 wife 	,			
+49321	0	49106	2069	Hebrew	וְעַבְדּ֤וֹ	וְעַבְדּ֤וֹ	wə·‘aḇ·dōw	Conj-w | N-msc | 3ms	Conjunctive waw | Noun - masculine singular construct | third person masculine singular	5650								 or his manservant 				
+49322	0	49107	2069	Hebrew	וַאֲמָתוֹ֙	וַאֲמָתוֹ֙	wa·’ă·mā·ṯōw	Conj-w | N-fsc | 3ms	Conjunctive waw | Noun - feminine singular construct | third person masculine singular	519								 or maidservant 	,			
+49323	0	49108	2069	Hebrew	וְשׁוֹר֣וֹ	וְשׁוֹר֣וֹ	wə·šō·w·rōw	Conj-w | N-msc | 3ms	Conjunctive waw | Noun - masculine singular construct | third person masculine singular	7794								 or his ox 				
+49324	0	49109	2069	Hebrew	וַחֲמֹר֔וֹ	וַחֲמֹר֔וֹ	wa·ḥă·mō·rōw	Conj-w | N-msc | 3ms	Conjunctive waw | Noun - masculine singular construct | third person masculine singular	2543								 or donkey 	,			
+49325	0	49110	2069	Hebrew	וְכֹ֖ל	וְכֹ֖ל	wə·ḵōl	Conj-w | N-ms	Conjunctive waw | Noun - masculine singular	3605								 or anything 				
+49326	0	49111	2069	Hebrew	אֲשֶׁ֥ר	אֲשֶׁ֥ר	’ă·šer	Pro-r	Pronoun - relative	834								 that 				
+49327	0	49112	2069	Hebrew	לְרֵעֶֽךָ׃פ	לְרֵעֶֽךָ׃פ	lə·rê·‘e·ḵā	Prep-l | N-msc | 2ms	Preposition-l | Noun - masculine singular construct | second person masculine singular	7453								 belongs to your neighbor 	.	”		
+232053	0	229777	9375	Hebrew	וַֽיַּעֲרֹ֖ךְ	וַֽיַּעֲרֹ֖ךְ	way·ya·‘ă·rōḵ	Conj-w | V-Qal-ConsecImperf-3ms	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine singular	6186		1 Kings 18:33			<p class=|reg|>			 Next, he arranged 				
+232054	0	229778	9375	Hebrew	אֶת־	אֶת־	’eṯ-	DirObjM	Direct object marker	853								 - 				
+232055	0	229779	9375	Hebrew	הָֽעֵצִ֑ים	הָֽעֵצִ֑ים	hā·‘ê·ṣîm	Art | N-mp	Article | Noun - masculine plural	6086								 the wood 	,			
+232056	0	229780	9375	Hebrew	וַיְנַתַּח֙	וַיְנַתַּח֙	way·nat·taḥ	Conj-w | V-Piel-ConsecImperf-3ms	Conjunctive waw | Verb - Piel - Consecutive imperfect - third person masculine singular	5408								 cut up 				
+232057	0	229781	9375	Hebrew	אֶת־	אֶת־	’eṯ-	DirObjM	Direct object marker	853								 - 				
+232058	0	229782	9375	Hebrew	הַפָּ֔ר	הַפָּ֔ר	hap·pār	Art | N-ms	Article | Noun - masculine singular	6499								 the bull 	,			
+232059	0	229783	9375	Hebrew	וַיָּ֖שֶׂם	וַיָּ֖שֶׂם	way·yā·śem	Conj-w | V-Qal-ConsecImperf-3ms	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine singular	7760								 placed 				
+232060	0	229784	9375	Hebrew	עַל־	עַל־	‘al-	Prep	Preposition	5921								 it on 				
+232061	0	229785	9375	Hebrew	הָעֵצִֽים׃	הָעֵצִֽים׃	hā·‘ê·ṣîm	Art | N-mp	Article | Noun - masculine plural	6086								 the wood 	,			
+232072	0	229796	9376	Hebrew	וַיֹּ֗אמֶר	וַיֹּ֗אמֶר	way·yō·mer	Conj-w | V-Qal-ConsecImperf-3ms	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine singular	559		1 Kings 18:34						 and said 	,			
+232073	0	229797	9376	Hebrew	מִלְא֨וּ	מִלְא֨וּ	mil·’ū	V-Qal-Imp-mp	Verb - Qal - Imperative - masculine plural	4390							“	 Fill 				
+232074	0	229798	9376	Hebrew	אַרְבָּעָ֤ה	אַרְבָּעָ֤ה	’ar·bā·‘āh	Number-ms	Number - masculine singular	702								 four 				
+232075	0	229799	9376	Hebrew	כַדִּים֙	כַדִּים֙	ḵad·dîm	N-fp	Noun - feminine plural	3537								 vvv 				
+232076	0	229800	9376	Hebrew	מַ֔יִם	מַ֔יִם	ma·yim	N-mp	Noun - masculine plural	4325								 waterpots 				
+232077	0	229801	9376	Hebrew	וְיִֽצְק֥וּ	וְיִֽצְק֥וּ	wə·yiṣ·qū	Conj-w | V-Qal-Imp-mp	Conjunctive waw | Verb - Qal - Imperative - masculine plural	3332								 and pour [the water] 				
+232078	0	229802	9376	Hebrew	עַל־	עַל־	‘al-	Prep	Preposition	5921								 on 				
+232079	0	229803	9376	Hebrew	הָעֹלָ֖ה	הָעֹלָ֖ה	hā·‘ō·lāh	Art | N-fs	Article | Noun - feminine singular	5930								 the offering 				
+232080	0	229804	9376	Hebrew	וְעַל־	וְעַל־	wə·‘al-	Conj-w | Prep	Conjunctive waw | Preposition	5921								 and on 				
+232081	0	229805	9376	Hebrew	הָעֵצִ֑ים	הָעֵצִ֑ים	hā·‘ê·ṣîm	Art | N-mp	Article | Noun - masculine plural	6086								 the wood 	.	”	Some texts continue verse 33 to this point.	
+232083	0	229806	9376	Hebrew	שְׁנוּ֙	שְׁנוּ֙	šə·nū	V-Qal-Imp-mp	Verb - Qal - Imperative - masculine plural	8138					<p class=|reg|>		“	 Do [it] a second time 	,	”		
+232082	0	229807	9376	Hebrew	וַיֹּ֤אמֶר	וַיֹּ֤אמֶר	way·yō·mer	Conj-w | V-Qal-ConsecImperf-3ms	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine singular	559								 he said 	,			
+232084	0	229808	9376	Hebrew	וַיִּשְׁנ֔וּ	וַיִּשְׁנ֔וּ	way·yiš·nū	Conj-w | V-Qal-ConsecImperf-3mp	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine plural	8138								 and they did it a second time 	.			
+232086	0	229809	9376	Hebrew	שַׁלֵּ֖שׁוּ	שַׁלֵּ֖שׁוּ	šal·lê·šū	V-Piel-Imp-mp	Verb - Piel - Imperative - masculine plural	8027					<p class=|reg|>		“	 Do [it] a third time 	,	”		
+232085	0	229810	9376	Hebrew	וַיֹּ֥אמֶר	וַיֹּ֥אמֶר	way·yō·mer	Conj-w | V-Qal-ConsecImperf-3ms	Conjunctive waw | Verb - Qal - Consecutive imperfect - third person masculine singular	559								 he said 	,			
+232087	0	229811	9376	Hebrew	וַיְשַׁלֵּֽשׁוּ׃	וַיְשַׁלֵּֽשׁוּ׃	way·šal·lê·šū	Conj-w | V-Piel-ConsecImperf-3mp	Conjunctive waw | Verb - Piel - Consecutive imperfect - third person masculine plural	8027								 and they did it a third time 	.			
+339185	0	335187	13959	Hebrew	מִזְמ֥וֹר	מִזְמ֥וֹר	miz·mō·wr	N-ms	Noun - masculine singular	4210		Psalm 3:1	<p class=|hdg|>Deliver Me, O LORD!	<br /><span class=|cross|>(<a href =|../2_samuel/15.htm#13|>2 Samuel 15:13–29</a>)</span>	<p class=|pshdg|>			 A Psalm 				
+339186	0	335188	13959	Hebrew	לְדָוִ֑ד	לְדָוִ֑ד	lə·ḏā·wiḏ	Prep-l | N-proper-ms	Preposition-l | Noun - proper - masculine singular	1732								 of David 	,			
+339187	0	335189	13959	Hebrew	בְּ֝בָרְח֗וֹ	בְּ֝בָרְח֗וֹ	bə·ḇā·rə·ḥōw	Prep-b | V-Qal-Inf | 3ms	Preposition-b | Verb - Qal - Infinitive construct | third person masculine singular	1272								 when he fled 				
+339188	0	335190	13959	Hebrew	מִפְּנֵ֤י׀	מִפְּנֵ֤י׀	mip·pə·nê	Prep-m | N-cpc	Preposition-m | Noun - common plural construct	6440								 from 				
+339190	0	335191	13959	Hebrew	בְּנֽוֹ׃	בְּנֽוֹ׃	bə·nōw	N-msc | 3ms	Noun - masculine singular construct | third person masculine singular	1121								 his son 				
+339189	0	335192	13959	Hebrew	אַבְשָׁל֬וֹם	אַבְשָׁל֬וֹם	’aḇ·šā·lō·wm	N-proper-ms	Noun - proper - masculine singular	53								 Absalom 	.			
+339191	0	335193	13959	Hebrew	יְ֭הוָה	יְ֭הוָה	Yah·weh	N-proper-ms	Noun - proper - masculine singular	3068					<p class=|indent1stline|>		<span class=|reftext|><a href=|#|><b>1</b></a></span>	 O LORD 	,			
+339192	0	335194	13959	Hebrew	מָֽה־	מָֽה־	māh-	Interrog	Interrogative	4100								 how 				
+339194	0	335195	13959	Hebrew	צָרָ֑י	צָרָ֑י	ṣā·rāy	N-mpc | 1cs	Noun - masculine plural construct | first person common singular	6862								 my foes 				
+339193	0	335196	13959	Hebrew	רַבּ֣וּ	רַבּ֣וּ	rab·bū	V-Qal-Perf-3cp	Verb - Qal - Perfect - third person common plural	7231								 have increased 	!			
+339195	0	335197	13959	Hebrew	רַ֝בִּ֗ים	רַ֝בִּ֗ים	rab·bîm	Adj-mp	Adjective - masculine plural	7227					<p class=|indent2|>			 How many 				
+339196	0	335198	13959	Hebrew	קָמִ֥ים	קָמִ֥ים	qā·mîm	V-Qal-Prtcpl-mp	Verb - Qal - Participle - masculine plural	6965								 rise up 				
+339197	0	335199	13959	Hebrew	עָלָֽי׃	עָלָֽי׃	‘ā·lāy	Prep | 1cs	Preposition | first person common singular	5921								 against me 	!			
+339208	0	335210	13960	Hebrew	רַבִּים֮	רַבִּים֮	rab·bîm	Adj-mp	Adjective - masculine plural	7227		Psalm 3:2			<p class=|indent1|>			 Many 				
+339209	0	335211	13960	Hebrew	אֹמְרִ֪ים	אֹמְרִ֪ים	’ō·mə·rîm	V-Qal-Prtcpl-mp	Verb - Qal - Participle - masculine plural	559								 say 				
+339210	0	335212	13960	Hebrew	לְנַ֫פְשִׁ֥י	לְנַ֫פְשִׁ֥י	lə·nap̄·šî	Prep-l | N-fsc | 1cs	Preposition-l | Noun - feminine singular construct | first person common singular	5315								 of me 	,			
+339214	0	335213	13960	Hebrew	בֵֽאלֹהִ֬ים	בֵֽאלֹהִ֬ים	ḇê·lō·hîm	Prep-b | N-mp	Preposition-b | Noun - masculine plural	430					<p class=|indent2|>		“	 God 				
+339211	0	335214	13960	Hebrew	אֵ֤ין	אֵ֤ין	’ên	Adv	Adverb	369								 will not 				
+339212	0	335215	13960	Hebrew	יְֽשׁוּעָ֓תָה	יְֽשׁוּעָ֓תָה	yə·šū·‘ā·ṯāh	N-fs | 3fs	Noun - feminine singular | third person feminine singular	3444								 deliver 				
+339213	0	335216	13960	Hebrew	לּ֬וֹ	לּ֬וֹ	lōw	Prep | 3ms	Preposition | third person masculine singular									 him 	.	” 		
+339215	0	335217	13960	Hebrew	סֶֽלָה׃	סֶֽלָה׃	se·lāh	Interjection	Interjection	5542					<p class=|selah|>			 Selah 			<i>Selah</i> or <i>Interlude</i> is probably a musical or literary term; here and throughout the Psalms.	
+341118	0	337094	14061	Hebrew	לַמְנַצֵּ֗חַ	לַמְנַצֵּ֗חַ	lam·naṣ·ṣê·aḥ	Prep-l, Art | V-Piel-Prtcpl-ms	Preposition-l, Article | Verb - Piel - Participle - masculine singular	5329		Psalm 11:1	<p class=|hdg|>In the LORD I Take Refuge	<br /><span class=|cross|>(<a href =|../habakkuk/1.htm#12|>Habakkuk 1:12–17</a>)</span>	<p class=|pshdg|>			 For the choirmaster 	.			
+341119	0	337095	14061	Hebrew	לְדָ֫וִ֥ד	לְדָ֫וִ֥ד	lə·ḏā·wiḏ	Prep-l | N-proper-ms	Preposition-l | Noun - proper - masculine singular	1732								 Of David 	.			
+341120	0	337096	14061	Hebrew	בַּֽיהוָ֨ה׀	בַּֽיהוָ֨ה׀	Yah·weh	Prep-b | N-proper-ms	Preposition-b | Noun - proper - masculine singular	3068					<p class=|indent1stline|>		<span class=|reftext|><a href=|#|><b>1</b></a></span>	 In the LORD 				
+341121	0	337097	14061	Hebrew	חָסִ֗יתִי	חָסִ֗יתִי	ḥā·sî·ṯî	V-Qal-Perf-1cs	Verb - Qal - Perfect - first person common singular	2620								 I take refuge 	.			
+341122	0	337098	14061	Hebrew	אֵ֭יךְ	אֵ֭יךְ	’êḵ	Interjection	Interjection	349					<p class=|indent2|>			 How then 				
+341123	0	337099	14061	Hebrew	תֹּאמְר֣וּ	תֹּאמְר֣וּ	tō·mə·rū	V-Qal-Imperf-2mp	Verb - Qal - Imperfect - second person masculine plural	559								 can you say 				
+341124	0	337100	14061	Hebrew	לְנַפְשִׁ֑י	לְנַפְשִׁ֑י	lə·nap̄·šî	Prep-l | N-fsc | 1cs	Preposition-l | Noun - feminine singular construct | first person common singular	5315								 to me 	:			
+341127	0	337101	14061	Hebrew	נוּדוּ	נוּדוּ	nū·ḏū	V-Qal-Imp-fs	Verb - Qal - Imperative - feminine singular	5110					<p class=|indent1stline|>		“	 Flee 				
+341130	0	337102	14061	Hebrew	צִפּֽוֹר׃	צִפּֽוֹר׃	ṣip·pō·wr	N-cs	Noun - common singular	6833								 like a bird 				
+341129	0	337103	14061	Hebrew	הַרְכֶ֥ם	הַרְכֶ֥ם	har·ḵem	N-msc | 2mp	Noun - masculine singular construct | second person masculine plural	2022								 to your mountain 	!			
+374656	0	370485	15908	Hebrew	בַּמֶּ֣ה	בַּמֶּ֣ה	bam·meh	Prep-b | Interrog	Preposition-b | Interrogative	4100		Psalm 119:9	<p class=|acrostic|>&#1489;<br> BETH		<p class=|indent1stline|>			 How 				
+374658	0	370486	15908	Hebrew	נַּ֭עַר	נַּ֭עַר	na·‘ar	N-ms	Noun - masculine singular	5288								 can a young man 				
+374659	0	370487	15908	Hebrew	אֶת־	אֶת־	’eṯ-	DirObjM	Direct object marker	853								 - 				
+374660	0	370488	15908	Hebrew	אָרְח֑וֹ	אָרְח֑וֹ	’ā·rə·ḥōw	N-csc | 3ms	Noun - common singular construct | third person masculine singular	734								 keep his way 				
+374657	0	370489	15908	Hebrew	יְזַכֶּה־	יְזַכֶּה־	yə·zak·keh-	V-Piel-Imperf-3ms	Verb - Piel - Imperfect - third person masculine singular	2135								 pure 	?			
+374661	0	370490	15908	Hebrew	לִ֝שְׁמֹ֗ר	לִ֝שְׁמֹ֗ר	liš·mōr	Prep-l | V-Qal-Inf	Preposition-l | Verb - Qal - Infinitive construct	8104					<p class=|indent2|>			 By guarding it 				
+374662	0	370491	15908	Hebrew	כִּדְבָרֶֽךָ׃	כִּדְבָרֶֽךָ׃	kiḏ·ḇā·re·ḵā	Prep-k | N-msc | 2ms	Preposition-k | Noun - masculine singular construct | second person masculine singular	1697								 according to Your word 	.			
+524336	0	517509	22339	Hebrew	וִידַעְתֶּ֗ם	וִידַעְתֶּ֗ם	wî·ḏa‘·tem	Conj-w | V-Qal-ConjPerf-2mp	Conjunctive waw | Verb - Qal - Conjunctive perfect - second person masculine plural	3045		Joel 2:27			<p class=|indent1|>			 Then you will know 				
+524337	0	517510	22339	Hebrew	כִּ֣י	כִּ֣י	kî	Conj	Conjunction	3588								 that 				
+524340	0	517511	22339	Hebrew	אָ֔נִי	אָ֔נִי	’ā·nî	Pro-1cs	Pronoun - first person common singular	589								 I 				
+524338	0	517512	22339	Hebrew	בְקֶ֤רֶב	בְקֶ֤רֶב	ḇə·qe·reḇ	Prep-b | N-msc	Preposition-b | Noun - masculine singular construct	7130								 am present in 				
+524339	0	517513	22339	Hebrew	יִשְׂרָאֵל֙	יִשְׂרָאֵל֙	yiś·rā·’êl	N-proper-ms	Noun - proper - masculine singular	3478								 Israel 				
+524341	0	517514	22339	Hebrew	וַאֲנִ֛י	וַאֲנִ֛י	wa·’ă·nî	Conj-w | Pro-1cs	Conjunctive waw | Pronoun - first person common singular	589					<p class=|indent2|>			 and that I 				
+524342	0	517515	22339	Hebrew	יְהוָ֥ה	יְהוָ֥ה	Yah·weh	N-proper-ms	Noun - proper - masculine singular	3068								 am the LORD 				
+524343	0	517516	22339	Hebrew	אֱלֹהֵיכֶ֖ם	אֱלֹהֵיכֶ֖ם	’ĕ·lō·hê·ḵem	N-mpc | 2mp	Noun - masculine plural construct | second person masculine plural	430								 your God 	,			
+524344	0	517517	22339	Hebrew	וְאֵ֣ין	וְאֵ֣ין	wə·’ên	Conj-w | Adv	Conjunctive waw | Adverb	369					<p class=|indent2|>			 and there is no 				
+524345	0	517518	22339	Hebrew	ע֑וֹד	ע֑וֹד	‘ō·wḏ	Adv	Adverb	5750								 other 	.			
+524348	0	517519	22339	Hebrew	עַמִּ֖י	עַמִּ֖י	‘am·mî	N-msc | 1cs	Noun - masculine singular construct | first person common singular	5971					<p class=|indent1|>			 My people 				
+524346	0	517520	22339	Hebrew	וְלֹא־	וְלֹא־	wə·lō-	Conj-w | Adv-NegPrt	Conjunctive waw | Adverb - Negative particle	3808								 will never again 				
+524349	0	517521	22339	Hebrew	לְעוֹלָֽם׃ס	לְעוֹלָֽם׃ס	lə·‘ō·w·lām	Prep-l | N-ms	Preposition-l | Noun - masculine singular	5769								 . . . 				
+524347	0	517522	22339	Hebrew	יֵבֹ֥שׁוּ	יֵבֹ֥שׁוּ	yê·ḇō·šū	V-Qal-Imperf-3mp	Verb - Qal - Imperfect - third person masculine plural	954					<p class=|indent2|>			 be put to shame 	.			
+524361	0	517533	22340	Hebrew	וְהָיָ֣ה	וְהָיָ֣ה	wə·hā·yāh	Conj-w | V-Qal-ConjPerf-3ms	Conjunctive waw | Verb - Qal - Conjunctive perfect - third person masculine singular	1961		Joel 2:28	<p class=|hdg|>I Will Pour Out My Spirit	<br /><span class=|cross|>(<a href =|../acts/2.htm#14|>Acts 2:14–36</a>)</span>	<p class=|indent1stline|>			 And 				
+524362	0	517534	22340	Hebrew	אַֽחֲרֵי־	אַֽחֲרֵי־	’a·ḥă·rê-	Prep	Preposition	310								 afterward 	,			
+524363	0	517535	22340	Hebrew	כֵ֗ן	כֵ֗ן	ḵên	Adv	Adverb	3651								 . . . 				
+524364	0	517536	22340	Hebrew	אֶשְׁפּ֤וֹךְ	אֶשְׁפּ֤וֹךְ	’eš·pō·wḵ	V-Qal-Imperf-1cs	Verb - Qal - Imperfect - first person common singular	8210								 I will pour out 				
+524365	0	517537	22340	Hebrew	אֶת־	אֶת־	’eṯ-	DirObjM	Direct object marker	853								 - 				
+524366	0	517538	22340	Hebrew	רוּחִי֙	רוּחִי֙	rū·ḥî	N-csc | 1cs	Noun - common singular construct | first person common singular	7307								 My Spirit 				
+524367	0	517539	22340	Hebrew	עַל־	עַל־	‘al-	Prep	Preposition	5921								 on 				
+524368	0	517540	22340	Hebrew	כָּל־	כָּל־	kāl-	N-msc	Noun - masculine singular construct	3605								 all 				
+524369	0	517541	22340	Hebrew	בָּשָׂ֔ר	בָּשָׂ֔ר	bā·śār	N-ms	Noun - masculine singular	1320								 people 	.			
+524371	0	517542	22340	Hebrew	בְּנֵיכֶ֣ם	בְּנֵיכֶ֣ם	bə·nê·ḵem	N-mpc | 2mp	Noun - masculine plural construct | second person masculine plural	1121					<p class=|indent2|>			 Your sons 				
+524372	0	517543	22340	Hebrew	וּבְנֽוֹתֵיכֶ֑ם	וּבְנֽוֹתֵיכֶ֑ם	ū·ḇə·nō·w·ṯê·ḵem	Conj-w | N-fpc | 2mp	Conjunctive waw | Noun - feminine plural construct | second person masculine plural	1323								 and daughters 				
+524370	0	517544	22340	Hebrew	וְנִבְּא֖וּ	וְנִבְּא֖וּ	wə·nib·bə·’ū	Conj-w | V-Nifal-ConjPerf-3cp	Conjunctive waw | Verb - Nifal - Conjunctive perfect - third person common plural	5012								 will prophesy 	,			
+524373	0	517545	22340	Hebrew	זִקְנֵיכֶם֙	זִקְנֵיכֶם֙	ziq·nê·ḵem	Adj-mpc | 2mp	Adjective - masculine plural construct | second person masculine plural	2205					<p class=|indent1|>			 your old 				
+524375	0	517546	22340	Hebrew	יַחֲלֹמ֔וּן	יַחֲלֹמ֔וּן	ya·ḥă·lō·mūn	V-Qal-Imperf-3mp | Pn	Verb - Qal - Imperfect - third person masculine plural | Paragogic nun	2492								 men will dream dreams 				
+524374	0	517547	22340	Hebrew	חֲלֹמ֣וֹת	חֲלֹמ֣וֹת	ḥă·lō·mō·wṯ	N-mp	Noun - masculine plural	2472								 . . . 	,			
+524376	0	517548	22340	Hebrew	בַּח֣וּרֵיכֶ֔ם	בַּח֣וּרֵיכֶ֔ם	ba·ḥū·rê·ḵem	N-mpc | 2mp	Noun - masculine plural construct | second person masculine plural	970					<p class=|indent2|>			 your young men 				
+524378	0	517549	22340	Hebrew	יִרְאֽוּ׃	יִרְאֽוּ׃	yir·’ū	V-Qal-Imperf-3mp	Verb - Qal - Imperfect - third person masculine plural	7200								 will see 				
+524377	0	517550	22340	Hebrew	חֶזְיֹנ֖וֹת	חֶזְיֹנ֖וֹת	ḥez·yō·nō·wṯ	N-mp	Noun - masculine plural	2384								 visions 	.			
+524478	0	517650	22345	Hebrew	כִּ֗י	כִּ֗י	kî	Conj	Conjunction	3588		Joel 3:1	<p class=|hdg|>The LORD Judges the Nations		<p class=|indent1stline|>		[“]	 Yes 	,			
+524479	0	517651	22345	Hebrew	הִנֵּ֛ה	הִנֵּ֛ה	hin·nêh	Interjection	Interjection	2009								 . . . 				
+524481	0	517652	22345	Hebrew	הָהֵ֖מָּה	הָהֵ֖מָּה	hā·hêm·māh	Art | Pro-3mp	Article | Pronoun - third person masculine plural	1992								 in those 				
+524480	0	517653	22345	Hebrew	בַּיָּמִ֥ים	בַּיָּמִ֥ים	bay·yā·mîm	Prep-b, Art | N-mp	Preposition-b, Article | Noun - masculine plural	3117								 days 				
+524483	0	517654	22345	Hebrew	הַהִ֑יא	הַהִ֑יא	ha·hî	Art | Pro-3fs	Article | Pronoun - third person feminine singular	1931								 and at that 				
+524482	0	517655	22345	Hebrew	וּבָעֵ֣ת	וּבָעֵ֣ת	ū·ḇā·‘êṯ	Conj-w, Prep-b, Art | N-cs	Conjunctive waw, Preposition-b, Article | Noun - common singular	6256								 time 	,			
+524484	0	517656	22345	Hebrew	אֲשֶׁ֥ר	אֲשֶׁ֥ר	’ă·šer	Pro-r	Pronoun - relative	834					<p class=|indent2|>			 when 				
+524487	0	517657	22345	Hebrew	אָשׁוּב	אָשׁוּב	ʾå̄·šūḇ	V-Hifil-Imperf-1cs	Verb - Hifil - Imperfect - first person common singular	7725								 I restore 				
+524489	0	517658	22345	Hebrew	אֶת־	אֶת־	’eṯ-	DirObjM	Direct object marker	853								 - 				
+524491	0	517659	22345	Hebrew	יְהוּדָ֖ה	יְהוּדָ֖ה	yə·hū·ḏāh	N-proper-ms	Noun - proper - masculine singular	3063								 Judah 				
+524492	0	517660	22345	Hebrew	וִירוּשָׁלִָֽם׃	וִירוּשָׁלִָֽם׃	wî·rū·šā·lim	Conj-w | N-proper-fs	Conjunctive waw | Noun - proper - feminine singular	3389								 and Jerusalem 				
+524490	0	517661	22345	Hebrew	שְׁב֥וּת	שְׁב֥וּת	šə·ḇūṯ	N-fsc	Noun - feminine singular construct	7622								 from captivity 	,		Or <i>restore the fortunes of Judah and Jerusalem</i>	
+543786	0	536772	23139	Hebrew	וְשַׁבְתֶּם֙	וְשַׁבְתֶּם֙	wə·šaḇ·tem	Conj-w | V-Qal-ConjPerf-2mp	Conjunctive waw | Verb - Qal - Conjunctive perfect - second person masculine plural	7725		Malachi 3:18						 So you will again 				
+543787	0	536773	23139	Hebrew	וּרְאִיתֶ֔ם	וּרְאִיתֶ֔ם	ū·rə·’î·ṯem	Conj-w | V-Qal-ConjPerf-2mp	Conjunctive waw | Verb - Qal - Conjunctive perfect - second person masculine plural	7200								 distinguish 				
+543788	0	536774	23139	Hebrew	בֵּ֥ין	בֵּ֥ין	bên	Prep	Preposition	996								 between 				
+543789	0	536775	23139	Hebrew	צַדִּ֖יק	צַדִּ֖יק	ṣad·dîq	Adj-ms	Adjective - masculine singular	6662								 the righteous 				
+543790	0	536776	23139	Hebrew	לְרָשָׁ֑ע	לְרָשָׁ֑ע	lə·rā·šā‘	Prep-l | Adj-ms	Preposition-l | Adjective - masculine singular	7563								 and the wicked 	,			
+543791	0	536777	23139	Hebrew	בֵּ֚ין	בֵּ֚ין	bên	Prep	Preposition	996								 between 				
+543792	0	536778	23139	Hebrew	עֹבֵ֣ד	עֹבֵ֣ד	‘ō·ḇêḏ	V-Qal-Prtcpl-msc	Verb - Qal - Participle - masculine singular construct	5647								 those who serve 				
+543793	0	536779	23139	Hebrew	אֱלֹהִ֔ים	אֱלֹהִ֔ים	’ĕ·lō·hîm	N-mp	Noun - masculine plural	430								 God 				
+543794	0	536780	23139	Hebrew	לַאֲשֶׁ֖ר	לַאֲשֶׁ֖ר	la·’ă·šer	Prep-l | Pro-r	Preposition-l | Pronoun - relative	834								 and those who 				
+543795	0	536781	23139	Hebrew	לֹ֥א	לֹ֥א	lō	Adv-NegPrt	Adverb - Negative particle	3808								 do not 				
+543796	0	536782	23139	Hebrew	עֲבָדֽוֹ׃ס	עֲבָדֽוֹ׃ס	‘ă·ḇā·ḏōw	V-Qal-Perf-3ms | 3ms	Verb - Qal - Perfect - third person masculine singular | third person masculine singular	5647								 . . . 	.	”		
+543808	0	536793	23140	Hebrew	כִּֽי־	כִּֽי־	kî-	Conj	Conjunction	3588		Malachi 4:1	<p class=|hdg|>The Day of the LORD	<br /><span class=|cross|>(<a href =|../zephaniah/1.htm#7|>Zephaniah 1:7–18</a>; <a href =|../1_thessalonians/5.htm|>1 Thessalonians 5:1–11</a>; <a href =|../2_peter/3.htm#8|>2 Peter 3:8–13</a>)</span>	<p class=|indent1|><p class=|reg|>		“	 For 				
+543809	0	536794	23140	Hebrew	הִנֵּ֤ה	הִנֵּ֤ה	hin·nêh	Interjection	Interjection	2009								 behold 	,			
+543810	0	536795	23140	Hebrew	הַיּוֹם֙	הַיּוֹם֙	hay·yō·wm	Art | N-ms	Article | Noun - masculine singular	3117								 the day 				
+543811	0	536796	23140	Hebrew	בָּ֔א	בָּ֔א	bā	V-Qal-Prtcpl-ms	Verb - Qal - Participle - masculine singular	935								 is coming 	,			
+543812	0	536797	23140	Hebrew	בֹּעֵ֖ר	בֹּעֵ֖ר	bō·‘êr	V-Qal-Prtcpl-ms	Verb - Qal - Participle - masculine singular	1197								 burning 				
+543813	0	536798	23140	Hebrew	כַּתַּנּ֑וּר	כַּתַּנּ֑וּר	kat·tan·nūr	Prep-k, Art | N-cs	Preposition-k, Article | Noun - common singular	8574								 like a furnace 	,			
+543814	0	536799	23140	Hebrew	וְהָי֨וּ	וְהָי֨וּ	wə·hā·yū	Conj-w | V-Qal-ConjPerf-3cp	Conjunctive waw | Verb - Qal - Conjunctive perfect - third person common plural	1961								 [when] 				
+543815	0	536800	23140	Hebrew	כָל־	כָל־	ḵāl	N-msc	Noun - masculine singular construct	3605								 all 				
+543816	0	536801	23140	Hebrew	זֵדִ֜ים	זֵדִ֜ים	zê·ḏîm	Adj-mp	Adjective - masculine plural	2086								 the arrogant 				
+543817	0	536802	23140	Hebrew	וְכָל־	וְכָל־	wə·ḵāl	Conj-w | N-msc	Conjunctive waw | Noun - masculine singular construct	3605								 and every 				
+543818	0	536803	23140	Hebrew	עֹשֵׂ֤ה	עֹשֵׂ֤ה	‘ō·śêh	V-Qal-Prtcpl-msc	Verb - Qal - Participle - masculine singular construct	6213								 evildoer 				
+543819	0	536804	23140	Hebrew	רִשְׁעָה֙	רִשְׁעָה֙	riš·‘āh	N-fs	Noun - feminine singular	7564								 . . . 				
+543820	0	536805	23140	Hebrew	קַ֔שׁ	קַ֔שׁ	qaš	N-ms	Noun - masculine singular	7179								 will be stubble 	;			
+543823	0	536806	23140	Hebrew	הַיּ֣וֹם	הַיּ֣וֹם	hay·yō·wm	Art | N-ms	Article | Noun - masculine singular	3117								 the day 				
+543824	0	536807	23140	Hebrew	הַבָּ֗א	הַבָּ֗א	hab·bā	Art | V-Qal-Prtcpl-ms	Article | Verb - Qal - Participle - masculine singular	935								 is coming 				
+543821	0	536808	23140	Hebrew	וְלִהַ֨ט	וְלִהַ֨ט	wə·li·haṭ	Conj-w | V-Piel-ConjPerf-3ms	Conjunctive waw | Verb - Piel - Conjunctive perfect - third person masculine singular	3857								 when I will set them ablaze 				
+543822	0	536809	23140	Hebrew	אֹתָ֜ם	אֹתָ֜ם	’ō·ṯām	DirObjM | 3mp	Direct object marker | third person masculine plural	853								 - 	,	”		
+543825	0	536810	23140	Hebrew	אָמַר֙	אָמַר֙	’ā·mar	V-Qal-Perf-3ms	Verb - Qal - Perfect - third person masculine singular	559								 says 				
+543826	0	536811	23140	Hebrew	יְהוָ֣ה	יְהוָ֣ה	Yah·weh	N-proper-ms	Noun - proper - masculine singular	3068								 the LORD 				
+543827	0	536812	23140	Hebrew	צְבָא֔וֹת	צְבָא֔וֹת	ṣə·ḇā·’ō·wṯ	N-cp	Noun - common plural	6635								 of Hosts 	.			
+543828	0	536813	23140	Hebrew	אֲשֶׁ֛ר	אֲשֶׁ֛ר	’ă·šer	Pro-r	Pronoun - relative	834								 - 				
+543829	0	536814	23140	Hebrew	לֹא־	לֹא־	lō-	Adv-NegPrt	Adverb - Negative particle	3808							“	 Not 				
+543832	0	536815	23140	Hebrew	שֹׁ֥רֶשׁ	שֹׁ֥רֶשׁ	šō·reš	N-ms	Noun - masculine singular	8328								 a root 				
+543833	0	536816	23140	Hebrew	וְעָנָֽף׃	וְעָנָֽף׃	wə·‘ā·nāp̄	Conj-w | N-ms	Conjunctive waw | Noun - masculine singular	6057								 or branch 				
+543830	0	536817	23140	Hebrew	יַעֲזֹ֥ב	יַעֲזֹ֥ב	ya·‘ă·zōḇ	V-Qal-Imperf-3ms	Verb - Qal - Imperfect - third person masculine singular	5800								 will be left 				
+543831	0	536818	23140	Hebrew	לָהֶ֖ם	לָהֶ֖ם	lā·hem	Prep-l | Pro-3mp	Preposition-l | Pronoun - third person masculine plural									 to them 	.	”		
+543846	0	536829	23141	Hebrew	יִרְאֵ֤י	יִרְאֵ֤י	yir·’ê	Adj-mpc	Adjective - masculine plural construct	3373		Malachi 4:2			<p class=|reg|>		“ 	 But for you who fear 				
+543847	0	536830	23141	Hebrew	שְׁמִי֙	שְׁמִי֙	šə·mî	N-msc | 1cs	Noun - masculine singular construct | first person common singular	8034								 My name 	,			
+543848	0	536831	23141	Hebrew	שֶׁ֣מֶשׁ	שֶׁ֣מֶשׁ	še·meš	N-csc	Noun - common singular construct	8121								 the sun 				
+543849	0	536832	23141	Hebrew	צְדָקָ֔ה	צְדָקָ֔ה	ṣə·ḏā·qāh	N-fs	Noun - feminine singular	6666								 of righteousness 				
+543844	0	536833	23141	Hebrew	וְזָרְחָ֨ה	וְזָרְחָ֨ה	wə·zā·rə·ḥāh	Conj-w | V-Qal-ConjPerf-3fs	Conjunctive waw | Verb - Qal - Conjunctive perfect - third person feminine singular	2224								 will rise 				
+543845	0	536834	23141	Hebrew	לָכֶ֜ם	לָכֶ֜ם	lā·ḵem	Prep | 2mp	Preposition | second person masculine plural													
+543850	0	536835	23141	Hebrew	וּמַרְפֵּ֖א	וּמַרְפֵּ֖א	ū·mar·pê	Conj-w | N-ms	Conjunctive waw | Noun - masculine singular	4832								 with healing 				
+543851	0	536836	23141	Hebrew	בִּכְנָפֶ֑יהָ	בִּכְנָפֶ֑יהָ	biḵ·nā·p̄e·hā	Prep-b | N-fpc | 3fs	Preposition-b | Noun - feminine plural construct | third person feminine singular	3671								 in its wings 	,		Or <i>the Sun of Righteousness will rise with healing in His wings</i>	
+543852	0	536837	23141	Hebrew	וִֽיצָאתֶ֥ם	וִֽיצָאתֶ֥ם	wî·ṣā·ṯem	Conj-w | V-Qal-ConjPerf-2mp	Conjunctive waw | Verb - Qal - Conjunctive perfect - second person masculine plural	3318								 and you will go out 				
+543853	0	536838	23141	Hebrew	וּפִשְׁתֶּ֖ם	וּפִשְׁתֶּ֖ם	ū·p̄iš·tem	Conj-w | V-Qal-ConjPerf-2mp	Conjunctive waw | Verb - Qal - Conjunctive perfect - second person masculine plural	6335								 and leap 				
+543854	0	536839	23141	Hebrew	כְּעֶגְלֵ֥י	כְּעֶגְלֵ֥י	kə·‘eḡ·lê	Prep-k | N-mpc	Preposition-k | Noun - masculine plural construct	5695								 like calves 				
+543855	0	536840	23141	Hebrew	מַרְבֵּֽק׃	מַרְבֵּֽק׃	mar·bêq	N-ms	Noun - masculine singular	4770								 from the stall 	.			
+999999	15878	552820	23721	Greek	Διὰ	Διὰ	Dia	Prep	Preposition		1223	Matthew 17:20			<p class=|reg|><span class=|red|>		“	 Because 				
+999999	15881	552821	23721	Greek	ὑμῶν	ὑμῶν	hymōn	PPro-G2P	Personal / Possessive Pronoun - Genitive 2nd Person Plural		4771							 you 				
+999999	15879	552822	23721	Greek	τὴν	τὴν	tēn	Art-AFS	Article - Accusative Feminine Singular		3588							 - 				
+999999	15880	552823	23721	Greek	ὀλιγοπιστίαν	ὀλιγοπιστίαν	oligopistian	N-AFS	Noun - Accusative Feminine Singular		3640							 [have] so little faith 	,			”</span>
+999999	15875	552824	23721	Greek	δὲ	δὲ	de	Conj	Conjunction		1161							 - 				
+999999	15874	552825	23721	Greek	Ὁ	Ὁ	Ho	Art-NMS	Article - Nominative Masculine Singular		3588							 - 				
+999999	15876	552826	23721	Greek	λέγει	λέγει	legei	V-PIA-3S	Verb - Present Indicative Active - 3rd Person Singular		3004							 He answered 				
+999999	15877	552827	23721	Greek	αὐτοῖς	αὐτοῖς	autois	PPro-DM3P	Personal / Possessive Pronoun - Dative Masculine 3rd Person Plural		846							 . . . 	.			
+999999	15883	552828	23721	Greek	γὰρ	γὰρ	gar	Conj	Conjunction		1063				<span class=|red|>		“	 For 				
+999999	15882	552829	23721	Greek	ἀμὴν	ἀμὴν	amēn	Heb	Hebrew Word 		281							 truly 				
+999999	15884	552830	23721	Greek	λέγω	λέγω	legō	V-PIA-1S	Verb - Present Indicative Active - 1st Person Singular		3004							 I tell 				
+999999	15885	552831	23721	Greek	ὑμῖν	ὑμῖν	hymin	PPro-D2P	Personal / Possessive Pronoun - Dative 2nd Person Plural		4771							 you 	,			
+999999	15886	552832	23721	Greek	ἐὰν	ἐὰν	ean	Conj	Conjunction		1437							 if 				
+999999	15887	552833	23721	Greek	ἔχητε	ἔχητε	echēte	V-PSA-2P	Verb - Present Subjunctive Active - 2nd Person Plural		2192							 you have 				
+999999	15888	552834	23721	Greek	πίστιν	πίστιν	pistin	N-AFS	Noun - Accusative Feminine Singular		4102							 faith 				
+999999	15889	552835	23721	Greek	ὡς	ὡς	hōs	Adv	Adverb		5613							 the size of 				
+999999	15891	552836	23721	Greek	σινάπεως	σινάπεως	sinapeōs	N-GNS	Noun - Genitive Neuter Singular		4615							 a mustard 				
+999999	15890	552837	23721	Greek	κόκκον	κόκκον	kokkon	N-AMS	Noun - Accusative Masculine Singular		2848							 seed 	,			
+999999	15892	552838	23721	Greek	ἐρεῖτε	ἐρεῖτε	ereite	V-FIA-2P	Verb - Future Indicative Active - 2nd Person Plural		2046							 you can say 				
+999999	15895	552839	23721	Greek	τούτῳ	τούτῳ	toutō	DPro-DNS	Demonstrative Pronoun - Dative Neuter Singular		3778							 to this 				
+999999	15893	552840	23721	Greek	τῷ	τῷ	tō	Art-DNS	Article - Dative Neuter Singular		3588							 - 				
+999999	15894	552841	23721	Greek	ὄρει	ὄρει	orei	N-DNS	Noun - Dative Neuter Singular		3735							 mountain 	,			
+999999	15896	552842	23721	Greek	Μετάβα	Μετάβα	Metaba	V-AMA-2S	Verb - Aorist Imperative Active - 2nd Person Singular		3327						‘	 Move 				
+999999	15897	552843	23721	Greek	ἔνθεν	ἔνθεν	enthen	Adv	Adverb		1759							 from here 				
+999999	15898	552844	23721	Greek	ἐκεῖ	ἐκεῖ	ekei	Adv	Adverb		1563							 to there 	,			’
+999999	15899	552845	23721	Greek	καὶ	καὶ	kai	Conj	Conjunction		2532							 and 				
+999999	15900	552846	23721	Greek	μεταβήσεται	μεταβήσεται	metabēsetai	V-FIM-3S	Verb - Future Indicative Middle - 3rd Person Singular		3327							 it will move 	.			
+999999	15901	552847	23721	Greek	καὶ	καὶ	kai	Conj	Conjunction		2532							 - 				
+999999	15902	552848	23721	Greek	οὐδὲν	οὐδὲν	ouden	Adj-NNS	Adjective - Nominative Neuter Singular		3762							 Nothing 				
+999999	15903	552849	23721	Greek	ἀδυνατήσει	ἀδυνατήσει	adynatēsei	V-FIA-3S	Verb - Future Indicative Active - 3rd Person Singular		101							 will be impossible 				
+999999	15904	552850	23721	Greek	ὑμῖν	ὑμῖν	hymin	PPro-D2P	Personal / Possessive Pronoun - Dative 2nd Person Plural		4771							 for you 	.”</span>		BYZ and TR include <i><span class=|fnv|>21</span>But this kind does not come out except by prayer and fasting</i>; see Mark 9:29.	
+999999	15915	552861	23722	Greek								Matthew 17:21										
+999999	203066	740011	30673	Greek	δὲ	δὲ	de	Conj	Conjunction		1161	3 John 1:14						 Instead 	,			
+999999	203065	740012	30673	Greek	ἐλπίζω	ἐλπίζω	elpizō	V-PIA-1S	Verb - Present Indicative Active - 1st Person Singular		1679							 I hope 				
+999999	203069	740013	30673	Greek	ἰδεῖν	ἰδεῖν	idein	V-ANA	Verb - Aorist Infinitive Active		3708							 to see 				
+999999	203068	740014	30673	Greek	σε	σε	se	PPro-A2S	Personal / Possessive Pronoun - Accusative 2nd Person Singular		4771							 you 				
+999999	203067	740015	30673	Greek	εὐθέως	εὐθέως	eutheōs	Adv	Adverb		2112							 soon 				
+999999	203070	740016	30673	Greek	καὶ	καὶ	kai	Conj	Conjunction		2532							 and 				
+999999	203074	740017	30673	Greek	λαλήσομεν	λαλήσομεν	lalēsomen	V-FIA-1P	Verb - Future Indicative Active - 1st Person Plural		2980							 speak [with you] 				
+999999	203071	740018	30673	Greek	στόμα	στόμα	stoma	N-ANS	Noun - Accusative Neuter Singular		4750							 [face] 				
+999999	203072	740019	30673	Greek	πρὸς	πρὸς	pros	Prep	Preposition		4314							 to 				
+999999	203073	740020	30673	Greek	στόμα	στόμα	stoma	N-ANS	Noun - Accusative Neuter Singular		4750							 [face] 	.		Literally <i>and we will speak mouth to mouth</i>; some translators begin a new verse (15) after <i>face to face.</i>	
+999999	203075	740021	30673	Greek	Εἰρήνη	Εἰρήνη	Eirēnē	N-NFS	Noun - Nominative Feminine Singular		1515				<p class=|reg|>			 Peace 				
+999999	203076	740022	30673	Greek	σοι	σοι	soi	PPro-D2S	Personal / Possessive Pronoun - Dative 2nd Person Singular		4771							 to you 	.			
+999999	203079	740023	30673	Greek	οἱ	οἱ	hoi	Art-NMP	Article - Nominative Masculine Plural		3588				<p class=|reg|>			 The 				
+999999	203080	740024	30673	Greek	φίλοι	φίλοι	philoi	Adj-NMP	Adjective - Nominative Masculine Plural		5384							 friends [ here ] 				
+999999	203077	740025	30673	Greek	Ἀσπάζονταί	Ἀσπάζονταί	Aspazontai	V-PIM/P-3P	Verb - Present Indicative Middle or Passive - 3rd Person Plural		782							 send you greetings 				
+999999	203078	740026	30673	Greek	σε	σε	se	PPro-A2S	Personal / Possessive Pronoun - Accusative 2nd Person Singular		4771							 . . . 	.			
+999999	203081	740027	30673	Greek	Ἀσπάζου	Ἀσπάζου	Aspazou	V-PMM/P-2S	Verb - Present Imperative Middle or Passive - 2nd Person Singular		782				<p class=|reg|>			 Greet 				
+999999	203082	740028	30673	Greek	τοὺς	τοὺς	tous	Art-AMP	Article - Accusative Masculine Plural		3588							 [each of our] 				
+999999	203083	740029	30673	Greek	φίλους	φίλους	philous	Adj-AMP	Adjective - Accusative Masculine Plural		5384							 friends [there] 				
+999999	203084	740030	30673	Greek	κατ’	κατ’	kat’	Prep	Preposition		2596							 by 				
+999999	203085	740031	30673	Greek	ὄνομα	ὄνομα	onoma	N-ANS	Noun - Accusative Neuter Singular		3686							 name 	.			

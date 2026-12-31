@@ -1,0 +1,164 @@
+{
+ "bsb": {
+  "title": "Berean Standard Bible",
+  "abbreviation": "BSB",
+  "edition": "Berean Standard Bible, 4th printing, files of July to November 2026",
+  "license": "Public domain; tags CC BY-SA 4.0",
+  "text_license": "Public domain",
+  "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+  "changes": "Verses are also given in Miqra's Hebrew and Greek verse numbers. The words are bsb.txt's; paragraphs, headings, notes and marked words come from the USFM. Each source word was given its place in Miqra's text by a program.",
+  "meta": {
+   "text_source": "bsb.txt",
+   "tags_credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0 (verse numbers and word places only); SBLGNT, CC BY 4.0 (the same)"
+  },
+  "license_pages": [
+   {
+    "url": "https://berean.bible/terms.htm",
+    "retrieved": "2026-12-31",
+    "sha256": "07ea8e7ea7d2ef8cce20fd93963a5092860d061fc4551c4c32f5809e85cf670f",
+    "quotes": [
+     "The Berean Bible and Majority Bible texts are officially dedicated to the public domain as of April 30, 2023. All uses are freely permitted.",
+     "Clarification 12-1-26: All files offered for download via BereanBible.com, OpenBible.com, LiteralBible.com, InterlinearBible.com, ReadersBible.com, AnnotatedBible.com, and MajorityBible.com are dedicated to the public domain. This includes (but is not limited to) audio files, outlines, study resources, texts, ebooks, and translation tables. This notice replaces any copyright notices on those files.",
+     "For derivative works that vary from the official text, we respectfully request that the Berean name is not used."
+    ]
+   },
+   {
+    "url": "https://berean.bible/licensing.htm",
+    "retrieved": "2026-12-31",
+    "sha256": "c5847e0431f1359cd7018d6cc9e9095d6b8a8c4a28f6c741376ada31b3ad7a18",
+    "quotes": [
+     "The Berean Bible and Majority Bible texts are officially placed into the public domain as of April 30, 2023.",
+     "Licensing is not required for any use."
+    ]
+   },
+   {
+    "url": "https://berean.bible/downloads.htm",
+    "retrieved": "2026-12-31",
+    "sha256": "69af0af2a484bde9c452f87089c1afa3807cf0617d686bc9edde212b5617db7c",
+    "quotes": [
+     "All download files are now Public Domain - See Updated Terns"
+    ]
+   }
+  ],
+  "files": [
+   {
+    "file": "bsb.txt",
+    "title": "Berean Standard Bible, plain text",
+    "url": "https://bereanbible.com/bsb.txt",
+    "retrieved": "2026-12-31",
+    "sha256": "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
+    "size": 4331393,
+    "license": "Public domain",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "used_for": "the words of every verse"
+   },
+   {
+    "file": "bsb_usfm.zip",
+    "title": "Berean Standard Bible, USFM",
+    "url": "https://bereanbible.com/bsb_usfm.zip",
+    "retrieved": "2026-12-31",
+    "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d",
+    "size": 1647915,
+    "license": "Public domain",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "used_for": "paragraphs, lines, headings, notes, added words, words of Jesus; kept whole in the table piece"
+   },
+   {
+    "file": "bsb_tables.tsv",
+    "title": "BSB Translation Tables",
+    "url": "https://bereanbible.com/bsb_tables.tsv",
+    "retrieved": "2026-12-31",
+    "sha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60",
+    "size": 85525369,
+    "license": "Public domain",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "used_for": "the Hebrew, Aramaic and Greek word behind each piece of the English, with parsing, transliteration and Strong's number"
+   }
+  ],
+  "not_used": [
+   {
+    "file": "bsb_usx.zip",
+    "url": "https://bereanbible.com/bsb_usx.zip",
+    "sha256": "f4074b1265199498114678517ae413b987d185ae4d811fa86976f5fbdbaa96fc",
+    "why": "the same text as the USFM in another form"
+   },
+   {
+    "file": "bsb_usj.zip",
+    "url": "https://bereanbible.com/bsb_usj.zip",
+    "sha256": "f7b2cb30d4cc527532252a2b527eb41de57487d37d4d00a737c9226879e2621f",
+    "why": "the same text as the USFM in another form"
+   },
+   {
+    "file": "bsb_tables.xlsx",
+    "url": "https://bereanbible.com/bsb_tables.xlsx",
+    "sha256": "4763b1fa530c9f69ace032ee5b1bdbfe6e471b889fdcf00e1c1de9d8cc09cf3d",
+    "why": "offered as the same tables as a spreadsheet; the two were not compared"
+   },
+   {
+    "file": "bib.docx",
+    "url": "https://interlinearbible.com/bib.docx",
+    "sha256": "2d969f0a3831a2edd0e374677fd793dc02808575cf9ed9ba555b6970a3e99352",
+    "why": "the Berean Interlinear Bible: New Testament only and laid out for print; the tables have the Greek words, parsing and English of both Testaments"
+   }
+  ]
+ },
+ "kjv": {
+  "title": "King James Version",
+  "abbreviation": "KJV",
+  "edition": "King James (Authorized) Version, standardized text of 1769, 66 books; eBible.org eng-kjv2006, source files of 15 November 2026",
+  "license": "Public domain; tags CC BY-SA 4.0",
+  "text_license": "Public domain",
+  "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+  "changes": "Verses are also given in Miqra's Hebrew and Greek verse numbers. The Strong's numbers that this edition ties to words are left out. Nothing else is.",
+  "meta": {
+   "text_source": "eng-kjv2006_usfm.zip",
+   "tags_credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0 (verse numbers only); SBLGNT, CC BY 4.0 (the same)",
+   "united_kingdom": "Printing the King James Version in the United Kingdom, or importing printed copies, needs permission under letters patent of the Crown."
+  },
+  "license_pages": [
+   {
+    "url": "https://ebible.org/find/details.php?id=eng-kjv2006",
+    "retrieved": "2026-12-31",
+    "sha256": "ff98fa5b38115752309ecc1e60f968825fe57c0c52cdbeaaf3f2203b7fc926f6",
+    "quotes": [
+     "public domain"
+    ]
+   },
+   {
+    "url": "https://ebible.org/eng-kjv2006/copyright.htm",
+    "retrieved": "2026-12-31",
+    "sha256": "45b4dc73cb59d7884dab47d5c8b606e8af001aa551617e6b18bc54c92bd729d7",
+    "quotes": [
+     "Public Domain",
+     "You may copy the King James Version of the Holy Bible freely.",
+     "Letters patent issued by King James with no expiration date means that to print this translation in the United Kingdom or import printed copies into the UK, you need permission. [...] This royal decree has no effect outside of the UK, where this work is firmly in the Public Domain."
+    ],
+    "note": "The checksum is that of the same page as copr.htm inside eng-kjv2006_usfm.zip."
+   }
+  ],
+  "files": [
+   {
+    "file": "eng-kjv2006_usfm.zip",
+    "title": "King James (Authorized) Version, USFM",
+    "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+    "retrieved": "2026-12-31",
+    "sha256": "66d1480f2ce891547d0006cde812eafca759876d74d928b161770475a1e2e56e",
+    "size": 2466573,
+    "license": "Public domain",
+    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+    "used_for": "the words, paragraphs, notes, added words, the divine name, words of Jesus; kept whole, but for the Strong's numbers, in the table piece"
+   },
+   {
+    "file": "eng-kjv2006_vpl.zip",
+    "title": "King James (Authorized) Version, one verse a line",
+    "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+    "retrieved": "2026-12-31",
+    "sha256": "888b477b2945dacfd531d87a03bb32ece14b3992e133513e9033c47db904dcd3",
+    "size": 4372273,
+    "license": "Public domain",
+    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+    "used_for": "to check every verse against"
+   }
+  ]
+ }
+}

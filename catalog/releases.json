@@ -2405,6 +2405,37 @@
    ]
   },
   {
+   "tag": "bsb-v1",
+   "published": "2026-12-31",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 2191,
+     "sha256": "95beed3c5f929c1929aef900dd7d653bfd03cb614d9a5d4b41b25447e651b97a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 1592,
+     "sha256": "388119444308cce9149dd40bd96af80e9e971dc6c786316827a17a82dc911518"
+    },
+    {
+     "name": "bsb.sqlite.xz",
+     "size": 11278140,
+     "sha256": "f28e13fa4715802f916f64623181e25bc513f9044e3856844716e16ff8f40629"
+    },
+    {
+     "name": "manifest.json",
+     "size": 466,
+     "sha256": "6c81af5e89b736ad01708d2e58e65edd7afd90f75dd6a12175de87aec7c37c65"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 298,
+     "sha256": "4c8c9b4aaa643361f7c26e4dd0fbf7b6b971b4f70fe8f66bb670bafede799966"
+    }
+   ]
+  },
+  {
    "tag": "hexapla-v1",
    "published": "2026-12-31",
    "assets": [
@@ -2432,6 +2463,37 @@
      "name": "manifest.tsv",
      "size": 308,
      "sha256": "3bde74324bf98587e564e88376ea7be4b41c5e197203817d066392daae28bf92"
+    }
+   ]
+  },
+  {
+   "tag": "kjv-v1",
+   "published": "2026-12-31",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 2266,
+     "sha256": "1136488b9482349d788f1f0c7a1ea847fea59d4779f055121eb8fe17bd33664c"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 1475,
+     "sha256": "5da12cee8f5d6e257fda05e0182da64851e398605911b12faae870c3406d1a56"
+    },
+    {
+     "name": "kjv.sqlite.xz",
+     "size": 2380776,
+     "sha256": "160b933df56318bee7f4a5257857c1cb8e0ba5d6bdbc1e04ee6ff6273b48676f"
+    },
+    {
+     "name": "manifest.json",
+     "size": 462,
+     "sha256": "27c0b5e5094d9420d656359675eda2a11dba981a64ae081ad7be63af4d7f4e1e"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 294,
+     "sha256": "c499b094aef7b33bfeab6b8cfcdb2040b95f6350a5d4bfef4907b3413469fa88"
     }
    ]
   },
