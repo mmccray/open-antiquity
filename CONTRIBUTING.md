@@ -88,6 +88,6 @@ python3 tools/open_antiquity.py download rashi-v1 --unpack
 3. When the checks pass and the maintainer approves, the pull request is merged. Accepted data is published in a new release; published releases are never changed.
 4. Open questions and disagreements stay recorded in [REVIEW.md](REVIEW.md).
 
-## Septuagint publication hold
+## Septuagint layer
 
-Do not publish new data containing the lxx-morph Septuagint layer until its licensing is clarified. See REVIEW.md. `linked-v1` and `linked-v2` are still available and still contain this layer; its licensing remains unsettled.
+Keep the lxx-morph Septuagint layer, as Mason decided on December 31, 2026, and preserve its honest license note. Its license has not been cleared; see REVIEW.md, item 1. Review any new data before publishing it.

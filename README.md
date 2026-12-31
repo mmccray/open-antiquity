@@ -13,7 +13,7 @@ Open data for studying the ancient world and its languages. The collection is no
 
 Each dataset and source keeps its own license. New contributions must be in the **public domain** or under **CC0**, **CC BY** or **CC BY-SA**, with credits for every source. The one exception is the superseded first atlas, [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1), whose map data is under **ODbL 1.0** (with Copernicus DEM data under its own license); new contributions under ODbL are not accepted. See [Licenses](#licenses) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
-> **Licensing hold:** [linked-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-v1) and [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2) are still public and contain a Septuagint layer from lxx-morph whose license is unclear: the Greek text and its links to the Hebrew words, in Jonah in linked-v1 and in the twelve Minor Prophets in linked-v2. Those releases are labelled CC BY-SA 4.0, but do not rely on that license for this layer, or reuse or redistribute it, until the licensing is settled. The live `channels/linked.json` still points at linked-v2. No new release may contain this layer. Details: [REVIEW.md](REVIEW.md), item 1.
+> **Note:** The Septuagint layer from lxx-morph is retained in linked-v1 (Jonah) and linked-v2 (Minor Prophets). Its upstream license is still unclear; see [lxx-morph issue 1](https://github.com/OpenScriptorium/lxx-morph/issues/1) and [REVIEW.md](REVIEW.md), item 1.
 
 ## Contributing
 
@@ -44,8 +44,8 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 - [rashi-v1](https://github.com/mmccray/open-antiquity/releases/tag/rashi-v1): Rashi's commentary on the Hebrew Bible (public domain and CC0 1.0) and links to the words it discusses (CC BY-SA 4.0); current release: channels/rashi.json.
 - [field-guide-v1](https://github.com/mmccray/open-antiquity/releases/tag/field-guide-v1): articles on animals, plants and objects in the Bible (CC BY-SA 4.0); current release: channels/field-guide.json.
 - [textual-notes-v1](https://github.com/mmccray/open-antiquity/releases/tag/textual-notes-v1): alternative readings and confidence ratings for difficult passages in the Hebrew Bible (CC BY-SA 4.0); current release: channels/textual-notes.json.
-- [linked-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-v1): linked word studies, starting with Jonah (labelled CC BY-SA 4.0; **licensing hold: its Septuagint layer has an unclear license**, see [REVIEW.md](REVIEW.md), item 1); superseded by linked-v2.
-- [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2): linked word studies for all 39 books of the Hebrew Bible (labelled CC BY-SA 4.0; **licensing hold: the license of its Septuagint layer, the Greek text in the Minor Prophets and its links, is unclear**, see [REVIEW.md](REVIEW.md), item 1); current release: channels/linked.json.
+- [linked-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-v1): linked word studies, starting with Jonah (labelled CC BY-SA 4.0; the license of its Septuagint layer is unclear, see [REVIEW.md](REVIEW.md), item 1); superseded by linked-v2.
+- [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2): linked word studies for all 39 books of the Hebrew Bible (labelled CC BY-SA 4.0; the license of its Septuagint layer is unclear, see [REVIEW.md](REVIEW.md), item 1); current release: channels/linked.json.
 - [linked-greek-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-greek-v1): linked word studies for all 27 books of the Greek New Testament (CC BY-SA 4.0); current release: channels/linked-greek.json.
 - [parallels-v1](https://github.com/mmccray/open-antiquity/releases/tag/parallels-v1): passages that stand twice in the Hebrew Bible, joined word by word, with their differences (CC BY-SA 4.0); current release: channels/parallels.json.
 - [hexapla-v1](https://github.com/mmccray/open-antiquity/releases/tag/hexapla-v1): Field's Hexapla, what survives of the Greek translations of Aquila, Symmachus, Theodotion and others, from Frederick Field's edition of 1875 (CC BY 4.0); superseded by hexapla-v2. [docs/HEXAPLA.md](docs/HEXAPLA.md) describes the data and how to build it.
@@ -151,7 +151,7 @@ To go back to an earlier release, point `base_url` and the manifest fields at it
 
 ## Licenses
 
-There is no single license for everything in this repository. Each asset keeps its own license: public domain, CC0 1.0, CC BY 4.0 or CC BY-SA 4.0, apart from the legacy atlas-levant-v1 (ODbL 1.0 and Copernicus DEM). The Septuagint layer in linked-v1 and linked-v2 is under the licensing hold described above. Adapted assets retain the license of their source material. Our original contributions, including this README and the manifests, are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+There is no single license for everything in this repository. Each asset keeps its own license: public domain, CC0 1.0, CC BY 4.0 or CC BY-SA 4.0, apart from the legacy atlas-levant-v1 (ODbL 1.0 and Copernicus DEM). The license of the Septuagint layer in linked-v1 and linked-v2 remains unclear, as noted above. Adapted assets retain the license of their source material. Our original contributions, including this README and the manifests, are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The first release uses CC BY 4.0 and CC0 1.0. See [ATTRIBUTION.md](ATTRIBUTION.md) for credits, source links, and a description of changes, and [LICENSES.txt](LICENSES.txt) for the per-model license list.
 

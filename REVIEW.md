@@ -2,9 +2,12 @@
 
 Open questions about published data. Nothing was hidden, relabeled or removed because of them.
 
-## 1. Open license problem: the Septuagint text in the linked word studies
+## 1. Septuagint text in the linked word studies: license still unclear
 
-**LICENSING HOLD: `linked-v1` and `linked-v2` are public now, and the license of their Septuagint layer is not settled.** It is not cleared; it is a legacy issue. Do not rely on the CC BY-SA 4.0 label of these releases for this layer, and do not reuse or redistribute this layer, until its licensing is settled.
+**Decision, December 31, 2026, 6:13 PM ET:** Mason decided to keep the lxx-morph Septuagint layer. Preserve existing data, private copies and this layer in future versions; do not strip it because of this unresolved license question. Check [lxx-morph issue 1](https://github.com/OpenScriptorium/lxx-morph/issues/1) and the relevant license files monthly, on the 1st of each month. This decision replaces the earlier proposal to remove the layer. New data must still be reviewed before publication.
+
+
+The license of the Septuagint layer in the public releases `linked-v1` and `linked-v2` is **not settled and has not been cleared**. The CC BY-SA 4.0 label of these releases should not be taken as clearing this layer.
 
 | Where | What |
 |---|---|
@@ -19,9 +22,9 @@ Open questions about published data. Nothing was hidden, relabeled or removed be
 - Someone asked lxx-morph the same question in [its issue 1](https://github.com/OpenScriptorium/lxx-morph/issues/1). It was open and unanswered.
 - That the edition of 1935 itself is in the public domain does not settle the terms of the digital text.
 
-No new release may hold this layer, or links or word lists made from it, until its source is settled. Until then it is fit for free test builds only.
+Any new release containing this layer must keep an honest note that its license is unclear.
 
-**Proposed, not done:** publish `linked-v3` with the 27 other files as they are and the 12 made again without the text `lxx`, its links, and the source `lxx-morph`; then raise `channels/linked.json` to release 3. `linked-v1` and `linked-v2` would stay online until the public-release cleanup decides about them. If lxx-morph shows an open source, the layer can come back in a later release.
+**Earlier proposal, cancelled:** The earlier plan to make a linked release without this layer is cancelled by the December 31 decision above.
 
 ## 2. who-is-he-v1 license: corrected
 
@@ -110,7 +113,7 @@ The models credited to ANE Visual Dictionary in `models-v1`, `models-v2` and `mo
 
 They are listed so that nobody adds them by mistake. Only the first is in any release.
 
-- **Anything made from lxx-morph.** `linked-v1` and `linked-v2` have it; see item 1. It may not go into a new one.
+- **lxx-morph.** Listed separately from the other sources below: Mason decided to retain this layer in linked data; see item 1. Its license remains unclear, and no new data containing it is published without review.
 - **Mishnah.** The license depends on the edition. Of the Hebrew ones Sefaria lists, Kehati is under copyright, Torat Emet 357 is CC BY-NC, and Romm, Vilna 1913 is marked public domain. No edition has been chosen.
 - **Sifrei Devarim.** Sefaria marks the text taken from Hebrew Wikisource as public domain, though Wikisource gives its texts under CC BY-SA 4.0, and marks Finkelstein's edition (JTS, 1969) as CC BY without showing who granted that.
 - **Hebrew Bible recordings of Global Bible Tools.** It states no license for them. Copies of Rabbi Dan Be'eri's readings on archive.org are marked CC BY-SA 3.0; whether they are the same recordings was not checked. The copy of Abraham Shmueloff's readings there has no license.
@@ -124,7 +127,8 @@ In `nt-sblgnt-v1` the ids of Greek words continue the numbering of a Septuagint 
 Both are corrected in the compilers. The releases stay as they were published, and `integrity/check.py` prints their faults until the corrections are out.
 
 - **`hexapla-v1`.** 491 English footnotes and 14 Latin ones stop where their page ends, and Numbers 25:4 lacks the words after a page break. The rest is in the source. The compiler now reads on over the page, with tests. Published as `hexapla-v2` on December 31, 2026; its temporary exception was removed.
-- **`linked-v2`.** In eight books of the Twelve the Vulgate has a space before a closing mark ("suum !"). The mark was given to the next word, so that 97 links led to the wrong Latin word in an app, and ten verses lost their last mark. The app's compiler is corrected. The corrected packs still hold the Septuagint text of point 1, so they are not published while that is on hold.
+- **`linked-v2`.** In eight books of the Twelve the Vulgate has a space before a closing mark ("suum !"). The mark was given to the next word, so that 97 links led to the wrong Latin word in an app, and ten verses lost their last mark. The app's compiler is corrected. The corrected packs still hold the Septuagint text of point 1; the layer stays under the decision in point 1; those corrected packs remain unpublished until they are reviewed with the merged word studies.
+
 
 ## 17. What the gate cannot prove here
 
