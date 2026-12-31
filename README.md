@@ -52,6 +52,7 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 ### Maps
 
 - [atlas-levant-v2](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v2): unlabeled relief map tiles of the Levant (CC BY 4.0), made only from public-domain data: NASA/USGS SRTM elevation and Natural Earth coasts, lakes and rivers; current release: channels/atlas.json. `build.json` in `levant.zip` lists every source file with its address and SHA-256.
+- [maps-gazetteer-v1](https://github.com/mmccray/open-antiquity/releases/tag/maps-gazetteer-v1): the places of the Bible, their names in English, Hebrew, Aramaic and Greek, and the verses and words that name them (CC BY 4.0). The two packs made from Miqra according to the Masorah are separate and CC BY-SA 4.0. Points come from OpenBible.info and Wikidata; current release: channels/maps.json.
 - [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1): superseded. Its tiles are distributed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). They also contain, river courses from OpenBible.info, and Copernicus DEM GLO-30 heights and water. See that release's ATTRIBUTION.md and LICENSES.txt.
 
 ## Manifest

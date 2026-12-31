@@ -2421,5 +2421,15 @@
     ]
    }
   }
+ },
+ "maps-gazetteer-v1": {
+  "sources": [],
+  "files": {
+   "place-links-mam.zip": {},
+   "place-links.zip": {},
+   "place-names-mam.zip": {},
+   "place-names.zip": {},
+   "places.zip": {}
+  }
  }
 }

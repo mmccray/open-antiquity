@@ -2403,6 +2403,57 @@
      "sha256": "58549c909eefd04ff87e45dfb65dcac30b22d99c5dd5026376a804d3c8d5cacc"
     }
    ]
+  },
+  {
+   "tag": "maps-gazetteer-v1",
+   "published": "2026-12-31",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 9711,
+     "sha256": "53e478bdb4a8b7afa1343f49cb2f87649616b0710c10f572f0567fe2f544ce8e"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 1971,
+     "sha256": "1dba686a3415736e5ebfb3d990830f4c32f6982c2b14a595f228e06b0d546ac2"
+    },
+    {
+     "name": "manifest.json",
+     "size": 1703,
+     "sha256": "8ee06e87e3a13d69e68fb8536095f51b958b511a2752c9e9c391b59d6fdf23cf"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 949,
+     "sha256": "b4359ee52b36ab2528ae7aed3ce3e49d83d5f6e2e7517a5003d934752e3d1f7e"
+    },
+    {
+     "name": "place-links-mam.zip",
+     "size": 956708,
+     "sha256": "804eb79066f1b93dbe2a4464486a6d337099d3c18bcac4117016706501c6ddcf"
+    },
+    {
+     "name": "place-links.zip",
+     "size": 1890591,
+     "sha256": "5d72ef3cb229eb4a606faeedb333a26506a25cb8ac473f27f3e799b6ebc4c410"
+    },
+    {
+     "name": "place-names-mam.zip",
+     "size": 93481,
+     "sha256": "2f0c8ece3f8d82f9bc1b07ca9ba4bfe2ce3b1ac12771ca3643b267ba72c0a5d1"
+    },
+    {
+     "name": "place-names.zip",
+     "size": 846767,
+     "sha256": "1b9fb14877942457d7a6d59e8fbef14caa1e79f2fd9971d11937b650bdf521fc"
+    },
+    {
+     "name": "places.zip",
+     "size": 494307,
+     "sha256": "215523743f33cc8798e00ad1dc5f8a1702c0cdaeb40ab963be12fc5ba5b86600"
+    }
+   ]
   }
  ]
 }

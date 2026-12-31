@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "place-links-mam",
+      "kind": "verse-links",
+      "title": "Words that name each place in Miqra according to the Masorah",
+      "file": "place-links-mam.zip",
+      "url": "place-links-mam.zip",
+      "sha256": "804eb79066f1b93dbe2a4464486a6d337099d3c18bcac4117016706501c6ddcf",
+      "size": 956708,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "place-links",
+      "kind": "verse-links",
+      "title": "Verses and words that name each place",
+      "file": "place-links.zip",
+      "url": "place-links.zip",
+      "sha256": "5d72ef3cb229eb4a606faeedb333a26506a25cb8ac473f27f3e799b6ebc4c410",
+      "size": 1890591,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "place-names-mam",
+      "kind": "names",
+      "title": "Names of the places in Miqra according to the Masorah",
+      "file": "place-names-mam.zip",
+      "url": "place-names-mam.zip",
+      "sha256": "2f0c8ece3f8d82f9bc1b07ca9ba4bfe2ce3b1ac12771ca3643b267ba72c0a5d1",
+      "size": 93481,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "place-names",
+      "kind": "names",
+      "title": "Names of the places, by language and edition",
+      "file": "place-names.zip",
+      "url": "place-names.zip",
+      "sha256": "1b9fb14877942457d7a6d59e8fbef14caa1e79f2fd9971d11937b650bdf521fc",
+      "size": 846767,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "places",
+      "kind": "places",
+      "title": "Places of the Bible",
+      "file": "places.zip",
+      "url": "places.zip",
+      "sha256": "215523743f33cc8798e00ad1dc5f8a1702c0cdaeb40ab963be12fc5ba5b86600",
+      "size": 494307,
+      "license": "CC BY 4.0"
+    }
+  ]
+}

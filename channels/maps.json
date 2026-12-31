@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "maps",
+  "release": 1,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1",
+  "manifest": "manifest.tsv",
+  "manifest_size": 949,
+  "manifest_sha256": "b4359ee52b36ab2528ae7aed3ce3e49d83d5f6e2e7517a5003d934752e3d1f7e"
+}

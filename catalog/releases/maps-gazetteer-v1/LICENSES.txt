@@ -1,0 +1,50 @@
+Licences
+========
+
+place-links-mam.zip: CC BY-SA 4.0
+* MACULA Hebrew Linguistic Datasets: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* Miqra according to the Masorah: CC BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+* OpenBible.info Bible Geocoding Data: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* STEPBible data: TIPNR, TAHOT and TAGNT: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+place-links.zip: CC BY 4.0
+* MACULA Greek Linguistic Datasets: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* MACULA Hebrew Linguistic Datasets: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* OpenBible.info Bible Geocoding Data: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* STEPBible data: TIPNR, TAHOT and TAGNT: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+place-names-mam.zip: CC BY-SA 4.0
+* MACULA Hebrew Linguistic Datasets: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* Miqra according to the Masorah: CC BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+* OpenBible.info Bible Geocoding Data: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* STEPBible data: TIPNR, TAHOT and TAGNT: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+place-names.zip: CC BY 4.0
+* MACULA Greek Linguistic Datasets: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* MACULA Hebrew Linguistic Datasets: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* OpenBible.info Bible Geocoding Data: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* STEPBible data: TIPNR, TAHOT and TAGNT: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+places.zip: CC BY 4.0
+* OpenBible.info Bible Geocoding Data: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* STEPBible data: TIPNR, TAHOT and TAGNT: CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+* Wikidata: CC0 1.0
+  https://creativecommons.org/publicdomain/zero/1.0/

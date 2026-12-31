@@ -624,6 +624,178 @@
     "reviewed": null,
     "note": "No links."
    }
+  },
+  {
+   "id": "places-v1",
+   "title": "Places of the Bible, their names and verses",
+   "category": "maps",
+   "release": "maps-gazetteer-v1",
+   "packs": [
+    "places",
+    "place-names",
+    "place-links"
+   ],
+   "description": "One list of the places of the Old and New Testaments, each with a stable id, a point where an open source gives one, how certain it is and the alternatives; their names in English, Hebrew, Aramaic and Greek, each with its source; and the verses and words that name them.",
+   "edition": "OpenBible.info Bible Geocoding Data commit 7eb18a5; names from the Westminster Leningrad Codex and SBL Greek New Testament by way of MACULA",
+   "languages": [
+    "en",
+    "hbo",
+    "arc",
+    "grc"
+   ],
+   "coverage": {
+    "summary": "1,293 places in the Old and New Testaments",
+    "places": 1293,
+    "names": 5355
+   },
+   "attribution": "Bible Geocoding Data by OpenBible.info; STEP Bible, www.STEPBible.org, Tyndale House Cambridge; MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; Wikidata contributors.",
+   "links": {
+    "made_by": [
+     "published",
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "Of the 8,747 links from verses to places, 9 are STEPBible's and the rest OpenBible.info's. A program found the 7,384 links to words, where OpenBible.info, STEPBible and MACULA agree; words they do not settle are left out."
+   },
+   "sources": [
+    {
+     "id": "macula-greek",
+     "title": "MACULA Greek Linguistic Datasets",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-greek",
+     "version": "commit 8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "credit": "MACULA Greek Linguistic Datasets, © 2022-2024 Biblica, Inc.; SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software",
+     "changes": "Only the reference, headword, Strong's number and type of words that name a place",
+     "role": "Greek forms, and the words that name a place"
+    },
+    {
+     "id": "macula-hebrew",
+     "title": "MACULA Hebrew Linguistic Datasets",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew",
+     "version": "commit 47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, © 2022-2024 Biblica, Inc.; Westminster Leningrad Codex, public domain",
+     "changes": "Only the reference, text, Strong's number, type and language of words that name a place; stress marks removed",
+     "role": "Hebrew and Aramaic forms, and the words that name a place"
+    },
+    {
+     "id": "openbible",
+     "title": "OpenBible.info Bible Geocoding Data",
+     "by": "OpenBible.info",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
+     "version": "commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f",
+     "credit": "Bible Geocoding Data by OpenBible.info",
+     "changes": "Places with verses only; points rounded, graded and joined to other sources; points from OpenStreetMap left out; photos and shapes left out",
+     "role": "Places, points, certainty, English names and verses"
+    },
+    {
+     "id": "stepbible",
+     "title": "STEPBible data: TIPNR, TAHOT and TAGNT",
+     "by": "Tyndale House Cambridge",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/STEPBible/STEPBible-Data",
+     "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+     "credit": "STEP Bible, www.STEPBible.org, Tyndale House Cambridge",
+     "changes": "Names, Strong's numbers and references of places, and verse numbers, only; no definitions or descriptions; stress marks removed from Hebrew names",
+     "role": "Ids of the places, Hebrew, Aramaic and Greek names, and verse numbering"
+    },
+    {
+     "id": "wikidata",
+     "title": "Wikidata",
+     "by": "Wikidata contributors",
+     "license": "CC0-1.0",
+     "url": "https://www.wikidata.org/",
+     "version": "each item at the revision in its address, read 2026-12-31",
+     "credit": "Wikidata contributors",
+     "changes": "Only the coordinates (P625) of places whose point OpenBible.info has no open source for; a river's are its mouth's",
+     "role": "Points of places whose point has no other open source"
+    }
+   ],
+   "notes": [
+    "A place without an open point has none: its latitude and longitude are null.",
+    "Verses are named as in English Bibles; versification.json gives the numbers of the Hebrew and Greek editions.",
+    "A river's point from Wikidata is its mouth."
+   ]
+  },
+  {
+   "id": "places-mam-v1",
+   "title": "Places of the Bible in Miqra according to the Masorah",
+   "category": "maps",
+   "release": "maps-gazetteer-v1",
+   "packs": [
+    "place-names-mam",
+    "place-links-mam"
+   ],
+   "description": "The forms and words that name each place in Miqra according to the Masorah. The ids are those of places-v1.",
+   "edition": "Miqra according to the Masorah, by way of Sefaria, December 2024",
+   "languages": [
+    "hbo",
+    "arc"
+   ],
+   "coverage": {
+    "summary": "Hebrew Bible",
+    "names": 579
+   },
+   "attribution": "Miqra according to the Masorah, by way of Sefaria, CC BY-SA 4.0; Bible Geocoding Data by OpenBible.info; STEP Bible, www.STEPBible.org, Tyndale House Cambridge; MACULA Hebrew Linguistic Datasets © 2022-2024 Biblica, Inc.",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "A program carried 6,504 word links over from the Westminster Leningrad Codex, and left out those it could not place."
+   },
+   "sources": [
+    {
+     "id": "macula-hebrew",
+     "title": "MACULA Hebrew Linguistic Datasets",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew",
+     "version": "commit 47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, © 2022-2024 Biblica, Inc.; Westminster Leningrad Codex, public domain",
+     "changes": "Only the reference, text, Strong's number, type and language of words that name a place; stress marks removed",
+     "role": "The words that name a place"
+    },
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Hebrew Wikisource contributors, edited by Avi Kadish; by way of Sefaria",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://www.sefaria.org/texts/Tanakh",
+     "version": "Sefaria's text of December 2024, as put into one file on 2026-12-30; file sha256 a8f84bff96b8eb67d821945e1991ae24ce80a1ed6eca37ddf052357ca6963fb5",
+     "credit": "Miqra according to the Masorah, by way of Sefaria, CC BY-SA 4.0",
+     "changes": "Only the forms and places of words that name a place, and its verse numbers; stress marks removed; words told apart by STEPBible's Strong's numbers (CC BY 4.0)",
+     "role": "Name forms, word positions and verse numbering"
+    },
+    {
+     "id": "openbible",
+     "title": "OpenBible.info Bible Geocoding Data",
+     "by": "OpenBible.info",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
+     "version": "commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f",
+     "credit": "Bible Geocoding Data by OpenBible.info",
+     "changes": "Places with verses only; points rounded, graded and joined to other sources; points from OpenStreetMap left out; photos and shapes left out",
+     "role": "Places and verses"
+    },
+    {
+     "id": "stepbible",
+     "title": "STEPBible data: TIPNR, TAHOT and TAGNT",
+     "by": "Tyndale House Cambridge",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/STEPBible/STEPBible-Data",
+     "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+     "credit": "STEP Bible, www.STEPBible.org, Tyndale House Cambridge",
+     "changes": "Names, Strong's numbers and references of places, and verse numbers, only; no definitions or descriptions; stress marks removed from Hebrew names",
+     "role": "Ids of the places and verse numbering"
+    }
+   ],
+   "notes": [
+    "Kept apart from places-v1 because its text is share-alike."
+   ]
   }
  ],
  "excluded": [
