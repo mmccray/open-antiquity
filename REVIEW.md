@@ -22,7 +22,7 @@ Resolved on December 30, 2026. The release description and this catalog now labe
 
 - The Sefaria and Vulgate texts in `linked-hebrew-v1` and `linked-hebrew-v2` are pinned by "sha256 in raw/SHA256SUMS", but that file is not published.
 - The dataset's own links have the version `pilot`.
-- `models-v1` and `models-v2` do not give the versions or download dates of the Sketchfab and MakeHuman originals.
+- `models-v1`, `models-v2` and `models-v3` do not give the versions or download dates of the Sketchfab and MakeHuman originals.
 - `textual-notes-v1` does not give the revision of Miqra according to the Masorah that its verse numbers follow.
 
 ## 5. How models were tied to Hebrew words
@@ -37,7 +37,7 @@ The release description was corrected on December 30, 2026 to ODbL 1.0 with Open
 
 No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is on purpose. `linked-v1` has been replaced by `linked-v2`.
 
-## 8. Field's Hexapla (not released yet)
+## 8. Field's Hexapla
 
 - **Greek put back by Field.** Field prints in smaller type the Greek that he made himself from Syriac or Latin witnesses. The transcription does not record the type size, so the data cannot say which readings these are. The footnotes name the witness (often "Syro-hex."). **To settle:** ask the transcription's editor to mark the small type, or mark it from the scans.
 - **Numbering described differently.** The source's README says its verse numbers follow the Westminster Leningrad Codex. In Exodus 20 and Deuteronomy 5 they follow the numbering with 23 and 30 verses, which is also Miqra's. The numbers are used as they are.
@@ -46,7 +46,7 @@ No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is 
 - **Readings the transcriber doubted.** 49 more hold `[?]`, mostly signs and Syriac words. They stay as they are.
 - **Entries placed by hand.** 69 entries where the printed number, the Hebrew words and the neighbours disagree are listed with reasons in `tools/hexapla/placements.json`.
 
-## 9. Philo pack (not published)
+## 9. Philo pack
 
 Points about the source at commit `7d1ceb0`. The text was left as it is.
 

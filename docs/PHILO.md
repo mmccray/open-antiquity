@@ -1,6 +1,6 @@
 # Philo of Alexandria
 
-`tools/import_philo.py` turns the Greek works of Philo in [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) (`data/tlg0018`, the edition of Cohn, Wendland and Reiter) into a data pack. The pack has not been published. This page says how to build it and what is in it.
+`tools/import_philo.py` turns the Greek works of Philo in [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) (`data/tlg0018`, the edition of Cohn, Wendland and Reiter) into a data pack. Miqra's pack `philo-v1` is made from it. This page says how to build it and what is in it.
 
 ```sh
 python3 tools/import_philo.py fetch  --source ../philo-source

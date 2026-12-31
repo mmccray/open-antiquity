@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "parallels",
+  "release": 1,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/parallels-v1",
+  "manifest": "manifest.tsv",
+  "manifest_size": 335,
+  "manifest_sha256": "8707cafd6989690d3aa27ead3fb227b80c8243e4b60af78a96d1d021eca793b5"
+}
