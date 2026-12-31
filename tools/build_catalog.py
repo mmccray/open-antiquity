@@ -275,7 +275,7 @@ def database_facts(c):
     meta = dict(c.execute("select key, value from meta")) if "meta" in tables else {}
     out, links, rows = {}, collections.Counter(), []
 
-    if "made" in tables:  # word studies: every link says how it was made
+    if "renders" in tables:  # word studies: every link says how it was made
         methods = {i: METHOD_NAMES[m] for i, m in c.execute("select id, method from made")}
         for t in ("renders", "fits", "comments", "cites", "tagged", "leads"):
             for made, n in c.execute("select made, count(*) from %s group by made" % t):
@@ -285,6 +285,14 @@ def database_facts(c):
         for i, title, by, lic, url, version, credit, changes in c.execute(
                 "select id, title, author, license, url, version, credit, changes from source order by id"):
             rows.append(source_row(i, title, by, lic, url, version, credit, changes))
+    elif "aligned" in tables:  # parallel passages
+        methods = {i: METHOD_NAMES.get(m, "unstated") for i, m in c.execute("select id, method from made")}
+        for t in ("pair", "aligned"):
+            for made, n in c.execute("select made, count(*) from %s group by made" % t):
+                links[methods[made]] += n
+    elif meta.get("id") == "philo":
+        for kind, n in c.execute("select kind, count(*) from citation group by kind"):
+            links["published" if kind == "source" else "automatic"] += n
     elif meta.get("id") == "field-guide":
         for how, n in c.execute("select how, count(*) from ref group by how"):
             links["automatic" if how else "published"] += n

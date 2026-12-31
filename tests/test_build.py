@@ -49,6 +49,21 @@ class Facts(unittest.TestCase):
         self.assertEqual((f["books"], f["verses"], f["links"]), (1, 2, {"automatic": 2, "ai": 2}))
         self.assertEqual(f["source_rows"][0]["license"], "CC-BY-SA-4.0")
 
+    def test_link_methods_of_parallels_and_of_philo(self):
+        with closing(sqlite3.connect(":memory:")) as c:
+            c.executescript("""
+                create table meta (key, value);
+                create table made (id, method);
+                insert into made values (1, 'ai-generated'), (2, 'automatic'), (3, '');
+                create table pair (made); insert into pair values (1), (2);
+                create table aligned (made); insert into aligned values (2), (2), (3);""")
+            self.assertEqual(b.database_facts(c), {"links": {"automatic": 3, "ai": 1, "unstated": 1}})
+        with closing(sqlite3.connect(":memory:")) as c:
+            c.executescript("""
+                create table meta (key, value); insert into meta values ('id', 'philo');
+                create table citation (kind); insert into citation values ('source'), ('source'), ('inferred');""")
+            self.assertEqual(b.database_facts(c), {"links": {"published": 2, "automatic": 1}})
+
     def test_same_source_in_two_files(self):
         kept, row = {}, {"id": "s", "license": "CC0-1.0", "changes": "None."}
         b.merge_source("t", kept, row)
