@@ -297,6 +297,15 @@
    "evidence": "https://www.naturalearthdata.com/about/terms-of-use/",
    "checked": "2026-12-31"
   },
+  "openbible": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "OpenBible.info"
+   ],
+   "evidence": "https://github.com/openbibleinfo/Bible-Geocoding-Data/blob/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f/readme.md",
+   "checked": "2026-12-31",
+   "note": "The same data as openbible-geocoding, under the id that maps-gazetteer-v1 gives it. Points from OpenStreetMap left out."
+  },
   "openbible-geocoding": {
    "license": "CC-BY-4.0",
    "credit": [
@@ -636,6 +645,14 @@
    ],
    "evidence": "https://ebible.org/details.php?id=latVUC",
    "checked": "2026-12-31"
+  },
+  "wikidata": {
+   "license": "CC0-1.0",
+   "credit": [
+    "Wikidata"
+   ],
+   "evidence": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+   "checked": "2026-12-31"
   }
  },
  "works": {
@@ -899,6 +916,25 @@
    "sources": [
     "mam"
    ]
+  },
+  "maps-gazetteer-v1": {
+   "files": {
+    "place-links-mam.zip": [
+     "CC-BY-SA-4.0"
+    ],
+    "place-links.zip": [
+     "CC-BY-4.0"
+    ],
+    "place-names-mam.zip": [
+     "CC-BY-SA-4.0"
+    ],
+    "place-names.zip": [
+     "CC-BY-4.0"
+    ],
+    "places.zip": [
+     "CC-BY-4.0"
+    ]
+   }
   }
  }
 }
