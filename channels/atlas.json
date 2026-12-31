@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "atlas",
-  "release": 1,
-  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/atlas-levant-v1",
+  "release": 2,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/atlas-levant-v2",
   "manifest": "manifest.tsv",
-  "manifest_size": 228,
-  "manifest_sha256": "556e8bc53687cd84191577c1e0ed87b196f6c357f81222bed6beb1f1cb5ae36b"
+  "manifest_size": 245,
+  "manifest_sha256": "58549c909eefd04ff87e45dfb65dcac30b22d99c5dd5026376a804d3c8d5cacc"
 }

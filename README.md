@@ -35,6 +35,11 @@ Check each downloaded model against the SHA-256 value in the manifest.
 - [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2): linked word studies for all 39 books of the Hebrew Bible (CC BY-SA 4.0); current release: channels/linked.json.
 - [linked-greek-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-greek-v1): linked word studies for all 27 books of the Greek New Testament (CC BY-SA 4.0); current release: channels/linked-greek.json.
 
+### Maps
+
+- [atlas-levant-v2](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v2): unlabeled relief map tiles of the Levant (CC BY 4.0), made only from public-domain data: NASA/USGS SRTM elevation and Natural Earth coasts, lakes and rivers; current release: channels/atlas.json. `build.json` in `levant.zip` lists every source file with its address and SHA-256.
+- [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1): superseded. Its tiles are not under CC BY 4.0 alone: they also contain OpenStreetMap data (ODbL 1.0, © OpenStreetMap contributors), river courses from OpenBible.info, and Copernicus DEM GLO-30 heights and water. See that release's ATTRIBUTION.md and LICENSES.txt.
+
 ## Manifest
 
 `manifest.tsv` is a UTF-8, tab-separated file with a header row and one row per model. `manifest.json` contains the same records in a `models` array, along with a `version` and a `packs` list giving each pack's `id`, `title`, `count`, and total `size` in bytes.
