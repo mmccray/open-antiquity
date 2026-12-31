@@ -20,7 +20,15 @@ def _no_network(*args, **kwargs):
     raise AssertionError("tests must not use the network")
 
 
-socket.socket.connect = _no_network
+# multiprocessing on Linux uses local Unix sockets; all network sockets remain blocked.
+_connect = socket.socket.connect
+
+def _local_only(self, address):
+    if hasattr(socket, "AF_UNIX") and self.family == socket.AF_UNIX:
+        return _connect(self, address)
+    return _no_network()
+
+socket.socket.connect = _local_only
 socket.create_connection = _no_network
 socket.getaddrinfo = _no_network
 
