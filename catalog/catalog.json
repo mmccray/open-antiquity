@@ -13329,7 +13329,7 @@
     "A river's point is somewhere along it, not its mouth. It is of a site, bridge, dam or joining stream there, of Natural Earth's line, or of the wadi's bed traced in NASA's heights.",
     "Where an edition has only the name of a people or a part of the place's name, no name of that edition is marked as preferred."
    ],
-   "total_size": 3270699,
+   "total_size": 3270701,
    "files": [
     {
      "name": "place-links.zip",
@@ -13345,8 +13345,8 @@
      "name": "place-names.zip",
      "title": "Names of the places, by language and edition",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1/place-names.zip",
-     "size": 888077,
-     "sha256": "d9ac24e183e4f582bbf33e13db8a94662acf3ade454934cc7e9d1a420c10f59e",
+     "size": 888079,
+     "sha256": "95789d33cd9fa650b3be584eea85e352416642debec418d0715584efb5fc7ed8",
      "licenses": [
       "CC-BY-4.0"
      ]

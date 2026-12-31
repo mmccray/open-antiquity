@@ -76,6 +76,9 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 - **Libya, Hebrew:** STEPBible tags לוּב as a people. Its other word for the place, כּוּב (Ezekiel 30:5), is therefore the preferred name of the `tipnr` edition, though it is rare and debated.
 - **Zela (Joshua 18:28):** the word linked in the Westminster text is הָאֶלֶף, which many read as a separate town, Haeleph. The link is kept as sourced, but the word is not preferred.
 - **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 10), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
+- **A name STEPBible cuts short:** מָרוֹ for `maroth`; Micah 1:12 has מָרוֹת. It is kept as the source gives it, and is that edition's only name, so it is preferred there. The names from the texts have it whole.
+- **Parts of names in STEPBible's list:** עֶגְלַת for `eglath-shelishiyah` (Isaiah 15:5 and Jeremiah 48:34 have עֶגְלַת שְׁלִשִׁיָּה) and מִפְקָד for `muster-gate` (Nehemiah 3:31 has שַׁעַר הַמִּפְקָד). They are kept, but are not preferred. The `wlc` edition has both names whole.
+- **Names without their word for mount, valley or waters:** STEPBible lists עֵיבָל for `mount-ebal`, שָׁוֵה for `valley-of-shaveh` and מֵרוֹם for `waters-of-merom`. Such a word is preferred in the `tipnr` edition where no other place of the list has it as its name.
 - **Names joined from several words** stand as in the text where the nominative is not certain: Ἐρυθρᾷ Θαλάσσῃ (Acts 7:36) and Ἀππίου Φόρου (Acts 28:15).
 
 **To settle:** a person who reads Hebrew and Greek should check these preferred names.
