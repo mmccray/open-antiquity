@@ -58,7 +58,7 @@
    },
    "sources": [
     {
-     "id": "s",
+     "id": "m",
      "title": "Example source",
      "by": "Example Maker",
      "license": "CC-BY-4.0",
@@ -76,7 +76,22 @@
   {
    "release": "tiles-v1",
    "title": "Old tiles",
-   "reason": "Contains ODbL data."
+   "reason": "Contains ODbL data.",
+   "licenses": [
+    "ODbL-1.0"
+   ],
+   "license_note": "ODbL 1.0.",
+   "sources": [
+    {
+     "id": "mappers",
+     "title": "Example map",
+     "by": "Example Mappers",
+     "license": "ODbL-1.0",
+     "url": "https://example.org/map",
+     "version": "1",
+     "credit": "© Example Mappers"
+    }
+   ]
   }
  ]
 }

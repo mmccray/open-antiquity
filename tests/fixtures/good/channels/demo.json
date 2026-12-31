@@ -5,5 +5,8 @@
   "base_url": "https://github.com/mmccray/open-antiquity/releases/download/demo-v1",
   "manifest": "manifest.tsv",
   "manifest_size": 129,
-  "manifest_sha256": "793d2b412393ee2a05eb1c24d54d0187bc98473591e0c0c89744b8f6da3b7078"
+  "manifest_sha256": "793d2b412393ee2a05eb1c24d54d0187bc98473591e0c0c89744b8f6da3b7078",
+  "licenses": [
+    "CC-BY-SA-4.0"
+  ]
 }

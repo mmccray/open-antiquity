@@ -1,0 +1,35 @@
+King James Version
+==================
+
+THE TEXT: PUBLIC DOMAIN
+
+The text, headings and notes of the King James (Authorized) Version, eBible.org eng-kjv2006.
+https://ebible.org/eng-kjv2006/copyright.htm, read on December 31, 2026, says:
+
+  "Public Domain. [...] You may copy the King James Version of the Holy Bible freely."
+
+UNITED KINGDOM. The same page says:
+
+  "Letters patent issued by King James with no expiration date means that to print this translation in
+  the United Kingdom or import printed copies into the UK, you need permission. Currently, the
+  Cambridge University Press, the Oxford University Press, and Collins have the exclusive right to
+  print this Bible translation in the UK. This royal decree has no effect outside of the UK, where
+  this work is firmly in the Public Domain."
+
+----------------------------------------------------------------------
+THE TABLE map: CC BY-SA 4.0
+
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+It names verses in:
+
+  Miqra according to the Masorah, Hebrew Wikisource contributors, edited by Avi Kadish. CC BY-SA 4.0.
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+  SBLGNT, copyright 2010 Logos Bible Software and the Society of Biblical Literature. CC BY 4.0.
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+None of the words of either text are in this pack.
+
+The licenses are given without warranties; see section 5 of each.

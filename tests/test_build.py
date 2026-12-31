@@ -28,7 +28,7 @@ class Build(unittest.TestCase):
 
     def test_ai_links_are_declared(self):
         for d in oa.read_json(ROOT / "catalog/catalog.json")["datasets"]:
-            self.assertEqual("ai" in d["links"]["made_by"], d["id"].startswith(("linked-hebrew", "parallels")), d["id"])
+            self.assertEqual("ai" in d["links"]["made_by"], d["id"].startswith(("linked-hebrew", "parallels", "kjv")), d["id"])
 
 
 class Facts(unittest.TestCase):
@@ -84,6 +84,9 @@ class Lock(unittest.TestCase):
         lock = b.lock_releases(self.raw, [])
         self.assertEqual([r["tag"] for r in lock], ["demo-v1"])
         self.assertEqual(b.lock_releases(self.raw, lock), lock)
+        self.assertEqual((lock[0]["title"], lock[0]["description"]), ("", ""))
+        said = b.lock_releases([dict(self.raw[0], name="Demo", body="CC BY 4.0\r\n")], lock)[0]
+        self.assertEqual((said["title"], said["description"]), ("Demo", "CC BY 4.0\n"))
         changed = copy.deepcopy(self.raw)
         changed[0]["assets"][0]["digest"] = "sha256:" + "b" * 64
         for raw in (changed, []):

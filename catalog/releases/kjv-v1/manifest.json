@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "kjv",
+      "title": "King James Version",
+      "file": "kjv.sqlite.xz",
+      "url": "kjv.sqlite.xz",
+      "sha256": "160b933df56318bee7f4a5257857c1cb8e0ba5d6bdbc1e04ee6ff6273b48676f",
+      "size": 2380776,
+      "unpacked_sha256": "66b2a56bc830c03c9e0838d3aba6f46da6796528171ee4509e84ecd97c6cac42",
+      "unpacked": 13512704,
+      "license": "Public domain; tags CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "sources": {
+  "s": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "Example Maker"
+   ],
+   "evidence": "https://example.org/license",
+   "checked": "2026-01-01"
+  },
+  "m": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Example Maker"
+   ],
+   "evidence": "https://example.org/license",
+   "checked": "2026-01-01"
+  },
+  "mappers": {
+   "license": "ODbL-1.0",
+   "credit": [
+    "© Example Mappers"
+   ],
+   "evidence": "https://example.org/license",
+   "checked": "2026-01-01"
+  }
+ },
+ "works": {
+  "https://example.org/jar": {
+   "by": "Example Maker",
+   "license": "CC-BY-4.0"
+  }
+ },
+ "originals": {
+  "Example Studio": "CC-BY-4.0"
+ },
+ "releases": {
+  "demo-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "models-v1": {},
+  "tiles-v1": {
+   "files": {
+    "*": [
+     "ODbL-1.0"
+    ]
+   },
+   "description_must_say": [
+    "ODbL 1.0"
+   ],
+   "sources": [
+    "mappers"
+   ]
+  }
+ }
+}

@@ -121,8 +121,9 @@ def dataset(root, d, release, facts, channel):
         "files": files,
         "notices": [asset(tag, release, n) for n in oa.NOTICES],
     }
-    if d.get("license_note"):
-        out["license_note"] = d["license_note"]
+    for key in ("license_note", "license_status"):
+        if d.get(key):
+            out[key] = d[key]
     return out
 
 
@@ -171,7 +172,8 @@ def lock_releases(raw, old):
         for name, digest in before.pop(r["tag_name"], {}).items():
             if now.get(name) != digest:
                 raise ValueError("published file changed or removed: %s/%s" % (r["tag_name"], name))
-        out.append({"tag": r["tag_name"], "published": r["published_at"][:10], "assets": assets})
+        out.append({"tag": r["tag_name"], "published": r["published_at"][:10], "title": r.get("name") or "",
+                    "description": (r.get("body") or "").replace("\r\n", "\n"), "assets": assets})
     if before:
         raise ValueError("published release removed: " + ", ".join(sorted(before)))
     return out
@@ -293,6 +295,18 @@ def database_facts(c):
     elif meta.get("id") == "philo":
         for kind, n in c.execute("select kind, count(*) from citation group by kind"):
             links["published" if kind == "source" else "automatic"] += n
+    elif meta.get("id") in ("bsb", "kjv"):  # an English Bible in the numbers of the Hebrew and Greek
+        for basis, n in c.execute("select basis, count(*) from map where miqra is not null group by basis"):
+            links["ai" if basis == "read" else "automatic"] += n
+        if "word" in tables:  # the translators' own tables say which English is whose; a program found the word in Miqra
+            links["published"] = c.execute("select count(*) from word where start is not null").fetchone()[0]
+            links["automatic"] += c.execute("select count(*) from link").fetchone()[0]
+        out["books"] = c.execute("select count(*) from book").fetchone()[0]
+        out["verses"] = c.execute("select count(*) from verse").fetchone()[0]
+        for file, title, url, retrieved, sha, lic, credit in c.execute(
+                "select file, title, url, retrieved, sha256, license, credit from source order by file"):
+            rows.append(source_row(file, title, credit, lic, url, "retrieved " + retrieved, credit,
+                                   pins=[{"name": file, "url": url, "sha256": sha}]))
     elif meta.get("id") == "field-guide":
         for how, n in c.execute("select how, count(*) from ref group by how"):
             links["automatic" if how else "published"] += n

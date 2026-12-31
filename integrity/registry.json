@@ -9,7 +9,7 @@
       "faulty": {
         "manifest_sha256": "72934fe83328a5f289148dfdddd6497652f1d46a481c4e80d9938c227f189f14",
         "date": "2026-12-31",
-        "reason": "release 2 leads some Vulgate links to the next word; the correction is made and waits to be published (REVIEW.md, 10)"
+        "reason": "release 2 leads some Vulgate links to the next word; the correction is made and waits to be published (REVIEW.md, 16)"
       },
       "sources": []
     },
@@ -60,7 +60,7 @@
       "faulty": {
         "manifest_sha256": "3bde74324bf98587e564e88376ea7be4b41c5e197203817d066392daae28bf92",
         "date": "2026-12-31",
-        "reason": "release 1 cuts 491 footnotes short at the page's end; the correction is made and waits to be published (REVIEW.md, 10)"
+        "reason": "release 1 cuts 491 footnotes short at the page's end; the correction is made and waits to be published (REVIEW.md, 16)"
       },
       "sources": [
         "tools/hexapla/sources.json",

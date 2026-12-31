@@ -5,5 +5,8 @@
   "base_url": "https://github.com/mmccray/open-antiquity/releases/download/linked-greek-v1",
   "manifest": "manifest.tsv",
   "manifest_size": 6495,
-  "manifest_sha256": "1e6cc4f9b6e6aef757e4f8177aff0625793d31b3393000cc10807571fa7936f5"
+  "manifest_sha256": "1e6cc4f9b6e6aef757e4f8177aff0625793d31b3393000cc10807571fa7936f5",
+  "licenses": [
+    "CC-BY-SA-4.0"
+  ]
 }

@@ -9075,7 +9075,7 @@
      "title": "Hebrew New Testament as an Alignment Source",
      "by": "bcv-commons",
      "license": "CC-BY-4.0",
-     "url": "https://github.com/bcv-commons/hebrew-nt-source",
+     "url": "https://huggingface.co/datasets/bcv-commons/hebrew-nt-source",
      "version": "v0.7",
      "credit": "Hebrew New Testament as an Alignment Source v0.7, bcv-commons, CC BY 4.0",
      "role": "Strong's numbers"
@@ -9270,7 +9270,7 @@
     "CC-BY-SA-4.0"
    ],
    "published_license": "CC BY 4.0",
-   "attribution": "MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; Open Scriptures Hebrew Bible; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; word positions from Miqra according to the Masorah; Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0.",
+   "attribution": "MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; Open Scriptures Hebrew Bible; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; word positions from Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0.",
    "links": {
     "made_by": [
      "published"
@@ -9364,7 +9364,7 @@
      "sha256": "c4d5e76615e27efa8a6a29ee9c877aa464299515bc49115a1c3a3c53ee3b086d"
     }
    ],
-   "license_note": "Corrected on December 30, 2026: the pack as a whole is distributed under CC BY-SA 4.0, as stated on the release page. The table \"reader\" gives word positions counted in Miqra according to the Masorah (Hebrew Wikisource, CC BY-SA 4.0). The original manifest label is retained unchanged for compatibility with existing apps. Source data keeps its original licenses."
+   "license_note": "Corrected on December 30, 2026: the pack as a whole is distributed under CC BY-SA 4.0, as stated on the release page. The table \"reader\" gives word positions counted in Miqra according to the Masorah (Hebrew Wikisource, CC BY-SA 4.0). The published manifest.tsv, manifest.json, ATTRIBUTION.md and LICENSES.txt, and the key \"license\" in the table \"meta\" of the database, still say CC BY 4.0. They are kept unchanged for existing apps. Source data keeps its original licenses."
   },
   {
    "id": "rashi-v1",
@@ -10538,7 +10538,9 @@
      "size": 632,
      "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
     }
-   ]
+   ],
+   "license_note": "The pack is labelled CC BY-SA 4.0, but the license of its Septuagint layer (lxx-morph) is unclear: the Greek text of Jonah and its links to the Hebrew. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for that layer until this is settled. See REVIEW.md, item 1.",
+   "license_status": "unclear"
   },
   {
    "id": "linked-hebrew-v2",
@@ -11916,7 +11918,9 @@
      "size": 632,
      "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
     }
-   ]
+   ],
+   "license_note": "The pack is labelled CC BY-SA 4.0, but the license of its Septuagint layer (lxx-morph) is unclear: the Greek text and its links to the Hebrew in the 12 files of the Minor Prophets, linked-hos to linked-mal. The other 27 files do not have it. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for that layer until this is settled. See REVIEW.md, item 1.",
+   "license_status": "unclear"
   },
   {
    "id": "linked-greek-v1",
@@ -13207,6 +13211,303 @@
      "sha256": "fdd08fed29c4ebf2f2ab8594eda6090af8b994815c82c144813b12f938bdb0cf"
     }
    ]
+  },
+  {
+   "id": "bsb-v1",
+   "title": "Berean Standard Bible",
+   "category": "text",
+   "description": "The whole translation with its headings and footnotes, the Hebrew, Aramaic or Greek word behind each piece of the English, and the place of every verse and word in Hebrew and Greek verse numbers.",
+   "release": "bsb-v1",
+   "version": 1,
+   "published": "2026-12-31",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/bsb-v1",
+   "channel": null,
+   "superseded_by": null,
+   "edition": "Berean Standard Bible, 4th printing, files of July to November 2026",
+   "languages": [
+    "en",
+    "hbo",
+    "arc",
+    "grc"
+   ],
+   "coverage": {
+    "summary": "The Old and New Testaments, 66 books, with 443,626 source words",
+    "books": 66,
+    "verses": 31102
+   },
+   "licenses": [
+    "Public-Domain",
+    "CC-BY-SA-4.0"
+   ],
+   "published_license": "Public domain; tags CC BY-SA 4.0",
+   "attribution": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+   "links": {
+    "made_by": [
+     "published",
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "The published links are the translators' own tables, from source word to English. A program found the verses and words in Miqra's Hebrew and Greek texts. No person has checked its work.",
+    "counts": {
+     "published": 386063,
+     "automatic": 475310
+    }
+   },
+   "sources": [
+    {
+     "id": "bsb.txt",
+     "title": "Berean Standard Bible, plain text",
+     "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+     "license": "Public-Domain",
+     "published_license": "Public domain",
+     "url": "https://bereanbible.com/bsb.txt",
+     "version": "retrieved 2026-12-31",
+     "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+     "pins": [
+      {
+       "name": "bsb.txt",
+       "url": "https://bereanbible.com/bsb.txt",
+       "sha256": "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96"
+      }
+     ]
+    },
+    {
+     "id": "bsb_tables.tsv",
+     "title": "BSB Translation Tables",
+     "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+     "license": "Public-Domain",
+     "published_license": "Public domain",
+     "url": "https://bereanbible.com/bsb_tables.tsv",
+     "version": "retrieved 2026-12-31",
+     "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+     "pins": [
+      {
+       "name": "bsb_tables.tsv",
+       "url": "https://bereanbible.com/bsb_tables.tsv",
+       "sha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60"
+      }
+     ]
+    },
+    {
+     "id": "bsb_usfm.zip",
+     "title": "Berean Standard Bible, USFM",
+     "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+     "license": "Public-Domain",
+     "published_license": "Public domain",
+     "url": "https://bereanbible.com/bsb_usfm.zip",
+     "version": "retrieved 2026-12-31",
+     "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+     "pins": [
+      {
+       "name": "bsb_usfm.zip",
+       "url": "https://bereanbible.com/bsb_usfm.zip",
+       "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+     ]
+    },
+    {
+     "id": "miqra",
+     "title": "Miqra according to the Masorah (verse numbers and word places only)",
+     "by": "Hebrew Wikisource contributors, ed. Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "the text whose SHA-256 is tanakh_text_sha256 in the pack's table meta",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0"
+    },
+    {
+     "id": "sblgnt",
+     "title": "SBLGNT (verse numbers and word places only)",
+     "by": "Michael W. Holmes; Logos Bible Software and the Society of Biblical Literature",
+     "license": "CC-BY-4.0",
+     "url": "https://sblgnt.com",
+     "version": "the text whose SHA-256 is greek_text_sha256 in the pack's table meta",
+     "credit": "SBLGNT, copyright 2010 Logos Bible Software and the Society of Biblical Literature, CC BY 4.0"
+    }
+   ],
+   "notes": [
+    "Verses keep the numbers the translation prints; the table map gives the Hebrew and Greek ones.",
+    "16 verses that the translation gives only in footnotes are empty."
+   ],
+   "total_size": 11278140,
+   "files": [
+    {
+     "name": "bsb.sqlite.xz",
+     "title": "Berean Standard Bible",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/bsb-v1/bsb.sqlite.xz",
+     "size": 11278140,
+     "sha256": "f28e13fa4715802f916f64623181e25bc513f9044e3856844716e16ff8f40629",
+     "licenses": [
+      "Public-Domain",
+      "CC-BY-SA-4.0"
+     ],
+     "unpacked_size": 53911552,
+     "unpacked_sha256": "7920d17831ed6e1d405179fddb8c9ae36a3da95fc2f8454a2c7279715b6bc8b0",
+     "books": 66,
+     "verses": 31102,
+     "sources": [
+      "bsb.txt",
+      "bsb_tables.tsv",
+      "bsb_usfm.zip"
+     ],
+     "links": {
+      "published": 386063,
+      "automatic": 475310
+     }
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/bsb-v1/ATTRIBUTION.md",
+     "size": 2191,
+     "sha256": "95beed3c5f929c1929aef900dd7d653bfd03cb614d9a5d4b41b25447e651b97a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/bsb-v1/LICENSES.txt",
+     "size": 1592,
+     "sha256": "388119444308cce9149dd40bd96af80e9e971dc6c786316827a17a82dc911518"
+    }
+   ],
+   "license_note": "The Bible text is in the public domain and may be taken out and used for anything. The verse and word places in the Hebrew and Greek texts are CC BY-SA 4.0."
+  },
+  {
+   "id": "kjv-v1",
+   "title": "King James Version",
+   "category": "text",
+   "description": "The whole translation with the notes from its margin, and the place of every verse in Hebrew and Greek verse numbers.",
+   "release": "kjv-v1",
+   "version": 1,
+   "published": "2026-12-31",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/kjv-v1",
+   "channel": null,
+   "superseded_by": null,
+   "edition": "King James (Authorized) Version, standardized text of 1769, 66 books; eBible.org eng-kjv2006, source files of 15 November 2026",
+   "languages": [
+    "en"
+   ],
+   "coverage": {
+    "summary": "The Old and New Testaments, 66 books",
+    "books": 66,
+    "verses": 31102
+   },
+   "licenses": [
+    "Public-Domain",
+    "CC-BY-SA-4.0"
+   ],
+   "published_license": "Public domain; tags CC BY-SA 4.0",
+   "attribution": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Links are from English verses to Hebrew and Greek ones. A program made them; Claude, an AI, read 59 verses whose bounds differ. No person has checked them. There are no word links.",
+    "counts": {
+     "automatic": 31100,
+     "ai": 115
+    }
+   },
+   "sources": [
+    {
+     "id": "eng-kjv2006_usfm.zip",
+     "title": "King James (Authorized) Version, USFM",
+     "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+     "license": "Public-Domain",
+     "published_license": "Public domain",
+     "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+     "version": "retrieved 2026-12-31",
+     "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+     "pins": [
+      {
+       "name": "eng-kjv2006_usfm.zip",
+       "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+       "sha256": "66d1480f2ce891547d0006cde812eafca759876d74d928b161770475a1e2e56e"
+      }
+     ]
+    },
+    {
+     "id": "eng-kjv2006_vpl.zip",
+     "title": "King James (Authorized) Version, one verse a line",
+     "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+     "license": "Public-Domain",
+     "published_license": "Public domain",
+     "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+     "version": "retrieved 2026-12-31",
+     "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+     "pins": [
+      {
+       "name": "eng-kjv2006_vpl.zip",
+       "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+       "sha256": "888b477b2945dacfd531d87a03bb32ece14b3992e133513e9033c47db904dcd3"
+      }
+     ]
+    },
+    {
+     "id": "miqra",
+     "title": "Miqra according to the Masorah (verse numbers and word places only)",
+     "by": "Hebrew Wikisource contributors, ed. Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "the text whose SHA-256 is tanakh_text_sha256 in the pack's table meta",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0"
+    },
+    {
+     "id": "sblgnt",
+     "title": "SBLGNT (verse numbers and word places only)",
+     "by": "Michael W. Holmes; Logos Bible Software and the Society of Biblical Literature",
+     "license": "CC-BY-4.0",
+     "url": "https://sblgnt.com",
+     "version": "the text whose SHA-256 is greek_text_sha256 in the pack's table meta",
+     "credit": "SBLGNT, copyright 2010 Logos Bible Software and the Society of Biblical Literature, CC BY 4.0"
+    }
+   ],
+   "notes": [
+    "Verses keep the numbers the translation prints; the table map gives the Hebrew and Greek ones.",
+    "The Strong's numbers of the electronic edition are left out."
+   ],
+   "total_size": 2380776,
+   "files": [
+    {
+     "name": "kjv.sqlite.xz",
+     "title": "King James Version",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/kjv-v1/kjv.sqlite.xz",
+     "size": 2380776,
+     "sha256": "160b933df56318bee7f4a5257857c1cb8e0ba5d6bdbc1e04ee6ff6273b48676f",
+     "licenses": [
+      "Public-Domain",
+      "CC-BY-SA-4.0"
+     ],
+     "unpacked_size": 13512704,
+     "unpacked_sha256": "66b2a56bc830c03c9e0838d3aba6f46da6796528171ee4509e84ecd97c6cac42",
+     "books": 66,
+     "verses": 31102,
+     "sources": [
+      "eng-kjv2006_usfm.zip",
+      "eng-kjv2006_vpl.zip"
+     ],
+     "links": {
+      "automatic": 31100,
+      "ai": 115
+     }
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/kjv-v1/ATTRIBUTION.md",
+     "size": 2266,
+     "sha256": "1136488b9482349d788f1f0c7a1ea847fea59d4779f055121eb8fe17bd33664c"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/kjv-v1/LICENSES.txt",
+     "size": 1475,
+     "sha256": "5da12cee8f5d6e257fda05e0182da64851e398605911b12faae870c3406d1a56"
+    }
+   ],
+   "license_note": "The Bible text is in the public domain and may be taken out and used for anything. The verse and word places in the Hebrew and Greek texts are CC BY-SA 4.0. In the United Kingdom, printing the King James Version or importing printed copies needs permission under letters patent of the Crown."
   }
  ],
  "excluded": [
@@ -13218,6 +13519,54 @@
    "problem_licenses": [
     "ODbL 1.0",
     "Copernicus DEM licence"
+   ],
+   "licenses": [
+    "ODbL-1.0"
+   ],
+   "published_license": "CC BY 4.0",
+   "license_note": "Corrected: the published manifest.tsv, manifest.json, ATTRIBUTION.md and LICENSES.txt, and the ATTRIBUTION.md inside levant.zip, say CC BY 4.0. The tiles are under ODbL 1.0, as the release page says, because every river drawn on them is OpenStreetMap geometry. The files are kept unchanged for existing apps. Each source keeps its own license.",
+   "attribution": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL). River courses by way of OpenBible.info. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Made with Natural Earth.",
+   "sources": [
+    {
+     "id": "openstreetmap",
+     "title": "OpenStreetMap: the courses of the Jordan, Yarmuk, Jabbok, Arnon, Kishon, Besor, Zered and Brook of Egypt",
+     "by": "OpenStreetMap contributors",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/copyright",
+     "version": "Jordan: relation/2246907 version 50; Jabbok: relation/10323868 version 2; Arnon: way/236954626 version 12; Kishon: relation/9214713 version 2; Besor: relation/7958028 version 8; Zered: relation/10336535 version 1; Brook of Egypt: way/578581401 version 11; Yarmuk: by Overpass, version not recorded",
+     "credit": "© OpenStreetMap contributors",
+     "changes": "Joined, cut, smoothed and drawn as tapering lines"
+    },
+    {
+     "id": "openbible-geocoding",
+     "title": "Bible Geocoding Data",
+     "by": "OpenBible.info",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
+     "version": "commit 7eb18a5",
+     "credit": "OpenBible.info, CC BY 4.0",
+     "changes": "Used to find the river lines. The lines themselves are OpenStreetMap geometry (ODbL 1.0)"
+    },
+    {
+     "id": "copernicus-dem",
+     "title": "Copernicus DEM GLO-30",
+     "by": "DLR and Airbus Defence and Space, for the European Union and ESA",
+     "license": "LicenseRef-Copernicus-DEM",
+     "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+     "version": "not recorded in the release",
+     "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+     "changes": "Shaded and coloured by height; the Dead Sea's southern basin filled; modern reservoirs left out"
+    },
+    {
+     "id": "natural-earth",
+     "title": "Natural Earth",
+     "by": "Natural Earth",
+     "license": "Public-Domain",
+     "url": "https://www.naturalearthdata.com/",
+     "version": "not recorded in the release",
+     "credit": "Made with Natural Earth",
+     "changes": "Compared with, not drawn"
+    }
    ],
    "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1",
    "published": "2026-12-29"
