@@ -4,7 +4,7 @@ Open questions about published data. Nothing was hidden, relabeled or removed be
 
 ## 1. Open license problem: the Septuagint text in the linked word studies
 
-**This data is public now, and its license is not settled.** It is not cleared; it is a legacy issue.
+**LICENSING HOLD: `linked-v1` and `linked-v2` are public now, and the license of their Septuagint layer is not settled.** It is not cleared; it is a legacy issue. Do not rely on the CC BY-SA 4.0 label of these releases for this layer, and do not reuse or redistribute this layer, until its licensing is settled.
 
 | Where | What |
 |---|---|
