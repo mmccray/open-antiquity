@@ -612,6 +612,13 @@ def main():
     print(json.dumps({n: {k: len(v) if isinstance(v, list) else v for k, v in r.items()} for n, r in report.items()}, ensure_ascii=False, indent=1))
     for f in sorted(q for q in a.out.rglob("*") if q.is_file()):
         print("%10d  %s  %s" % (f.stat().st_size, sha256(f.read_bytes()), f.relative_to(a.out)))
+    # The gate of integrity/README.md: nothing lost, hidden, relabeled or changed.
+    sys.path.insert(0, str(HERE.parent.parent / "integrity"))
+    from check import compiled  # noqa: E402
+    if a.only != "kjv":
+        compiled(a.out / ("bsb-v%d" % a.release), "bsb")
+    if a.only != "bsb":
+        compiled(a.out / ("kjv-v%d" % a.release), "kjv")
 
 
 if __name__ == "__main__":
