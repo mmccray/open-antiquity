@@ -46,3 +46,23 @@ No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is 
 - **Psalm 72:10:** Sheba and Seba stand side by side. OpenBible.info has one place there, `sheba-1`, and gives Seba as another of its names, so both words are linked to it.
 
 An app should not show such a Hebrew word as the place's own name. **To settle:** say in a later release, on the link itself, that the reading is not the Hebrew text's.
+
+## 9. Names of peoples and places in `maps-gazetteer-v1`
+
+**Datasets:** `places-v1`, `places-mam-v1`. Every form and link the sources give is kept. The questions are only about which name is marked as preferred. What names a people and what names a place is read from STEPBible's grammar tags.
+
+- **Chaldea, כַּשְׂדִּים:** Hebrew uses the same word for the land and for the Chaldeans ("Ur of the Chaldees", Genesis 11:28). STEPBible tags it as the land 43 times and as the people 35 times. It stays the preferred Hebrew name. The Greek New Testament has only the people, Χαλδαῖος (Acts 7:4), so no name of that edition is preferred.
+- **Ethiopia and Nineveh in the Greek New Testament:** only Αἰθίοψ (Acts 8:27) and Νινευίτης (Luke 11:32) are linked, both names of people. Neither is preferred.
+- **Libya, Hebrew:** STEPBible tags לוּב as a people. Its other word for the place, כּוּב (Ezekiel 30:5), is therefore the preferred name of the `tipnr` edition, though it is rare and debated.
+- **Zela (Joshua 18:28):** the word linked in the Westminster text is הָאֶלֶף, which many read as a separate town, Haeleph. The link is kept as sourced, but the word is not preferred.
+- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 8), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
+- **Names joined from several words** stand as in the text where the nominative is not certain: Ἐρυθρᾷ Θαλάσσῃ (Acts 7:36) and Ἀππίου Φόρου (Acts 28:15).
+
+**To settle:** a person who reads Hebrew and Greek should check these preferred names.
+
+## 10. River points in `maps-gazetteer-v1`
+
+**Dataset:** `places-v1`. OpenBible.info and Wikidata give many rivers and wadis only the point where they end. Those 35 now have a point along their course instead, which is only representative: Natural Earth's line nearest to a place the river runs by, a site or structure on it, or a point up the wadi's bed traced in NASA's heights. `source_id` says whose point it is.
+
+- Four of the Natural Earth lines used have no name there: the Karun, the Khabur, the Mujib and the Diyala. They were identified by the towns and dams they run through.
+- Six sites that OpenBible.info itself places at a river's mouth stay there, among them Shihor-libnath ("mouth of the Kishon River") and Shoa ("mouth of the Tigris River").

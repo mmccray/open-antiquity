@@ -646,9 +646,9 @@
    "coverage": {
     "summary": "1,293 places in the Old and New Testaments",
     "places": 1293,
-    "names": 5348
+    "names": 5589
    },
-   "attribution": "Bible Geocoding Data by OpenBible.info; STEP Bible, www.STEPBible.org, Tyndale House Cambridge; MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; Wikidata contributors.",
+   "attribution": "Bible Geocoding Data by OpenBible.info; STEP Bible, www.STEPBible.org, Tyndale House Cambridge; MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; Wikidata contributors; made with Natural Earth; NASA Shuttle Radar Topography Mission, NASA/USGS.",
    "links": {
     "made_by": [
      "published",
@@ -666,7 +666,7 @@
      "url": "https://github.com/Clear-Bible/macula-greek",
      "version": "commit 8423afe47b9e8f24b7772e808af45c7159a6fe7e",
      "credit": "MACULA Greek Linguistic Datasets, © 2022-2024 Biblica, Inc.; SBL Greek New Testament, © 2010 Society of Biblical Literature and Logos Bible Software",
-     "changes": "Only the reference, headword, Strong's number and type of words that name a place",
+     "changes": "Only the reference, text, headword, case, Strong's number and type of words that name a place, some of them joined into one name",
      "role": "Greek forms, and the words that name a place"
     },
     {
@@ -677,8 +677,19 @@
      "url": "https://github.com/Clear-Bible/macula-hebrew",
      "version": "commit 47db250bd55d0d8577f2a94fba114ef16c35b23c",
      "credit": "MACULA Hebrew Linguistic Datasets, © 2022-2024 Biblica, Inc.; Westminster Leningrad Codex, public domain",
-     "changes": "Only the reference, text, Strong's number, type and language of words that name a place; stress marks removed",
+     "changes": "Only the reference, text, Strong's number, type and language of words that name a place, some of them joined into one name; stress marks removed",
      "role": "Hebrew and Aramaic forms, and the words that name a place"
+    },
+    {
+     "id": "natural-earth",
+     "title": "Natural Earth 1:10m, version 5.1.2",
+     "by": "Natural Earth",
+     "license": "Public-Domain",
+     "url": "https://www.naturalearthdata.com/",
+     "version": "5.1.2, commit f1890d9f152c896d250a77557a5751a93d494776",
+     "credit": "Made with Natural Earth",
+     "changes": "Only the point of a river's line that is nearest to a place it runs by",
+     "role": "Points along great rivers"
     },
     {
      "id": "openbible",
@@ -692,6 +703,17 @@
      "role": "Places, points, certainty, English names and verses"
     },
     {
+     "id": "srtm",
+     "title": "NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS",
+     "by": "NASA/USGS",
+     "license": "Public-Domain",
+     "url": "https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003",
+     "version": "V003 (SRTMGL1.003), each tile by its SHA-256",
+     "credit": "NASA Shuttle Radar Topography Mission, NASA/USGS",
+     "changes": "Only a point in the bed of each of six wadis, found by the fall of the land",
+     "role": "Points up the beds of six wadis"
+    },
+    {
      "id": "stepbible",
      "title": "STEPBible data: TIPNR, TAHOT and TAGNT",
      "by": "Tyndale House Cambridge",
@@ -699,7 +721,7 @@
      "url": "https://github.com/STEPBible/STEPBible-Data",
      "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
      "credit": "STEP Bible, www.STEPBible.org, Tyndale House Cambridge",
-     "changes": "Names, Strong's numbers and references of places, and verse numbers, only; no definitions or descriptions; stress marks removed from Hebrew names",
+     "changes": "Names, Strong's numbers and references of places, and verse numbers, only; its grammar tags are read to tell a place's name from a people's; no definitions or descriptions; stress marks removed from Hebrew names",
      "role": "Ids of the places, Hebrew, Aramaic and Greek names, and verse numbering"
     },
     {
@@ -710,14 +732,15 @@
      "url": "https://www.wikidata.org/",
      "version": "each item at the revision in its address, read 2026-12-31",
      "credit": "Wikidata contributors",
-     "changes": "Only the coordinates (P625) of places whose point OpenBible.info has no open source for; a river's are its mouth's",
-     "role": "Points of places whose point has no other open source"
+     "changes": "Only the coordinates (P625) of places whose point OpenBible.info has no open source for; for some rivers those of a dam, a bridge, a town or a joining stream along them",
+     "role": "Points of places whose point has no other open source, and points along some rivers"
     }
    ],
    "notes": [
     "A place without an open point has none: its latitude and longitude are null.",
     "Verses are named as in English Bibles; versification.json gives the numbers of the Hebrew and Greek editions.",
-    "A river's point from Wikidata is its mouth."
+    "A river's point is somewhere along it, not its mouth. It is of a site, bridge, dam or joining stream there, of Natural Earth's line, or of the wadi's bed traced in NASA's heights.",
+    "Where an edition has only the name of a people or a part of the place's name, no name of that edition is marked as preferred."
    ]
   },
   {
@@ -737,7 +760,7 @@
    ],
    "coverage": {
     "summary": "Hebrew Bible",
-    "names": 576
+    "names": 823
    },
    "attribution": "Miqra according to the Masorah, by way of Sefaria, CC BY-SA 4.0; Bible Geocoding Data by OpenBible.info; STEP Bible, www.STEPBible.org, Tyndale House Cambridge; MACULA Hebrew Linguistic Datasets © 2022-2024 Biblica, Inc.",
    "links": {
@@ -756,7 +779,7 @@
      "url": "https://github.com/Clear-Bible/macula-hebrew",
      "version": "commit 47db250bd55d0d8577f2a94fba114ef16c35b23c",
      "credit": "MACULA Hebrew Linguistic Datasets, © 2022-2024 Biblica, Inc.; Westminster Leningrad Codex, public domain",
-     "changes": "Only the reference, text, Strong's number, type and language of words that name a place; stress marks removed",
+     "changes": "Only the reference, text, Strong's number, type and language of words that name a place, some of them joined into one name; stress marks removed",
      "role": "The words that name a place"
     },
     {
@@ -767,7 +790,7 @@
      "url": "https://www.sefaria.org/texts/Tanakh",
      "version": "Sefaria's text of December 2024, as put into one file on 2026-12-30; file sha256 a8f84bff96b8eb67d821945e1991ae24ce80a1ed6eca37ddf052357ca6963fb5",
      "credit": "Miqra according to the Masorah, by way of Sefaria, CC BY-SA 4.0",
-     "changes": "Only the forms and places of words that name a place, and its verse numbers; stress marks removed; words told apart by STEPBible's Strong's numbers (CC BY 4.0)",
+     "changes": "Only the forms and places of words that name a place, some of them joined into one name, and its verse numbers; stress marks removed; words told apart by STEPBible's Strong's numbers (CC BY 4.0)",
      "role": "Name forms, word positions and verse numbering"
     },
     {
@@ -789,7 +812,7 @@
      "url": "https://github.com/STEPBible/STEPBible-Data",
      "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
      "credit": "STEP Bible, www.STEPBible.org, Tyndale House Cambridge",
-     "changes": "Names, Strong's numbers and references of places, and verse numbers, only; no definitions or descriptions; stress marks removed from Hebrew names",
+     "changes": "Names, Strong's numbers and references of places, and verse numbers, only; its grammar tags are read to tell a place's name from a people's; no definitions or descriptions; stress marks removed from Hebrew names",
      "role": "Ids of the places and verse numbering"
     }
    ],

@@ -4,6 +4,6 @@
   "release": 1,
   "base_url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1",
   "manifest": "manifest.tsv",
-  "manifest_size": 949,
-  "manifest_sha256": "f06e17ee7c87ae0ced9a753310e35b3d229186c8684a30c92c70f37731bb8bcf"
+  "manifest_size": 950,
+  "manifest_sha256": "416fd959f2cdcb8166aef26b16fd0336b4e438972b1852f1636595e2d7f279fa"
 }
