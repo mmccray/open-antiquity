@@ -12848,8 +12848,8 @@
    "version": 1,
    "published": "2026-12-31",
    "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/hexapla-v1",
-   "channel": "hexapla",
-   "superseded_by": null,
+   "channel": null,
+   "superseded_by": "hexapla-v2",
    "edition": "Frederick Field, Origenis Hexaplorum quae supersunt (Oxford 1875)",
    "languages": [
     "grc",
@@ -12923,6 +12923,96 @@
     {
      "name": "LICENSES.txt",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v1/LICENSES.txt",
+     "size": 898,
+     "sha256": "5c7492512d854e06fb22bd04c9a94cad4ad72b09db412f1e7904f45139fc145d"
+    }
+   ]
+  },
+  {
+   "id": "hexapla-v2",
+   "title": "Field's Hexapla: the ancient Greek versions",
+   "category": "text",
+   "description": "What survives of Aquila, Symmachus, Theodotion and the other Greek versions set side by side in Origen's Hexapla, with Field's footnotes in Latin and English.",
+   "release": "hexapla-v2",
+   "version": 2,
+   "published": "2026-12-31",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/hexapla-v2",
+   "channel": "hexapla",
+   "superseded_by": null,
+   "edition": "Frederick Field, Origenis Hexaplorum quae supersunt (Oxford 1875)",
+   "languages": [
+    "grc",
+    "hbo",
+    "la",
+    "en",
+    "syr"
+   ],
+   "coverage": {
+    "summary": "66,241 readings on 15,960 verses of the Hebrew Bible",
+    "readings": 66241,
+    "notes": 33531
+   },
+   "licenses": [
+    "CC-BY-4.0"
+   ],
+   "published_license": "CC BY 4.0",
+   "attribution": "Igor Mendel Itkin (ed.), Field's Hexapla: a digital transcription, version 1.1.0, CC BY 4.0; changed. Edition of Frederick Field (1875), public domain.",
+   "links": {
+    "made_by": [
+     "published"
+    ],
+    "reviewed": null,
+    "note": "Readings stand at the verses the transcription gives, by Hebrew numbers. A program and a table of 69 entries placed by hand put right those that disagreed. 141 readings have no verse."
+   },
+   "sources": [
+    {
+     "id": "field",
+     "title": "Origenis Hexaplorum quae supersunt, 2 volumes",
+     "by": "Frederick Field",
+     "license": "Public-Domain",
+     "url": "https://archive.org/details/origenhexapla01unknuoft",
+     "version": "Oxford: Clarendon Press, 1875",
+     "credit": "Frederick Field, 1875, public domain"
+    },
+    {
+     "id": "field-hexapla",
+     "title": "Field's Hexapla: a digital transcription",
+     "by": "Igor Mendel Itkin (ed.)",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mitkin89/field-hexapla",
+     "version": "1.1.0, commit 365f2a2d1339eae8e334a4af39328af2812b5fb1",
+     "credit": "Igor Mendel Itkin (ed.), Field's Hexapla: a digital transcription, version 1.1.0, 2026, https://doi.org/10.5281/zenodo.24519472, CC BY 4.0"
+    }
+   ],
+   "notes": [
+    "The transcription and the English footnotes were made with Claude and are not fully proofread. Only readings marked as verified were compared with the scans.",
+    "Restores the 491 English and 14 Latin footnotes that hexapla-v1 cut short at page breaks, and Numbers 25:4."
+   ],
+   "total_size": 5209268,
+   "files": [
+    {
+     "name": "hexapla.sqlite.xz",
+     "title": "Field's Hexapla: the ancient Greek versions",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v2/hexapla.sqlite.xz",
+     "size": 5209268,
+     "sha256": "299e9c52b0ea1db628c4df3b354d1997c186b70e018b6cc83d29b40afdf24311",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "unpacked_size": 34271232,
+     "unpacked_sha256": "9785a727bdb64ae8b126e80e70f642e0fc16b5353ea127b5d4176c0d2c681b3f"
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v2/ATTRIBUTION.md",
+     "size": 2335,
+     "sha256": "377fc789038a24b33fe0907308b98c7b5faa15f87d07e54c980d522adb3d3028"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v2/LICENSES.txt",
      "size": 898,
      "sha256": "5c7492512d854e06fb22bd04c9a94cad4ad72b09db412f1e7904f45139fc145d"
     }

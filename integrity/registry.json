@@ -59,11 +59,6 @@
     },
     "hexapla": {
       "pointer": "channels/hexapla.json",
-      "faulty": {
-        "manifest_sha256": "3bde74324bf98587e564e88376ea7be4b41c5e197203817d066392daae28bf92",
-        "date": "2026-12-31",
-        "reason": "release 1 cuts 491 footnotes short at the page's end; the correction is made and waits to be published (REVIEW.md, 16)"
-      },
       "sources": [
         "tools/hexapla/sources.json",
         "tools/hexapla/corrections.json"

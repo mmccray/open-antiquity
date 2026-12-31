@@ -899,6 +899,13 @@
    "sources": [
     "mam"
    ]
+  },
+  "hexapla-v2": {
+   "files": {
+    "*": [
+     "CC-BY-4.0"
+    ]
+   }
   }
  }
 }

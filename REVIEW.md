@@ -123,7 +123,7 @@ In `nt-sblgnt-v1` the ids of Greek words continue the numbering of a Septuagint 
 
 Both are corrected in the compilers. The releases stay as they were published, and `integrity/check.py` prints their faults until the corrections are out.
 
-- **`hexapla-v1`.** 491 English footnotes and 14 Latin ones stop where their page ends, and Numbers 25:4 lacks the words after a page break. The rest is in the source. The compiler now reads on over the page, with tests. The next release, `hexapla-v2`, waits for the maintainer.
+- **`hexapla-v1`.** 491 English footnotes and 14 Latin ones stop where their page ends, and Numbers 25:4 lacks the words after a page break. The rest is in the source. The compiler now reads on over the page, with tests. Published as `hexapla-v2` on December 31, 2026; its temporary exception was removed.
 - **`linked-v2`.** In eight books of the Twelve the Vulgate has a space before a closing mark ("suum !"). The mark was given to the next word, so that 97 links led to the wrong Latin word in an app, and ten verses lost their last mark. The app's compiler is corrected. The corrected packs still hold the Septuagint text of point 1, so they are not published while that is on hold.
 
 ## 17. What the gate cannot prove here

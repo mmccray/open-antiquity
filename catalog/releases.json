@@ -3972,6 +3972,39 @@
      "sha256": "c499b094aef7b33bfeab6b8cfcdb2040b95f6350a5d4bfef4907b3413469fa88"
     }
    ]
+  },
+  {
+   "tag": "hexapla-v2",
+   "published": "2026-12-31",
+   "title": "Field's Hexapla",
+   "description": "What survives of the Greek translations of Aquila, Symmachus, Theodotion and others, from Frederick Field's edition of 1875. CC BY 4.0; see ATTRIBUTION.md. The transcription is not fully proofread.\n\nThis release restores 491 English and 14 Latin footnotes that hexapla-v1 cut short at page breaks, and the missing words in Numbers 25:4.\n",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 2335,
+     "sha256": "377fc789038a24b33fe0907308b98c7b5faa15f87d07e54c980d522adb3d3028"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 898,
+     "sha256": "5c7492512d854e06fb22bd04c9a94cad4ad72b09db412f1e7904f45139fc145d"
+    },
+    {
+     "name": "hexapla.sqlite.xz",
+     "size": 5209268,
+     "sha256": "299e9c52b0ea1db628c4df3b354d1997c186b70e018b6cc83d29b40afdf24311"
+    },
+    {
+     "name": "manifest.json",
+     "size": 476,
+     "sha256": "0a369461d875adf33ed0502a83976397655d4e976329790b8fbc77b43e3362f0"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 308,
+     "sha256": "f448727c85c6e922fb5a3b5236a720d3969155bde727e0cbdc119ee8f316e9d3"
+    }
+   ]
   }
  ]
 }
