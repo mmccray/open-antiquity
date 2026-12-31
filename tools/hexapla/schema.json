@@ -1,0 +1,58 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/mmccray/open-antiquity/main/tools/hexapla/schema.json",
+ "title": "Field's Hexapla, exchange form",
+ "description": "One line of hexapla.jsonl or isolated.jsonl is a reading; of unmapped.jsonl, an unmapped_reading; of entries.jsonl, an entry. A reading's id is its entry's id, a dot and a number.",
+ "$defs": {
+  "book": {"type": "string", "pattern": "^(GEN|EXO|LEV|NUM|DEU|JOS|JDG|1SA|2SA|1KI|2KI|ISA|JER|EZK|HOS|JOL|AMO|OBA|JON|MIC|NAM|HAB|ZEP|HAG|ZEC|MAL|PSA|PRO|JOB|SNG|RUT|LAM|ECC|EST|DAN|EZR|NEH|1CH|2CH)$"},
+  "translator": {"type": "string", "enum": ["aquila", "symmachus", "theodotion", "septuagint", "other-copies", "lucian", "quinta", "sexta", "septima", "the-three", "the-rest", "all", "anonymous", "hebrew", "hebrew-text", "hebr", "syrian", "samaritan", "josephus", "origen", "scholion", "double-reading", "uncertain", "unlabeled"]},
+  "reading": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["id", "book", "chapter", "verse", "translator", "text", "note", "source_ref", "verified"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[1-3A-Z]{3}\\.\\d+\\.\\d+\\.\\d+\\.\\d+$"},
+    "book": {"$ref": "#/$defs/book"},
+    "chapter": {"type": "integer", "minimum": 1},
+    "verse": {"type": "integer", "minimum": 1},
+    "translator": {"$ref": "#/$defs/translator"},
+    "text": {"type": "string", "minLength": 1},
+    "note": {"type": ["string", "null"]},
+    "source_ref": {"type": "string", "minLength": 1},
+    "verified": {"type": "boolean"}
+   }
+  },
+  "unmapped_reading": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["id", "book", "chapter", "verse", "translator", "text", "note", "source_ref", "verified"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[1-3A-Z]{3}\\.unplaced\\.\\d+\\.\\d+$"},
+    "book": {"$ref": "#/$defs/book"},
+    "chapter": {"type": "null"},
+    "verse": {"type": "null"},
+    "translator": {"$ref": "#/$defs/translator"},
+    "text": {"type": "string", "minLength": 1},
+    "note": {"type": ["string", "null"]},
+    "source_ref": {"type": "string", "minLength": 1},
+    "verified": {"type": "boolean"}
+   }
+  },
+  "entry": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["id", "book", "chapter", "verse", "field_ref", "hebrew", "latin", "printed", "source_ref"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[1-3A-Z]{3}\\.(unplaced|\\d+\\.\\d+)\\.\\d+$"},
+    "book": {"$ref": "#/$defs/book"},
+    "chapter": {"type": ["integer", "null"], "minimum": 1},
+    "verse": {"type": ["integer", "null"], "minimum": 1},
+    "field_ref": {"type": "string"},
+    "hebrew": {"type": ["string", "null"]},
+    "latin": {"type": ["string", "null"]},
+    "printed": {"type": "string"},
+    "source_ref": {"type": "string", "minLength": 1}
+   }
+  }
+ }
+}

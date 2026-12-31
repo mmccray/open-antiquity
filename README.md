@@ -37,6 +37,10 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 
 `download` checks the size and SHA-256 of every file and also saves its credits and licenses. [docs/CATALOG.md](docs/CATALOG.md) describes the format, and [CONTRIBUTING.md](CONTRIBUTING.md) says how to add a dataset.
 
+### In preparation
+
+- Field's Hexapla: what survives of the Greek translations of Aquila, Symmachus, Theodotion and others, from Frederick Field's edition of 1875 (CC BY 4.0). Not released yet. [docs/HEXAPLA.md](docs/HEXAPLA.md) describes the data and how to build it.
+
 ### Other text packs
 
 - [new-testament-v1](https://github.com/mmccray/open-antiquity/releases/tag/new-testament-v1): the New Testament in Greek (SBLGNT, CC BY 4.0) and in Hebrew (Salkinson-Ginsburg, public domain, with word tags under CC BY 4.0), with word analysis; it has no channel.
@@ -53,6 +57,10 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 
 - [atlas-levant-v2](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v2): unlabeled relief map tiles of the Levant (CC BY 4.0), made only from public-domain data: NASA/USGS SRTM elevation and Natural Earth coasts, lakes and rivers; current release: channels/atlas.json. `build.json` in `levant.zip` lists every source file with its address and SHA-256.
 - [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1): superseded. Its tiles are distributed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). They also contain, river courses from OpenBible.info, and Copernicus DEM GLO-30 heights and water. See that release's ATTRIBUTION.md and LICENSES.txt.
+
+### In preparation
+
+- Philo of Alexandria's 31 Greek works from First1KGreek (CC BY-SA 4.0), not yet published. [docs/PHILO.md](docs/PHILO.md) says how to build the pack.
 
 ## Manifest
 

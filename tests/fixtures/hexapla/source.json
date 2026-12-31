@@ -1,0 +1,654 @@
+{
+ "data/Genesis.json": {
+  "verses": {
+   "1:4": [
+    {
+     "s": 2,
+     "e": 3,
+     "h": "אֶת־הָאוֹר",
+     "l": "",
+     "t": "Ο΄. τὸ φῶς. ’Α. σὺν τὸ φῶς.^10",
+     "leaf": "0120",
+     "pg": "8",
+     "fn": [
+      "0120.0.10"
+     ],
+     "field": "1:4"
+    },
+    {
+     "s": 6,
+     "e": 11,
+     "h": "וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹֽשֶׁךְ",
+     "l": "_Et discrevit Deus inter lucem et tenebras._",
+     "t": "Ο΄. καὶ διεχώρισεν (Σ. διέστειλεν^11) ὁ θεὸς ἀναμέσον τοῦ φωτὸς, καὶ ἀναμέσον τοῦ σκότους. ’Α. καὶ διεχώρισεν ὁ θεὸς μεταξὺ τοῦ φωτὸς, καὶ μεταξὺ τοῦ σκότους.^12",
+     "leaf": "0120",
+     "pg": "8",
+     "fn": [
+      "0120.0.11",
+      "0120.0.12"
+     ],
+     "field": "1:4"
+    }
+   ],
+   "31:7": [
+    {
+     "s": 1,
+     "e": 2,
+     "h": "הֵתֶל בִּי",
+     "l": "_Decepit me._",
+     "t": "Ο΄. παρεκρούσατό με. Ἀ. Σ. παρελογίσατό με.^1",
+     "leaf": "0157",
+     "pg": "45",
+     "fn": [
+      "0157.1.1"
+     ],
+     "field": "31:7"
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "h": "וְהֶחֱלִף אֶת־מַשְׂכֻּרְתִּי עֲשֶׂרֶת מֹנִים",
+     "l": "_Et mutavit_",
+     "t": "",
+     "leaf": "0157",
+     "pg": "45",
+     "fn": [],
+     "field": "31:7"
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "h": "הֵתֶל בִּי",
+     "l": "",
+     "t": "Ο΄. καὶ ἤλλαξε τὸν μισθόν μου τῶν δέκα ἀμνῶν.^2 Ἀ. καὶ ἤλλαξε τὴν μίσθωσίν μου δέκα ἀριθμούς. Σ. καὶ ἤλλαξε τὸν μισθόν μου δεκάκις ἀριθμῷ.^3 Ὁ Σύρος· καὶ ἤλλαξε τὸν μισθόν μου δεκάκις.^4",
+     "leaf": "0158",
+     "pg": "46",
+     "fn": [
+      "0158.0.2",
+      "0158.0.3",
+      "0158.0.4"
+     ],
+     "field": "31:7",
+     "cont": true
+    }
+   ]
+  },
+  "notes": {
+   "0120.0.10": {
+    "la": "Montef. affert: ’Α. καὶ συνεῖδεν ὁ θεὸς σὺν τὸ φῶς, notans: “Hic et passim in sequentibus Aquila, καὶ συνεῖδεν ὁ θεός. Ubi Procopius: ‘Aquila in sua translatione adjecit verbo _vidit_ praepositionem σὺν, quae in compositione _cum_ significat, ac si diceret _contuitus est, conspexit_.’” In Graecis Procopii p. 27 nihil tale habetur, sed tantum: Καὶ εἶδεν ὁ θεὸς τὸ φῶς ὅτι καλόν. Τὸ καλὸν ἐπὶ τῆς κτίσεως οὐκ αἰσθητῇ θέᾳ ληπτέον· θεὸς γὰρ οὐχ οὕτως ὁρᾷ· γνώσει δὲ οἰκείᾳ καθ’ ἣν ἕκαστον ἑώρα, οὐ πρὸς θέαν πάντως καλὸν, πρὸς δὲ τὴν χρείαν τὴν ἑαυτοῦ, καὶ τὴν πρὸς τὰ λοιπὰ συμφωνίαν ἀνάλογον, δι’ ἣν καὶ ’Ακύλας τὸ σὺν φιλεῖ προστιθέναι. Ubi innuitur, ni fallor, usus Aquilae notissimus particulam אֵת in praepositionem σὺν vertendi; neque enim credibile est tam scrupulosum interpretum pro simplici רָאָה, _vidit_, compositum συνεῖδεν, _intellexit_, posuisse. Praeterea ad v. 31 diserte testatur Philoponus, Aquilam vertisse: καὶ εἶδεν ὁ θεὸς σύμπαν ὅσα ἐποίησε.",
+    "en": "Montef. cites: ’Α. καὶ συνεῖδεν ὁ θεὸς σὺν τὸ φῶς, noting: “Here and frequently in what follows Aquila has καὶ συνεῖδεν ὁ θεός. Whereupon Procopius: ‘Aquila in his translation added to the verb _saw_ the preposition σὺν, which in composition signifies _with_, as if he were to say _beheld together, perceived_.’” In the Greek of Procopius, p. 27, nothing of the kind is found, but only: Καὶ εἶδεν ὁ θεὸς τὸ φῶς ὅτι καλόν. Τὸ καλὸν ἐπὶ τῆς κτίσεως οὐκ αἰσθητῇ θέᾳ ληπτέον· θεὸς γὰρ οὐχ οὕτως ὁρᾷ· γνώσει δὲ οἰκείᾳ καθ’ ἣν ἕκαστον ἑώρα, οὐ πρὸς θέαν πάντως καλὸν, πρὸς δὲ τὴν χρείαν τὴν ἑαυτοῦ, καὶ τὴν πρὸς τὰ λοιπὰ συμφωνίαν ἀνάλογον, δι’ ἣν καὶ ’Ακύλας τὸ σὺν φιλεῖ προστιθέναι. Here, unless I am mistaken, allusion is made to Aquila's well-known practice of rendering the particle אֵת by the preposition σὺν; for it is not credible that so scrupulous a translator should have put for the simple רָאָה, _he saw_, the compound συνεῖδεν, _he understood_. Moreover, at v. 31 Philoponus expressly testifies that Aquila rendered: καὶ εἶδεν ὁ θεὸς σύμπαν ὅσα ἐποίησε."
+   },
+   "0120.0.11": {
+    "la": "Philop. ibid. p. 73.",
+    "en": "Philop. ibid. p. 73."
+   },
+   "0120.0.12": {
+    "la": "Idem ibid.",
+    "en": "The same, ibid."
+   },
+   "0157.1.1": {
+    "la": "Nobil., Cod. 130. Cod. X cum scholio: Ἀ. Σ. παρελογίσατό με· ἠπάτησέ με, καὶ παρὰ τὰς ὑποσχέσεις [non, ut Montef., συνθήκας] ἠδίκησεν. Idem ad καὶ ἤλλαξεν in marg. habet: ἀντὶ τοῦ, τὰ ἀνταλλάγματα ὑπὲρ τοῦ μισθοῦ μου διελύσατό μοι ὑπὲρ τῶν ἀμνάδων· τουτέστι, ὑπὲρ ὧν αὐτῷ ἐδούλευσα ὡς μίσθιος τοσοῦτον χρόνον, δέκα μόνας ἀμνάδας δέδωκέ μοι εἰς μισθόν.",
+    "en": "Nobil., Cod. 130. Cod. X with a scholium: Ἀ. Σ. παρελογίσατό με· ἠπάτησέ με, καὶ παρὰ τὰς ὑποσχέσεις [not, as Montef., συνθήκας] ἠδίκησεν. The same, on καὶ ἤλλαξεν, has in the margin: ἀντὶ τοῦ, τὰ ἀνταλλάγματα ὑπὲρ τοῦ μισθοῦ μου διελύσατό μοι ὑπὲρ τῶν ἀμνάδων· τουτέστι, ὑπὲρ ὧν αὐτῷ ἐδούλευσα ὡς μίσθιος τοσοῦτον χρόνον, δέκα μόνας ἀμνάδας δέδωκέ μοι εἰς μισθόν."
+   },
+   "0158.0.2": {
+    "la": "Hieron.: “Pro eo quod nos posuimus, _mutavit mercedem meam decem vicibus_, LXX interpretes posuerunt, _decem agnis_, nescio qua opinione ducti, cum verbum Hebraicum MONI _numerum_ magis quam _agnos_ sonet.” Speciosa quidem est emendatio Grabii in _Prolegom. ad Octateuchum_ Cap. IV, δέκα μνῶν pro δέκα ἀμνῶν; sed v. 41 δέκα μναῖς pro δέκα ἀμνάσιν non ita.",
+    "en": "Hieron.: “In place of what we have put, _he changed my wages ten times_, the LXX translators put _ten lambs_, led by I know not what opinion, since the Hebrew word MONI means _number_ rather than _lambs_.” Grabe's emendation in _Prolegom. ad Octateuchum_, Cap. IV, δέκα μνῶν for δέκα ἀμνῶν, is indeed attractive; but in v. 41 δέκα μναῖς for δέκα ἀμνάσιν is not so."
+   },
+   "0158.0.3": {
+    "la": "Cod. 25 in Commentario, exscribente Lagardio, unde veram Aquilae manum, τὴν μίσθωσίν μου (non, ut Montef. edidit, τὸν μισθόν μου) eruimus. Cod. X juxta collationem Bodl.: Ἀντὶ τοῦ, δέκα ἀμνῶν, Ἀκ. δέκα ἀριθμοὺς εἴρηκε, Σύμ. δὲ, δεκάκις ἀριθμῷ. Ἔλεγεν δὲ ὁ Ἑβραῖος, ὅτι δεκάκις ἠθέτησε τὰς συνθήκας πρὸς Ἰακὼβ ὁ Λάβαν, διὰ τὸ τὰ γεννώμενα ἐπ᾽ ὀνόματος τοῦ Ἰακὼβ πλεῖστα ὅσα ὑπάρχειν, κἀκεῖνον ἐποφθαλμιᾶν αὐτῷ [in cod. αὐτῶν. Montef. ex Origene perperam edidit ἐποφθαλμᾷν (sic) αὐτὸν], ὅπερ ἐδήλωσαν αἱ δύο ἐκδόσεις.",
+    "en": "Cod. 25 in the Commentary, as transcribed by Lagarde, from which we have recovered the true hand of Aquila, τὴν μίσθωσίν μου (not, as Montef. edited, τὸν μισθόν μου). Cod. X according to the Bodleian collation: Ἀντὶ τοῦ, δέκα ἀμνῶν, Ἀκ. δέκα ἀριθμοὺς εἴρηκε, Σύμ. δὲ, δεκάκις ἀριθμῷ. Ἔλεγεν δὲ ὁ Ἑβραῖος, ὅτι δεκάκις ἠθέτησε τὰς συνθήκας πρὸς Ἰακὼβ ὁ Λάβαν, διὰ τὸ τὰ γεννώμενα ἐπ᾽ ὀνόματος τοῦ Ἰακὼβ πλεῖστα ὅσα ὑπάρχειν, κἀκεῖνον ἐποφθαλμιᾶν αὐτῷ [in the codex αὐτῶν. Montef., from Origen, wrongly edited ἐποφθαλμᾷν (sic) αὐτὸν], ὅπερ ἐδήλωσαν αἱ δύο ἐκδόσεις."
+   },
+   "0158.0.4": {
+    "la": "Euseb. Emis. in Cat. Niceph. p. 380.",
+    "en": "Euseb. Emis. in Cat. Niceph. p. 380."
+   }
+  }
+ },
+ "transcription/genesis/0120.txt": "=== Blatt 0120 · S. 8 · GENESIS. [CAP. I. 3–\n--- Text\n@ 1:4\nH: אֶת־הָאוֹר.\nΟ΄. τὸ φῶς. ’Α. σὺν τὸ φῶς.^10\nH: וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹֽשֶׁךְ.\nL: _Et discrevit Deus inter lucem et tenebras._\nΟ΄. καὶ διεχώρισεν (Σ. διέστειλεν^11) ὁ θεὸς ἀναμέσον τοῦ φωτὸς, καὶ ἀναμέσον τοῦ σκότους. ’Α. καὶ διεχώρισεν ὁ θεὸς μεταξὺ τοῦ φωτὸς, καὶ μεταξὺ τοῦ σκότους.^12\n--- Fußnoten\n[10] Montef. affert: ’Α. καὶ συνεῖδεν ὁ θεὸς σὺν τὸ φῶς, notans: “Hic et passim in sequentibus Aquila, καὶ συνεῖδεν ὁ θεός. Ubi Procopius: ‘Aquila in sua translatione adjecit verbo _vidit_ praepositionem σὺν, quae in compositione _cum_ significat, ac si diceret _contuitus est, conspexit_.’” In Graecis Procopii p. 27 nihil tale habetur, sed tantum: Καὶ εἶδεν ὁ θεὸς τὸ φῶς ὅτι καλόν. Τὸ καλὸν ἐπὶ τῆς κτίσεως οὐκ αἰσθητῇ θέᾳ ληπτέον· θεὸς γὰρ οὐχ οὕτως ὁρᾷ· γνώσει δὲ οἰκείᾳ καθ’ ἣν ἕκαστον ἑώρα, οὐ πρὸς θέαν πάντως καλὸν, πρὸς δὲ τὴν χρείαν τὴν ἑαυτοῦ, καὶ τὴν πρὸς τὰ λοιπὰ συμφωνίαν ἀνάλογον, δι’ ἣν καὶ ’Ακύλας τὸ σὺν φιλεῖ προστιθέναι. Ubi innuitur, ni fallor, usus Aquilae notissimus particulam אֵת in praepositionem σὺν vertendi; neque enim credibile est tam scrupulosum interpretum pro simplici רָאָה, _vidit_, compositum συνεῖδεν, _intellexit_, posuisse. Praeterea ad v. 31 diserte testatur Philoponus, Aquilam vertisse: καὶ εἶδεν ὁ θεὸς σύμπαν ὅσα ἐποίησε.\n[11] Philop. ibid. p. 73.\n[12] Idem ibid.\n",
+ "footnotes-en/genesis/0120.txt": "=== Blatt 0120 · S. 8 · GENESIS. [CAP. I. 3–\n--- Fußnoten\n[10] Montef. cites: ’Α. καὶ συνεῖδεν ὁ θεὸς σὺν τὸ φῶς, noting: “Here and frequently in what follows Aquila has καὶ συνεῖδεν ὁ θεός. Whereupon Procopius: ‘Aquila in his translation added to the verb _saw_ the preposition σὺν, which in composition signifies _with_, as if he were to say _beheld together, perceived_.’” In the Greek of Procopius, p. 27, nothing of the kind is found, but only: Καὶ εἶδεν ὁ θεὸς τὸ φῶς ὅτι καλόν. Τὸ καλὸν ἐπὶ τῆς κτίσεως οὐκ αἰσθητῇ θέᾳ ληπτέον· θεὸς γὰρ οὐχ οὕτως ὁρᾷ· γνώσει δὲ οἰκείᾳ καθ’ ἣν ἕκαστον ἑώρα, οὐ πρὸς θέαν πάντως καλὸν, πρὸς δὲ τὴν χρείαν τὴν ἑαυτοῦ, καὶ τὴν πρὸς τὰ λοιπὰ συμφωνίαν ἀνάλογον, δι’ ἣν καὶ ’Ακύλας τὸ σὺν φιλεῖ προστιθέναι. Here, unless I am mistaken, allusion is made to Aquila's well-known practice of rendering the particle אֵת by the preposition σὺν; for it is not credible that so scrupulous a translator should have put for the simple רָאָה, _he saw_, the compound συνεῖδεν, _he understood_. Moreover, at v. 31 Philoponus expressly testifies that Aquila rendered: καὶ εἶδεν ὁ θεὸς σύμπαν ὅσα ἐποίησε.\n[11] Philop. ibid. p. 73.\n[12] The same, ibid.\n",
+ "transcription/genesis/0157.txt": "=== Blatt 0157 · S. 45 · –CAP. XXXI. 7.] GENESIS.\n--- Text\nCAP. XXXI.\n@ 31:7\nH: הֵתֶל בִּי\nL: _Decepit me._\nΟ΄. παρεκρούσατό με. Ἀ. Σ. παρελογίσατό με.^1\nH: וְהֶחֱלִף אֶת־מַשְׂכֻּרְתִּי עֲשֶׂרֶת מֹנִים\nL: _Et mutavit_\n--- Fußnoten\nCAP. XXXI.\n[1] Nobil., Cod. 130. Cod. X cum scholio: Ἀ. Σ. παρελογίσατό με· ἠπάτησέ με, καὶ παρὰ τὰς ὑποσχέσεις [non, ut Montef., συνθήκας] ἠδίκησεν. Idem ad καὶ ἤλλαξεν in marg. habet: ἀντὶ τοῦ, τὰ ἀνταλλάγματα ὑπὲρ τοῦ μισθοῦ μου διελύσατό μοι ὑπὲρ τῶν ἀμνάδων· τουτέστι, ὑπὲρ ὧν αὐτῷ ἐδούλευσα ὡς μίσθιος τοσοῦτον χρόνον, δέκα μόνας ἀμνάδας δέδωκέ μοι εἰς μισθόν.\n",
+ "footnotes-en/genesis/0157.txt": "=== Blatt 0157 · S. 45 · –CAP. XXXI. 7.] GENESIS.\n--- Fußnoten\nCAP. XXXI.\n[1] Nobil., Cod. 130. Cod. X with a scholium: Ἀ. Σ. παρελογίσατό με· ἠπάτησέ με, καὶ παρὰ τὰς ὑποσχέσεις [not, as Montef., συνθήκας] ἠδίκησεν. The same, on καὶ ἤλλαξεν, has in the margin: ἀντὶ τοῦ, τὰ ἀνταλλάγματα ὑπὲρ τοῦ μισθοῦ μου διελύσατό μοι ὑπὲρ τῶν ἀμνάδων· τουτέστι, ὑπὲρ ὧν αὐτῷ ἐδούλευσα ὡς μίσθιος τοσοῦτον χρόνον, δέκα μόνας ἀμνάδας δέδωκέ μοι εἰς μισθόν.\n",
+ "transcription/genesis/0158.txt": "=== Blatt 0158 · S. 46 · GENESIS. [CAP. XXXI. 17–\n--- Text\n@ 31:7 (Forts.)\nL: _mercedem meam decem vicibus._\nΟ΄. καὶ ἤλλαξε τὸν μισθόν μου τῶν δέκα ἀμνῶν.^2 Ἀ. καὶ ἤλλαξε τὴν μίσθωσίν μου δέκα ἀριθμούς. Σ. καὶ ἤλλαξε τὸν μισθόν μου δεκάκις ἀριθμῷ.^3 Ὁ Σύρος· καὶ ἤλλαξε τὸν μισθόν μου δεκάκις.^4\n--- Fußnoten\n[2] Hieron.: “Pro eo quod nos posuimus, _mutavit mercedem meam decem vicibus_, LXX interpretes posuerunt, _decem agnis_, nescio qua opinione ducti, cum verbum Hebraicum MONI _numerum_ magis quam _agnos_ sonet.” Speciosa quidem est emendatio Grabii in _Prolegom. ad Octateuchum_ Cap. IV, δέκα μνῶν pro δέκα ἀμνῶν; sed v. 41 δέκα μναῖς pro δέκα ἀμνάσιν non ita.\n[3] Cod. 25 in Commentario, exscribente Lagardio, unde veram Aquilae manum, τὴν μίσθωσίν μου (non, ut Montef. edidit, τὸν μισθόν μου) eruimus. Cod. X juxta collationem Bodl.: Ἀντὶ τοῦ, δέκα ἀμνῶν, Ἀκ. δέκα ἀριθμοὺς εἴρηκε, Σύμ. δὲ, δεκάκις ἀριθμῷ. Ἔλεγεν δὲ ὁ Ἑβραῖος, ὅτι δεκάκις ἠθέτησε τὰς συνθήκας πρὸς Ἰακὼβ ὁ Λάβαν, διὰ τὸ τὰ γεννώμενα ἐπ᾽ ὀνόματος τοῦ Ἰακὼβ πλεῖστα ὅσα ὑπάρχειν, κἀκεῖνον ἐποφθαλμιᾶν αὐτῷ [in cod. αὐτῶν. Montef. ex Origene perperam edidit ἐποφθαλμᾷν (sic) αὐτὸν], ὅπερ ἐδήλωσαν αἱ δύο ἐκδόσεις.\n[4] Euseb. Emis. in Cat. Niceph. p. 380.\n",
+ "footnotes-en/genesis/0158.txt": "=== Blatt 0158 · S. 46 · GENESIS. [CAP. XXXI. 17–\n--- Fußnoten\n[2] Hieron.: “In place of what we have put, _he changed my wages ten times_, the LXX translators put _ten lambs_, led by I know not what opinion, since the Hebrew word MONI means _number_ rather than _lambs_.” Grabe's emendation in _Prolegom. ad Octateuchum_, Cap. IV, δέκα μνῶν for δέκα ἀμνῶν, is indeed attractive; but in v. 41 δέκα μναῖς for δέκα ἀμνάσιν is not so.\n[3] Cod. 25 in the Commentary, as transcribed by Lagarde, from which we have recovered the true hand of Aquila, τὴν μίσθωσίν μου (not, as Montef. edited, τὸν μισθόν μου). Cod. X according to the Bodleian collation: Ἀντὶ τοῦ, δέκα ἀμνῶν, Ἀκ. δέκα ἀριθμοὺς εἴρηκε, Σύμ. δὲ, δεκάκις ἀριθμῷ. Ἔλεγεν δὲ ὁ Ἑβραῖος, ὅτι δεκάκις ἠθέτησε τὰς συνθήκας πρὸς Ἰακὼβ ὁ Λάβαν, διὰ τὸ τὰ γεννώμενα ἐπ᾽ ὀνόματος τοῦ Ἰακὼβ πλεῖστα ὅσα ὑπάρχειν, κἀκεῖνον ἐποφθαλμιᾶν αὐτῷ [in the codex αὐτῶν. Montef., from Origen, wrongly edited ἐποφθαλμᾷν (sic) αὐτὸν], ὅπερ ἐδήλωσαν αἱ δύο ἐκδόσεις.\n[4] Euseb. Emis. in Cat. Niceph. p. 380.\n",
+ "data/Exodus.json": {
+  "verses": {
+   "8:17": [
+    {
+     "s": 12,
+     "e": 13,
+     "h": "אֶת־הֶעָרֹב",
+     "l": "_Muscam caninam_ (s. _omnigenam_).",
+     "t": "Ο΄. ※ τὴν ↙ κυνόμυιαν.^24 Ἀ. τὴν _mixtionem._ Σ. ὡς οἱ Ο΄. Θ. _mixturam._^25 Τὸ Σαμαρειτικόν· κόρακα.^26",
+     "leaf": "0206",
+     "pg": "94",
+     "fn": [
+      "0206.0.24",
+      "0206.0.25",
+      "0206.0.26"
+     ],
+     "field": "8:21"
+    }
+   ],
+   "8:20": [
+    {
+     "s": 13,
+     "e": 13,
+     "h": "תִּשָּׁחֵת",
+     "l": "_Vastata est._",
+     "t": "Ο΄. καὶ ἐξωλοθρεύθη. Σ. ἐφθάρη.^31",
+     "leaf": "0206",
+     "pg": "94",
+     "fn": [
+      "0206.0.31"
+     ],
+     "field": "8:24"
+    },
+    {
+     "s": 16,
+     "e": 16,
+     "h": "",
+     "l": "",
+     "t": "20. ÷ αὐτός ↙.",
+     "leaf": "0207",
+     "pg": "95",
+     "fn": [],
+     "field": "8:20",
+     "gap": true
+    }
+   ],
+   "8:22": [
+    {
+     "s": 6,
+     "e": 19,
+     "h": "כִּי תּוֹעֲבַת מִצְרַיִם נִזְבַּח לַיהוָה אֱלֹהֵינוּ הֵן נִזְבַּח אֶת־תּוֹעֲבַת מִצְרַיִם לְעֵינֵיהֶם וְלֹא יִסְקְלֻנוּ",
+     "l": "",
+     "t": "Ο΄. τὰ γὰρ βδελύγματα τῶν Αἰγυπτίων θύσομεν κυρίῳ τῷ θεῷ ἡμῶν· ἐὰν γὰρ θύσωμεν τὰ βδελύγματα τῶν Αἰγυπτίων ἐναντίον αὐτῶν, λιθοβοληθησόμεθα. Ἀ. ὅτι τὸ βδέλυγμα Αἰγύπτου θύσομεν (s. θυσιάσομεν) κυρίῳ τῷ θεῷ ἡμῶν· ἐὰν θύσωμεν τὸ βδέλυγμα Αἰγύπτου εἰς ὀφθαλμοὺς αὐτῶν, καὶ οὐ λιθοβολήσουσιν ἡμᾶς; Σ. τὰ γὰρ βδελύγματα τῶν Αἰγυπτίων θύσομεν κυρίῳ τῷ θεῷ ἡμῶν· ἐὰν δὲ θύσωμεν τὰ βδελύγματα τῶν Αἰγυπτίων ἐνώπιον αὐτῶν, οὐ λιθοβολήσουσιν ἡμᾶς; Θ. ὅτι τὰ βδελύγματα Αἰγύπτου θύσομεν κυρίῳ τῷ θεῷ ἡμῶν· καὶ θύσομεν τὰ βδελύγματα Αἰγύπτου πρὸ ὀφθαλμῶν αὐτῶν, καὶ οὐ λιθοβολήσουσιν ἡμᾶς;^32",
+     "leaf": "0206",
+     "pg": "94",
+     "fn": [
+      "0206.0.32"
+     ],
+     "field": "8:26"
+    }
+   ],
+   "8:25": [
+    {
+     "s": 2,
+     "e": 3,
+     "h": "הִנֵּה אָנֹכִי",
+     "l": "",
+     "t": "Ο΄. ὅδε ἐγώ. Alia exempl. ἰδοὺ ἐγώ.^33",
+     "leaf": "0207",
+     "pg": "95",
+     "fn": [
+      "0207.0.33"
+     ],
+     "field": "8:29"
+    },
+    {
+     "s": 11,
+     "e": 11,
+     "h": "מִפַּרְעֹה",
+     "l": "",
+     "t": "Ο΄. Vacat. Alia exempl. ἀπὸ Φαραώ; alia, ἀπὸ σοῦ.^34",
+     "leaf": "0207",
+     "pg": "95",
+     "fn": [
+      "0207.0.34"
+     ],
+     "field": "8:29"
+    },
+    {
+     "s": 19,
+     "e": 19,
+     "h": "הָתֵל",
+     "l": "_Fallere._",
+     "t": "Ο΄. ἐξαπατῆσαι. Ἀ. Σ. παραλογίσασθαι.^35",
+     "leaf": "0207",
+     "pg": "95",
+     "fn": [
+      "0207.0.35"
+     ],
+     "field": "8:29"
+    }
+   ],
+   "20:14": [
+    {
+     "s": 0,
+     "e": 7,
+     "h": "לֹא תַחְמֹד בֵּית רֵעֶךָ לֹא־תַחְמֹד אֵשֶׁת רֵעֶךָ",
+     "l": "",
+     "t": "Ο΄. οὐκ ἐπιθυμήσεις τὴν γυναῖκα τοῦ πλησίον σου· οὐκ ἐπιθυμήσεις τὴν οἰκίαν τοῦ πλησίον σου, οὔτε τὸν ἀγρὸν αὐτοῦ. Alia exempl. οὐκ ἐπιθυμήσεις τὴν οἰκίαν τοῦ πλησίον σου (Ἀ. οἰκίας ἑταίρου σου. Σ. Θ. ὡς οἱ Ο΄^7) ÷ οὐδὲ τὸν ἀγρὸν αὐτοῦ ↙· οὐκ ἐπιθυμήσεις τὴν γυναῖκα τοῦ πλησίον σου.^8",
+     "leaf": "0227",
+     "pg": "115",
+     "fn": [
+      "0227.1.7",
+      "0227.1.8"
+     ],
+     "field": "20:17"
+    },
+    {
+     "s": 12,
+     "e": 14,
+     "h": "וְכֹל אֲשֶׁר לְרֵעֶךָ",
+     "l": "",
+     "t": "Ο΄. οὔτε ὅσα τῷ πλησίον σού ἐστιν. ※ καὶ ἔσται ἐὰν εἰσαγάγῃ σε ΠΙΠΙ ὁ θεός σου εἰς τὴν γῆν τῶν Χαναναίων, εἰς ἣν σὺ εἰσελεύσῃ ἐκεῖ κληρονομῆσαι, καὶ στήσεις σεαυτῷ λίθους μεγάλους, καὶ κονιάσεις αὐτοὺς κονίᾳ· καὶ γράψεις ἐπὶ τῶν λίθων πάντας τοὺς λόγους τοῦ νόμου τούτου. καὶ ἔσται ὡς ἂν διαβῆτε τὸν Ἰορδάνην, στήσετε τοὺς λίθους τούτους, οὓς ἐγὼ ἐντέλλομαι ὑμῖν σήμερον ἐν ὄρει Γαριζείμ. καὶ οἰκοδομήσεις ἐκεῖ θυσιαστήριον ΠΙΠΙ τῷ θεῷ σου, θυσιαστήριον ἐκ λίθων· οὐκ ἐπιβαλεῖς ἐπ’ αὐτὸ σίδηρον. λίθους ὁλοκλήρους οἰκοδομήσεις, θυσιαστήριον ΠΙΠΙ τῷ θεῷ σου, καὶ ἀνοίσεις ἐπ’ αὐτὸ ὁλοκαυτώματα ΠΙΠΙ τῷ θεῷ σου. καὶ θύσεις θυσίαν εἰρηνικὴν (ܕܫܠܡܐ[?])· καὶ φαγῇ ἐκεῖ, καὶ εὐφρανθήσῃ ἔναντι ΠΙΠΙ τοῦ θεοῦ σου. τὸ ὄρος ἐκεῖνο πέραν τοῦ Ἰορδάνου ὀπίσω ὁδοῦ δυσμῶν ἡλίου ἐν γῇ Χαναὰν, τὸ κατοικοῦν ἐπὶ δυσμῶν ἐχόμενον τοῦ Γολγὸλ, πλησίον τῆς δρυὸς τῆς ὑψηλῆς, ἐχόμενον τοῦ Συχέμ ↙.^9",
+     "leaf": "0227",
+     "pg": "115",
+     "fn": [
+      "0227.1.9"
+     ],
+     "field": "20:17"
+    }
+   ],
+   "20:15": [
+    {
+     "s": 3,
+     "e": 4,
+     "h": "אֶת־הַקּוֹלֹת",
+     "l": "",
+     "t": "Ο΄. τὴν φωνήν. Ἄλλος· τὰς φωνάς.^10",
+     "leaf": "0227",
+     "pg": "115",
+     "fn": [
+      "0227.1.10"
+     ],
+     "field": "20:18"
+    },
+    {
+     "s": 15,
+     "e": 17,
+     "h": "וַיָּנֻעוּ וַיַּעַמְדוּ מֵרָחֹק",
+     "l": "_Et pavore concutiebantur, et substiterunt e longinquo._",
+     "t": "Ο΄. ※ Ἀ. καὶ σαλευθεὶς ↙ ἔστησαν μακρόθεν.^11",
+     "leaf": "0227",
+     "pg": "115",
+     "fn": [
+      "0227.1.11"
+     ],
+     "field": "20:18"
+    }
+   ],
+   "20:17": [
+    {
+     "s": 17,
+     "e": 18,
+     "h": "לְבִלְתִּי תֶחֱטָאוּ",
+     "l": "",
+     "t": "Ο΄. ἵνα μὴ ἁμαρτάνητε. Οἱ Γ΄ ὁμοίως.^14",
+     "leaf": "0228",
+     "pg": "116",
+     "fn": [
+      "0228.0.14"
+     ],
+     "field": "20:20"
+    },
+    {
+     "s": 18,
+     "e": 18,
+     "h": "",
+     "l": "",
+     "t": "17. ÷ οὔτε (s. οὐδὲ) παντὸς κτήνους αὐτοῦ ↙.",
+     "leaf": "0228",
+     "pg": "116",
+     "fn": [],
+     "field": "20:17",
+     "gap": true
+    }
+   ],
+   "20:18": [
+    {
+     "s": 5,
+     "e": 6,
+     "h": "אֶל־הָעֲרָפֶל",
+     "l": "_Ad caliginem densam._",
+     "t": "Ο΄. Ἀ. Θ. εἰς τὸν γνόφον. Σ. εἰς τὴν ὀμίχλην.^15",
+     "leaf": "0228",
+     "pg": "116",
+     "fn": [
+      "0228.0.15"
+     ],
+     "field": "20:21"
+    },
+    {
+     "s": 7,
+     "e": 9,
+     "h": "אֲשֶׁר־שָׁם הָאֱלֹהִים",
+     "l": "",
+     "t": "Ο΄. οὗ ἦν ὁ θεός. ※ καὶ ἐλάλησε ΠΙΠΙ πρὸς Μωυσῆν, λέγων· ἤκουσα τὴν φωνὴν τῶν λόγων τοῦ λαοῦ τούτου, ὅσα ἐλάλησαν πρὸς σέ· ὀρθῶς πάντα ὅσα ἐλάλησαν. τίς δώσει εἶναι οὕτως τὴν καρδίαν αὐτῶν ταύτην ἐν αὐτοῖς, ὥστε φοβεῖσθαί με, καὶ φυλάσσειν πάσας τὰς ἐντολάς μου πάσας τὰς ἡμέρας, ἵνα εὖ ᾖ αὐτοῖς καὶ τοῖς υἱοῖς αὐτῶν δι’ αἰῶνος; προφήτην ἀναστήσω αὐτοῖς ἐκ μέσου τῶν ἀδελφῶν αὐτῶν, ὥσπερ σέ· καὶ δώσω τὸ ῥῆμά μου ἐν τῷ στόματι αὐτοῦ, καὶ λαλήσει αὐτοῖς καθότι ἂν ἐντείλωμαι αὐτῷ. καὶ ὁ ἄνθρωπος ὃς ἂν μὴ ἀκούσῃ τὸν λόγον αὐτοῦ, ὅσα ἐὰν λαλήσῃ ἐκεῖνος ὁ προφήτης ἐπὶ τῷ ὀνόματί μου, ἐγὼ ἐκδικήσω ἐξ αὐτοῦ. πλὴν ὁ προφήτης, ὃς ἂν ἀσεβήσῃ λαλῆσαι ῥῆμα ἐπὶ τῷ ὀνόματί μου ὃ οὐ προσέταξα αὐτῷ λαλῆσαι, καὶ ὃς ἐὰν λαλήσῃ ἐπ’ ὀνόματι θεῶν ἑτέρων, ἀποθανεῖται ὁ προφήτης ἐκεῖνος. ἐὰν δὲ εἴπῃς ἐν τῇ καρδίᾳ σου· πῶς γνωσόμεθα τὸ ῥῆμα ὃ οὐκ ἐλάλησε ΠΙΠΙ; ὅσα ἐὰν λαλήσῃ ὁ προφήτης ἐπὶ τῷ ὀνόματι ΠΙΠΙ, καὶ μὴ γένηται τὸ ῥῆμα, καὶ μὴ συμβῇ, τοῦτο τὸ ῥῆμα ὃ οὐκ ἐλάλησε ΠΙΠΙ, ἐν ἀσεβείᾳ ἐλάλησεν αὐτὸ ὁ προφήτης· οὐκ ἀφέξεσθε (ܠܐ ܬܚܘܣܘܢ[?]) αὐτοῦ. βάδισον, εἶπον αὐτοῖς· ἀποστράφητε ὑμεῖς εἰς τοὺς οἴκους ὑμῶν. σὺ δὲ αὐτοῦ στῆθι μετ’ ἐμοῦ, καὶ λαλήσω πρὸς σὲ πάσας τὰς ἐντολὰς καὶ τὰ δικαιώματα καὶ τὰ κρίματα, ὅσα διδάξεις αὐτοὺς, καὶ ποιείτωσαν ἐν τῇ γῇ, ἣν ἐγὼ δίδωμι αὐτοῖς ἐν κλήρῳ ↙.^16",
+     "leaf": "0228",
+     "pg": "116",
+     "fn": [
+      "0228.0.16"
+     ],
+     "field": "20:21"
+    }
+   ],
+   "20:20": [
+    {
+     "s": 2,
+     "e": 2,
+     "h": "אִתִּי",
+     "l": "_Apud me._",
+     "t": "Ο΄. ὑμῖν αὐτοῖς. Alia exempl. ἑαυτοῖς.^17",
+     "leaf": "0228",
+     "pg": "116",
+     "fn": [
+      "0228.0.17"
+     ],
+     "field": "20:23"
+    },
+    {
+     "s": 9,
+     "e": 9,
+     "h": "",
+     "l": "",
+     "t": "20. ÷ πρὸς ὑμᾶς ↙.^25",
+     "leaf": "0228",
+     "pg": "116",
+     "fn": [
+      "0228.0.25"
+     ],
+     "field": "20:20",
+     "gap": true
+    }
+   ]
+  },
+  "notes": {
+   "0206.0.24": {
+    "la": "Sic Syro-hex., et sine aster. Cod. 58.",
+    "en": "So Syro-hex., and without asterisk Cod. 58."
+   },
+   "0206.0.25": {
+    "la": "Syro-hex. ܐ. ܚܘܠܛܢܐ. ܣ. ܐܝܟ ܫܒܥܝܢ. ܬ. ܚܠܝܛܐ. (Vocum Syriacarum ܚܘܠܛܢܐ et ܚܠܝܛܐ notio generalis satis explorata est, sed quomodo Graece efferri debeant incertum est. In locis parallelis Psal. lxxvii. 45. civ. 31 Hexapla Graeca Aquilae vindicant πάμμικτος, quod Syro nostro sonat ܟܠ ܚܘܠܛܢܐ, et ܡܚܠܛ[?] ܚܘܠܛܢܐ.) Montef., praeeunte Drusio, fictas lectiones edidit: Ἀ. παμμυῖαν (sic). Ἄλλος· κοινόμυιαν; de quibus vid. nos in Hex. ad Psal. lxxvii. 45.",
+    "en": "Syro-hex. ܐ. ܚܘܠܛܢܐ. ܣ. ܐܝܟ ܫܒܥܝܢ. ܬ. ܚܠܝܛܐ. (The general sense of the Syriac words ܚܘܠܛܢܐ and ܚܠܝܛܐ is well enough established, but how they should be expressed in Greek is uncertain. In the parallel passages Psal. lxxvii. 45. civ. 31 the Greek Hexapla assign to Aquila πάμμικτος, which our Syrian renders ܟܠ ܚܘܠܛܢܐ and ܡܚܠܛ[?] ܚܘܠܛܢܐ.) Montef., following Drusius, published fictitious readings: Ἀ. παμμυῖαν (sic). Ἄλλος· κοινόμυιαν; on which see our note in Hex. on Psal. lxxvii. 45."
+   },
+   "0206.0.26": {
+    "la": "Nobil.",
+    "en": "Nobil."
+   },
+   "0206.0.31": {
+    "la": "Cod. X.",
+    "en": "Cod. X."
+   },
+   "0206.0.32": {
+    "la": "Syro-hex. ܐ. ܡܛܠ ܕܛܢܦܘܬܐ ܕܡܨܪܝܐ ܢܕܒܚ ܠܡܪܝܐ ܐܠܗܐ ܕܝܠܢ. ܐܢ ܕܒܚܝܢ ܚܢܢ ܠܛܢܦܘܬܐ ܕܡܨܪܝܐ ܠܥܝܢܝܗܘܢ: ܘܠܐ[?] ܢܪܓܡܘܢܢ[?]܂ ◆ ܣ܂ ܛܢܦ̈ܘܬܐ[?] ܓܝܪ[?] ܕܡܨܪ̈ܝܐ ܕܒܚܝܢܢ ܠܡܪܝܐ ܠܐܠܗܐ ܕܝܠܢ܂ ܐܢ ܕܝܢ ܕܒܚܝܢܢ ܛܢܦ̈ܘܬܐ ܕܡܨܪ̈ܝܐ ܩܕܡܝܗܘܢ: ܠܐ ܪܓܡܝܢ ܠܢ܂ ܬ܂ ܡܛܠ ܕܛܢܦ̈ܘܬܐ ܕܡܨܪܝܢ ܕܒܚܝܢܢ ܠܡܪܝܐ ܐܠܗܐ ܕܝܠܢ[?]܂ ܘܕܒܚܝܢܢ ܛܢܦ̈ܘܬܐ ܕܡܨܪܝܢ ܩܕܡ ܥܝ̈ܢܝܗܘܢ: ܘܠܐ ܪܓܡܝܢ ܠܢ܂",
+    "en": "Syro-hex. ܐ. ܡܛܠ ܕܛܢܦܘܬܐ ܕܡܨܪܝܐ ܢܕܒܚ ܠܡܪܝܐ ܐܠܗܐ ܕܝܠܢ. ܐܢ ܕܒܚܝܢ ܚܢܢ ܠܛܢܦܘܬܐ ܕܡܨܪܝܐ ܠܥܝܢܝܗܘܢ: ܘܠܐ[?]"
+   },
+   "0207.0.33": {
+    "la": "Sic Codd. 16, 25, 32, alii (inter quos Cod. 64 in marg.), Syro-hex. Sed cf. nos in _Prolegom. ad V. T. juxta LXX Interpp._ p. xxv.",
+    "en": "So Codd. 16, 25, 32, and others (among them Cod. 64 in the margin), Syro-hex. But cf. our remarks in _Prolegom. ad V. T. juxta LXX Interpp._ p. xxv."
+   },
+   "0207.0.34": {
+    "la": "Prior lectio est in Ald., Codd. X, 14, 15, 16, aliis, Arab. 1, 2, Arm. 1, et Syro-hex.; posterior in Comp., Codd. III, 19, 56, aliis.",
+    "en": "The former reading is in Ald., Codd. X, 14, 15, 16, and others, Arab. 1, 2, Arm. 1, and Syro-hex.; the latter in Comp., Codd. III, 19, 56, and others."
+   },
+   "0207.0.35": {
+    "la": "Nobil., Cod. 85, et Reg. 1888.",
+    "en": "Nobil., Cod. 85, and Reg. 1888."
+   },
+   "0227.1.7": {
+    "la": "Syro-hex. ܐ. ܕܒܝܬܐ ܕܚܒܪܐ ܕܝܠܟ܀[?] ܣ. ܬ. ܐܝܟ ܫܒܥܝܢ܀[?]",
+    "en": "Syro-hex. ܐ. ܕܒܝܬܐ ܕܚܒܪܐ ܕܝܠܟ܀[?] ܣ. ܬ. ܐܝܟ ܫܒܥܝܢ܀[?]"
+   },
+   "0227.1.8": {
+    "la": "Sic Syro-hex. (omisso ex oscitantia amanuensis obelo), et sine obelo Cod. 15.",
+    "en": "So Syro-hex. (the obelus being omitted through the carelessness of the copyist), and without obelus Cod. 15."
+   },
+   "0227.1.9": {
+    "la": "Syro-hex. in marg., cum scholio: “Etiam ista in editione Samaritana Hebraea tantum feruntur.” Cf. Deut. xi. 29. xxvii. 2–7. xi. 30.",
+    "en": "Syro-hex. in the margin, with a scholium: “These too are found only in the Samaritan Hebrew edition.” Cf. Deut. xi. 29. xxvii. 2–7. xi. 30."
+   },
+   "0227.1.10": {
+    "la": "Sic Cod. VII ex corr. manu 2ᵈᵃ, et Syro-hex.",
+    "en": "So Cod. VII as corrected by a second hand, and Syro-hex."
+   },
+   "0227.1.11": {
+    "la": "Sic Syro-hex., et sine notis Codd. 15, 58. Arab. 1, 2 (cum ※ praemisso): _et terrefecerat eum res._ Arm. 1: _et consternebatur._",
+    "en": "So Syro-hex., and without marks Codd. 15, 58. Arab. 1, 2 (with ※ prefixed): _and the thing had terrified him._ Arm. 1: _and he was dismayed._"
+   },
+   "0228.0.14": {
+    "la": "Syro-hex.",
+    "en": "Syro-hex."
+   },
+   "0228.0.15": {
+    "la": "Montef. edidit: Ἀ. Ο΄. Θ. ἀραφέλ. Σ. ὀμίχλην. Ο΄. ἄλλως· τὸν γνόφον; notans: “Haec Maximus Schol. in Dionysium Lib. De Mystica Theologia Cap. I: οἱ Ο΄ καὶ Ἀκύλας καὶ Θεοδοτίων τὸ ἀραφὲλ ἔδωκαν· Σύμμαχος μέντοι ὀμίχλην . . . Ubi notes LXX hodie γνόφον habere; sed in hanc editionem infinitae paene mutationes advectae sunt, ut fuse narratur in _Praeliminaribus._” Hic quidem nulla mutatio est, nisi quae antecessoris nostri oscitantiae tribuenda sit, qui in Dionysio exscribendo unam voculam praeterlapsus est. Integer locus (Dionys. Areop. Opp. Antv. 1634, T. II, p. 17) hic est: Χρὴ δὲ εἰδέναι, ὡς ἐν τῇ Ἐξόδῳ, ἔνθα γέγραπται ὅτι εἰσῆλθε Μωυσῆς εἰς τὸν γνόφον οὗ ἦν ὁ θεὸς, τὸ μὲν Ἑβραϊκὸν ἔχει ἀραφέλ· οἱ δὲ Ο΄ καὶ Ἀκ. καὶ Θεοδ. τὸ ἀραφὲλ ΓΝΟΦΟΝ ἐξέδωκαν· Σύμ. μέντοι ὀμίχλην τὸ ἀραφὲλ ἡρμήνευσεν. Ad Sym. cf. Hex. ad Deut. iv. 11. Psal. xcvi. 2 (in _Auctario_).",
+    "en": "Montef. published: Ἀ. Ο΄. Θ. ἀραφέλ. Σ. ὀμίχλην. Ο΄. ἄλλως· τὸν γνόφον; noting: “This is from Maximus, Schol. on Dionysius, Book De Mystica Theologia Cap. I: οἱ Ο΄ καὶ Ἀκύλας καὶ Θεοδοτίων τὸ ἀραφὲλ ἔδωκαν· Σύμμαχος μέντοι ὀμίχλην . . . Here note that the LXX today have γνόφον; but almost infinite changes have been introduced into this edition, as is related at length in the _Preliminaries._” Here, indeed, there is no change, except what is to be attributed to the carelessness of our predecessor, who in copying Dionysius passed over one little word. The whole passage (Dionys. Areop. Opp. Antv. 1634, T. II, p. 17) is this: Χρὴ δὲ εἰδέναι, ὡς ἐν τῇ Ἐξόδῳ, ἔνθα γέγραπται ὅτι εἰσῆλθε Μωυσῆς εἰς τὸν γνόφον οὗ ἦν ὁ θεὸς, τὸ μὲν Ἑβραϊκὸν ἔχει ἀραφέλ· οἱ δὲ Ο΄ καὶ Ἀκ. καὶ Θεοδ. τὸ ἀραφὲλ ΓΝΟΦΟΝ ἐξέδωκαν· Σύμ. μέντοι ὀμίχλην τὸ ἀραφὲλ ἡρμήνευσεν. On Sym. cf. Hex. on Deut. iv. 11. Psal. xcvi. 2 (in the _Auctarium_)."
+   },
+   "0228.0.16": {
+    "la": "Syro-hex. in marg., cum scholio: “Etiam ista in editione Samaritana Hebraea tantum feruntur.” Cf. Deut. v. 28, 29. xviii. 18–22. v. 30, 31.",
+    "en": "Syro-hex. in the margin, with a scholium: “These too are found only in the Samaritan Hebrew edition.” Cf. Deut. v. 28, 29. xviii. 18–22. v. 30, 31."
+   },
+   "0228.0.17": {
+    "la": "Sic Comp., Ald., Codd. III, VII, X (cum αὐτοῖς), 16, 18, alii, et Syro-hex. (cum ὑμῖν αὐτοῖς in marg.).",
+    "en": "So Comp., Ald., Codd. III, VII, X (with αὐτοῖς), 16, 18, and others, and Syro-hex. (with ὑμῖν αὐτοῖς in the margin)."
+   },
+   "0228.0.25": {
+    "la": "Idem.",
+    "en": "The same."
+   }
+  }
+ },
+ "transcription/exodus/0206.txt": "=== Blatt 0206 · S. 94 · EXODUS. [CAP. VIII. 15 (11)–\n--- Text\n@ 8:21 (17)\nH: אֶת־הֶעָרֹב\nL: _Muscam caninam_ (s. _omnigenam_).\nΟ΄. ※ τὴν ↙ κυνόμυιαν.^24 Ἀ. τὴν _mixtionem._ Σ. ὡς οἱ Ο΄. Θ. _mixturam._^25 Τὸ Σαμαρειτικόν· κόρακα.^26\n@ 8:24 (20)\nH: תִּשָּׁחֵת\nL: _Vastata est._\nΟ΄. καὶ ἐξωλοθρεύθη. Σ. ἐφθάρη.^31\n@ 8:26 (22)\nH: כִּי תּוֹעֲבַת מִצְרַיִם נִזְבַּח לַיהוָה אֱלֹהֵינוּ הֵן נִזְבַּח אֶת־תּוֹעֲבַת מִצְרַיִם לְעֵינֵיהֶם וְלֹא יִסְקְלֻנוּ\nΟ΄. τὰ γὰρ βδελύγματα τῶν Αἰγυπτίων θύσομεν κυρίῳ τῷ θεῷ ἡμῶν· ἐὰν γὰρ θύσωμεν τὰ βδελύγματα τῶν Αἰγυπτίων ἐναντίον αὐτῶν, λιθοβοληθησόμεθα. Ἀ. ὅτι τὸ βδέλυγμα Αἰγύπτου θύσομεν (s. θυσιάσομεν) κυρίῳ τῷ θεῷ ἡμῶν· ἐὰν θύσωμεν τὸ βδέλυγμα Αἰγύπτου εἰς ὀφθαλμοὺς αὐτῶν, καὶ οὐ λιθοβολήσουσιν ἡμᾶς; Σ. τὰ γὰρ βδελύγματα τῶν Αἰγυπτίων θύσομεν κυρίῳ τῷ θεῷ ἡμῶν· ἐὰν δὲ θύσωμεν τὰ βδελύγματα τῶν Αἰγυπτίων ἐνώπιον αὐτῶν, οὐ λιθοβολήσουσιν ἡμᾶς; Θ. ὅτι τὰ βδελύγματα Αἰγύπτου θύσομεν κυρίῳ τῷ θεῷ ἡμῶν· καὶ θύσομεν τὰ βδελύγματα Αἰγύπτου πρὸ ὀφθαλμῶν αὐτῶν, καὶ οὐ λιθοβολήσουσιν ἡμᾶς;^32\n--- Fußnoten\n[24] Sic Syro-hex., et sine aster. Cod. 58.\n[25] Syro-hex. ܐ. ܚܘܠܛܢܐ. ܣ. ܐܝܟ ܫܒܥܝܢ. ܬ. ܚܠܝܛܐ. (Vocum Syriacarum ܚܘܠܛܢܐ et ܚܠܝܛܐ notio generalis satis explorata est, sed quomodo Graece efferri debeant incertum est. In locis parallelis Psal. lxxvii. 45. civ. 31 Hexapla Graeca Aquilae vindicant πάμμικτος, quod Syro nostro sonat ܟܠ ܚܘܠܛܢܐ, et ܡܚܠܛ[?] ܚܘܠܛܢܐ.) Montef., praeeunte Drusio, fictas lectiones edidit: Ἀ. παμμυῖαν (sic). Ἄλλος· κοινόμυιαν; de quibus vid. nos in Hex. ad Psal. lxxvii. 45.\n[26] Nobil.\n[31] Cod. X.\n[32] Syro-hex. ܐ. ܡܛܠ ܕܛܢܦܘܬܐ ܕܡܨܪܝܐ ܢܕܒܚ ܠܡܪܝܐ ܐܠܗܐ ܕܝܠܢ. ܐܢ ܕܒܚܝܢ ܚܢܢ ܠܛܢܦܘܬܐ ܕܡܨܪܝܐ ܠܥܝܢܝܗܘܢ: ܘܠܐ[?]\n",
+ "footnotes-en/exodus/0206.txt": "=== Blatt 0206 · S. 94 · EXODUS. [CAP. VIII. 15 (11)–\n--- Fußnoten\n[24] So Syro-hex., and without asterisk Cod. 58.\n[25] Syro-hex. ܐ. ܚܘܠܛܢܐ. ܣ. ܐܝܟ ܫܒܥܝܢ. ܬ. ܚܠܝܛܐ. (The general sense of the Syriac words ܚܘܠܛܢܐ and ܚܠܝܛܐ is well enough established, but how they should be expressed in Greek is uncertain. In the parallel passages Psal. lxxvii. 45. civ. 31 the Greek Hexapla assign to Aquila πάμμικτος, which our Syrian renders ܟܠ ܚܘܠܛܢܐ and ܡܚܠܛ[?] ܚܘܠܛܢܐ.) Montef., following Drusius, published fictitious readings: Ἀ. παμμυῖαν (sic). Ἄλλος· κοινόμυιαν; on which see our note in Hex. on Psal. lxxvii. 45.\n[26] Nobil.\n[31] Cod. X.\n[32] Syro-hex. ܐ. ܡܛܠ ܕܛܢܦܘܬܐ ܕܡܨܪܝܐ ܢܕܒܚ ܠܡܪܝܐ ܐܠܗܐ ܕܝܠܢ. ܐܢ ܕܒܚܝܢ ܚܢܢ ܠܛܢܦܘܬܐ ܕܡܨܪܝܐ ܠܥܝܢܝܗܘܢ: ܘܠܐ[?]\n",
+ "transcription/exodus/0207.txt": "=== Blatt 0207 · S. 95 · –CAP. IX. 16.] EXODUS.\n--- Text\n@ 8:29 (25)\nH: הִנֵּה אָנֹכִי\nΟ΄. ὅδε ἐγώ. Alia exempl. ἰδοὺ ἐγώ.^33\nH: מִפַּרְעֹה\nΟ΄. Vacat. Alia exempl. ἀπὸ Φαραώ; alia, ἀπὸ σοῦ.^34\nH: הָתֵל\nL: _Fallere._\nΟ΄. ἐξαπατῆσαι. Ἀ. Σ. παραλογίσασθαι.^35\n@ 8:20 (Nachtrag)\n20. ÷ αὐτός ↙.\nCAP. IX.\n--- Fußnoten\n[33] Sic Codd. 16, 25, 32, alii (inter quos Cod. 64 in marg.), Syro-hex. Sed cf. nos in _Prolegom. ad V. T. juxta LXX Interpp._ p. xxv.\n[34] Prior lectio est in Ald., Codd. X, 14, 15, 16, aliis, Arab. 1, 2, Arm. 1, et Syro-hex.; posterior in Comp., Codd. III, 19, 56, aliis.\n[35] Nobil., Cod. 85, et Reg. 1888.\nCAP. IX.\n",
+ "footnotes-en/exodus/0207.txt": "=== Blatt 0207 · S. 95 · –CAP. IX. 16.] EXODUS.\n--- Fußnoten\n[33] So Codd. 16, 25, 32, and others (among them Cod. 64 in the margin), Syro-hex. But cf. our remarks in _Prolegom. ad V. T. juxta LXX Interpp._ p. xxv.\n[34] The former reading is in Ald., Codd. X, 14, 15, 16, and others, Arab. 1, 2, Arm. 1, and Syro-hex.; the latter in Comp., Codd. III, 19, 56, and others.\n[35] Nobil., Cod. 85, and Reg. 1888.\nCAP. IX.\n",
+ "transcription/exodus/0227.txt": "=== Blatt 0227 · S. 115 · -Cap. XX. 19.] EXODUS.\n--- Text\nCAP. XX.\n@ 20:17\nH: לֹא תַחְמֹד בֵּית רֵעֶךָ לֹא־תַחְמֹד אֵשֶׁת רֵעֶךָ\nΟ΄. οὐκ ἐπιθυμήσεις τὴν γυναῖκα τοῦ πλησίον σου· οὐκ ἐπιθυμήσεις τὴν οἰκίαν τοῦ πλησίον σου, οὔτε τὸν ἀγρὸν αὐτοῦ. Alia exempl. οὐκ ἐπιθυμήσεις τὴν οἰκίαν τοῦ πλησίον σου (Ἀ. οἰκίας ἑταίρου σου. Σ. Θ. ὡς οἱ Ο΄^7) ÷ οὐδὲ τὸν ἀγρὸν αὐτοῦ ↙· οὐκ ἐπιθυμήσεις τὴν γυναῖκα τοῦ πλησίον σου.^8\nH: וְכֹל אֲשֶׁר לְרֵעֶךָ\nΟ΄. οὔτε ὅσα τῷ πλησίον σού ἐστιν. ※ καὶ ἔσται ἐὰν εἰσαγάγῃ σε ΠΙΠΙ ὁ θεός σου εἰς τὴν γῆν τῶν Χαναναίων, εἰς ἣν σὺ εἰσελεύσῃ ἐκεῖ κληρονομῆσαι, καὶ στήσεις σεαυτῷ λίθους μεγάλους, καὶ κονιάσεις αὐτοὺς κονίᾳ· καὶ γράψεις ἐπὶ τῶν λίθων πάντας τοὺς λόγους τοῦ νόμου τούτου. καὶ ἔσται ὡς ἂν διαβῆτε τὸν Ἰορδάνην, στήσετε τοὺς λίθους τούτους, οὓς ἐγὼ ἐντέλλομαι ὑμῖν σήμερον ἐν ὄρει Γαριζείμ. καὶ οἰκοδομήσεις ἐκεῖ θυσιαστήριον ΠΙΠΙ τῷ θεῷ σου, θυσιαστήριον ἐκ λίθων· οὐκ ἐπιβαλεῖς ἐπ’ αὐτὸ σίδηρον. λίθους ὁλοκλήρους οἰκοδομήσεις, θυσιαστήριον ΠΙΠΙ τῷ θεῷ σου, καὶ ἀνοίσεις ἐπ’ αὐτὸ ὁλοκαυτώματα ΠΙΠΙ τῷ θεῷ σου. καὶ θύσεις θυσίαν εἰρηνικὴν (ܕܫܠܡܐ[?])· καὶ φαγῇ ἐκεῖ, καὶ εὐφρανθήσῃ ἔναντι ΠΙΠΙ τοῦ θεοῦ σου. τὸ ὄρος ἐκεῖνο πέραν τοῦ Ἰορδάνου ὀπίσω ὁδοῦ δυσμῶν ἡλίου ἐν γῇ Χαναὰν, τὸ κατοικοῦν ἐπὶ δυσμῶν ἐχόμενον τοῦ Γολγὸλ, πλησίον τῆς δρυὸς τῆς ὑψηλῆς, ἐχόμενον τοῦ Συχέμ ↙.^9\n@ 20:18\nH: אֶת־הַקּוֹלֹת\nΟ΄. τὴν φωνήν. Ἄλλος· τὰς φωνάς.^10\nH: וַיָּנֻעוּ וַיַּעַמְדוּ מֵרָחֹק\nL: _Et pavore concutiebantur, et substiterunt e longinquo._\nΟ΄. ※ Ἀ. καὶ σαλευθεὶς ↙ ἔστησαν μακρόθεν.^11\n--- Fußnoten\nCAP. XX.\n[7] Syro-hex. ܐ. ܕܒܝܬܐ ܕܚܒܪܐ ܕܝܠܟ܀[?] ܣ. ܬ. ܐܝܟ ܫܒܥܝܢ܀[?]\n[8] Sic Syro-hex. (omisso ex oscitantia amanuensis obelo), et sine obelo Cod. 15.\n[9] Syro-hex. in marg., cum scholio: “Etiam ista in editione Samaritana Hebraea tantum feruntur.” Cf. Deut. xi. 29. xxvii. 2–7. xi. 30.\n[10] Sic Cod. VII ex corr. manu 2ᵈᵃ, et Syro-hex.\n[11] Sic Syro-hex., et sine notis Codd. 15, 58. Arab. 1, 2 (cum ※ praemisso): _et terrefecerat eum res._ Arm. 1: _et consternebatur._\n",
+ "footnotes-en/exodus/0227.txt": "=== Blatt 0227 · S. 115 · -Cap. XX. 19.] EXODUS.\n--- Fußnoten\nCAP. XX.\n[7] Syro-hex. ܐ. ܕܒܝܬܐ ܕܚܒܪܐ ܕܝܠܟ܀[?] ܣ. ܬ. ܐܝܟ ܫܒܥܝܢ܀[?]\n[8] So Syro-hex. (the obelus being omitted through the carelessness of the copyist), and without obelus Cod. 15.\n[9] Syro-hex. in the margin, with a scholium: “These too are found only in the Samaritan Hebrew edition.” Cf. Deut. xi. 29. xxvii. 2–7. xi. 30.\n[10] So Cod. VII as corrected by a second hand, and Syro-hex.\n[11] So Syro-hex., and without marks Codd. 15, 58. Arab. 1, 2 (with ※ prefixed): _and the thing had terrified him._ Arm. 1: _and he was dismayed._\n",
+ "transcription/exodus/0228.txt": "=== Blatt 0228 · S. 116 · EXODUS. [Cap. XX. 20–\n--- Text\n@ 20:20\nH: לְבִלְתִּי תֶחֱטָאוּ\nΟ΄. ἵνα μὴ ἁμαρτάνητε. Οἱ Γ΄ ὁμοίως.^14\n@ 20:21\nH: אֶל־הָעֲרָפֶל\nL: _Ad caliginem densam._\nΟ΄. Ἀ. Θ. εἰς τὸν γνόφον. Σ. εἰς τὴν ὀμίχλην.^15\nH: אֲשֶׁר־שָׁם הָאֱלֹהִים\nΟ΄. οὗ ἦν ὁ θεός. ※ καὶ ἐλάλησε ΠΙΠΙ πρὸς Μωυσῆν, λέγων· ἤκουσα τὴν φωνὴν τῶν λόγων τοῦ λαοῦ τούτου, ὅσα ἐλάλησαν πρὸς σέ· ὀρθῶς πάντα ὅσα ἐλάλησαν. τίς δώσει εἶναι οὕτως τὴν καρδίαν αὐτῶν ταύτην ἐν αὐτοῖς, ὥστε φοβεῖσθαί με, καὶ φυλάσσειν πάσας τὰς ἐντολάς μου πάσας τὰς ἡμέρας, ἵνα εὖ ᾖ αὐτοῖς καὶ τοῖς υἱοῖς αὐτῶν δι’ αἰῶνος; προφήτην ἀναστήσω αὐτοῖς ἐκ μέσου τῶν ἀδελφῶν αὐτῶν, ὥσπερ σέ· καὶ δώσω τὸ ῥῆμά μου ἐν τῷ στόματι αὐτοῦ, καὶ λαλήσει αὐτοῖς καθότι ἂν ἐντείλωμαι αὐτῷ. καὶ ὁ ἄνθρωπος ὃς ἂν μὴ ἀκούσῃ τὸν λόγον αὐτοῦ, ὅσα ἐὰν λαλήσῃ ἐκεῖνος ὁ προφήτης ἐπὶ τῷ ὀνόματί μου, ἐγὼ ἐκδικήσω ἐξ αὐτοῦ. πλὴν ὁ προφήτης, ὃς ἂν ἀσεβήσῃ λαλῆσαι ῥῆμα ἐπὶ τῷ ὀνόματί μου ὃ οὐ προσέταξα αὐτῷ λαλῆσαι, καὶ ὃς ἐὰν λαλήσῃ ἐπ’ ὀνόματι θεῶν ἑτέρων, ἀποθανεῖται ὁ προφήτης ἐκεῖνος. ἐὰν δὲ εἴπῃς ἐν τῇ καρδίᾳ σου· πῶς γνωσόμεθα τὸ ῥῆμα ὃ οὐκ ἐλάλησε ΠΙΠΙ; ὅσα ἐὰν λαλήσῃ ὁ προφήτης ἐπὶ τῷ ὀνόματι ΠΙΠΙ, καὶ μὴ γένηται τὸ ῥῆμα, καὶ μὴ συμβῇ, τοῦτο τὸ ῥῆμα ὃ οὐκ ἐλάλησε ΠΙΠΙ, ἐν ἀσεβείᾳ ἐλάλησεν αὐτὸ ὁ προφήτης· οὐκ ἀφέξεσθε (ܠܐ ܬܚܘܣܘܢ[?]) αὐτοῦ. βάδισον, εἶπον αὐτοῖς· ἀποστράφητε ὑμεῖς εἰς τοὺς οἴκους ὑμῶν. σὺ δὲ αὐτοῦ στῆθι μετ’ ἐμοῦ, καὶ λαλήσω πρὸς σὲ πάσας τὰς ἐντολὰς καὶ τὰ δικαιώματα καὶ τὰ κρίματα, ὅσα διδάξεις αὐτοὺς, καὶ ποιείτωσαν ἐν τῇ γῇ, ἣν ἐγὼ δίδωμι αὐτοῖς ἐν κλήρῳ ↙.^16\n@ 20:23\nH: אִתִּי\nL: _Apud me._\nΟ΄. ὑμῖν αὐτοῖς. Alia exempl. ἑαυτοῖς.^17\n@ 20:17\n17. ÷ οὔτε (s. οὐδὲ) παντὸς κτήνους αὐτοῦ ↙.\n@ 20:20\n20. ÷ πρὸς ὑμᾶς ↙.^25\n--- Fußnoten\n[14] Syro-hex.\n[15] Montef. edidit: Ἀ. Ο΄. Θ. ἀραφέλ. Σ. ὀμίχλην. Ο΄. ἄλλως· τὸν γνόφον; notans: “Haec Maximus Schol. in Dionysium Lib. De Mystica Theologia Cap. I: οἱ Ο΄ καὶ Ἀκύλας καὶ Θεοδοτίων τὸ ἀραφὲλ ἔδωκαν· Σύμμαχος μέντοι ὀμίχλην . . . Ubi notes LXX hodie γνόφον habere; sed in hanc editionem infinitae paene mutationes advectae sunt, ut fuse narratur in _Praeliminaribus._” Hic quidem nulla mutatio est, nisi quae antecessoris nostri oscitantiae tribuenda sit, qui in Dionysio exscribendo unam voculam praeterlapsus est. Integer locus (Dionys. Areop. Opp. Antv. 1634, T. II, p. 17) hic est: Χρὴ δὲ εἰδέναι, ὡς ἐν τῇ Ἐξόδῳ, ἔνθα γέγραπται ὅτι εἰσῆλθε Μωυσῆς εἰς τὸν γνόφον οὗ ἦν ὁ θεὸς, τὸ μὲν Ἑβραϊκὸν ἔχει ἀραφέλ· οἱ δὲ Ο΄ καὶ Ἀκ. καὶ Θεοδ. τὸ ἀραφὲλ ΓΝΟΦΟΝ ἐξέδωκαν· Σύμ. μέντοι ὀμίχλην τὸ ἀραφὲλ ἡρμήνευσεν. Ad Sym. cf. Hex. ad Deut. iv. 11. Psal. xcvi. 2 (in _Auctario_).\n[16] Syro-hex. in marg., cum scholio: “Etiam ista in editione Samaritana Hebraea tantum feruntur.” Cf. Deut. v. 28, 29. xviii. 18–22. v. 30, 31.\n[17] Sic Comp., Ald., Codd. III, VII, X (cum αὐτοῖς), 16, 18, alii, et Syro-hex. (cum ὑμῖν αὐτοῖς in marg.).\n[25] Idem.\n",
+ "footnotes-en/exodus/0228.txt": "=== Blatt 0228 · S. 116 · EXODUS. [Cap. XX. 20–\n--- Fußnoten\n[14] Syro-hex.\n[15] Montef. published: Ἀ. Ο΄. Θ. ἀραφέλ. Σ. ὀμίχλην. Ο΄. ἄλλως· τὸν γνόφον; noting: “This is from Maximus, Schol. on Dionysius, Book De Mystica Theologia Cap. I: οἱ Ο΄ καὶ Ἀκύλας καὶ Θεοδοτίων τὸ ἀραφὲλ ἔδωκαν· Σύμμαχος μέντοι ὀμίχλην . . . Here note that the LXX today have γνόφον; but almost infinite changes have been introduced into this edition, as is related at length in the _Preliminaries._” Here, indeed, there is no change, except what is to be attributed to the carelessness of our predecessor, who in copying Dionysius passed over one little word. The whole passage (Dionys. Areop. Opp. Antv. 1634, T. II, p. 17) is this: Χρὴ δὲ εἰδέναι, ὡς ἐν τῇ Ἐξόδῳ, ἔνθα γέγραπται ὅτι εἰσῆλθε Μωυσῆς εἰς τὸν γνόφον οὗ ἦν ὁ θεὸς, τὸ μὲν Ἑβραϊκὸν ἔχει ἀραφέλ· οἱ δὲ Ο΄ καὶ Ἀκ. καὶ Θεοδ. τὸ ἀραφὲλ ΓΝΟΦΟΝ ἐξέδωκαν· Σύμ. μέντοι ὀμίχλην τὸ ἀραφὲλ ἡρμήνευσεν. On Sym. cf. Hex. on Deut. iv. 11. Psal. xcvi. 2 (in the _Auctarium_).\n[16] Syro-hex. in the margin, with a scholium: “These too are found only in the Samaritan Hebrew edition.” Cf. Deut. v. 28, 29. xviii. 18–22. v. 30, 31.\n[17] So Comp., Ald., Codd. III, VII, X (with αὐτοῖς), 16, 18, and others, and Syro-hex. (with ὑμῖν αὐτοῖς in the margin).\n[25] The same.\n",
+ "data/Joshua.json": {
+  "verses": {
+   "3:16": [
+    {
+     "s": 5,
+     "e": 6,
+     "h": "נֵד־אֶחָד",
+     "l": "",
+     "t": "Ο΄. πῆγμα (Σ. ἄσκωμα^34) ἕν.",
+     "leaf": "0453",
+     "pg": "341",
+     "fn": [
+      "0453.0.34"
+     ],
+     "field": "3:16"
+    },
+    {
+     "s": 7,
+     "e": 8,
+     "h": "הַרְחֵק מְאֹד",
+     "l": "_Procul valde._",
+     "t": "Ο΄. ἀφεστηκὸς μακρὰν σφόδρα σφοδρῶς (alia exempl. μακρὰν σφόδρα^35).",
+     "leaf": "0453",
+     "pg": "341",
+     "fn": [
+      "0453.0.35"
+     ],
+     "field": "3:16"
+    },
+    {
+     "s": 16,
+     "e": 18,
+     "h": "עַל יָם הָעֲרָבָה",
+     "l": "",
+     "t": "Ο΄. εἰς τὴν θάλασσαν ἀραβά (Σ. τῆς ἀοικήτου^39).",
+     "leaf": "0453",
+     "pg": "341",
+     "fn": [
+      "0453.0.39"
+     ],
+     "field": "3:16"
+    },
+    {
+     "s": 19,
+     "e": 20,
+     "h": "יָם־הַמֶּלַח",
+     "l": "",
+     "t": "Ο΄. θάλασσαν ἁλός (alia exempl. τῶν ἁλῶν^40).",
+     "leaf": "0453",
+     "pg": "341",
+     "fn": [
+      "0453.0.40"
+     ],
+     "field": "3:16"
+    },
+    {
+     "s": 26,
+     "e": 26,
+     "h": "",
+     "l": "",
+     "t": "16. ÷ κατέβη ↙.^58",
+     "leaf": "0453",
+     "pg": "341",
+     "fn": [
+      "0453.0.58"
+     ],
+     "field": "3:16",
+     "gap": true
+    }
+   ]
+  },
+  "notes": {
+   "0453.0.34": {
+    "la": "Cod. 108. Theodoret. Quaest. II in Jos. p. 305: Τὸ μέντοι πῆγμα, ἄσκωμα ὁ Σύμ. ἡρμήνευσεν· ἐπεχομένη γὰρ τῶν ὑδάτων ἡ ῥύμη οἷον ἠσκοῦτο καὶ ἐκορυφοῦτο.",
+    "en": "Cod. 108. Theodoret. Quaest. II in Jos. p. 305: Τὸ μέντοι πῆγμα, ἄσκωμα ὁ Σύμ. ἡρμήνευσεν· ἐπεχομένη γὰρ τῶν ὑδάτων ἡ ῥύμη οἷον ἠσκοῦτο καὶ ἐκορυφοῦτο."
+   },
+   "0453.0.35": {
+    "la": "Sic Codd. III, 16, 30, 52, alii. Masius e Syro suo allegat: ÷ ἀφεστηκότα [ἀφεστηκὸς] ↙ ὄρος μακρὰν ÷ σφόδρα ↙, ubi ὄρος e priore syllaba vocis הַרְחֵק male repetita ortum esse videtur. (Syrus noster post defectum a πόλεως ἥ ἐστιν ↙ (sic) rursus incipit.) Arm. 1 legit et pingit: μακρὰν σφόδρα ※ σφόδρα, et sic sine aster. Ald., Codd. 29, 55, 74, 75.",
+    "en": "Thus Codd. III, 16, 30, 52, and others. Masius cites from his Syriac: ÷ ἀφεστηκότα [ἀφεστηκὸς] ↙ ὄρος μακρὰν ÷ σφόδρα ↙, where ὄρος seems to have arisen from the first syllable of the word הַרְחֵק wrongly repeated. (Our Syriac begins again after the lacuna at πόλεως ἥ ἐστιν ↙ (sic).) Arm. 1 reads and marks: μακρὰν σφόδρα ※ σφόδρα, and so without asterisk Ald., Codd. 29, 55, 74, 75."
+   },
+   "0453.0.39": {
+    "la": "Syro-hex. (ad ἕως μέρους): ܣ. ܕܠܐ ܡܬܥܡܪܢܝܬܐ[?]. Cod. X (ad Καριαθ.): Σ. τῆς ἀοικήτου. Cod. 85 in marg.: τῆς ἀοικήτου.",
+    "en": "Syro-hex. (on ἕως μέρους): ܣ. ܕܠܐ ܡܬܥܡܪܢܝܬܐ[?]. Cod. X (on Καριαθ.): Σ. τῆς ἀοικήτου. Cod. 85 in the margin: τῆς ἀοικήτου."
+   },
+   "0453.0.40": {
+    "la": "Sic Comp., Ald., Codd. III, VII (cum θ. τῆς ἀοικήτου τῶν ἁλῶν), XI, 15, 16, 18, alii (inter quos 85 in marg.).",
+    "en": "Thus Comp., Ald., Codd. III, VII (with θ. τῆς ἀοικήτου τῶν ἁλῶν), XI, 15, 16, 18, and others (among them 85 in the margin)."
+   },
+   "0453.0.58": {
+    "la": "Idem. Syrus noster: ÷ ܢܚܬܘ (↙). Deest in Cod. 58. Mox Masius pingi jubet: ÷ ἕως ↙ εἰς τὸ τέλος, et (v. 17) πάντες ÷ οἱ υἱοὶ ↙ Ἰσραήλ, invito Syro nostro.",
+    "en": "The same. Our Syriac: ÷ ܢܚܬܘ (↙). It is wanting in Cod. 58. Presently Masius directs to mark: ÷ ἕως ↙ εἰς τὸ τέλος, and (v. 17) πάντες ÷ οἱ υἱοὶ ↙ Ἰσραήλ, against our Syriac."
+   }
+  }
+ },
+ "transcription/joshua/0453.txt": "=== Blatt 0453 · S. 341 · –CAP. IV. 3.] JOSUA.\n--- Text\n@ 3:16\nH: נֵד־אֶחָד\nΟ΄. πῆγμα (Σ. ἄσκωμα^34) ἕν.\nH: הַרְחֵק מְאֹד\nL: _Procul valde._\nΟ΄. ἀφεστηκὸς μακρὰν σφόδρα σφοδρῶς (alia exempl. μακρὰν σφόδρα^35).\nH: בְּאָדָם (מֵאָדָם ק׳) הָעִיר אֲשֶׁר מִצַּד צָרְתָן\nL: _Ad_ (s. _Ab_) _Adam urbe quae_ est _a latere Zarthan._\nΟ΄. ἕως μέρους Καριαθιαρίμ (alia exempl. Σαρθάν^36). Alia exempl. ἀπὸ Ἀδαμεὶ ※ τῆς πόλεως ἥ ἐστιν ↙ ἕως μέρους Καριαθιαρίμ.^37 Σ. ἀπὸ Ἀδόμ.^38\nH: עַל יָם הָעֲרָבָה\nΟ΄. εἰς τὴν θάλασσαν ἀραβά (Σ. τῆς ἀοικήτου^39).\nH: יָם־הַמֶּלַח\nΟ΄. θάλασσαν ἁλός (alia exempl. τῶν ἁλῶν^40).\n@ 3:16\n16. ÷ κατέβη ↙.^58\nCAP. IV.\n--- Fußnoten\n[34] Cod. 108. Theodoret. Quaest. II in Jos. p. 305: Τὸ μέντοι πῆγμα, ἄσκωμα ὁ Σύμ. ἡρμήνευσεν· ἐπεχομένη γὰρ τῶν ὑδάτων ἡ ῥύμη οἷον ἠσκοῦτο καὶ ἐκορυφοῦτο.\n[35] Sic Codd. III, 16, 30, 52, alii. Masius e Syro suo allegat: ÷ ἀφεστηκότα [ἀφεστηκὸς] ↙ ὄρος μακρὰν ÷ σφόδρα ↙, ubi ὄρος e priore syllaba vocis הַרְחֵק male repetita ortum esse videtur. (Syrus noster post defectum a πόλεως ἥ ἐστιν ↙ (sic) rursus incipit.) Arm. 1 legit et pingit: μακρὰν σφόδρα ※ σφόδρα, et sic sine aster. Ald., Codd. 29, 55, 74, 75.\n[36] Sic Cod. 58, Syro-hex. (cum ܕܨܪܬܢ[?]).\n[37] Sic Masius (cum ÷ τῆς πόλεως), et sine aster. Codd. 19 (cum Ἀδαμὴ), 108 (cum ὅ ἐστιν). Praeterea pars supplementi, ἀπὸ Ἀδαμεὶ (cum varia scriptura) est in Ald., Codd. XI, 29, 55, 56, 58, 121 (in marg.); alia pars, ἀπὸ Ἀδαμεὶ (ut ante) τῆς πόλεως, in Comp., Codd. 44, 57, 74, 76, 85 (in marg. cum Ἀδααμεὶν), aliis.\n[38] Bar Hebr. (Mus. Brit. MSS. Addit. 21,580 fol. 58 b): ܣܘܡ̄. ܡܢ ܐܕܘܡ.\n[39] Syro-hex. (ad ἕως μέρους): ܣ. ܕܠܐ ܡܬܥܡܪܢܝܬܐ[?]. Cod. X (ad Καριαθ.): Σ. τῆς ἀοικήτου. Cod. 85 in marg.: τῆς ἀοικήτου.\n[40] Sic Comp., Ald., Codd. III, VII (cum θ. τῆς ἀοικήτου τῶν ἁλῶν), XI, 15, 16, 18, alii (inter quos 85 in marg.).\n[58] Idem. Syrus noster: ÷ ܢܚܬܘ (↙). Deest in Cod. 58. Mox Masius pingi jubet: ÷ ἕως ↙ εἰς τὸ τέλος, et (v. 17) πάντες ÷ οἱ υἱοὶ ↙ Ἰσραήλ, invito Syro nostro.\nCAP. IV.\n",
+ "footnotes-en/joshua/0453.txt": "=== Blatt 0453 · S. 341 · –CAP. IV. 3.] JOSUA.\n--- Fußnoten\n[34] Cod. 108. Theodoret. Quaest. II in Jos. p. 305: Τὸ μέντοι πῆγμα, ἄσκωμα ὁ Σύμ. ἡρμήνευσεν· ἐπεχομένη γὰρ τῶν ὑδάτων ἡ ῥύμη οἷον ἠσκοῦτο καὶ ἐκορυφοῦτο.\n[35] Thus Codd. III, 16, 30, 52, and others. Masius cites from his Syriac: ÷ ἀφεστηκότα [ἀφεστηκὸς] ↙ ὄρος μακρὰν ÷ σφόδρα ↙, where ὄρος seems to have arisen from the first syllable of the word הַרְחֵק wrongly repeated. (Our Syriac begins again after the lacuna at πόλεως ἥ ἐστιν ↙ (sic).) Arm. 1 reads and marks: μακρὰν σφόδρα ※ σφόδρα, and so without asterisk Ald., Codd. 29, 55, 74, 75.\n[36] Thus Cod. 58, Syro-hex. (with ܕܨܪܬܢ[?]).\n[37] Thus Masius (with ÷ τῆς πόλεως), and without asterisk Codd. 19 (with Ἀδαμὴ), 108 (with ὅ ἐστιν). Besides, part of the supplement, ἀπὸ Ἀδαμεὶ (with varying spelling), is in Ald., Codd. XI, 29, 55, 56, 58, 121 (in the margin); another part, ἀπὸ Ἀδαμεὶ (as before) τῆς πόλεως, in Comp., Codd. 44, 57, 74, 76, 85 (in the margin with Ἀδααμεὶν), and others.\n[38] Bar Hebr. (Mus. Brit. MSS. Addit. 21,580 fol. 58 b): ܣܘܡ̄. ܡܢ ܐܕܘܡ.\n[39] Syro-hex. (on ἕως μέρους): ܣ. ܕܠܐ ܡܬܥܡܪܢܝܬܐ[?]. Cod. X (on Καριαθ.): Σ. τῆς ἀοικήτου. Cod. 85 in the margin: τῆς ἀοικήτου.\n[40] Thus Comp., Ald., Codd. III, VII (with θ. τῆς ἀοικήτου τῶν ἁλῶν), XI, 15, 16, 18, and others (among them 85 in the margin).\n[58] The same. Our Syriac: ÷ ܢܚܬܘ (↙). It is wanting in Cod. 58. Presently Masius directs to mark: ÷ ἕως ↙ εἰς τὸ τέλος, and (v. 17) πάντες ÷ οἱ υἱοὶ ↙ Ἰσραήλ, against our Syriac.\nCAP. IV.\n",
+ "data/Daniel.json": {
+  "verses": {
+   "3:24": [
+    {
+     "s": 0,
+     "e": 8,
+     "h": "אֱדַיִן נְבוּכַדְנֶצַּר מַלְכָּא תְּוַהּ וְקָם בְּהִתְבְּהָלָה עָנֵה וְאָמַר לְהַדָּבְרוֹהִי",
+     "l": "_Tunc N. rex obstupuit, et surrexit celeriter_, et _orsus est et dixit amicis suis._",
+     "t": "Θ. καὶ N. ἤκουσεν ὑμνούντων αὐτῶν, καὶ ἐθαύμασε, καὶ ἐξανέστη ἐν σπουδῇ, καὶ εἶπε τοῖς μεγιστᾶσιν αὐτοῦ. Ο΄. τότε N. ὁ βασιλεὺς ἐθαύμασε, καὶ ἀνέστη σπεύσας, καὶ εἶπε τοῖς φίλοις αὐτοῦ.^63 Ἀ. τότε ὁ βασιλεὺς ὁ N. ἐθαύμασε, καὶ ἀνέστη ἐν σπουδῇ, καὶ ἀπεκρίθη καὶ εἶπε τοῖς μεγιστᾶσιν αὐτοῦ.^64 Aliter: Θ. τοῖς ὁδηγοῖς.^65",
+     "leaf": "0932",
+     "pg": "916",
+     "fn": [
+      "0932.0.63",
+      "0932.0.64",
+      "0932.0.65"
+     ],
+     "field": "3:24"
+    }
+   ],
+   "3:25": [
+    {
+     "s": 8,
+     "e": 8,
+     "h": "מַהְלְכִין",
+     "l": "",
+     "t": "Θ. καὶ περιπατοῦντας. Ο΄. καὶ περιπατοῦντας.^66",
+     "leaf": "0932",
+     "pg": "916",
+     "fn": [
+      "0932.0.66"
+     ],
+     "field": "3:25"
+    }
+   ]
+  },
+  "notes": {
+   "0932.0.63": {
+    "la": "Cod. 87, Syro-hex. Iidem pergunt: ※ οὐχὶ ἄνδρας τρεῖς—βασιλεῦ. καὶ εἶπεν ὁ βασιλεύς ↙; quae Theodotionis sunt.",
+    "en": "Cod. 87, Syro-hex. The same continue: ※ οὐχὶ ἄνδρας τρεῖς—βασιλεῦ. καὶ εἶπεν ὁ βασιλεύς ↙; which are Theodotion's."
+   },
+   "0932.0.64": {
+    "la": "Origen., ut supra ad v. 23.",
+    "en": "Origen., as above on v. 23."
+   },
+   "0932.0.65": {
+    "la": "Syro-hex. ܬ. ܡܕܒܪܢܐ ⁘. Legendum videtur ܡܕ̈ܒܪܢܐ, s. ܠܡܕ̈ܒܪܢܐ, sine nom. interpretis, ut scholium sit philologicum ad τοῖς φίλοις, quale ad οἱ φίλοι τοῦ βασιλέως (v. 27) idem affert: ܒ̈ܢܝ ܠܘܝܬܐ ⁘, h. e. _filii comitatus_ (cf. Luc. ii. 44. Act. Apost. xix. 29 in utraque versione), fortasse cum respectu ad etymon; nam דְּבַר Chaldaeis et Syris est _duxit, ducendi causa sibi assumpsit._",
+    "en": "Syro-hex. ܬ. ܡܕܒܪܢܐ ⁘. It seems one should read ܡܕ̈ܒܪܢܐ, or ܠܡܕ̈ܒܪܢܐ, without the name of a translator, so that it is a philological scholium on τοῖς φίλοις, such as the same cites on οἱ φίλοι τοῦ βασιλέως (v. 27): ܒ̈ܢܝ ܠܘܝܬܐ ⁘, i.e. _sons of the retinue_ (cf. Luc. ii. 44. Act. Apost. xix. 29 in both versions), perhaps with regard to the etymology; for דְּבַר in Chaldee and Syriac means _he led, he took to himself for the purpose of leading._"
+   },
+   "0932.0.66": {
+    "la": "Syro-hex. Copulam reprobat Cod. 87.",
+    "en": "Syro-hex. Cod. 87 rejects the copula."
+   }
+  }
+ },
+ "transcription/daniel/0932.txt": "=== Blatt 0932 · S. 916 · DANIEL. [Cap. III. (77)–\n--- Text\n@ 3:(77)\nΘ. αἱ πηγαί. Ο΄. ※ Θ. ὄμβροι καὶ ↙ αἱ πηγαί.^55\n@ 3:(80)\nΘ. πάντα τὰ πετεινά. Ο΄. τὰ πετεινά.^56\n@ 3:24 (91)\nH: אֱדַיִן נְבוּכַדְנֶצַּר מַלְכָּא תְּוַהּ וְקָם בְּהִתְבְּהָלָה עָנֵה וְאָמַר לְהַדָּבְרוֹהִי\nL: _Tunc N. rex obstupuit, et surrexit celeriter_, et _orsus est et dixit amicis suis._\nΘ. καὶ N. ἤκουσεν ὑμνούντων αὐτῶν, καὶ ἐθαύμασε, καὶ ἐξανέστη ἐν σπουδῇ, καὶ εἶπε τοῖς μεγιστᾶσιν αὐτοῦ. Ο΄. τότε N. ὁ βασιλεὺς ἐθαύμασε, καὶ ἀνέστη σπεύσας, καὶ εἶπε τοῖς φίλοις αὐτοῦ.^63 Ἀ. τότε ὁ βασιλεὺς ὁ N. ἐθαύμασε, καὶ ἀνέστη ἐν σπουδῇ, καὶ ἀπεκρίθη καὶ εἶπε τοῖς μεγιστᾶσιν αὐτοῦ.^64 Aliter: Θ. τοῖς ὁδηγοῖς.^65\n@ 3:25 (92)\nH: מַהְלְכִין\nΘ. καὶ περιπατοῦντας. Ο΄. καὶ περιπατοῦντας.^66\nH: וְרֵוֵהּ דִּי רְבִיעָאָה דָּמֵה לְבַר־אֱלָהִין\nL: _Et aspectus quarti similis est filio deorum._\nΘ. καὶ ἡ ὅρασις τοῦ τετάρτου ὁμοία υἱῷ θεοῦ. Ο΄. καὶ ἡ ὅρασις τοῦ τετάρτου ὁμοίωμα ἀγγέλου θεοῦ.^67 Ἀ. .. υἱοῦ θεοῦ.^68 Σ. ἡ δὲ ὅρασις τοῦ τετάρτου ὁμοίωμα υἱῶν θεῶν.^69\n--- Fußnoten\n[55] Syro-hex., et sine aster. Cod. 87.\n[56] Syro-hex., qui in marg. habet: Θ. πάντα. Cod. 87 legit ut Theod.\n[63] Cod. 87, Syro-hex. Iidem pergunt: ※ οὐχὶ ἄνδρας τρεῖς—βασιλεῦ. καὶ εἶπεν ὁ βασιλεύς ↙; quae Theodotionis sunt.\n[64] Origen., ut supra ad v. 23.\n[65] Syro-hex. ܬ. ܡܕܒܪܢܐ ⁘. Legendum videtur ܡܕ̈ܒܪܢܐ, s. ܠܡܕ̈ܒܪܢܐ, sine nom. interpretis, ut scholium sit philologicum ad τοῖς φίλοις, quale ad οἱ φίλοι τοῦ βασιλέως (v. 27) idem affert: ܒ̈ܢܝ ܠܘܝܬܐ ⁘, h. e. _filii comitatus_ (cf. Luc. ii. 44. Act. Apost. xix. 29 in utraque versione), fortasse cum respectu ad etymon; nam דְּבַר Chaldaeis et Syris est _duxit, ducendi causa sibi assumpsit._\n[66] Syro-hex. Copulam reprobat Cod. 87.\n[67] Cod. 87, Syro-hex. (qui ad ἀγγέλου in marg. υἱοῦ habet). Montef. ex Hieron. affert tantum: Ο΄. ἀγγέλῳ θεοῦ.\n[68] Nobil. affert: Schol. Οἱ ἄλλοι ἑρμηνευταὶ, υἱοῦ θεῶν, εἰρήκασιν· Ἀκύλας δὲ, υἱοῦ θεοῦ· ἡ δὲ τῶν Ο΄ ἑρμηνεία, ἀγγέλου θεοῦ, λέγει. Eadem habet Anon. apud Mai. S. V. N. C., T. I, P. II, p. 189. Paulo aliter Euseb. in Eclog. Prophet. p. 148: ὡσαύτως δὲ καὶ τὸ Ἑβραϊκὸν, ὁμοίωμα υἱοῦ θεοῦ, περιέχει, καὶ οἱ λοιποὶ δὲ ὁμοίως ἐκδεδώκασιν ἑρμηνευταί.\n[69] Hieron.: “Speciem autem quarti, quem similem dicit filio Dei, vel angelum debemus accipere, ut LXX transtulerunt, vel certe, ut plerique arbitrantur, Dominum Salvatorem. Sed nescio quomodo rex impius Dei Filium videre mereatur. Ergo juxta Sym., qui interpretatus est: _Species autem quarti similitudo filiorum_, non Dei, sed _deorum_, angeli sentiendi sunt.”\n",
+ "footnotes-en/daniel/0932.txt": "=== Blatt 0932 · S. 916 · DANIEL. [Cap. III. (77)–\n--- Fußnoten\n[55] Syro-hex., and without the asterisk Cod. 87.\n[56] Syro-hex., which has in the margin: Θ. πάντα. Cod. 87 reads as Theod.\n[63] Cod. 87, Syro-hex. The same continue: ※ οὐχὶ ἄνδρας τρεῖς—βασιλεῦ. καὶ εἶπεν ὁ βασιλεύς ↙; which are Theodotion's.\n[64] Origen., as above on v. 23.\n[65] Syro-hex. ܬ. ܡܕܒܪܢܐ ⁘. It seems one should read ܡܕ̈ܒܪܢܐ, or ܠܡܕ̈ܒܪܢܐ, without the name of a translator, so that it is a philological scholium on τοῖς φίλοις, such as the same cites on οἱ φίλοι τοῦ βασιλέως (v. 27): ܒ̈ܢܝ ܠܘܝܬܐ ⁘, i.e. _sons of the retinue_ (cf. Luc. ii. 44. Act. Apost. xix. 29 in both versions), perhaps with regard to the etymology; for דְּבַר in Chaldee and Syriac means _he led, he took to himself for the purpose of leading._\n[66] Syro-hex. Cod. 87 rejects the copula.\n[67] Cod. 87, Syro-hex. (which on ἀγγέλου has υἱοῦ in the margin). Montef. cites from Hieron. only: Ο΄. ἀγγέλῳ θεοῦ.\n[68] Nobil. cites: Schol. Οἱ ἄλλοι ἑρμηνευταὶ, υἱοῦ θεῶν, εἰρήκασιν· Ἀκύλας δὲ, υἱοῦ θεοῦ· ἡ δὲ τῶν Ο΄ ἑρμηνεία, ἀγγέλου θεοῦ, λέγει. Anon. in Mai. S. V. N. C., T. I, P. II, p. 189 has the same. Somewhat differently Euseb. in Eclog. Prophet. p. 148: ὡσαύτως δὲ καὶ τὸ Ἑβραϊκὸν, ὁμοίωμα υἱοῦ θεοῦ, περιέχει, καὶ οἱ λοιποὶ δὲ ὁμοίως ἐκδεδώκασιν ἑρμηνευταί.\n[69] Hieron.: “The form of the fourth, however, whom he calls like the son of God, we must take either as an angel, as the LXX translated, or certainly, as most think, the Lord the Saviour. But I do not know how an impious king should deserve to see the Son of God. Therefore according to Sym., who rendered: _But the form of the fourth was the likeness of the sons_, not of God, but _of the gods_, angels are to be understood.”\n",
+ "data/II_Chronicles.json": {
+  "verses": {
+   "17:6": [
+    {
+     "s": 2,
+     "e": 3,
+     "h": "בְּדַרְכֵי יְהוָֹה",
+     "l": "",
+     "t": "Ο΄. ἐν ὁδῷ (alia exempl. ὁδοῖς^6) κυρίου.",
+     "leaf": "0854",
+     "pg": "742",
+     "fn": [
+      "0854.1.6"
+     ],
+     "field": "17:6"
+    },
+    {
+     "s": 4,
+     "e": 5,
+     "h": "וְעוֹד הֵסִיר",
+     "l": "",
+     "t": "Θ΄.[?] καὶ ἐξῆρε. Alia exempl. καὶ ἔτι ἐξῆρε.^7",
+     "leaf": "0854",
+     "pg": "742",
+     "fn": [
+      "0854.1.7"
+     ],
+     "field": "17:6"
+    },
+    {
+     "s": 6,
+     "e": 9,
+     "h": "אֶת־הַבָּמוֹת וְאֶת־הָאֲשֵׁרִים",
+     "l": "",
+     "t": "Ο΄. τὰ ὑψηλὰ καὶ τὰ ἄλση. Alia exempl. τὰ ἄλση καὶ τὰ εἴδωλα.^8",
+     "leaf": "0854",
+     "pg": "742",
+     "fn": [
+      "0854.1.8"
+     ],
+     "field": "17:6"
+    }
+   ]
+  },
+  "notes": {
+   "0854.1.6": {
+    "la": "Iidem. Lucif. Calar.: _in viis Domini._",
+    "en": "The same. Lucif. Calar.: “_in the ways of the Lord._”"
+   },
+   "0854.1.7": {
+    "la": "Sic Comp., Ald., Codd. III, XI (cum καὶ ἐπεξῆρε), 19 (cum ὅτι pro ἔτι), 52, 55, alii (inter quos 93, 108 (ut 19), 243 (cum ἔτη)). Lucif. Calar.: _Et adhuc amputavit lucos de Juda._",
+    "en": "So Comp., Ald., Codd. III, XI (with καὶ ἐπεξῆρε), 19 (with ὅτι for ἔτι), 52, 55, and others (among them 93, 108 (as 19), 243 (with ἔτη)). Lucif. Calar.: “_And moreover he cut down the groves out of Judah._”"
+   },
+   "0854.1.8": {
+    "la": "Sic Codd. 19, 93, 108, Theodoret. (om. καὶ τὰ εἴδωλα), Lucif. Calar. (idem).",
+    "en": "So Codd. 19, 93, 108, Theodoret. (omitting καὶ τὰ εἴδωλα), Lucif. Calar. (the same)."
+   }
+  }
+ },
+ "transcription/ii-chronicles/0854.txt": "=== Blatt 0854 · S. 742 · II PARALIPOMENΩN. [Cap. XVI. 9–\n--- Text\nCAP. XVII.\n@ 17:6\nH: בְּדַרְכֵי יְהוָֹה\nΟ΄. ἐν ὁδῷ (alia exempl. ὁδοῖς^6) κυρίου.\nH: וְעוֹד הֵסִיר\nΘ΄.[?] καὶ ἐξῆρε. Alia exempl. καὶ ἔτι ἐξῆρε.^7\nH: אֶת־הַבָּמוֹת וְאֶת־הָאֲשֵׁרִים\nΟ΄. τὰ ὑψηλὰ καὶ τὰ ἄλση. Alia exempl. τὰ ἄλση καὶ τὰ εἴδωλα.^8\n--- Fußnoten\n[6] Iidem. Vet. Lat.: _illum qui est perfecto corde ad eum._\n[7] Iidem. Ad vocem Hebraeam cf. Hex. ad Jerem. xx. 2. xxix. 26.\n[8] Sic in textu Cod. 93. Cf. Hex. ad Gen. xlviii. 1. Jerem. xiv. 18.\nCAP. XVII.\n[6] Iidem. Lucif. Calar.: _in viis Domini._\n[7] Sic Comp., Ald., Codd. III, XI (cum καὶ ἐπεξῆρε), 19 (cum ὅτι pro ἔτι), 52, 55, alii (inter quos 93, 108 (ut 19), 243 (cum ἔτη)). Lucif. Calar.: _Et adhuc amputavit lucos de Juda._\n[8] Sic Codd. 19, 93, 108, Theodoret. (om. καὶ τὰ εἴδωλα), Lucif. Calar. (idem).\n",
+ "footnotes-en/ii-chronicles/0854.txt": "=== Blatt 0854 · S. 742 · II PARALIPOMENΩN. [Cap. XVI. 9–\n--- Fußnoten\n[6] The same. Vet. Lat.: “_him who is of perfect heart toward him._”\n[7] The same. On the Hebrew word cf. Hex. on Jerem. xx. 2. xxix. 26.\n[8] So in the text Cod. 93. Cf. Hex. on Gen. xlviii. 1. Jerem. xiv. 18.\nCAP. XVII.\n[6] The same. Lucif. Calar.: “_in the ways of the Lord._”\n[7] So Comp., Ald., Codd. III, XI (with καὶ ἐπεξῆρε), 19 (with ὅτι for ἔτι), 52, 55, and others (among them 93, 108 (as 19), 243 (with ἔτη)). Lucif. Calar.: “_And moreover he cut down the groves out of Judah._”\n[8] So Codd. 19, 93, 108, Theodoret. (omitting καὶ τὰ εἴδωλα), Lucif. Calar. (the same).\n",
+ "LICENSE.md": "Fixture. Excerpts from mitkin89/field-hexapla, CC BY 4.0.\n"
+}

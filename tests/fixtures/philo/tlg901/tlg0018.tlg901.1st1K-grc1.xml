@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc><titleStmt><title xml:lang="lat">Opus fictum</title><author>Philo Judaeus</author>
+<editor>Test Editor</editor><funder>Test Fund</funder>
+<respStmt><persName>Test Person</persName><resp>Corrected and encoded the text</resp></respStmt></titleStmt>
+<publicationStmt><authority>Test Library</authority><availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+ License</licence></availability></publicationStmt>
+<sourceDesc><listBibl><biblStruct><monogr><title>Opera</title><editor><persName><name>Test Editor</name></persName></editor>
+<imprint><publisher>Press</publisher><pubPlace>Berlin</pubPlace><date>1896</date></imprint><biblScope unit="volume">1</biblScope>
+</monogr></biblStruct></listBibl></sourceDesc></fileDesc>
+<revisionDesc><change who="Test Person" when="2023-08-01">Made more than 3 corrections.</change></revisionDesc></teiHeader>
+<text><body><div type="edition" n="urn:cts:greekLit:tlg0018.tlg901.1st1K-grc1" xml:lang="grc">
+<pb n="v.1.p.1"/>
+<head>ΦΙΛΩΝΟΣ</head>
+<div type="textpart" subtype="book" n="1">
+<head>ΛΟΓΟΣ ΠΡΩΤΟΣ</head>
+<div type="textpart" subtype="section" n="1">
+<note type="marginal" xml:lang="mul">p. 1 M.</note> <p><milestone unit="altref" n="1"/> πρῶτον μὲν οὖν λό-
+γος καὶ νό<lb n="2" break="no"/>μος <add>καλὸς</add> καὶ [κακὸς]
+ἔργον * * * τέλος.<note type="footnote" xml:lang="mul">1 καλὸς addidi
+<lb/>2 Gen. 1,1. Exod. 22,2 sqq.
+<lb/>4 Lev. 19,28 5 Num. 13,17. <note type="footnote">sic in codd.</note> cf. Orig. Homil. in Gen. 7,3
+</note></p></div>
+
+<div type="textpart" subtype="section" n="2">
+<p>φησὶ γάρ· „ἐν ἀρχῇ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν“ (Gen. 1, 1)
+<lb n="5"/> καὶ πάλιν (ibid. 3), ὁ<sic>ὁ</sic> δὲ <pb n="v.1.p.2"/> ποιητής·
+<lg><l>πρῶτος στίχος,</l>
+<l>δεύτερος στίχος.</l></lg> οὕτως (Psalm. 22, 1. Exod. 22, 1. 2).</p>
+<p>τέλος τοῦ <corr>ὀρθοῦ</corr><sic>ὀρθου</sic> λόγου (cf. Exod. 38, 15).</p></div>
+</div>
+<div type="textpart" subtype="book" n="2">
+<div type="textpart" subtype="section" n="1"><p>τὸ <gap extent="2 lines"/> εάν (Gen. 21,ὁ) &lt;οὐ&gt;.</p></div>
+</div></div></body></text></TEI>

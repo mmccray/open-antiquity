@@ -30,6 +30,10 @@ The maintainer publishes releases. A published release is never changed; a corre
 6. If a channel should point at it, update the channel file as the README describes.
 7. Run `python3 tools/build_catalog.py build` and the checks.
 
+## Compilers
+
+A program that makes a pack from its source goes into a folder of its own under `tools/`, as [`tools/hexapla`](docs/HEXAPLA.md) does. It pins the source by commit and checksums, gives the same files byte for byte when run twice, writes outside git, and has tests that run offline on a small excerpt.
+
 ## Checks
 
 ```sh
