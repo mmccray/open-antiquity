@@ -1,0 +1,3 @@
+id	title	file	url	sha256	size	unpacked_sha256	unpacked	license
+rashi	Rashi on the Hebrew Bible	rashi.sqlite.xz	rashi.sqlite.xz	79554bf73b17143d97e3ae7d379572fe8ae745f911be075bec89319ec3b0ed73	2071028	9bf1f8aa3748f697d9401d469f81ed260a6a6267fc526805077113e901a6c076	9728000	Public domain; CC0 1.0
+rashi-words	Rashi: the words of the verse each comment quotes	rashi-words.sqlite.xz	rashi-words.sqlite.xz	bd2b307733218a02eea1111846bb8a54035500145878f8d7c5e8aa247178448c	111468	394ff17cdcb2a7e0b1dd0b7da498c7e04825830a0b065dc7501c4665a4d29873	446464	CC BY-SA 4.0

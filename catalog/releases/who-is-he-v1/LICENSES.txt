@@ -1,0 +1,30 @@
+Who Is He: Subjects and Referents
+=================================
+
+The pack (who-is-he.sqlite.xz): Creative Commons Attribution 4.0 International
+(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode
+
+What it is made from keeps the terms below. See ATTRIBUTION.md for what was taken from
+each source and what was changed.
+
+----------------------------------------------------------------------
+MACULA Hebrew Linguistic Datasets, MACULA Greek Linguistic Datasets
+
+Copyright 2022-2024 Biblica, Inc. Licensed under CC BY 4.0.
+MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/
+MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/
+
+----------------------------------------------------------------------
+Open Scriptures Hebrew Bible (morphology, by way of MACULA Hebrew)
+
+Licensed under CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at
+https://github.com/openscriptures/morphhb
+
+----------------------------------------------------------------------
+SBL Greek New Testament (word order and count, by way of MACULA Greek)
+
+Copyright 2010 Society of Biblical Literature and Logos Bible Software.
+Licensed under CC BY 4.0. https://github.com/Faithlife/SBLGNT
+
+----------------------------------------------------------------------
+The licenses are given without warranties; see section 5 of CC BY 4.0.

@@ -1,0 +1,3 @@
+id	title	language	file	url	sha256	size	unpacked_sha256	unpacked	license
+sblgnt	Greek (SBLGNT)	greek	nt-sblgnt.sqlite.xz	nt-sblgnt.sqlite.xz	9c85c17fa358f50e22584bb413b68b85d3d6ee48d0ce66164b1e4f012dacf08f	1167996	8b13dafd5ad63c7ec878a1ec6fca18d2523cbf4fb0a6a6dc71436aa37a77d2b6	6115328	CC BY 4.0
+salkinson	Hebrew (Salkinson-Ginsburg)	hebrew	nt-salkinson.sqlite.xz	nt-salkinson.sqlite.xz	962c5abefe06fedea442c6be7377881ba5cd6c37787b5a90108bbf1568b2504e	623760	c10775c4095a632b8a37e4279bbec8f9a2cff1b24fca34eebe2078515e994a4a	5771264	Public domain; tags CC BY 4.0

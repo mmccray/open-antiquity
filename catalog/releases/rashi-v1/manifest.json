@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "rashi",
+      "title": "Rashi on the Hebrew Bible",
+      "file": "rashi.sqlite.xz",
+      "url": "rashi.sqlite.xz",
+      "sha256": "79554bf73b17143d97e3ae7d379572fe8ae745f911be075bec89319ec3b0ed73",
+      "size": 2071028,
+      "unpacked_sha256": "9bf1f8aa3748f697d9401d469f81ed260a6a6267fc526805077113e901a6c076",
+      "unpacked": 9728000,
+      "license": "Public domain; CC0 1.0"
+    },
+    {
+      "id": "rashi-words",
+      "title": "Rashi: the words of the verse each comment quotes",
+      "file": "rashi-words.sqlite.xz",
+      "url": "rashi-words.sqlite.xz",
+      "sha256": "bd2b307733218a02eea1111846bb8a54035500145878f8d7c5e8aa247178448c",
+      "size": 111468,
+      "unpacked_sha256": "394ff17cdcb2a7e0b1dd0b7da498c7e04825830a0b065dc7501c4665a4d29873",
+      "unpacked": 446464,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notices": [
+    {
+      "file": "ATTRIBUTION.md",
+      "sha256": "7795f94df7fff98429bc6224638d0f7d48d8b791398bf71c6cc8afe474b23f11",
+      "size": 21896
+    },
+    {
+      "file": "LICENSES.txt",
+      "sha256": "a63b22a365aca3adbd2b1bded8884e55ced9b9c878e40de99dcba73446b9777f",
+      "size": 1791
+    }
+  ]
+}

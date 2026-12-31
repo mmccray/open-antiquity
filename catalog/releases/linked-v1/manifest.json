@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "linked-jon",
+      "title": "Word studies: Jonah",
+      "file": "linked-jon.sqlite.xz",
+      "url": "linked-jon.sqlite.xz",
+      "sha256": "5769e1992de37f5d8b08538fa2b1d9b416d60394cba9715439b0aaade8f1d659",
+      "size": 503448,
+      "unpacked_sha256": "19b82f11cb2f3a26f26a9e744abb95076c9108af5e7d0935165bd9949912a78d",
+      "unpacked": 2768896,
+      "license": "CC BY-SA 4.0",
+      "book": 18
+    }
+  ],
+  "notices": [
+    {
+      "file": "ATTRIBUTION.md",
+      "sha256": "8f99c485fbf842fa08b0ce8f7588647dd7d5c2c72111754263d7bc2dfd985660",
+      "size": 7301
+    },
+    {
+      "file": "LICENSES.txt",
+      "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355",
+      "size": 632
+    }
+  ]
+}

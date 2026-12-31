@@ -1,0 +1,15 @@
+{
+ "demo-v1": {
+  "sources": [],
+  "files": {
+   "demo.sqlite.xz": {
+    "books": 1,
+    "verses": 3,
+    "links": {
+     "automatic": 2,
+     "ai": 1
+    }
+   }
+  }
+ }
+}

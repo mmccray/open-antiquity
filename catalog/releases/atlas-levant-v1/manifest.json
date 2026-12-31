@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "region": "levant",
+      "title": "Levant",
+      "file": "levant.zip",
+      "url": "levant.zip",
+      "sha256": "8f4c0952b111034bef49dbbad136dece9e65c2cb92e615861e92d5e14c281e24",
+      "size": 25778249,
+      "plate": "3648 2520 33.031010 37.788990 30.800000 33.600000",
+      "tiles": 524,
+      "license": "CC BY 4.0"
+    }
+  ]
+}

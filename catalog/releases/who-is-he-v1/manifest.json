@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "who-is-he",
+      "title": "Who is he: subjects and referents",
+      "file": "who-is-he.sqlite.xz",
+      "url": "who-is-he.sqlite.xz",
+      "sha256": "8b32cb748f570e302f84ecfb0cf0136dd7573d0b2517bbc24ce8df99bd8a762e",
+      "size": 2118140,
+      "unpacked_sha256": "e6eee00235a2bbbd92ee947b124e6b6018f0d6cedb25b3e1e60358d92ab395fe",
+      "unpacked": 15384576,
+      "license": "CC BY 4.0"
+    }
+  ]
+}

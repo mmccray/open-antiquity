@@ -1,0 +1,37 @@
+Rashi on the Hebrew Bible
+=========================
+
+rashi.sqlite.xz: every text in it is in the public domain or under CC0 1.0. Its tables "book"
+and "edition" say which. What this project added (the arrangement into fields) is under CC0 1.0.
+
+rashi-words.sqlite.xz: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0),
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+See ATTRIBUTION.md for the sources, the edition of every book and the changes made.
+
+----------------------------------------------------------------------
+Pentateuch with Rashi's Commentary, M. Rosenbaum and A. M. Silbermann
+(Genesis, London 1929; Exodus, London 1930)
+
+Public domain in the United States: published more than 95 years ago. Listed as "Public Domain"
+by Sefaria. Outside the United States the term may depend on when its authors died; two of the
+four (M. Rosenbaum, 1947; A. M. Silbermann, 1939) are known to have died more than 70 years ago.
+The later volumes are not in this release: Leviticus, Numbers and
+Deuteronomy are the "On Your Way" text, without English.
+
+----------------------------------------------------------------------
+Sefaria Vocalized Edition; Sefaria Community Translation
+
+CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+----------------------------------------------------------------------
+On Your Way (http://mobile.tora.ws/)
+
+An unpointed text of a medieval commentary, listed as "Public Domain" by Sefaria.
+
+----------------------------------------------------------------------
+Miqra according to the Masorah (used for rashi-words.sqlite.xz only)
+
+Hebrew Wikisource contributors, edited by Avi Kadish. Licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/legalcode

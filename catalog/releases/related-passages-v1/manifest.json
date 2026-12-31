@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "related-passages",
+      "title": "Related passages and quotations",
+      "file": "related-passages.sqlite.xz",
+      "url": "related-passages.sqlite.xz",
+      "sha256": "5d8a6b49395c4afb6c5228bfb3c29d7fc7b7400905a5e84997b6f232fb2d25f8",
+      "size": 1916520,
+      "unpacked_sha256": "aeb399be13cc6c29600544d46b22053fb740e1d17825a3a778256cabfee8ab88",
+      "unpacked": 9543680,
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

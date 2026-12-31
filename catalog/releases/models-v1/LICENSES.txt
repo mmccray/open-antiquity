@@ -1,0 +1,99 @@
+Open Antiquity 3D Model Packs
+=============================
+
+Licenses present in this release: CC BY 4.0, CC0 1.0
+
+All derived works preserve their original source license terms.
+Any share-alike material remains under its share-alike license.
+
+----------------------------------------------------------------------
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format for any purpose, even commercially.
+  - Adapt: remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+  - Attribution: You must give appropriate credit, provide a link to the license, and indicate if changes
+    were made. You may do so in any reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+  - No additional restrictions: You may not apply legal terms or technological measures that legally
+    restrict others from doing anything the license permits.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+
+----------------------------------------------------------------------
+
+Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The person who associated a work with this deed has dedicated the work to the public domain by waiving
+all of his or her rights to the work worldwide under copyright law, including all related and
+neighboring rights, to the extent allowed by law.
+
+You can copy, modify, distribute and perform the work, even for commercial purposes, all without
+asking permission.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+
+----------------------------------------------------------------------
+
+Per-Model License & Attribution Index:
+
+- ram.usdz [animals]: CC BY 4.0 — rt699448 (https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2)
+- ewe.usdz [animals]: CC BY 4.0 — rt699448 (https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca)
+- lamb.usdz [animals]: CC BY 4.0 — victorberdugo1 (https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf)
+- goat.usdz [animals]: CC BY 4.0 — GerardoA400 (https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59)
+- sheep.usdz [animals]: CC BY 4.0 — rt699448, victorberdugo1, GerardoA400 (https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2 https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59)
+- bull.usdz [animals]: CC BY 4.0 — stealth86 (https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b)
+- cow.usdz [animals]: CC BY 4.0 — Asheraf (https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943)
+- calf.usdz [animals]: CC BY 4.0 — shikimika (https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d)
+- cattle.usdz [animals]: CC BY 4.0 — stealth86, Asheraf, shikimika (https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943 https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d)
+- donkey.usdz [animals]: CC BY 4.0 — triaz686 (https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9)
+- horse.usdz [animals]: CC BY 4.0 — SleepyPineapple (https://sketchfab.com/3d-models/horse-e9f1f7d5684c4e8881eb24a1d57e71b3)
+- camel.usdz [animals]: CC BY 4.0 — omarme37 (https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98)
+- lion.usdz [animals]: CC BY 4.0 — kenchoo (https://sketchfab.com/3d-models/lion-66be3258e2d64f32af2b73b2ecd47637)
+- vulture.usdz [animals]: CC BY 4.0 — CeDRI (https://sketchfab.com/3d-models/griffon-vulture-gyps-fulvus-2af94d00d668444b82ef2289c9d45dc6)
+- bear.usdz [animals]: CC BY 4.0 — WildMesh_3D (https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1)
+- frog.usdz [animals]: CC BY 4.0 — hafil.favas (https://sketchfab.com/3d-models/realistic-green-frog-3d-model-cf509cdd94194a779898282f896915b6)
+- fox.usdz [animals]: CC BY 4.0 — raven-woods (https://sketchfab.com/3d-models/red-fox-3513a82e241f4033acc86b54c2e64bdf)
+- raven.usdz [animals]: CC BY 4.0 — clintonabbott.art (https://sketchfab.com/3d-models/low-poly-crow-2e24c954890d4616adc990ba2fdf6c62)
+- dog.usdz [animals]: CC BY 4.0 — Tim0 (https://sketchfab.com/3d-models/dog-a89b49b3d9c647a8805d8d5287f47f48)
+- dove.usdz [animals]: CC BY 4.0 — nmcbc (https://sketchfab.com/3d-models/pigeon-1-640af0b61ea9454da08d4b75cb6bb6ae)
+- hand.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- foot.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- head.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- eye.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- ear.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- mouth.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- heart.usdz [body_parts]: CC BY 4.0 — tinkerlane_studio (https://sketchfab.com/3d-models/human-heart-realistic-anatomical-model-adb2c91ec8194b24b7ba431aa573a906)
+- bone.usdz [body_parts]: CC BY 4.0 — sebaualde (https://sketchfab.com/3d-models/femur-ebeaa853101a46529556ac7782d23296)
+- arm.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- road.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- field.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- sea.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- wilderness.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- plain.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- hill.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- river.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- garden.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- vineyard.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- valley.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- tent.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- oil_lamp.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- water_jar.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- bread.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- sword.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- bow.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- horned_altar.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- ark.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- lyre.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- sandal.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- cup.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- wheel.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- signet_ring.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- scroll.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- shofar.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- throne.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary

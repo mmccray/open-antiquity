@@ -1,0 +1,35 @@
+New Testament Texts for Miqra
+=============================
+
+The files as published here: Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/legalcode
+What they are made from keeps the terms below. See ATTRIBUTION.md for what was taken
+from each source and what was changed.
+
+----------------------------------------------------------------------
+SBL Greek New Testament
+
+Copyright 2010 Society of Biblical Literature and Logos Bible Software.
+Licensed under CC BY 4.0. http://sblgnt.com
+
+----------------------------------------------------------------------
+MACULA Greek Linguistic Datasets, MACULA Hebrew Linguistic Datasets
+
+Clear Bible, Inc. / Biblica. Licensed under CC BY 4.0.
+MACULA Greek Linguistic Datasets, available at
+https://github.com/Clear-Bible/macula-greek/
+
+----------------------------------------------------------------------
+Berean Interlinear Bible: dedicated to the public domain, 30 April 2023.
+Cherith Glosses: Copyright 2023 Cherith Analytics. Licensed under CC BY 4.0.
+
+----------------------------------------------------------------------
+STEPBible data (TBESG, TFLSJ, TBESH, TAHOT): Tyndale House Cambridge,
+www.STEPBible.org. Licensed under CC BY 4.0.
+
+----------------------------------------------------------------------
+Hebrew New Testament as an Alignment Source v0.7: bcv-commons.
+Licensed under CC BY 4.0.
+
+----------------------------------------------------------------------
+Hebrew New Testament, Salkinson and Ginsburg, from eBible.org: public domain.

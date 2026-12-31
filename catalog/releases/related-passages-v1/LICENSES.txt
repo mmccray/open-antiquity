@@ -1,0 +1,32 @@
+Related Passages and Quotations
+===============================
+
+The pack (related-passages.sqlite.xz): Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+What it is made from keeps the terms below. See ATTRIBUTION.md for what was taken from
+each source and what was changed.
+
+----------------------------------------------------------------------
+UBS Parallel Passage Database
+
+Copyright 2023 United Bible Societies. Licensed under CC BY-SA 4.0.
+https://github.com/ubsicap/ubs-open-license/tree/main/parallel%20passages
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+----------------------------------------------------------------------
+Bible Cross References
+
+OpenBible.info. Licensed under CC BY 4.0.
+https://www.openbible.info/labs/cross-references/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+----------------------------------------------------------------------
+STEPBible data (TAHOT, TAGNT: verse numbers only)
+
+Tyndale House Cambridge, www.STEPBible.org. Licensed under CC BY 4.0.
+https://github.com/STEPBible/STEPBible-Data
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+----------------------------------------------------------------------
+The licenses are given without warranties; see section 5 of each.

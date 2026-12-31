@@ -1,0 +1,40 @@
+Field Guide to Animals, Plants and Objects
+==========================================
+
+The pack (field-guide.sqlite.xz): Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+What it is made from keeps the terms below. See ATTRIBUTION.md for the full credits and
+for what was changed.
+
+----------------------------------------------------------------------
+Animals in the Bible; Plants and Trees in the Bible; Human-made Things in the Bible
+
+Copyright 2025 United Bible Societies. Licensed under CC BY-SA 4.0. Text only: the images
+of these works have other owners and terms and are not included.
+https://github.com/ubsicap/ubs-open-license/tree/main/flora-fauna-realia
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+----------------------------------------------------------------------
+UBS Dictionary of Biblical Hebrew; UBS Dictionary of New Testament Greek
+
+Copyright 2026 and 2023 United Bible Societies. Licensed under CC BY-SA 4.0.
+https://github.com/ubsicap/ubs-open-license/tree/main/dictionaries
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+----------------------------------------------------------------------
+STEPBible data (TAHOT: Strong's numbers only)
+
+Tyndale House Cambridge, www.STEPBible.org. Licensed under CC BY 4.0.
+https://github.com/STEPBible/STEPBible-Data
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+----------------------------------------------------------------------
+Open Antiquity, 3D models v1 (names of models only)
+
+Licensed under CC BY 4.0. No model is included.
+https://github.com/mmccray/open-antiquity
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+----------------------------------------------------------------------
+The licenses are given without warranties; see section 5 of each.

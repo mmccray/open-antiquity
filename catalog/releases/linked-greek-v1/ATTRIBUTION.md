@@ -1,0 +1,24 @@
+# Word studies on the Greek New Testament: Attribution
+
+One SQLite file a book of the New Testament, compressed with xz: each Greek word's senses, and which of them it has in
+its verse; how it is usually rendered in the book; the translation notes on it; and the grammar of its form.
+
+Each file as a whole is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), for parts of it
+are. Every record names its own source, and the tables `source` and `made` in the file give each source's licence,
+and who claims a link, who made the record and how. A program made the links by rule; those say `automatic`. No person
+has checked them.
+
+The places of words were counted in the [SBL Greek New Testament](https://sblgnt.com/), © 2010 Society of Biblical
+Literature and Logos Bible Software (CC BY 4.0), as MACULA Greek has it. Its running text is not here, nor any Hebrew
+New Testament's. The Greek words a note quotes are unfoldingWord's own.
+
+None of the authors, editors or publishers named here endorses this project or the changes made.
+
+| Source | By | Licence | Version | Credit | Changed |
+|---|---|---|---|---|---|
+| Abbott-Smith, A Manual Greek Lexicon of the New Testament | G. Abbott-Smith | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) | [8c00cb244761aa23659421a8cbbbf7a3b27b7d59](https://github.com/translatable-exegetical-tools/Abbott-Smith) | G. Abbott-Smith, A Manual Greek Lexicon of the New Testament, 1922. Public domain; marked up by the Translatable Exegetical Tools project, also in the public domain. | Only the entry for εἰμί, which the UBS dictionary lists without a sense: eight of its uses, with abbreviations written out and references left out. No use is tied to a verse. |
+| MACULA Greek Linguistic Datasets (SBL Greek New Testament) | Clear Bible / Biblica, Inc. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [8423afe47b9e8f24b7772e808af45c7159a6fe7e](https://github.com/Clear-Bible/macula-greek) | MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022-2024 Biblica, Inc. Word order from the SBLGNT © 2010 Society of Biblical Literature and Logos Bible Software (CC BY 4.0). Glosses: Berean Interlinear Bible (public domain) and Cherith Glosses © 2023 Cherith Analytics (CC BY 4.0). CC BY 4.0. | Dictionary forms, numbers and parsing turned into links. 800 words that stood under another word given their own (δεῖ, not δέω). Glosses counted book by book, without what stands in brackets. The columns ln, domain and frame are never read, and none of the text is included. |
+| UBS Dictionary of New Testament Greek | United Bible Societies | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [1.1, cead258c2b143966d9890bbe8e38d375b5fff6a7](https://github.com/ubsicap/ubs-open-license) | UBS Dictionary of New Testament Greek © United Bible Societies, 2023. Adapted from Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023, which is adapted from Greek-English Lexicon of the New Testament: Based on Semantic Domains, Eds. J P Louw, Eugene Albert Nida © United Bible Societies 1988, 1989. CC BY-SA 4.0. | Only definitions, glosses and verses. The comments for translators, the domains, and the lists of words a word is derived from are left out. Where two words of one spelling share an entry, each has only its own senses. Each verse named for a sense is tied to that word in the SBLGNT. |
+| unfoldingWord Translation Academy (articles the notes point to) | unfoldingWord | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [93, 27e4678afc5b46563ab1d728699e3f6cda69892b](https://git.door43.org/unfoldingWord/en_ta) | The original work by unfoldingWord is available from unfoldingword.org/uta. CC BY-SA 4.0. | Markdown turned into plain text. |
+| unfoldingWord Greek Grammar | unfoldingWord | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [1.0, 20a8df4aaa8f259cee14d0efd9680498eda71ead](https://git.door43.org/unfoldingWord/en_ugg) | The original work by unfoldingWord is available from unfoldingword.org/ugg. CC BY-SA 4.0. | Only the articles on a word’s form. Titles put in plain order, reStructuredText turned into plain text and split at its headings; pictures, links to pages outside and the authors’ notes to themselves left out. |
+| unfoldingWord Translation Notes | unfoldingWord | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [93, 2922a5eea9bcd0473b03ee8bb1ced39dfc1d4452](https://git.door43.org/unfoldingWord/en_tn) | The original work by unfoldingWord is available from unfoldingword.org/utn. CC BY-SA 4.0. | Notes tied to the words of the SBLGNT that they quote. Markdown turned into plain text, words in bold set in quotation marks, and links to pages outside left out. |

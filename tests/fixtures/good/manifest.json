@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "packs": [],
+ "models": [
+  {
+   "slug": "jar",
+   "pack": "objects",
+   "strongs": "H1",
+   "lemmas": "x",
+   "file": "jar.usdz",
+   "title": "Jar",
+   "url": "jar.usdz",
+   "sha256": "0b69beb8b4828b908ab786d7ccc54a9065604ce248f92a1c8146620997093206",
+   "size": 11,
+   "author": "Example Maker",
+   "license": "CC BY 4.0",
+   "source_url": "https://example.org/jar"
+  }
+ ]
+}

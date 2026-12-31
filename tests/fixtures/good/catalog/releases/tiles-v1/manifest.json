@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "release": 1,
+ "packs": [
+  {
+   "region": "old",
+   "title": "Old tiles",
+   "file": "old.zip",
+   "url": "old.zip",
+   "sha256": "7d03f693bccb4da6f0a99aa7c56df1215480948ad7a65f4c2ed7f1c91bd9fa56",
+   "size": 10,
+   "license": "ODbL 1.0"
+  }
+ ]
+}

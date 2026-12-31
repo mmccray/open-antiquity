@@ -1,0 +1,17 @@
+Open Antiquity Atlas Packs
+==========================
+
+The relief tiles: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+
+Everything they are made from is in the public domain. See ATTRIBUTION.md for
+what was changed.
+
+----------------------------------------------------------------------
+
+* NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS: Public domain
+  https://data.usgs.gov/datacatalog/data/USGS:EROS5e83a3ee1af480c5
+
+* Natural Earth 1:10m, version 5.1.2: Public domain
+  https://www.naturalearthdata.com/about/terms-of-use/

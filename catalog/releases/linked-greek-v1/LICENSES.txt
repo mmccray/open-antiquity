@@ -1,0 +1,10 @@
+Word studies on the Greek New Testament
+
+Each file as a whole: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Its parts keep their own terms, named in the table "source" of each file and in ATTRIBUTION.md:
+  Creative Commons Attribution 4.0 International    https://creativecommons.org/licenses/by/4.0/legalcode
+  Public domain                                     https://creativecommons.org/publicdomain/mark/1.0/
+
+All are provided as they are, without warranty of any kind.

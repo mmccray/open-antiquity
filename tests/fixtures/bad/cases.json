@@ -1,0 +1,867 @@
+{
+ "license-unknown": {
+  "expect": [
+   "license-unknown"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     1,
+     "licenses"
+    ],
+    "value": [
+     "Free for study"
+    ]
+   }
+  ]
+ },
+ "license-missing": {
+  "expect": [
+   "license-unknown"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     0,
+     "licenses"
+    ],
+    "value": []
+   }
+  ]
+ },
+ "license-noncommercial": {
+  "expect": [
+   "license-restricted"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "licenses"
+    ],
+    "value": [
+     "CC-BY-NC-SA-4.0",
+     "CC-BY-SA-4.0"
+    ]
+   }
+  ]
+ },
+ "license-noderivatives": {
+  "expect": [
+   "license-restricted"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "licenses"
+    ],
+    "value": [
+     "CC BY-ND 4.0",
+     "CC-BY-SA-4.0"
+    ]
+   }
+  ]
+ },
+ "license-source-restricted": {
+  "expect": [
+   "license-restricted"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "sources",
+     0,
+     "license"
+    ],
+    "value": "CC-BY-NC-SA-4.0"
+   }
+  ]
+ },
+ "license-source-odbl": {
+  "expect": [
+   "license-restricted"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     1,
+     "sources",
+     0,
+     "license"
+    ],
+    "value": "ODbL 1.0"
+   }
+  ]
+ },
+ "license-share-alike-lost": {
+  "expect": [
+   "license-share-alike"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "licenses"
+    ],
+    "value": [
+     "CC-BY-4.0"
+    ]
+   }
+  ]
+ },
+ "credit-missing-dataset": {
+  "expect": [
+   "credit-missing"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "attribution"
+    ],
+    "value": ""
+   }
+  ]
+ },
+ "credit-missing-source": {
+  "expect": [
+   "credit-missing"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "sources",
+     0,
+     "credit"
+    ],
+    "value": " "
+   }
+  ]
+ },
+ "credit-missing-no-sources": {
+  "expect": [
+   "credit-missing"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "sources"
+    ],
+    "value": []
+   }
+  ]
+ },
+ "credit-missing-maker": {
+  "expect": [
+   "credit-missing"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     1,
+     "files",
+     0,
+     "attribution"
+    ],
+    "value": ""
+   }
+  ]
+ },
+ "credit-missing-model-source": {
+  "expect": [
+   "credit-missing"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     1,
+     "files",
+     0,
+     "source_urls"
+    ],
+    "value": []
+   }
+  ]
+ },
+ "credit-missing-notice-file": {
+  "expect": [
+   "credit-missing"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/releases/demo-v1/ATTRIBUTION.md",
+    "remove": true
+   }
+  ]
+ },
+ "source-unpinned": {
+  "expect": [
+   "source-unpinned"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "sources",
+     0,
+     "version"
+    ],
+    "value": ""
+   }
+  ]
+ },
+ "checksum-catalog": {
+  "expect": [
+   "checksum-mismatch"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     0,
+     "files",
+     0,
+     "sha256"
+    ],
+    "value": "0000000000000000000000000000000000000000000000000000000000000000"
+   }
+  ]
+ },
+ "checksum-published-file": {
+  "expect": [
+   "checksum-mismatch"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/releases.json",
+    "set": [
+     "releases",
+     0,
+     "assets",
+     2,
+     "sha256"
+    ],
+    "value": "0000000000000000000000000000000000000000000000000000000000000000"
+   }
+  ]
+ },
+ "checksum-channel": {
+  "expect": [
+   "checksum-mismatch"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "manifest_sha256"
+    ],
+    "value": "0000000000000000000000000000000000000000000000000000000000000000"
+   }
+  ]
+ },
+ "checksum-metadata-file": {
+  "expect": [
+   "checksum-mismatch"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/releases/demo-v1/LICENSES.txt",
+    "text": [
+     "licenses of demo-v1\n"
+    ]
+   }
+  ]
+ },
+ "size-metadata-file": {
+  "expect": [
+   "size-mismatch"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/releases/demo-v1/LICENSES.txt",
+    "append": [
+     "more\n"
+    ]
+   }
+  ]
+ },
+ "size-root-manifest": {
+  "expect": [
+   "size-mismatch"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "manifest.tsv",
+    "append": [
+     "jar\n"
+    ]
+   }
+  ]
+ },
+ "size-channel": {
+  "expect": [
+   "size-mismatch"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "manifest_size"
+    ],
+    "value": 1
+   }
+  ]
+ },
+ "too-large-in-repository": {
+  "expect": [
+   "file-too-large"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "docs/large.md",
+    "size": 50000000
+   }
+  ]
+ },
+ "too-large-catalog-file": {
+  "expect": [
+   "file-too-large",
+   "size-mismatch"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     0,
+     "files",
+     0,
+     "size"
+    ],
+    "value": 50000000
+   }
+  ]
+ },
+ "channel-unknown-release": {
+  "expect": [
+   "channel-broken"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "base_url"
+    ],
+    "value": "https://github.com/mmccray/open-antiquity/releases/download/demo-v9"
+   }
+  ]
+ },
+ "channel-other-host": {
+  "expect": [
+   "channel-broken"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "base_url"
+    ],
+    "value": "https://example.org/demo-v1"
+   }
+  ]
+ },
+ "channel-trailing-slash": {
+  "expect": [
+   "channel-broken"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "base_url"
+    ],
+    "value": "https://github.com/mmccray/open-antiquity/releases/download/demo-v1/"
+   }
+  ]
+ },
+ "channel-excluded-release": {
+  "expect": [
+   "channel-broken",
+   "checksum-mismatch",
+   "size-mismatch"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "base_url"
+    ],
+    "value": "https://github.com/mmccray/open-antiquity/releases/download/tiles-v1"
+   }
+  ]
+ },
+ "channel-missing-manifest": {
+  "expect": [
+   "channel-broken"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "manifest"
+    ],
+    "value": "list.tsv"
+   }
+  ]
+ },
+ "channel-wrong-name": {
+  "expect": [
+   "channel-broken"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "channel"
+    ],
+    "value": "other"
+   }
+  ]
+ },
+ "channel-bad-release-number": {
+  "expect": [
+   "channel-broken"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "set": [
+     "release"
+    ],
+    "value": 0
+   }
+  ]
+ },
+ "channel-bad-json": {
+  "expect": [
+   "bad-json"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "channels/demo.json",
+    "text": [
+     "{"
+    ]
+   }
+  ]
+ },
+ "private-swift-file": {
+  "expect": [
+   "private-path"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "Sources/Reader.swift",
+    "text": [
+     "struct Reader {}\n"
+    ]
+   }
+  ]
+ },
+ "private-python-file": {
+  "expect": [
+   "private-path"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "scripts/compile_linked.py",
+    "text": [
+     "pass\n"
+    ]
+   }
+  ]
+ },
+ "private-database": {
+  "expect": [
+   "private-path"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "notes.sqlite",
+    "text": [
+     "x"
+    ]
+   }
+  ]
+ },
+ "private-env-file": {
+  "expect": [
+   "private-path"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": ".env",
+    "text": [
+     "A=1\n"
+    ]
+   }
+  ]
+ },
+ "private-app-code-pasted": {
+  "expect": [
+   "private-content"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "docs/reader.md",
+    "text": [
+     "```\nimport Swift",
+     "UI\n```\n"
+    ]
+   }
+  ]
+ },
+ "private-key": {
+  "expect": [
+   "private-content"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "docs/key.md",
+    "text": [
+     "-----BEGIN PRIVATE",
+     " KEY-----\n"
+    ]
+   }
+  ]
+ },
+ "private-token": {
+  "expect": [
+   "private-content"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "docs/token.md",
+    "text": [
+     "gh",
+     "p_",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "\n"
+    ]
+   }
+  ]
+ },
+ "private-home-path": {
+  "expect": [
+   "private-content"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "docs/path.md",
+    "text": [
+     "/Us",
+     "ers/someone/data\n"
+    ]
+   }
+  ]
+ },
+ "private-email": {
+  "expect": [
+   "private-content"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "docs/mail.md",
+    "text": [
+     "someone@",
+     "gmail.com\n"
+    ]
+   }
+  ]
+ },
+ "private-repository": {
+  "expect": [
+   "private-content"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "docs/repo.md",
+    "text": [
+     "https://github.com/mmc",
+     "cray/app\n"
+    ]
+   }
+  ]
+ },
+ "private-catalog-file": {
+  "expect": [
+   "file-unpublished",
+   "release-missing"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     0,
+     "files",
+     0,
+     "name"
+    ],
+    "value": "private.sqlite.xz"
+   }
+  ]
+ },
+ "private-file-name-escapes": {
+  "expect": [
+   "private-path",
+   "release-missing"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     0,
+     "files",
+     0,
+     "name"
+    ],
+    "value": "../demo.sqlite.xz"
+   }
+  ]
+ },
+ "file-from-elsewhere": {
+  "expect": [
+   "file-unpublished"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     0,
+     "files",
+     0,
+     "url"
+    ],
+    "value": "https://example.org/demo.sqlite.xz"
+   }
+  ]
+ },
+ "duplicate-id": {
+  "expect": [
+   "duplicate-id"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     1,
+     "id"
+    ],
+    "value": "demo-v1"
+   }
+  ]
+ },
+ "stale-catalog": {
+  "expect": [
+   "catalog-stale"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "title"
+    ],
+    "value": "New title"
+   }
+  ]
+ },
+ "release-not-described": {
+  "expect": [
+   "license-restricted",
+   "release-missing"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "delete": [
+     "excluded",
+     0
+    ]
+   }
+  ]
+ },
+ "release-not-in-readme": {
+  "expect": [
+   "readme-release-missing"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "README.md",
+    "text": [
+     "https://github.com/mmccray/open-antiquity/releases/tag/demo-v1\nhttps://github.com/mmccray/open-antiquity/releases/tag/models-v1\nhttps://github.com/mmccray/open-antiquity/releases/tag/tiles-v10\n"
+    ]
+   }
+  ]
+ },
+ "link-method-missing": {
+  "expect": [
+   "link-method-missing"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     1,
+     "links"
+    ],
+    "value": {
+     "note": "Not said."
+    }
+   }
+  ]
+ },
+ "link-method-unknown": {
+  "expect": [
+   "link-method-missing"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     1,
+     "links",
+     "made_by"
+    ],
+    "value": [
+     "magic"
+    ]
+   }
+  ]
+ },
+ "link-ai-count-hidden": {
+  "expect": [
+   "link-method-missing"
+  ],
+  "rebuild": false,
+  "edits": [
+   {
+    "file": "catalog/catalog.json",
+    "set": [
+     "datasets",
+     0,
+     "links",
+     "made_by"
+    ],
+    "value": [
+     "automatic"
+    ]
+   }
+  ]
+ },
+ "edition-missing": {
+  "expect": [
+   "missing-field"
+  ],
+  "rebuild": true,
+  "edits": [
+   {
+    "file": "catalog/datasets.json",
+    "set": [
+     "datasets",
+     0,
+     "edition"
+    ],
+    "value": ""
+   }
+  ]
+ }
+}

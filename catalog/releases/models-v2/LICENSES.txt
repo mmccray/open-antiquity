@@ -1,0 +1,325 @@
+Miqra 3D Model Packs — License Notices
+======================================
+
+Licenses present in this release: CC BY 4.0, CC0 1.0
+
+All derived works preserve their original source license terms.
+Any share-alike material remains under its share-alike license.
+
+----------------------------------------------------------------------
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format for any purpose, even commercially.
+  - Adapt: remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+  - Attribution: You must give appropriate credit, provide a link to the license, and indicate if changes
+    were made. You may do so in any reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+  - No additional restrictions: You may not apply legal terms or technological measures that legally
+    restrict others from doing anything the license permits.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+
+----------------------------------------------------------------------
+
+Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The person who associated a work with this deed has dedicated the work to the public domain by waiving
+all of his or her rights to the work worldwide under copyright law, including all related and
+neighboring rights, to the extent allowed by law.
+
+You can copy, modify, distribute and perform the work, even for commercial purposes, all without
+asking permission.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+
+----------------------------------------------------------------------
+
+Per-Model License & Attribution Index:
+
+- ram.usdz [animals]: CC BY 4.0 — rt699448 (https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2)
+- ewe.usdz [animals]: CC BY 4.0 — rt699448 (https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca)
+- lamb.usdz [animals]: CC BY 4.0 — victorberdugo1 (https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf)
+- goat.usdz [animals]: CC BY 4.0 — GerardoA400 (https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59)
+- sheep.usdz [animals]: CC BY 4.0 — rt699448, victorberdugo1, GerardoA400 (https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2 https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59)
+- bull.usdz [animals]: CC BY 4.0 — stealth86 (https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b)
+- cow.usdz [animals]: CC BY 4.0 — Asheraf (https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943)
+- calf.usdz [animals]: CC BY 4.0 — shikimika (https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d)
+- cattle.usdz [animals]: CC BY 4.0 — stealth86, Asheraf, shikimika (https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943 https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d)
+- donkey.usdz [animals]: CC BY 4.0 — triaz686 (https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9)
+- horse.usdz [animals]: CC BY 4.0 — SleepyPineapple (https://sketchfab.com/3d-models/horse-e9f1f7d5684c4e8881eb24a1d57e71b3)
+- camel.usdz [animals]: CC BY 4.0 — omarme37 (https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98)
+- lion.usdz [animals]: CC BY 4.0 — kenchoo (https://sketchfab.com/3d-models/lion-66be3258e2d64f32af2b73b2ecd47637)
+- vulture.usdz [animals]: CC BY 4.0 — CeDRI (https://sketchfab.com/3d-models/griffon-vulture-gyps-fulvus-2af94d00d668444b82ef2289c9d45dc6)
+- bear.usdz [animals]: CC BY 4.0 — WildMesh_3D (https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1)
+- frog.usdz [animals]: CC BY 4.0 — hafil.favas (https://sketchfab.com/3d-models/realistic-green-frog-3d-model-cf509cdd94194a779898282f896915b6)
+- fox.usdz [animals]: CC BY 4.0 — raven-woods (https://sketchfab.com/3d-models/red-fox-3513a82e241f4033acc86b54c2e64bdf)
+- raven.usdz [animals]: CC BY 4.0 — clintonabbott.art (https://sketchfab.com/3d-models/low-poly-crow-2e24c954890d4616adc990ba2fdf6c62)
+- dog.usdz [animals]: CC BY 4.0 — Tim0 (https://sketchfab.com/3d-models/dog-a89b49b3d9c647a8805d8d5287f47f48)
+- dove.usdz [animals]: CC BY 4.0 — nmcbc (https://sketchfab.com/3d-models/pigeon-1-640af0b61ea9454da08d4b75cb6bb6ae)
+- deer.usdz [animals]: CC BY 4.0 — rt699448 (https://sketchfab.com/3d-models/realistic-stag-deer-animal-3d-model-free-f27d14c45f2848059377cb9d7d35334f)
+- ibex.usdz [animals]: CC BY 4.0 — yoshi2024-2025 (https://sketchfab.com/3d-models/nubian-ibex-4336a7f309cd40f3afbd9a8eff54ca4e)
+- nest.usdz [animals]: CC BY 4.0 — ANE Visual Dictionary
+- hand.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- foot.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- head.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- eye.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- ear.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- mouth.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- heart.usdz [body_parts]: CC BY 4.0 — tinkerlane_studio (https://sketchfab.com/3d-models/human-heart-realistic-anatomical-model-adb2c91ec8194b24b7ba431aa573a906)
+- bone.usdz [body_parts]: CC BY 4.0 — sebaualde (https://sketchfab.com/3d-models/femur-ebeaa853101a46529556ac7782d23296)
+- arm.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- knee.usdz [body_parts]: CC0 1.0 — MakeHuman Community (https://static.makehumancommunity.org/mpfb.html)
+- road.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- field.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- sea.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- wilderness.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- plain.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- hill.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- river.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- garden.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- vineyard.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- valley.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- mountain.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- wadi.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- waters.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- spring.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- flood.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- cave.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- rock.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- stone.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- stone_heap.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- moon.usdz [landscapes]: CC BY 4.0 — ANE Visual Dictionary
+- tent.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- oil_lamp.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- water_jar.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- bread.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- sword.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- bow.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- horned_altar.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- ark.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- lyre.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- sandal.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- cup.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- wheel.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- signet_ring.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- scroll.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- shofar.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- throne.usdz [objects]: CC BY 4.0 — ANE Visual Dictionary
+- man.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- woman.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- king.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- priest.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- servant.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- prophet.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- shepherd.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- elder.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- youth.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- warrior.usdz [people]: CC0 1.0 — MakeHuman Community / project scripts (https://static.makehumancommunity.org/mpfb.html)
+- tree.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- great_tree.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- cedar.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- cypress.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- acacia.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- tamarisk.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- terebinth.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- olive.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- fig.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- almond.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- pomegranate.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- vine.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- forest.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- reed.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- broom_plant.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- thornbush.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- gourd.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- hyssop.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- herb.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- greenery.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- blossom.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- mandrakes.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- plot.usdz [plants]: CC BY 4.0 — ANE Visual Dictionary
+- wheat.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- barley.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- ear_of_grain.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- sheaf.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- harvest.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- straw.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- seed.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- fruit.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- grapes.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- lentils.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- leek.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- raisins.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- roasted_grain.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- flour.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- food.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- stew.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- honey.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- milk.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- wine.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- oil.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- salt.usdz [food]: CC BY 4.0 — ANE Visual Dictionary
+- city.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- house.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- tower.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- fortress.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- city_wall.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- gate.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- wall.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- door.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- doorway.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- window.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- roof.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- room.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- upper_room.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- street.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- courtyard.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- storehouse.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- prison.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- stall.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- booth.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- camp.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- tomb.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- gravestone.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- siege_ramp.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- steps.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- ladder.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- floor.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- pillar.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- pool.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- conduit.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- kiln.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- bricks.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- brick_mold.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- hewn_stone.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- bar.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- key.usdz [buildings]: CC BY 4.0 — ANE Visual Dictionary
+- well.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- cistern.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- trough.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- sheepfold.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- threshing_floor.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- winepress.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- yoke.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- plowshare.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- goad.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- sickle.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- threshing_sledge.usdz [farm]: CC BY 4.0 — ANE Visual Dictionary
+- fieldstone_altar.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- high_place.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- standing_stone.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- temple.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- portico.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- capital.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- inner_sanctuary.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- side_chambers.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- network.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- palm_ornament.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- lampstand.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- laver.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- wheeled_stand.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- snuffers.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- firepan.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- fork.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- shovel.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- bowl.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- pedestal.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- plank.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- curtain.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- tablets.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- ephod.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- breastpiece.usdz [sanctuary]: CC BY 4.0 — ANE Visual Dictionary
+- oven.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- table.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- bed.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- chest.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- basket.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- pot.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- jug.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- flask.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- basin.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- goblet.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- vessel.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- wineskin.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- millstone.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- sack.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- pouch.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- quilt.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- knife.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- spindle.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- letter.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- seal.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- torch.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- fire.usdz [household]: CC BY 4.0 — ANE Visual Dictionary
+- garment.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- tunic.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- robe.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- cloak.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- belt.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- veil.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- sackcloth.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- linen.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- scarlet_thread.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- hide.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- ring.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- bracelet.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- necklace.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- crown.usdz [clothing]: CC BY 4.0 — ANE Visual Dictionary
+- cart.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- chariot.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- ship.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- raft.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- axe.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- hammer.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- saw.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- file.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- tongs.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- rope.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- chain.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- snare.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- tent_peg.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- staff.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- rod.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- whip.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- bridle.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- load.usdz [tools]: CC BY 4.0 — ANE Visual Dictionary
+- spear.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- arrow.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- quiver.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- sling.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- shield.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- body_shield.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- helmet.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- armor.usdz [weapons]: CC BY 4.0 — ANE Visual Dictionary
+- harp.usdz [music]: CC BY 4.0 — ANE Visual Dictionary
+- drum.usdz [music]: CC BY 4.0 — ANE Visual Dictionary
+- trumpet.usdz [music]: CC BY 4.0 — ANE Visual Dictionary
+- flute.usdz [music]: CC BY 4.0 — ANE Visual Dictionary
+- sistrum.usdz [music]: CC BY 4.0 — ANE Visual Dictionary
+- cymbals.usdz [music]: CC BY 4.0 — ANE Visual Dictionary
+- horn.usdz [music]: CC BY 4.0 — ANE Visual Dictionary
+- silver.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- gold.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- bronze.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- iron.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- ivory.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- almug.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- talent.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- shekel.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- scales.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- ephah.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- kab.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- cubit.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- measuring_line.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- plummet.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- spices.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- balm.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- ladanum.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- gum.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary
+- storage_jar.usdz [trade]: CC BY 4.0 — ANE Visual Dictionary

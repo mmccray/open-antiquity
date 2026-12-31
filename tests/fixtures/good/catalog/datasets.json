@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "datasets": [
+  {
+   "languages": [
+    "en"
+   ],
+   "attribution": "Example Maker",
+   "id": "demo-v1",
+   "title": "Demo",
+   "category": "text",
+   "release": "demo-v1",
+   "description": "A demo.",
+   "edition": "First",
+   "coverage": {
+    "summary": "One line"
+   },
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Made for tests."
+   },
+   "sources": [
+    {
+     "id": "s",
+     "title": "Example source",
+     "by": "Example Maker",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://example.org/source",
+     "version": "commit abc1234",
+     "credit": "Example Maker"
+    }
+   ]
+  },
+  {
+   "languages": [
+    "en"
+   ],
+   "attribution": "Example Maker",
+   "id": "models-v1",
+   "title": "Models",
+   "category": "models",
+   "release": "models-v1",
+   "description": "A model.",
+   "edition": "First",
+   "coverage": {
+    "summary": "One model"
+   },
+   "links": {
+    "made_by": [
+     "unstated"
+    ],
+    "reviewed": null,
+    "note": "Not said."
+   },
+   "sources": [
+    {
+     "id": "s",
+     "title": "Example source",
+     "by": "Example Maker",
+     "license": "CC-BY-4.0",
+     "url": "https://example.org/source",
+     "version": "commit abc1234",
+     "credit": "Example Maker"
+    }
+   ],
+   "original_authors": [
+    "Example Studio"
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "release": "tiles-v1",
+   "title": "Old tiles",
+   "reason": "Contains ODbL data."
+  }
+ ]
+}

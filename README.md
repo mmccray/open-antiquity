@@ -24,10 +24,24 @@ gh release download models-v1 --repo mmccray/open-antiquity --pattern '*.usdz'
 
 Check each downloaded model against the SHA-256 value in the manifest.
 
+### Find a dataset
+
+[`catalog/catalog.json`](catalog/catalog.json) lists every published dataset with its edition, languages, coverage, sources, version, license, credits, checksums and sizes, and says whether its links were made automatically or by AI. A small tool reads it. It needs Python 3.9 or later and nothing else:
+
+```sh
+python3 tools/open_antiquity.py list
+python3 tools/open_antiquity.py show rashi-v1
+python3 tools/open_antiquity.py download rashi-v1 --unpack
+python3 tools/open_antiquity.py download models-v2 --file lion.usdz
+```
+
+`download` checks the size and SHA-256 of every file and also saves its credits and licenses. [docs/CATALOG.md](docs/CATALOG.md) describes the format, and [CONTRIBUTING.md](CONTRIBUTING.md) says how to add a dataset.
+
 ### Other text packs
 
+- [new-testament-v1](https://github.com/mmccray/open-antiquity/releases/tag/new-testament-v1): the New Testament in Greek (SBLGNT, CC BY 4.0) and in Hebrew (Salkinson-Ginsburg, public domain, with word tags under CC BY 4.0), with word analysis; it has no channel.
 - [related-passages-v1](https://github.com/mmccray/open-antiquity/releases/tag/related-passages-v1): links between related and parallel Bible passages (CC BY-SA 4.0); current release: `channels/related.json`.
-- [who-is-he-v1](https://github.com/mmccray/open-antiquity/releases/tag/who-is-he-v1): links from verbs and pronouns to what they refer to (CC BY 4.0); current release: `channels/referents.json`.
+- [who-is-he-v1](https://github.com/mmccray/open-antiquity/releases/tag/who-is-he-v1): links from verbs and pronouns to what they refer to (CC BY-SA 4.0; word positions from Miqra according to the Masorah, Hebrew Wikisource); current release: `channels/referents.json`.
 - [rashi-v1](https://github.com/mmccray/open-antiquity/releases/tag/rashi-v1): Rashi's commentary on the Hebrew Bible (public domain and CC0 1.0) and links to the words it discusses (CC BY-SA 4.0); current release: channels/rashi.json.
 - [field-guide-v1](https://github.com/mmccray/open-antiquity/releases/tag/field-guide-v1): articles on animals, plants and objects in the Bible (CC BY-SA 4.0); current release: channels/field-guide.json.
 - [textual-notes-v1](https://github.com/mmccray/open-antiquity/releases/tag/textual-notes-v1): alternative readings and confidence ratings for difficult passages in the Hebrew Bible (CC BY-SA 4.0); current release: channels/textual-notes.json.
@@ -38,7 +52,7 @@ Check each downloaded model against the SHA-256 value in the manifest.
 ### Maps
 
 - [atlas-levant-v2](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v2): unlabeled relief map tiles of the Levant (CC BY 4.0), made only from public-domain data: NASA/USGS SRTM elevation and Natural Earth coasts, lakes and rivers; current release: channels/atlas.json. `build.json` in `levant.zip` lists every source file with its address and SHA-256.
-- [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1): superseded. Its tiles are not under CC BY 4.0 alone: they also contain OpenStreetMap data (ODbL 1.0, © OpenStreetMap contributors), river courses from OpenBible.info, and Copernicus DEM GLO-30 heights and water. See that release's ATTRIBUTION.md and LICENSES.txt.
+- [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1): superseded. Its tiles are distributed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). They also contain, river courses from OpenBible.info, and Copernicus DEM GLO-30 heights and water. See that release's ATTRIBUTION.md and LICENSES.txt.
 
 ## Manifest
 
@@ -57,7 +71,7 @@ Check each downloaded model against the SHA-256 value in the manifest.
 | `size` | File size in bytes |
 | `author` | Creator or creators |
 | `license` | License for that model |
-| `source_url` | Original source link or links, separated by spaces, or a note identifying an original contribution |
+| `source_url` | Original source link or links, separated by spaces; empty for an original contribution, whose maker is in `author` |
 
 For `models-v1`, the download URL of a relative entry is:
 
@@ -98,6 +112,8 @@ New fields may be added without a new `schema`; readers ignore fields they do no
    ```
 
 4. Only when all assets are up, edit `channels/models.json`: raise `release`, and set `base_url`, `manifest_size`, and `manifest_sha256`. Update the root `manifest.tsv` and `manifest.json` in the same commit and push to `main`. The new address can take a few minutes to appear everywhere.
+
+5. Add the release to the catalog, as [CONTRIBUTING.md](CONTRIBUTING.md) describes.
 
 To go back to an earlier release, point `base_url` and the manifest fields at it and still raise `release`.
 

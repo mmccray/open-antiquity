@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "release": 1,
+ "packs": [
+  {
+   "id": "demo",
+   "title": "Demo pack",
+   "file": "demo.sqlite.xz",
+   "url": "demo.sqlite.xz",
+   "sha256": "c7f80a4ebb740d2213066b4fa95747b0da3e40fe76d1e6963b322d0692707fa9",
+   "size": 68,
+   "unpacked_sha256": "76f979e138d1faf57a3632ebea5fd56840e8c9a24018ff7c65dd1c96a93830f3",
+   "unpacked": 10,
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}

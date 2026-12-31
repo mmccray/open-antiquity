@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "textual-notes",
+      "title": "Notes on difficult readings",
+      "file": "textual-notes.sqlite.xz",
+      "url": "textual-notes.sqlite.xz",
+      "sha256": "7935a91031885fd0a8549820f8aaf3a5b92930b7d89a9d68473bac5b00ab20de",
+      "size": 544160,
+      "unpacked_sha256": "fc4f062e71c927ec85d186ef44e8a8592f16c03fb4596d04a7741cb59e725f44",
+      "unpacked": 2015232,
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

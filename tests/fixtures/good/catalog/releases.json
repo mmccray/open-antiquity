@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "releases": [
+  {
+   "tag": "demo-v1",
+   "published": "2026-01-01",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 45,
+     "sha256": "c19398b69d978322d75bf28d9f231e52f93ff64d95f0ff2e7e08f7c68c2a93cd"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 20,
+     "sha256": "4ee27652d61b5fa71f859946fd9652e6c829226f75159120a546e725477c0ec3"
+    },
+    {
+     "name": "demo.sqlite.xz",
+     "size": 68,
+     "sha256": "c7f80a4ebb740d2213066b4fa95747b0da3e40fe76d1e6963b322d0692707fa9"
+    },
+    {
+     "name": "manifest.json",
+     "size": 390,
+     "sha256": "926ef9ae89646fbe1ae2e1397cf2479c4c466bfb512dbc5a38831296b0ebb05e"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 129,
+     "sha256": "793d2b412393ee2a05eb1c24d54d0187bc98473591e0c0c89744b8f6da3b7078"
+    }
+   ]
+  },
+  {
+   "tag": "models-v1",
+   "published": "2026-01-02",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 47,
+     "sha256": "6a94b07b87b188d739f14ce7b7d21e7b879c3e30561b395b227c16a9355c1331"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 22,
+     "sha256": "454dd5a05cc096771264429d4d5ae9869dca3f8ffb71dfaac4eac6c5fc4650d7"
+    },
+    {
+     "name": "jar.usdz",
+     "size": 11,
+     "sha256": "0b69beb8b4828b908ab786d7ccc54a9065604ce248f92a1c8146620997093206"
+    },
+    {
+     "name": "manifest.json",
+     "size": 395,
+     "sha256": "b2e4dc272f4765681b21a484cea18cb646a689be11f70cf9cd666a28ca2cd022"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 233,
+     "sha256": "8e9b34b5781d21cbaa3928bd832ff749a71460351081eea8e126bfc4f3cad55c"
+    }
+   ]
+  },
+  {
+   "tag": "tiles-v1",
+   "published": "2026-01-03",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 46,
+     "sha256": "1f94893ca61f6533db7673162643322346b430dc690d8c976fea99e60dc6d53a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 21,
+     "sha256": "d82ee6c68a0be696e5d28c9c7abb6b6c82b8f772d27742ec5934f42430490f88"
+    },
+    {
+     "name": "manifest.json",
+     "size": 266,
+     "sha256": "342160e26185551ba13100e77b634b093a993e3f78d790f7bb4f38f0627f2293"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 121,
+     "sha256": "da167bc0ab315244255042ade8e21168c642c88ff8dd1fde00870d698b559826"
+    },
+    {
+     "name": "old.zip",
+     "size": 10,
+     "sha256": "7d03f693bccb4da6f0a99aa7c56df1215480948ad7a65f4c2ed7f1c91bd9fa56"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "schema": 1,
+ "datasets": [
+  {
+   "id": "models-v1",
+   "title": "3D models, first release",
+   "category": "models",
+   "release": "models-v1",
+   "description": "USDZ models of animals, body parts, landscapes and objects of the ancient Near East, each tied to a Hebrew word.",
+   "edition": "Open Antiquity 3D models, release 1",
+   "languages": [
+    "he"
+   ],
+   "coverage": {
+    "summary": "55 models in 4 groups"
+   },
+   "attribution": "ANE Visual Dictionary, MakeHuman Community and the makers named for each file; see ATTRIBUTION.md.",
+   "links": {
+    "made_by": [
+     "unstated"
+    ],
+    "reviewed": null,
+    "note": "Each model is tied to a Strong's number and a Hebrew word. The release does not say how that was done."
+   },
+   "sources": [
+    {
+     "id": "ane-visual-dictionary",
+     "title": "ANE Visual Dictionary (models/stylized-museum)",
+     "by": "ANE Visual Dictionary",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mmccray/open-antiquity",
+     "version": "commit c4d4006",
+     "credit": "ANE Visual Dictionary, CC BY 4.0",
+     "role": "The collection the models were compiled from. Each file names its own maker, license and source."
+    }
+   ],
+   "original_authors": [
+    "ANE Visual Dictionary"
+   ],
+   "superseded_by": "models-v2",
+   "notes": [
+    "The models channel stays on this release for older apps.",
+    "The release does not give the versions of the Sketchfab and MakeHuman originals; the checksums pin the adapted files only."
+   ]
+  },
+  {
+   "id": "models-v2",
+   "title": "3D models, second release",
+   "category": "models",
+   "release": "models-v2",
+   "description": "USDZ models of animals, plants, people, buildings, tools and everyday objects of the ancient Near East, each tied to a Hebrew word.",
+   "edition": "Open Antiquity 3D models, release 2",
+   "languages": [
+    "he"
+   ],
+   "coverage": {
+    "summary": "281 models in 16 groups"
+   },
+   "attribution": "ANE Visual Dictionary, MakeHuman Community and the makers named for each file; see ATTRIBUTION.md.",
+   "links": {
+    "made_by": [
+     "unstated"
+    ],
+    "reviewed": null,
+    "note": "Each model is tied to a Strong's number and a Hebrew word. The release does not say how that was done."
+   },
+   "sources": [
+    {
+     "id": "ane-visual-dictionary",
+     "title": "ANE Visual Dictionary (models/stylized-museum)",
+     "by": "ANE Visual Dictionary",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mmccray/open-antiquity",
+     "version": "commit dfee2ba",
+     "credit": "ANE Visual Dictionary, CC BY 4.0",
+     "role": "The collection the models were compiled from. Each file names its own maker, license and source."
+    }
+   ],
+   "original_authors": [
+    "ANE Visual Dictionary"
+   ],
+   "notes": [
+    "No channel points here yet: the models channel stays on models-v1 for older apps.",
+    "The release does not give the versions of the Sketchfab and MakeHuman originals; the checksums pin the adapted files only."
+   ]
+  },
+  {
+   "id": "nt-sblgnt-v1",
+   "title": "Greek New Testament (SBLGNT) with word analysis",
+   "category": "text",
+   "release": "new-testament-v1",
+   "packs": [
+    "sblgnt"
+   ],
+   "description": "The SBL Greek New Testament with dictionary forms, parsing, English glosses and short dictionary entries.",
+   "edition": "SBL Greek New Testament (2010), commit 736fdc7, by way of MACULA Greek",
+   "languages": [
+    "grc",
+    "en"
+   ],
+   "coverage": {
+    "summary": "All 27 books of the New Testament"
+   },
+   "attribution": "SBLGNT © 2010 Society of Biblical Literature and Logos Bible Software; MACULA Greek Linguistic Datasets, Clear Bible / Biblica; Berean Interlinear Bible; Cherith Glosses © 2023 Cherith Analytics; STEPBible.org, Tyndale House Cambridge.",
+   "links": {
+    "made_by": [
+     "published",
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "Word analysis is as MACULA publishes it. A program matched its dictionary forms to the dictionary entries."
+   },
+   "sources": [
+    {
+     "id": "sblgnt",
+     "title": "SBL Greek New Testament",
+     "by": "Society of Biblical Literature and Logos Bible Software",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Faithlife/SBLGNT",
+     "version": "commit 736fdc7",
+     "credit": "SBL Greek New Testament. © 2010 Society of Biblical Literature and Logos Bible Software"
+    },
+    {
+     "id": "macula-greek",
+     "title": "MACULA Greek Linguistic Datasets",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-greek/",
+     "version": "commit 8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "credit": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022-2024 Biblica, Inc."
+    },
+    {
+     "id": "berean",
+     "title": "Berean Interlinear Bible",
+     "by": "Berean Bible",
+     "license": "Public-Domain",
+     "url": "https://berean.bible/",
+     "version": "as included in MACULA Greek commit 8423afe",
+     "credit": "Berean Interlinear Bible, public domain",
+     "role": "Glosses"
+    },
+    {
+     "id": "cherith",
+     "title": "Cherith Glosses",
+     "by": "Cherith Analytics",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-greek/",
+     "version": "as included in MACULA Greek commit 8423afe",
+     "credit": "Cherith Glosses © 2023 Cherith Analytics",
+     "role": "Glosses where Berean has none"
+    },
+    {
+     "id": "stepbible",
+     "title": "STEPBible TBESG and TFLSJ",
+     "by": "Tyndale House Cambridge",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/STEPBible/STEPBible-Data",
+     "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+     "credit": "Data from STEPBible.org, Tyndale House Cambridge, CC BY 4.0",
+     "role": "Dictionary entries"
+    }
+   ],
+   "notes": [
+    "No channel points at this release."
+   ]
+  },
+  {
+   "id": "nt-salkinson-v1",
+   "title": "Hebrew New Testament (Salkinson-Ginsburg) with word analysis",
+   "category": "text",
+   "release": "new-testament-v1",
+   "packs": [
+    "salkinson"
+   ],
+   "description": "The pointed Hebrew New Testament of Salkinson and Ginsburg with Strong's numbers, parsing and glosses.",
+   "edition": "Salkinson-Ginsburg Hebrew New Testament, eBible.org hebsg",
+   "languages": [
+    "he",
+    "en"
+   ],
+   "coverage": {
+    "summary": "All 27 books of the New Testament"
+   },
+   "attribution": "Text: eBible.org (public domain). Hebrew New Testament as an Alignment Source v0.7, bcv-commons, trained on MACULA Hebrew, Clear Bible / Biblica; STEPBible.org, Tyndale House Cambridge (CC BY 4.0).",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "A trained aligner tied the words to Strong's numbers. No person has checked them. The count is of tagged words."
+   },
+   "sources": [
+    {
+     "id": "ebible-hebsg",
+     "title": "Hebrew New Testament, Salkinson and Ginsburg",
+     "by": "Isaac Salkinson and Christian David Ginsburg",
+     "license": "Public-Domain",
+     "url": "https://ebible.org/details.php?id=hebsg",
+     "version": "hebsg_usfm.zip, files dated 12 Dec 2025, sha256 3a9261f05fdfdfa1affa56caddb5cae0c8e4bc4d7131584bfd794419a99c83ab",
+     "credit": "eBible.org, public domain"
+    },
+    {
+     "id": "hebrew-nt-source",
+     "title": "Hebrew New Testament as an Alignment Source",
+     "by": "bcv-commons",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/bcv-commons/hebrew-nt-source",
+     "version": "v0.7",
+     "credit": "Hebrew New Testament as an Alignment Source v0.7, bcv-commons, CC BY 4.0",
+     "role": "Strong's numbers"
+    },
+    {
+     "id": "macula-hebrew",
+     "title": "MACULA Hebrew Linguistic Datasets",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew/",
+     "version": "as used by hebrew-nt-source v0.7",
+     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc.",
+     "role": "What the aligner was trained on"
+    },
+    {
+     "id": "stepbible",
+     "title": "STEPBible TAHOT and TBESH",
+     "by": "Tyndale House Cambridge",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/STEPBible/STEPBible-Data",
+     "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+     "credit": "Data from STEPBible.org, Tyndale House Cambridge, CC BY 4.0",
+     "role": "Glosses and parsing"
+    }
+   ],
+   "notes": [
+    "No channel points at this release."
+   ]
+  },
+  {
+   "id": "related-passages-v1",
+   "title": "Related passages and quotations",
+   "category": "alignment",
+   "release": "related-passages-v1",
+   "description": "For each verse, the passages that are parallel to it, quote it, are quoted in it or are related to it.",
+   "edition": "UBS Parallel Passage Database (2023) and OpenBible.info Bible Cross References (28 December 2026)",
+   "languages": [
+    "en"
+   ],
+   "coverage": {
+    "summary": "Hebrew Bible and Greek New Testament",
+    "verses": 29724
+   },
+   "attribution": "UBS Parallel Passage Database © 2023 United Bible Societies; Bible Cross References, OpenBible.info; verse numbers from STEPBible.org, Tyndale House Cambridge.",
+   "links": {
+    "made_by": [
+     "published"
+    ],
+    "reviewed": null,
+    "note": "Links are the two databases' own. A program renumbered and joined them."
+   },
+   "sources": [
+    {
+     "id": "stepbible",
+     "title": "STEPBible TAHOT and TAGNT",
+     "by": "Tyndale House Cambridge",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/STEPBible/STEPBible-Data",
+     "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+     "credit": "Data from STEPBible.org, Tyndale House Cambridge, CC BY 4.0",
+     "role": "Verse numbers only"
+    }
+   ]
+  },
+  {
+   "id": "who-is-he-v1",
+   "title": "Who is he: subjects and referents",
+   "category": "alignment",
+   "release": "who-is-he-v1",
+   "description": "Links from verbs, pronouns and pronoun suffixes to the words they refer to.",
+   "edition": "MACULA Hebrew (47db250) and MACULA Greek (8423afe) subject and referent annotations",
+   "languages": [
+    "hbo",
+    "arc",
+    "grc"
+   ],
+   "coverage": {
+    "summary": "Hebrew Bible and Greek New Testament"
+   },
+   "licenses": [
+    "CC-BY-SA-4.0"
+   ],
+   "license_note": "Corrected on December 30, 2026: the pack as a whole is distributed under CC BY-SA 4.0, as stated on the release page. The table \"reader\" gives word positions counted in Miqra according to the Masorah (Hebrew Wikisource, CC BY-SA 4.0). The original manifest label is retained unchanged for compatibility with existing apps. Source data keeps its original licenses.",
+   "attribution": "MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; Open Scriptures Hebrew Bible; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; word positions from Miqra according to the Masorah; Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0.",
+   "links": {
+    "made_by": [
+     "published"
+    ],
+    "reviewed": null,
+    "note": "Links are MACULA's own. A program renumbered them and left out those it could not place. The count is of links in MACULA's word ids."
+   },
+   "sources": [
+    {
+     "id": "macula-hebrew",
+     "title": "MACULA Hebrew Linguistic Datasets",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew/",
+     "version": "commit 47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc."
+    },
+    {
+     "id": "macula-greek",
+     "title": "MACULA Greek Linguistic Datasets",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-greek/",
+     "version": "commit 8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+     "credit": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022-2024 Biblica, Inc."
+    },
+    {
+     "id": "oshb",
+     "title": "Open Scriptures Hebrew Bible",
+     "by": "Open Scriptures",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/openscriptures/morphhb",
+     "version": "as included in MACULA Hebrew commit 47db250",
+     "credit": "Open Scriptures Hebrew Bible Project, CC BY 4.0",
+     "role": "Parts of speech"
+    },
+    {
+     "id": "sblgnt",
+     "title": "SBL Greek New Testament",
+     "by": "Society of Biblical Literature and Logos Bible Software",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Faithlife/SBLGNT",
+     "version": "as included in MACULA Greek commit 8423afe",
+     "credit": "SBL Greek New Testament. © 2010 Society of Biblical Literature and Logos Bible Software",
+     "role": "Word order and count; no text included"
+    },
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Hebrew Wikisource contributors, edited by Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "text used has sha256 1e4b313af509be64243886326d14a88b21567ae6c07c621d80590bde8ce1663e",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0",
+     "role": "Word and verse positions only; none of its words are included"
+    }
+   ]
+  },
+  {
+   "id": "rashi-v1",
+   "title": "Rashi on the Hebrew Bible",
+   "category": "commentary",
+   "release": "rashi-v1",
+   "packs": [
+    "rashi"
+   ],
+   "description": "Rashi's commentary, and the commentaries printed under his name, comment by comment, with English for part of it.",
+   "edition": "Rosenbaum and Silbermann (Genesis 1929, Exodus 1930), Sefaria Vocalized Edition, On Your Way, and Sefaria Community Translation; the edition of each book is listed in sources",
+   "languages": [
+    "he",
+    "en"
+   ],
+   "coverage": {
+    "summary": "All 39 books of the Hebrew Bible; some English in 28 of them",
+    "books": 39,
+    "comments": 28180
+   },
+   "attribution": "M. Rosenbaum and A. M. Silbermann; Sefaria and its contributors; On Your Way (mobile.tora.ws).",
+   "links": {
+    "made_by": [
+     "published"
+    ],
+    "reviewed": null,
+    "note": "Comments stand at the verses where Sefaria has them. No links were added."
+   },
+   "notes": [
+    "Rosenbaum and Silbermann is public domain in the United States; elsewhere the term may differ. See LICENSES.txt of the release."
+   ]
+  },
+  {
+   "id": "rashi-words-v1",
+   "title": "Rashi: the words of the verse each comment quotes",
+   "category": "alignment",
+   "release": "rashi-v1",
+   "packs": [
+    "rashi-words"
+   ],
+   "description": "For each of Rashi's headings found letter for letter in its verse, the positions of the words it quotes.",
+   "edition": "Positions in Miqra according to the Masorah, for the comments of rashi-v1",
+   "languages": [
+    "he"
+   ],
+   "coverage": {
+    "summary": "Headings that match their verse letter for letter, in the Hebrew Bible"
+   },
+   "attribution": "Miqra according to the Masorah, Hebrew Wikisource contributors, edited by Avi Kadish, from Sefaria.",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "A program matched the letters."
+   },
+   "sources": [
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Hebrew Wikisource contributors, edited by Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "text used has sha256 1e4b313af509be64243886326d14a88b21567ae6c07c621d80590bde8ce1663e",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0",
+     "role": "Word and verse positions only; none of its words are included"
+    }
+   ]
+  },
+  {
+   "id": "textual-notes-v1",
+   "title": "Notes on difficult readings",
+   "category": "commentary",
+   "release": "textual-notes-v1",
+   "description": "Competing readings where the text of the Hebrew Bible is uncertain, with the committee's choice, its confidence and its reasons.",
+   "edition": "Preliminary and Interim Report for the Hebrew Old Testament Text Project (HOTTP), English",
+   "languages": [
+    "en"
+   ],
+   "coverage": {
+    "summary": "4,515 notes on 3,848 verses of the Hebrew Bible",
+    "verses": 3848,
+    "notes": 4515
+   },
+   "attribution": "Preliminary and Interim Report for the Hebrew Old Testament Text Project (HOTTP) © United Bible Societies 1973-1980, 2003-2023.",
+   "links": {
+    "made_by": [
+     "published"
+    ],
+    "reviewed": null,
+    "note": "Notes stand at the verses the report gives, renumbered in the Ten Commandments."
+   },
+   "sources": [
+    {
+     "id": "hottp",
+     "title": "Preliminary and Interim Report for the Hebrew Old Testament Text Project (HOTTP)",
+     "by": "United Bible Societies",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/ubsicap/ubs-open-license/tree/main/HOTTP",
+     "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7, sha256 209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+     "credit": "HOTTP © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0"
+    },
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Hebrew Wikisource contributors, edited by Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "as it stood for the release of 2026-12-29; the release names no revision",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0",
+     "role": "Verse numbers only; none of its words are included"
+    }
+   ]
+  },
+  {
+   "id": "field-guide-v1",
+   "title": "Field guide to animals, plants and objects",
+   "category": "dictionary",
+   "release": "field-guide-v1",
+   "description": "Articles from three handbooks of the United Bible Societies, tied to the Hebrew and Greek words they are about.",
+   "edition": "UBS Animals, Plants and Trees, and Human-made Things in the Bible, v1.1 (2025), English",
+   "languages": [
+    "en",
+    "hbo",
+    "arc",
+    "grc"
+   ],
+   "coverage": {
+    "summary": "759 articles: 113 on animals, 140 on plants, 506 on man-made things",
+    "articles": 759
+   },
+   "attribution": "Animals in the Bible, Plants and Trees in the Bible, Human-made Things in the Bible, UBS Dictionary of Biblical Hebrew and UBS Dictionary of New Testament Greek © United Bible Societies; STEPBible.org, Tyndale House Cambridge; Open Antiquity 3D models v1.",
+   "links": {
+    "made_by": [
+     "published",
+     "automatic"
+    ],
+    "reviewed": null,
+    "note": "All verse references are the handbooks' own. A program confirmed those counted as automatic against the dictionaries or the verse; the others are only listed. Verse numbers were reviewed where Hebrew and English numbering differ."
+   }
+  },
+  {
+   "category": "alignment",
+   "id": "linked-hebrew-v1",
+   "title": "Linked word studies: Jonah",
+   "release": "linked-v1",
+   "description": "For each Hebrew word of Jonah: how the ancient versions render it, its dictionary entry, and the comments, notes and grammar on it.",
+   "edition": "Septuagint (Rahlfs 1935), Targum Jonathan, Clementine Vulgate, Brown-Driver-Briggs (1906), Ibn Ezra, Radak, Metzudat David and Metzudat Zion, and unfoldingWord notes and grammar",
+   "languages": [
+    "hbo",
+    "grc",
+    "arc",
+    "la",
+    "he",
+    "en"
+   ],
+   "coverage": {
+    "summary": "Jonah"
+   },
+   "attribution": "Every source is credited in sources and in ATTRIBUTION.md: Clear Bible / Biblica, Open Scriptures, Seth Kushniryk (Open Scriptorium), Sefaria, unfoldingWord, STEPBible.org, eBible.org, BibleAquifer and Lamp Bible.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Counts add up the links to versions, senses, comments, verses, tags and grammar. Claude (AI) made those counted as ai. No person has checked either kind. Each record in the files says how it was made."
+   },
+   "sources": [
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Hebrew Wikisource contributors, edited by Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "text used has sha256 1e4b313af509be64243886326d14a88b21567ae6c07c621d80590bde8ce1663e",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0",
+     "role": "Word and verse positions only; none of its words are included"
+    }
+   ],
+   "superseded_by": "linked-hebrew-v2",
+   "notes": [
+    "The Septuagint text comes by way of lxx-morph, which calls its digital edition public domain. The repository of that edition states CC BY-NC-SA 4.0. See REVIEW.md, item 1."
+   ]
+  },
+  {
+   "category": "alignment",
+   "id": "linked-hebrew-v2",
+   "title": "Linked word studies: Hebrew Bible",
+   "release": "linked-v2",
+   "description": "Word studies for every book of the Hebrew Bible, with the layers available for each: ancient versions, dictionary entries, commentaries, notes and grammar.",
+   "edition": "Septuagint (Rahlfs 1935), Targum Jonathan, Clementine Vulgate, Brown-Driver-Briggs (1906), Ibn Ezra, Radak, Metzudat David and Metzudat Zion, and unfoldingWord notes and grammar",
+   "languages": [
+    "hbo",
+    "grc",
+    "arc",
+    "la",
+    "he",
+    "en"
+   ],
+   "coverage": {
+    "summary": "All 39 books of the Hebrew Bible; ancient versions for the Twelve Prophets only; dictionary senses, Metzudat David and translation notes for Jonah only"
+   },
+   "attribution": "Every source is credited in sources and in ATTRIBUTION.md: Clear Bible / Biblica, Open Scriptures, Seth Kushniryk (Open Scriptorium), Sefaria, unfoldingWord, STEPBible.org, eBible.org, BibleAquifer and Lamp Bible.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Counts add up the links to versions, senses, comments, verses, tags and grammar. Claude (AI) made those counted as ai. No person has checked either kind. Each record in the files says how it was made."
+   },
+   "sources": [
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Hebrew Wikisource contributors, edited by Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "text used has sha256 1e4b313af509be64243886326d14a88b21567ae6c07c621d80590bde8ce1663e",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0",
+     "role": "Word and verse positions only; none of its words are included"
+    }
+   ],
+   "notes": [
+    "The Septuagint text comes by way of lxx-morph, which calls its digital edition public domain. The repository of that edition states CC BY-NC-SA 4.0. See REVIEW.md, item 1."
+   ]
+  },
+  {
+   "category": "alignment",
+   "id": "linked-greek-v1",
+   "title": "Linked word studies: Greek New Testament",
+   "release": "linked-greek-v1",
+   "description": "For each Greek word: its senses, the one it has in its verse, how it is usually rendered in the book, and the notes and grammar on it.",
+   "edition": "UBS Dictionary of New Testament Greek v1.1, unfoldingWord Translation Notes 93 and Greek Grammar 1.0, on the words of the SBLGNT",
+   "languages": [
+    "grc",
+    "en"
+   ],
+   "coverage": {
+    "summary": "All 27 books of the New Testament"
+   },
+   "attribution": "United Bible Societies; unfoldingWord; MACULA Greek Linguistic Datasets, Clear Bible / Biblica; SBLGNT © 2010 Society of Biblical Literature and Logos Bible Software; G. Abbott-Smith.",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "A program made the links by rule. No person has checked them."
+   },
+   "sources": []
+  },
+  {
+   "id": "atlas-levant-v2",
+   "title": "Relief map tiles of the Levant",
+   "category": "maps",
+   "release": "atlas-levant-v2",
+   "description": "Unlabeled relief map tiles in two zoom levels, at 61.4 and 30.7 metres to a pixel.",
+   "edition": "SRTMGL1 version 3 and Natural Earth 1:10m version 5.1.2",
+   "languages": [
+    "zxx"
+   ],
+   "coverage": {
+    "summary": "30.80 to 33.60 N, 33.03 to 37.79 E",
+    "bounds": [
+     33.03101,
+     30.8,
+     37.78899,
+     33.6
+    ],
+    "tiles": 524
+   },
+   "attribution": "Open Antiquity atlas, CC BY 4.0. NASA/USGS SRTM. Made with Natural Earth.",
+   "links": {
+    "made_by": [],
+    "reviewed": null,
+    "note": "No links."
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "release": "atlas-levant-v1",
+   "title": "Relief map tiles of the Levant, first release",
+   "superseded_by": "atlas-levant-v2",
+   "reason": "The tiles are distributed under ODbL 1.0; © OpenStreetMap contributors (https://www.openstreetmap.org/copyright). They also contain Copernicus DEM data under its own license. This catalog does not offer this superseded release. The release stays online for older apps.",
+   "problem_licenses": [
+    "ODbL 1.0",
+    "Copernicus DEM licence"
+   ]
+  }
+ ]
+}

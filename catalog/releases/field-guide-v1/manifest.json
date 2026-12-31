@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "field-guide",
+      "title": "Field guide to animals, plants and objects",
+      "file": "field-guide.sqlite.xz",
+      "url": "field-guide.sqlite.xz",
+      "sha256": "cdefd92aee8a460cdf1cf7a89d69d6dc0b7e0157018a737fdc3991254f249f34",
+      "size": 892956,
+      "unpacked_sha256": "ce6f8c3f3e611748618659c16e244289cc1d88c8f04ad3050aabc6d772885b49",
+      "unpacked": 4722688,
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

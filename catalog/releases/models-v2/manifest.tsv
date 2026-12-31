@@ -1,0 +1,282 @@
+slug	pack	strongs	lemmas	file	title	url	sha256	size	author	license	source_url
+ram	animals	H352	אַיִל	ram.usdz	Ram	ram.usdz	3f35533a821531504fcf7064e20eab1464a399cb283d2e24340a807b4afc3d46	2915839	rt699448	CC BY 4.0	https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2
+ewe	animals	H7716	שֶׂה	ewe.usdz	Ewe	ewe.usdz	25623dade7ea94d58f284c011ae2a3a5f1f626fbe2c4fc85bec9e424fc836477	2888950	rt699448	CC BY 4.0	https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca
+lamb	animals	H3532	כֶּבֶשׂ	lamb.usdz	Lamb	lamb.usdz	0ef9c1dd3b7532ae78187751dd5b4c0570b2c2d51a1f849e74d2be7aae3b8d3f	2693050	victorberdugo1	CC BY 4.0	https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf
+goat	animals	H5795	עֵז	goat.usdz	Goat	goat.usdz	de71180f6c7e25ca42d65d9704d87072ffa8a7254466ffde25fe35a9fc805119	2638568	GerardoA400	CC BY 4.0	https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59
+sheep	animals	H6629	צֹאן	sheep.usdz	Sheep	sheep.usdz	ec967051ed962ead729a583aa11b30a3ff75fccfaa503c4ece1c51b938b93f70	2880330	rt699448, victorberdugo1, GerardoA400	CC BY 4.0	https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2 https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59
+bull	animals	H6499	פָּר	bull.usdz	Bull	bull.usdz	cb9c1ef380a8271cdd58a2307268268c3050ade47f490dbfbb499f1f97ae1074	2543217	stealth86	CC BY 4.0	https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b
+cow	animals	H6510	פָּרָה	cow.usdz	Cow	cow.usdz	01ded931e75c8b5acb804b960a7dc8ebc77e14353174e53f92c2312010531086	2670974	Asheraf	CC BY 4.0	https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943
+calf	animals	H5695	עֵגֶל	calf.usdz	Calf	calf.usdz	fac1e91151741810c8f990a9b4da0373005d376784aba5585c07e6c8b1cd4bdc	2328520	shikimika	CC BY 4.0	https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d
+cattle	animals	H1241	בָּקָר	cattle.usdz	Cattle	cattle.usdz	c65cf2e0b06c917bddfeb80a7d51344a80792dece33a25c54fb30b92a7a5702f	2727357	stealth86, Asheraf, shikimika	CC BY 4.0	https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943 https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d
+donkey	animals	H2543	חֲמוֹר	donkey.usdz	Donkey	donkey.usdz	eb193fe468784aeba26c5c185ff4945159eda1571c7ba19805a1abbd9ff3ba0a	2502951	triaz686	CC BY 4.0	https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9
+horse	animals	H5483	סוּס	horse.usdz	Horse	horse.usdz	043300bcbb6ce78e22805b3fb4bc10ec32934461a67937a566bdc206ddb72fd8	2518307	SleepyPineapple	CC BY 4.0	https://sketchfab.com/3d-models/horse-e9f1f7d5684c4e8881eb24a1d57e71b3
+camel	animals	H1581	גָּמָל	camel.usdz	Camel	camel.usdz	9f580651b0cc4718939c357a89db5e3a247cf3b31a09afb968a6a4e4ea4d7529	2357823	omarme37	CC BY 4.0	https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98
+lion	animals	H738	אַרְיֵה	lion.usdz	Lion	lion.usdz	09268f50304153dc8fdd777b17884d187d489a86828742210459d2be3f736f28	2594404	kenchoo	CC BY 4.0	https://sketchfab.com/3d-models/lion-66be3258e2d64f32af2b73b2ecd47637
+vulture	animals	H5404	נֶשֶׁר	vulture.usdz	Vulture	vulture.usdz	ae0723e05b7afcad8247ff601734cd9cd57a88b878ae665342edff989fb2ff47	2110049	CeDRI	CC BY 4.0	https://sketchfab.com/3d-models/griffon-vulture-gyps-fulvus-2af94d00d668444b82ef2289c9d45dc6
+bear	animals	H1677	דֹּב	bear.usdz	Bear	bear.usdz	4a37f780a3dd32e852314d9ee3604a6fa39a7e06dd8d6daa3e53821462b3bbfc	2361990	WildMesh_3D	CC BY 4.0	https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1
+frog	animals	H6854	צְפַרְדֵּעַ	frog.usdz	Frog	frog.usdz	7cbad921b020962a6220c2c6316977b61d261b58ceaf0d648b4cf93e9dcf7c48	2043918	hafil.favas	CC BY 4.0	https://sketchfab.com/3d-models/realistic-green-frog-3d-model-cf509cdd94194a779898282f896915b6
+fox	animals	H7776	שׁוּעָל	fox.usdz	Fox	fox.usdz	48fd62a01d7fafe34b9f1b18011798d8782fe3e678c4ceffc6bd29a0262d33be	2071002	raven-woods	CC BY 4.0	https://sketchfab.com/3d-models/red-fox-3513a82e241f4033acc86b54c2e64bdf
+raven	animals	H6158	עֹרֵב	raven.usdz	Raven	raven.usdz	e733e05f84644e5c750324224a03c2cd625e855c0b6315a526307218f47e258f	1666379	clintonabbott.art	CC BY 4.0	https://sketchfab.com/3d-models/low-poly-crow-2e24c954890d4616adc990ba2fdf6c62
+dog	animals	H3611	כֶּלֶב	dog.usdz	Dog	dog.usdz	1e4590600f365867a6bee853490ac15147cdb9fc568d365ed7ff0215f271de72	2331127	Tim0	CC BY 4.0	https://sketchfab.com/3d-models/dog-a89b49b3d9c647a8805d8d5287f47f48
+dove	animals	H3123	יוֹנָה	dove.usdz	Dove	dove.usdz	2e12736c3e173893d467555815e87d538b6b681db767cac178de4aef8b49a487	1636585	nmcbc	CC BY 4.0	https://sketchfab.com/3d-models/pigeon-1-640af0b61ea9454da08d4b75cb6bb6ae
+deer	animals	H354	אַיָּל	deer.usdz	Deer	deer.usdz	d769c4f299a78f5cb96683ef8e2c8f6aee4da8ecbafaa602266e51462b4a8a04	2476277	rt699448	CC BY 4.0	https://sketchfab.com/3d-models/realistic-stag-deer-animal-3d-model-free-f27d14c45f2848059377cb9d7d35334f
+ibex	animals	H3277	יָעֵל	ibex.usdz	Ibex	ibex.usdz	72de82fb1bbecf3116a4207a49f238b0f1a1361b56813221ef6d4cc992abee69	2442545	yoshi2024-2025	CC BY 4.0	https://sketchfab.com/3d-models/nubian-ibex-4336a7f309cd40f3afbd9a8eff54ca4e
+nest	animals	H7064	קֵן	nest.usdz	Bird's nest	nest.usdz	bcc0ec26ba11ce421ec4f0705155f8cc4a9f362643d309df9a0521c1e48b9956	3088986	ANE Visual Dictionary	CC BY 4.0	
+hand	body_parts	H3027	יָד	hand.usdz	Hand	hand.usdz	be9949d8abe10404e4d519a7792d74b8bd7330d3dc727240e05309a2c4bb3554	2205529	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+foot	body_parts	H7272	רֶגֶל	foot.usdz	Foot	foot.usdz	daa535de58badae2120c358de7245d665cf802c5c2b531dc80ecc9037c67a0c7	2219977	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+head	body_parts	H7218	רֹאשׁ	head.usdz	Head	head.usdz	ee07ff8738dfc537c6a580cf18d41ec2dc3146a1bb2b838f67eb527c39697960	2758865	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+eye	body_parts	H5869	עַיִן	eye.usdz	Eye	eye.usdz	b1130ab5a2f727f79c42098d01b58374aeae94d7014b60054f5e20a0b11ee17f	2231079	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+ear	body_parts	H241	אֹזֶן	ear.usdz	Ear	ear.usdz	f5014eaf1dc4322872ea620a887e9e47b96a172ff8f7a53b0143691b728ee8fa	2353283	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+mouth	body_parts	H6310	פֶּה	mouth.usdz	Mouth	mouth.usdz	c8c3cf9ce4de33711c43320664a509edd0146ffecd22ee2fbe3c47490d9e2d45	2516328	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+heart	body_parts	H3820	לֵב	heart.usdz	Heart	heart.usdz	5cf176f8d0002de8b31fd8fee19161ae1cae1f92621eb7884b597777ade619f3	2498813	tinkerlane_studio	CC BY 4.0	https://sketchfab.com/3d-models/human-heart-realistic-anatomical-model-adb2c91ec8194b24b7ba431aa573a906
+bone	body_parts	H6106	עֶצֶם	bone.usdz	Bone	bone.usdz	c96a52ba4fd1f8589a32a9efb8f8a7474b378f9b96b43ada6bce4c9ffb652d3e	1929841	sebaualde	CC BY 4.0	https://sketchfab.com/3d-models/femur-ebeaa853101a46529556ac7782d23296
+arm	body_parts	H2220	זְרוֹעַ	arm.usdz	Arm	arm.usdz	6e8039af915f8a6430618f10774ef6eef15e280c4af5eb7c96be8a4e4b3d7b49	2238769	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+knee	body_parts	H1290	בֶּרֶךְ	knee.usdz	Knee	knee.usdz	dcad158b19428a129c3337fb331074025dc036c6b33caf02a335a6946d87b3a5	1953536	MakeHuman Community	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+road	landscapes	H1870	דֶּרֶךְ	road.usdz	Road	road.usdz	154b84e0670f156571d502640b1c887bc3bff6112e42e198e69487035325926e	4039559	ANE Visual Dictionary	CC BY 4.0	
+field	landscapes	H7704	שָׂדֶה	field.usdz	Field	field.usdz	4e85d6b12a313fa54b2bcb705f8971df13623126372617973ec926cfdf0ff683	4298575	ANE Visual Dictionary	CC BY 4.0	
+sea	landscapes	H3220	יָם	sea.usdz	Sea	sea.usdz	2973084951b05d1b8d0c856a9825091231026a80f72967cc2333336fcd0146b5	3447531	ANE Visual Dictionary	CC BY 4.0	
+wilderness	landscapes	H4057	מִדְבָּר	wilderness.usdz	Wilderness	wilderness.usdz	c13c844bdafcb3fe89106d621dc6791773635862248d7293429a938c286803d7	4748470	ANE Visual Dictionary	CC BY 4.0	
+plain	landscapes	H3603	כִּכָּר	plain.usdz	Plain	plain.usdz	cf99604d1005c38456d70a4cc42a7dc5d19d4977a93fbdbbc1a56f4c67a0cafd	4383876	ANE Visual Dictionary	CC BY 4.0	
+hill	landscapes	H1389	גִּבְעָה	hill.usdz	Hill	hill.usdz	c4fb30a2abb4a2baae2abc2a90fc0c0adb14930355be1e591aacfb9ab0cfa253	4754897	ANE Visual Dictionary	CC BY 4.0	
+river	landscapes	H5104	נָהָר	river.usdz	River	river.usdz	d639b3809ad6072fcb99f0e7fb4e428db89a30d43dfa3af593a7de2cac19e800	4585761	ANE Visual Dictionary	CC BY 4.0	
+garden	landscapes	H1588	גַּן	garden.usdz	Garden	garden.usdz	2f09bb5d4bd2685197631d54f379b4d97892ed9e40c3e177f5b9a53fce221a71	4671161	ANE Visual Dictionary	CC BY 4.0	
+vineyard	landscapes	H3754	כֶּרֶם	vineyard.usdz	Vineyard	vineyard.usdz	98e74398dd04c24c66fcfafa3f0778619ee14d0d888f8eee14a8eaba409039d0	4624227	ANE Visual Dictionary	CC BY 4.0	
+valley	landscapes	H6010	עֵמֶק	valley.usdz	Valley	valley.usdz	317153e256f9ee31839b6adeefea8acb31adca703889733579139a90538741cb	4493551	ANE Visual Dictionary	CC BY 4.0	
+mountain	landscapes	H2022	הַר	mountain.usdz	Mountain	mountain.usdz	7ca26761b455485fcb4611dfa19897ef10ebc0f1d72c57545649d770a8e5d504	4322966	ANE Visual Dictionary	CC BY 4.0	
+wadi	landscapes	H5158	נַחַל	wadi.usdz	Wadi	wadi.usdz	98988f17130ff8c033c3d27f93e0b22efa949c44a99337981b91eee58dcaf5cb	3076885	ANE Visual Dictionary	CC BY 4.0	
+waters	landscapes	H4325	מַיִם	waters.usdz	Waters	waters.usdz	0c112aad17b934a1851243e6a56aa2449cc523928dc0f20dbe0a01744048d9e4	4224563	ANE Visual Dictionary	CC BY 4.0	
+spring	landscapes	H4599	מַעְיָן	spring.usdz	Spring	spring.usdz	2100cd877dc7dfea87d78780557779c8731afe7f2464a672bd6287d5f633d134	2817157	ANE Visual Dictionary	CC BY 4.0	
+flood	landscapes	H3999	מַבּוּל	flood.usdz	Flood	flood.usdz	c7f493e1e8a2038e182e3512ff83e16cabc5b69e88261ec45a5932904e66e5b1	2230343	ANE Visual Dictionary	CC BY 4.0	
+cave	landscapes	H4631	מְעָרָה	cave.usdz	Cave	cave.usdz	b8c0f4662493fed71b9a058e0c1cb93f27b2ab6f9e04e0d100a923bf8897d965	2440112	ANE Visual Dictionary	CC BY 4.0	
+rock	landscapes	H6697	צוּר	rock.usdz	Rock	rock.usdz	f79fa0a5763271fdfe90e7a5a58b96eb1c5f490622e7457afe80a10a46f61c1c	2725511	ANE Visual Dictionary	CC BY 4.0	
+stone	landscapes	H68	אֶבֶן	stone.usdz	Stone	stone.usdz	d007ac1f2b02ea075d3392685dbf4f1cda856b5d9fb3a4fb0d328cc30d50cd8d	1813145	ANE Visual Dictionary	CC BY 4.0	
+stone_heap	landscapes	H1530	גַּל	stone_heap.usdz	Stone heap	stone_heap.usdz	a03026ec029bab3dbb3bb764c5e321e93fc279b649826a97a6adba4711ffeb7e	2428056	ANE Visual Dictionary	CC BY 4.0	
+moon	landscapes	H3394	יָרֵחַ	moon.usdz	Moon	moon.usdz	e61e07a522ba8e0d3b1f2aeefb8821e5778ba94d9dd80e518a5352184a7c28c9	2235999	ANE Visual Dictionary	CC BY 4.0	
+tent	objects	H168	אֹהֶל	tent.usdz	Tent	tent.usdz	635a55e53380b8312f5943c0d908a485ce50044f833f7f1f2fc0330a217b86f3	4821788	ANE Visual Dictionary	CC BY 4.0	
+oil_lamp	objects	H5216	נֵר	oil_lamp.usdz	Oil lamp	oil_lamp.usdz	7b9bf3bb8978caabeb9913bc721166058687eb433267e447ebe792d78dbddbe3	1803522	ANE Visual Dictionary	CC BY 4.0	
+water_jar	objects	H3537	כַּד	water_jar.usdz	Water jar	water_jar.usdz	4615ba6131ac6e0be6164389cd64189e98cb36eb88d7a01dc919878cb1136982	3353404	ANE Visual Dictionary	CC BY 4.0	
+bread	objects	H3899	לֶחֶם	bread.usdz	Bread	bread.usdz	1ad0e79454ed0baebc91b27445fd9c5ee47ceaa5af79b5ed89adaee4e5d7b174	2309927	ANE Visual Dictionary	CC BY 4.0	
+sword	objects	H2719	חֶרֶב	sword.usdz	Sword	sword.usdz	42b258fee576640b2de1b1ffc214eeed5a3db7376e97ebcc900b4eb837a48527	1186163	ANE Visual Dictionary	CC BY 4.0	
+bow	objects	H7198	קֶשֶׁת	bow.usdz	Bow	bow.usdz	c501ac7b80536a024e1cf51fe2ae21b83f2c01484c7f19ab2fbfa12f75040f79	3304209	ANE Visual Dictionary	CC BY 4.0	
+horned_altar	objects	H4196	מִזְבֵּחַ	horned_altar.usdz	Horned altar	horned_altar.usdz	37dc885ab3a838aec0a03c8e08caaefd44fe8b9d9fbbe8b6fe7ae3dfe28b25d6	2053408	ANE Visual Dictionary	CC BY 4.0	
+ark	objects	H8392	תֵּבָה	ark.usdz	Ark	ark.usdz	0cf804ae400aae13c253cabff026574add3122598abf2c185c866425c8761442	3947476	ANE Visual Dictionary	CC BY 4.0	
+lyre	objects	H3658	כִּנּוֹר	lyre.usdz	Lyre	lyre.usdz	1dbdb2803c46913b5f42fdc12f29cbe2aa798dff768c0bbed9738b7b4edd1b14	3184120	ANE Visual Dictionary	CC BY 4.0	
+sandal	objects	H5275	נַעַל	sandal.usdz	Sandals	sandal.usdz	dc4548c12ca49822edf366fdd5bc2eaadf209e59ace9077c185841d5299f4139	1777074	ANE Visual Dictionary	CC BY 4.0	
+cup	objects	H3563	כּוֹס	cup.usdz	Cup	cup.usdz	6ff081b155e6bf7ebe20b96b321a97480186e4da56dce8e8b5dc87faf6c35b58	1491224	ANE Visual Dictionary	CC BY 4.0	
+wheel	objects	H212	אוֹפָן	wheel.usdz	Chariot wheel	wheel.usdz	42588c58de793a632d9ab36194139275f743b7f84336c50384719a376b3039c3	2675693	ANE Visual Dictionary	CC BY 4.0	
+signet_ring	objects	H2885	טַבַּעַת	signet_ring.usdz	Signet ring	signet_ring.usdz	eac50325d1a92cc95a4ef8bf3b00ed888dc19bb53bec06f32c8eda18bf49faa7	1032266	ANE Visual Dictionary	CC BY 4.0	
+scroll	objects	H4039	מְגִלָּה	scroll.usdz	Scroll	scroll.usdz	f0c953504137d8f4ad88787ea96454fb37427e15a2afdcdfb590304d2a84c3df	746129	ANE Visual Dictionary	CC BY 4.0	
+shofar	objects	H7782	שׁוֹפָר	shofar.usdz	Shofar	shofar.usdz	496457298a13d93049582de76859ffc898f1835a5b7693b3c009892ad31a96e5	1305152	ANE Visual Dictionary	CC BY 4.0	
+throne	objects	H3678	כִּסֵּא	throne.usdz	Throne	throne.usdz	d81a67e14f4ae0051ec7afa9503d01c1215ecff3f9a2da1d10bf093995008c3d	4192562	ANE Visual Dictionary	CC BY 4.0	
+man	people	H376	אִישׁ	man.usdz	Man	man.usdz	0ed63ec91bb11ff04f2b13049c129de855b131ec614f9eb324e2473b32340081	2382212	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+woman	people	H802	אִשָּׁה	woman.usdz	Woman	woman.usdz	a5feab0e44f355896f5932c1a583eb292edb124fa48ed769372571c59b718f1b	2403462	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+king	people	H4428	מֶלֶךְ	king.usdz	King	king.usdz	d174d03dd9ab6742718f8b69d5d397a94ceafc50bb13ed66272611ddcbc55cbd	2845177	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+priest	people	H3548	כֹּהֵן	priest.usdz	Priest	priest.usdz	0e84827d3ed963306c4de2715af16d538844996356f30868d5df0cf53b703920	2482912	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+servant	people	H5650	עֶבֶד	servant.usdz	Servant	servant.usdz	600ab8589f40dfa37865cb8994b0328b49d164ec49d23d97ab63865f90162160	2240725	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+prophet	people	H5030	נָבִיא	prophet.usdz	Prophet	prophet.usdz	8ecfb9449b20c7cc6194897d79bf8424b41c5e16464d6372f5930e2bbb872424	2612658	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+shepherd	people	H7462	רֹעֶה	shepherd.usdz	Shepherd	shepherd.usdz	8a6ba65373e869981dc0e5bdbb3a30040ffd31bac6a5a441b7fa19d4dfe74acc	2584848	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+elder	people	H2205	זָקֵן	elder.usdz	Elder	elder.usdz	b38b424c437f7564d48e01abea9fba2d0d3a31ec35d3084e3de9258c01aed7d0	2549028	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+youth	people	H5288	נַעַר	youth.usdz	Youth	youth.usdz	f8f27f5b83c064d5f93febecd6900cec2e7ad62bf0c8e0a6958237d32b97338d	2182585	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+warrior	people	H1368	גִּבּוֹר	warrior.usdz	Warrior	warrior.usdz	80e9591148151bd723d7947492bcd5666821fa9e1646fbdd3a4bdb038fb94de2	2423006	MakeHuman Community / project scripts	CC0 1.0	https://static.makehumancommunity.org/mpfb.html
+tree	plants	H6086	עֵץ	tree.usdz	Tree	tree.usdz	dbba221ca255f076473d203cfe516d099c39e788754ca92e7aac86b088607c7b	4537356	ANE Visual Dictionary	CC BY 4.0	
+great_tree	plants	H436	אֵלוֹן	great_tree.usdz	Great Tree	great_tree.usdz	b6c4fba757dd1eb9b29324a518ee2771d40d0c15eb0366fb0e0021319f11656e	4602711	ANE Visual Dictionary	CC BY 4.0	
+cedar	plants	H730	אֶרֶז	cedar.usdz	Cedar	cedar.usdz	a071b552d1ea0fb2545c7b70355830556aa7cec33dfb6bb230a029d0ea1312d0	4629219	ANE Visual Dictionary	CC BY 4.0	
+cypress	plants	H1265	בְּרוֹשׁ	cypress.usdz	Cypress	cypress.usdz	50177028b96ce68b2966326daf59159813ee04b406c13afb0dd855db9083f7f2	3739503	ANE Visual Dictionary	CC BY 4.0	
+acacia	plants	H7848	שִׁטָּה	acacia.usdz	Acacia tree	acacia.usdz	a8137178f4c7bc50f1fe8a35a43e398fba08f4c057dea46baa15ee169ae0b67b	4796091	ANE Visual Dictionary	CC BY 4.0	
+tamarisk	plants	H815	אֵשֶׁל	tamarisk.usdz	Tamarisk	tamarisk.usdz	f134e8adee769d23911719dfa8db712d1be0a5ef9ba39712e9912a23b59ba562	3886155	ANE Visual Dictionary	CC BY 4.0	
+terebinth	plants	H424	אֵלָה	terebinth.usdz	Terebinth	terebinth.usdz	d8a7f1c08338f3f587ee5b464bd487aeb5ad5f7d3e2399d287afaab38388a594	4562077	ANE Visual Dictionary	CC BY 4.0	
+olive	plants	H2132	זַיִת	olive.usdz	Olive	olive.usdz	151da9aeea3ef11ca6bb1e35fb5547fad3d8e2fceb2cd0261eb5457dff148f55	1049512	ANE Visual Dictionary	CC BY 4.0	
+fig	plants	H8384	תְּאֵנָה	fig.usdz	Fig	fig.usdz	9cf189a125b4d938614d3e5f8c62ca51c1ce674bf5707dbc0fa0961d27e24365	2777153	ANE Visual Dictionary	CC BY 4.0	
+almond	plants	H8247	שָׁקֵד	almond.usdz	Almond branch	almond.usdz	292f8dfa05591305e7218653613bd2f49c56557c492e4656a438df8cf638ca78	2616416	ANE Visual Dictionary	CC BY 4.0	
+pomegranate	plants	H7416	רִמּוֹן	pomegranate.usdz	Pomegranate	pomegranate.usdz	8efbd4e2ab8226b4188efdd89937ae3dfc9d35306a9d0f3b2e23aa8b972f6943	1972387	ANE Visual Dictionary	CC BY 4.0	
+vine	plants	H1612	גֶּפֶן	vine.usdz	Vine	vine.usdz	4b7a1ad494c353965841c4f00ccfc1d118e85b5bd04b21c808a331e7b632ec4b	4174259	ANE Visual Dictionary	CC BY 4.0	
+forest	plants	H3293	יַעַר	forest.usdz	Forest	forest.usdz	b76e8e36179a27cb09df1a02a28482f62d9cc685e671b1fcf9d6fe5f04ab258b	2893779	ANE Visual Dictionary	CC BY 4.0	
+reed	plants	H7070	קָנֶה	reed.usdz	Reed	reed.usdz	97e6bcc6fe49c65fcd0364fd252d9f514fd1500a2503ecb0d733a3718f4430c8	3650805	ANE Visual Dictionary	CC BY 4.0	
+broom_plant	plants	H7574	רֶתֶם	broom_plant.usdz	Broom plant	broom_plant.usdz	e86ee1a73a11a41647fc3f0f9d2ecf3492d3ec1192a62ca90b32b6d2c6003650	4495404	ANE Visual Dictionary	CC BY 4.0	
+thornbush	plants	H6975	קוֹץ	thornbush.usdz	Thornbush	thornbush.usdz	f3582a42ae2270cce7352f70784363e250cc46dd17846129480797032814d44b	2833130	ANE Visual Dictionary	CC BY 4.0	
+gourd	plants	H6498	פַּקֻּעָה	gourd.usdz	Wild gourds	gourd.usdz	d3f271ea7ba28b7380ae36dac030e667560bdbbc17917a13eae393190a170b73	2549004	ANE Visual Dictionary	CC BY 4.0	
+hyssop	plants	H231	אֵזוֹב	hyssop.usdz	Hyssop	hyssop.usdz	4755805286b41e03204525b34ac5670b56d7d3b240f822bcf6c7699f80e2a1d1	2441364	ANE Visual Dictionary	CC BY 4.0	
+herb	plants	H6212	עֵשֶׂב	herb.usdz	Herb	herb.usdz	b5926b2d1b6824a2e19e43e8533335012165be3256d2b8966acc2c107c2e2ff6	2336315	ANE Visual Dictionary	CC BY 4.0	
+greenery	plants	H3418	יֶרֶק	greenery.usdz	Greenery	greenery.usdz	e30f166199408301efa59490a5dd0e6ceec781b4909397986d664392bc23a52f	1951603	ANE Visual Dictionary	CC BY 4.0	
+blossom	plants	H6525	פֶּרַח	blossom.usdz	Blossom	blossom.usdz	ac15fbf602d245f6a33836690084676a6b1f5fe4f038f60d0dde8cde43132b94	2488570	ANE Visual Dictionary	CC BY 4.0	
+mandrakes	plants	H1736	דּוּדַי	mandrakes.usdz	Mandrakes	mandrakes.usdz	e2f3672cdd67b7a977f8f726d0bb2fed28d3dbc2d7385cde6be85ae81c6f552a	1732988	ANE Visual Dictionary	CC BY 4.0	
+plot	plants	H2513	חֶלְקָה	plot.usdz	Plot	plot.usdz	075ceae1ebd4c6edcf053b821e7866a401f28bf480549386c95a8cfcb08507b4	2345888	ANE Visual Dictionary	CC BY 4.0	
+wheat	food	H2406	חִטָּה	wheat.usdz	Wheat	wheat.usdz	0ccb398e65378fa23c3d0d09ed23095e22b386374c917a2f596e15ea69343e81	2893739	ANE Visual Dictionary	CC BY 4.0	
+barley	food	H8184	שְׂעֹרָה	barley.usdz	Barley	barley.usdz	11994913f65820cec98c57aad3610a2acec619755451fecbbf1fec0a199cffc4	2663120	ANE Visual Dictionary	CC BY 4.0	
+ear_of_grain	food	H7641	שִׁבֹּלֶת	ear_of_grain.usdz	Ear of grain	ear_of_grain.usdz	55523eb9c4ecd69a78d6749d9f15e769fa5e342946c8f7d2a7acb4886aba59ae	2023389	ANE Visual Dictionary	CC BY 4.0	
+sheaf	food	H485	אֲלֻמָּה	sheaf.usdz	Sheaf	sheaf.usdz	76d83dc5da21b15d83678c81979dd31abd2f4f46a18931c91c1b90d15f4d1f2b	2920487	ANE Visual Dictionary	CC BY 4.0	
+harvest	food	H7105	קָצִיר	harvest.usdz	Harvest	harvest.usdz	edad688fbda140b1a123329ec2a301ebeae0028cc733dd6156b1fab43043fa7d	2826845	ANE Visual Dictionary	CC BY 4.0	
+straw	food	H8401	תֶּבֶן	straw.usdz	Straw	straw.usdz	d92ad64dd0dbc91f8f2a5460b9aab90d77d3a3c196922ed7cd5363571b89c5bb	2842382	ANE Visual Dictionary	CC BY 4.0	
+seed	food	H2233	זֶרַע	seed.usdz	Seed	seed.usdz	13175809f13f7b54353efecc3910c68990cc0e5d5661e9764e47ee4c53cd5c31	2372819	ANE Visual Dictionary	CC BY 4.0	
+fruit	food	H6529	פְּרִי	fruit.usdz	Fruit	fruit.usdz	62908eb35c1f99812eace0f1701b394e005782400e77e358aa722ef303a4ea9a	2442492	ANE Visual Dictionary	CC BY 4.0	
+grapes	food	H6025	עֵנָב	grapes.usdz	Grapes	grapes.usdz	515d7cd9f7c57df6ff0764d60e539ee1a09dbeeab705c9e5c6ea97a02e1cf5b7	1945559	ANE Visual Dictionary	CC BY 4.0	
+lentils	food	H5742	עֲדָשָׁה	lentils.usdz	Lentils	lentils.usdz	df3b85588f3b4706b6a51c434713377607ba8f81d0e03182ceecf2fd1f009349	2469480	ANE Visual Dictionary	CC BY 4.0	
+leek	food	H2682	חָצִיר	leek.usdz	Leeks	leek.usdz	f01ef389f1a81cf314a34d46d133bc18da4024c42477fb015b9a582694bfaf5c	2063518	ANE Visual Dictionary	CC BY 4.0	
+raisins	food	H6778	צִמּוּקִים	raisins.usdz	Raisins	raisins.usdz	8a0014a18b355b605ea5ca8aad8111a492adf2907af6d7bf35c3680ee5b041d2	2470224	ANE Visual Dictionary	CC BY 4.0	
+roasted_grain	food	H7039	קָלִי	roasted_grain.usdz	Roasted Grain	roasted_grain.usdz	3365f9f5eccdbe07d94530c1f2cccb9cc57522411b7ab40211f8050e9a21918a	2128642	ANE Visual Dictionary	CC BY 4.0	
+flour	food	H7058	קֶמַח	flour.usdz	Flour	flour.usdz	d67a81c76220ddb69b129525c5eed370b0386b1afae31a79a0cea15f56fb1b8e	1185762	ANE Visual Dictionary	CC BY 4.0	
+food	food	H400	אֹכֶל	food.usdz	Food	food.usdz	86ca737892d00dd92bd1b427496a357fe0b83a360fc41176becde22f6cc8026b	2383006	ANE Visual Dictionary	CC BY 4.0	
+stew	food	H5138	נָזִיד	stew.usdz	Stew	stew.usdz	14e81df7c45810e86e4823b62dedd400e7d710b71f1c016528c471839f006c75	2025202	ANE Visual Dictionary	CC BY 4.0	
+honey	food	H1706	דְּבַשׁ	honey.usdz	Honey	honey.usdz	8704803072e1d702635f33f23d2371b2e09c2e213598cdff0b3219821c723206	2464444	ANE Visual Dictionary	CC BY 4.0	
+milk	food	H2461	חָלָב	milk.usdz	Milk	milk.usdz	0e86badd4db1d533309b746b00e9d43119f5d35e555be77e700e4179384360dd	1611710	ANE Visual Dictionary	CC BY 4.0	
+wine	food	H3196	יַיִן	wine.usdz	Wine	wine.usdz	238fa9a6ab9ae4163b5f9fa7df659bd0d910dda5db397e7275ba3a8abb907c1f	1267967	ANE Visual Dictionary	CC BY 4.0	
+oil	food	H8081	שֶׁמֶן	oil.usdz	Olive oil	oil.usdz	3759b607c389d335b15b28465cc67c27903903ccd386af83819aab0124a31e86	1003619	ANE Visual Dictionary	CC BY 4.0	
+salt	food	H4417	מֶלַח	salt.usdz	Salt	salt.usdz	c18bac3bc14f56114ce7748127383c86c32b0c02c801cca72820656cf85e121c	2340609	ANE Visual Dictionary	CC BY 4.0	
+city	buildings	H5892	עִיר	city.usdz	City	city.usdz	729fc0f56c51b34b1ea8d9161373f2fe40a782a39f769c1368000aeeb3e44bb7	4652965	ANE Visual Dictionary	CC BY 4.0	
+house	buildings	H1004	בַּיִת	house.usdz	House	house.usdz	dff67bb325921c1549e29fbedb2938d4e1170b95641e8cf35dd7420df8ab0695	4789241	ANE Visual Dictionary	CC BY 4.0	
+tower	buildings	H4026	מִגְדָּל	tower.usdz	Tower	tower.usdz	357279e218cd1e47e4c3eff3fcb7a0c8ffbe3dffc4869ffcf11ec95fd8d71a78	1459379	ANE Visual Dictionary	CC BY 4.0	
+fortress	buildings	H4013	מִבְצָר	fortress.usdz	Fortress	fortress.usdz	6223ca3f3f93e3724c254f8c0c0b9f3990a2e8435b903f535145d9d114a02202	2506995	ANE Visual Dictionary	CC BY 4.0	
+city_wall	buildings	H2346	חוֹמָה	city_wall.usdz	City Wall	city_wall.usdz	1ce9f4fd899059188425aadf342bef39244e6510a97bf5502fce7a54a26b1863	2641230	ANE Visual Dictionary	CC BY 4.0	
+gate	buildings	H8179	שַׁעַר	gate.usdz	City gate	gate.usdz	dcbf77d50945c6013edea66cdb9b1afc0d9832816584319fd7063757e780a02f	2606911	ANE Visual Dictionary	CC BY 4.0	
+wall	buildings	H7023	קִיר	wall.usdz	Wall	wall.usdz	8a0e9247c0fc48cfb8299cc3efe9a67315372b5debd581954bd81d3fbeca520a	1153572	ANE Visual Dictionary	CC BY 4.0	
+door	buildings	H1817	דֶּלֶת	door.usdz	Door	door.usdz	fc2d778f1b687250f25756336c309d2f5c2a30a6f3bd72252ee1335a6f3024ee	2228187	ANE Visual Dictionary	CC BY 4.0	
+doorway	buildings	H6607	פֶּתַח	doorway.usdz	Doorway	doorway.usdz	846954d0e57475cee59b8ca48d58eb95418d3e760c9d91cdfc92eb7f9920ac62	1343889	ANE Visual Dictionary	CC BY 4.0	
+window	buildings	H2474	חַלּוֹן	window.usdz	Window	window.usdz	b63a5cd664f2123263bdb31c7df8f837c7a4b7ba7ab235f6040a877fc83b7905	1942631	ANE Visual Dictionary	CC BY 4.0	
+roof	buildings	H1406	גָּג	roof.usdz	Roof	roof.usdz	92dac6baf0137e118dfe95669e021dc0441c1ddbbe8f3e405bdc53a316e4b2d4	1601521	ANE Visual Dictionary	CC BY 4.0	
+room	buildings	H2315	חֶדֶר	room.usdz	Room	room.usdz	a5b5dffb404dd51603a2b5259e077ab8cb2275891c13f785a9067ea800a4a98c	1137057	ANE Visual Dictionary	CC BY 4.0	
+upper_room	buildings	H5944	עֲלִיָּה	upper_room.usdz	Upper Room	upper_room.usdz	63dcf4eabfb61e50712d59939f85eacf0e57378782186d885dd2e83ea46862da	1746970	ANE Visual Dictionary	CC BY 4.0	
+street	buildings	H2351	חוּץ	street.usdz	Street	street.usdz	cac71aa9f7a07f1aa020631ef6e4dd1e43d15af03c69401dc0c23ab4a92df710	1646346	ANE Visual Dictionary	CC BY 4.0	
+courtyard	buildings	H2691	חָצֵר	courtyard.usdz	Courtyard	courtyard.usdz	82ea13cfcc63b834d926fe2ce43d5eb9ca9558f0bc6467b34c0bce455cbc41c8	1318400	ANE Visual Dictionary	CC BY 4.0	
+storehouse	buildings	H214	אוֹצָר	storehouse.usdz	Storehouse	storehouse.usdz	8419aa3bc21b62c875244530b14f4b2b3fe0e1e2598b8e1c314ed0d97e4a6fc2	2121235	ANE Visual Dictionary	CC BY 4.0	
+prison	buildings	H5470	סֹהַר	prison.usdz	Prison	prison.usdz	57dcc63821990b73c574c8181c5867022241b9d11947ffc9ab005d52917a3306	1627492	ANE Visual Dictionary	CC BY 4.0	
+stall	buildings	H723	אֻרְוָה	stall.usdz	Stall	stall.usdz	7e8ffd6428ca684ea027d1c16ebfd3c96e5ae1adf329ff9861f2f21a9694a097	2377443	ANE Visual Dictionary	CC BY 4.0	
+booth	buildings	H5521	סֻכָּה	booth.usdz	Booth	booth.usdz	92ac043aeac798d652311a59b75cdcd3dc7107031cb4829bc5ea64f9721d3388	2880412	ANE Visual Dictionary	CC BY 4.0	
+camp	buildings	H4264	מַחֲנֶה	camp.usdz	Camp	camp.usdz	559f1acf1cc6a669287a82567f567dcd65d4a3d59a71462e777aea7462f3b223	1745895	ANE Visual Dictionary	CC BY 4.0	
+tomb	buildings	H6913	קֶבֶר	tomb.usdz	Tomb	tomb.usdz	70a1ef9dbdc5ff5bacacf9b6a63c3519fdcc89a3f3a6a38dcf7989c62b6981fa	2373756	ANE Visual Dictionary	CC BY 4.0	
+gravestone	buildings	H6725	צִיּוּן	gravestone.usdz	Grave marker	gravestone.usdz	8ef58b946820f203de239d92a9a7c35e6f592681367cf36a2c09dc38d0f7bf8b	1929686	ANE Visual Dictionary	CC BY 4.0	
+siege_ramp	buildings	H5550	סֹלְלָה	siege_ramp.usdz	Siege Ramp	siege_ramp.usdz	9565ed9184f2ff1c3c0b9f585cf2155933942252069eb58f8e8f2ea0f38aa6ef	2756663	ANE Visual Dictionary	CC BY 4.0	
+steps	buildings	H4609	מַעֲלָה	steps.usdz	Steps	steps.usdz	d187b9373281b65421ec2f06179ff7bece6f38954b1bbdd22e52e856bed464e1	2756069	ANE Visual Dictionary	CC BY 4.0	
+ladder	buildings	H5551	סֻלָּם	ladder.usdz	Ladder	ladder.usdz	3046fef1590d835354cc26cf72a1ce45b2af3cbd7652c2db314f6372ccf18316	2229641	ANE Visual Dictionary	CC BY 4.0	
+floor	buildings	H7172	קַרְקַע	floor.usdz	Floor	floor.usdz	62c9875e3989c46f8d4944aea66a8c41055017c3cf0bd333ac0fc542254adeb4	1921300	ANE Visual Dictionary	CC BY 4.0	
+pillar	buildings	H5982	עַמּוּד	pillar.usdz	Pillar	pillar.usdz	01bc275068fb808976a8443731d55059184329a2ff3ba4cb18388705bfcb08d4	2390015	ANE Visual Dictionary	CC BY 4.0	
+pool	buildings	H1295	בְּרֵכָה	pool.usdz	Pool	pool.usdz	3ea089ab4d59df666dd4c5f8708e76d7555c416995743f97be4ec26f1e6976a6	1784921	ANE Visual Dictionary	CC BY 4.0	
+conduit	buildings	H8585	תְּעָלָה	conduit.usdz	Conduit	conduit.usdz	b85a88d8c65f8a58e939c75352092565c4d8461a6805c7bd14a78a41db711671	2772600	ANE Visual Dictionary	CC BY 4.0	
+kiln	buildings	H3536	כִּבְשָׁן	kiln.usdz	Kiln	kiln.usdz	40f0e6c8c2ca8f66482ba247d19fdb4fa3a161fbfae0b803dd8db94deedaf88a	2341758	ANE Visual Dictionary	CC BY 4.0	
+bricks	buildings	H3843	לְבֵנָה	bricks.usdz	Bricks	bricks.usdz	c2e086a938a9175225ef2359a57b32b0f65d586d16b6292c97b7c9fc3252f468	2990800	ANE Visual Dictionary	CC BY 4.0	
+brick_mold	buildings	H4404	מַלְבֵּן	brick_mold.usdz	Brick mold	brick_mold.usdz	0260607f88ac4796dc29b9ca644997d28e9809bd15872fcf27b7fef5962c07c5	1359983	ANE Visual Dictionary	CC BY 4.0	
+hewn_stone	buildings	H1496	גָּזִית	hewn_stone.usdz	Hewn Stone	hewn_stone.usdz	55009e3d9add4c181abbae1de6bd6e1d16126fded33247568295b58383ade5a1	2025380	ANE Visual Dictionary	CC BY 4.0	
+bar	buildings	H1280	בְּרִיחַ	bar.usdz	Bar	bar.usdz	696856ef80aa3fcae500ecfba483a1a43af946b5bae6b12dc110e20697170ad6	1697764	ANE Visual Dictionary	CC BY 4.0	
+key	buildings	H4668	מַפְתֵּחַ	key.usdz	Key	key.usdz	ef2ec9a488dffac354f5f799993417bd4d4fc66f489ccc3735d9c6655e721d7c	814648	ANE Visual Dictionary	CC BY 4.0	
+well	farm	H875	בְּאֵר	well.usdz	Well	well.usdz	2ae2396d01f7a6bbffc9a829751e477cf8dd631049b145b1494aeaa0ab3d250f	4342890	ANE Visual Dictionary	CC BY 4.0	
+cistern	farm	H953	בּוֹר	cistern.usdz	Cistern	cistern.usdz	5426130a6ab20760174fea659d20c6a5105fd822704de13e59c9f7d2dca0f412	2370481	ANE Visual Dictionary	CC BY 4.0	
+trough	farm	H8268	שֹׁקֶת	trough.usdz	Watering trough	trough.usdz	762d289665bd6ae7d381e59afc07ebcad68775afcd0bad1377f5893709efbebc	1773344	ANE Visual Dictionary	CC BY 4.0	
+sheepfold	farm	H1448	גְּדֵרָה	sheepfold.usdz	Sheepfold	sheepfold.usdz	68aaae7c6357f35be7580d6d3d654a8cb3735457c0d99e2952b621d6ad02ad87	2935094	ANE Visual Dictionary	CC BY 4.0	
+threshing_floor	farm	H1637	גֹּרֶן	threshing_floor.usdz	Threshing floor	threshing_floor.usdz	fd9cf0fd888147f13f00a4f1a65f861251a2582e29c7ee4bbc0c4bdd316c7fc8	2204788	ANE Visual Dictionary	CC BY 4.0	
+winepress	farm	H3342	יֶקֶב	winepress.usdz	Winepress	winepress.usdz	2f2844260d3b9772244d02b11125c346d7fed7e5a400c097493a5ab88d85595d	1781724	ANE Visual Dictionary	CC BY 4.0	
+yoke	farm	H5923	עֹל	yoke.usdz	Yoke	yoke.usdz	45a6c86eaf68ea33fa810b376b559f34c08340963db6bce1b87f6d8fa366f4d1	1101108	ANE Visual Dictionary	CC BY 4.0	
+plowshare	farm	H4281	מַחֲרֵשָׁה	plowshare.usdz	Plowshare	plowshare.usdz	c057f3fd86b36447663e0f48032644c84e5f04aa617126da6835c56eb5241e6d	982278	ANE Visual Dictionary	CC BY 4.0	
+goad	farm	H1861	דָּרְבָן	goad.usdz	Ox goad	goad.usdz	dc7b1bfcc66eccaffa19dd3e1385ed217a2a27406f161008e1cb8a78fc907c5e	639363	ANE Visual Dictionary	CC BY 4.0	
+sickle	farm	H4038	מַגָּל	sickle.usdz	Sickle	sickle.usdz	6ac90998a3968120d0a50ea29d2fd3ad676e1b029560aa2ada06094e4d9b2aa7	854811	ANE Visual Dictionary	CC BY 4.0	
+threshing_sledge	farm	H4173	מוֹרַג	threshing_sledge.usdz	Threshing sledge	threshing_sledge.usdz	5a47fc92298a9c317ce9e38af923adf7ccf4c8ec24efa8ab7c338bb2b35bdadb	1785874	ANE Visual Dictionary	CC BY 4.0	
+fieldstone_altar	sanctuary	H4196	מִזְבֵּחַ	fieldstone_altar.usdz	Fieldstone altar	fieldstone_altar.usdz	b4dea6f2ab037646e5e61492d3105cc76d2a4067213d817d9f9d534d15efc3c8	2104288	ANE Visual Dictionary	CC BY 4.0	
+high_place	sanctuary	H1116	בָּמָה	high_place.usdz	High Place	high_place.usdz	fea4612b472230ea2a4a35a2dc5714f259d38e61c319dc827170bbf4ae5943c0	2430723	ANE Visual Dictionary	CC BY 4.0	
+standing_stone	sanctuary	H4676	מַצֵּבָה	standing_stone.usdz	Standing stone	standing_stone.usdz	14af367df1ccfd390733fb5d91aaf601abe6c2ba00c050d48208957ee66d03c0	1572258	ANE Visual Dictionary	CC BY 4.0	
+temple	sanctuary	H1964	הֵיכָל	temple.usdz	Temple	temple.usdz	7d50c39b5f892d23d60557987b4d966eec17c869ec7ee31a5080d63f1b369c1b	2699647	ANE Visual Dictionary	CC BY 4.0	
+portico	sanctuary	H197,H361	אוּלָם,אֵילָם	portico.usdz	Portico	portico.usdz	9298ee7ffe3958a3ba880d7cb3fb31735b38de716ef725c144a1136b97afa73e	1711581	ANE Visual Dictionary	CC BY 4.0	
+capital	sanctuary	H3805	כֹּתֶרֶת	capital.usdz	Capital	capital.usdz	5dee9250b04ce3a452d255ee1cf236e2bc81f698c317fa718fa1db3a8ac16034	1931183	ANE Visual Dictionary	CC BY 4.0	
+inner_sanctuary	sanctuary	H1687	דְּבִיר	inner_sanctuary.usdz	Inner Sanctuary	inner_sanctuary.usdz	b660c0a5c0ae1459a97ad26228f5eb5e9ae62bc4b668ec885da8982a9b15e1be	1436721	ANE Visual Dictionary	CC BY 4.0	
+side_chambers	sanctuary	H6763	צֵלָע	side_chambers.usdz	Side Chambers	side_chambers.usdz	957afb5d09ff4bde2d81d97fee39109a9a25ffa74bb1dc9c205c2ac377ee8888	2104470	ANE Visual Dictionary	CC BY 4.0	
+network	sanctuary	H7639	שְׂבָכָה	network.usdz	Network	network.usdz	d3eebf7d9991d90e407c6537461fc2717d73a9b629b48b369762ac7143a8acaa	2412207	ANE Visual Dictionary	CC BY 4.0	
+palm_ornament	sanctuary	H8561	תִּמֹרָה	palm_ornament.usdz	Palm Ornament	palm_ornament.usdz	177414c48483d3d141dd5275ae19684818b37d3d32b559ce9fe82548bc5b3280	2174456	ANE Visual Dictionary	CC BY 4.0	
+lampstand	sanctuary	H4501	מְנוֹרָה	lampstand.usdz	Lampstand	lampstand.usdz	5853269c04e8f618f539e2feb000979145ca47656927d24b41f9380c157b54d2	2202135	ANE Visual Dictionary	CC BY 4.0	
+laver	sanctuary	H3595	כִּיּוֹר	laver.usdz	Laver	laver.usdz	4d9e62d554f5c26acde425c352e78016aa000361c8e6625951c0dc1996085415	2646848	ANE Visual Dictionary	CC BY 4.0	
+wheeled_stand	sanctuary	H4350	מְכוֹנָה	wheeled_stand.usdz	Wheeled Stand	wheeled_stand.usdz	c22db459841353bcbe6c8b70bfaa75f6ae2c2d0156a09ba3823231b7ba2ba8a5	2704927	ANE Visual Dictionary	CC BY 4.0	
+snuffers	sanctuary	H4212	מְזַמֶּרֶת	snuffers.usdz	Snuffers	snuffers.usdz	824afdffc92e9cda7a95da3ae9b7d22a2258b88814b63bf38e9ac8fffe56e6aa	897140	ANE Visual Dictionary	CC BY 4.0	
+firepan	sanctuary	H4289	מַחְתָּה	firepan.usdz	Fire pan	firepan.usdz	f151e4f1daa026a699646b7c30debf952912683e90314ecfb522f78c678b0205	1849838	ANE Visual Dictionary	CC BY 4.0	
+fork	sanctuary	H4207	מַזְלֵג	fork.usdz	Fork	fork.usdz	46b445a3f6663da7f7d5ed575d1088c3b1c693e2b5117c1462489c87ae864197	1994827	ANE Visual Dictionary	CC BY 4.0	
+shovel	sanctuary	H3257	יָעֶה	shovel.usdz	Shovel	shovel.usdz	125768fee10ce279940332ddcd843a7a51b3cfa4a2fd02213b026ad6fe514622	2464396	ANE Visual Dictionary	CC BY 4.0	
+bowl	sanctuary	H4219	מִזְרָק	bowl.usdz	Bowl	bowl.usdz	b4e7b902081e592306c0b70231471a8df6887aaf56d77ba6498ba66aeceddc8e	2791360	ANE Visual Dictionary	CC BY 4.0	
+pedestal	sanctuary	H134	אֶדֶן	pedestal.usdz	Pedestal socket	pedestal.usdz	4912f3a5933bf69abad67a6b5be4218f9a42e50aab375ed646c0c5ea203d90a4	1145108	ANE Visual Dictionary	CC BY 4.0	
+plank	sanctuary	H7175	קֶרֶשׁ	plank.usdz	Upright board	plank.usdz	5c23a127e9e7b57ba3ab83a05feb1a795cf8f12cf76bd4de63b5ed7c1e2d2041	1035115	ANE Visual Dictionary	CC BY 4.0	
+curtain	sanctuary	H3407	יְרִיעָה	curtain.usdz	Tent curtain	curtain.usdz	7eebe2b976b41d429c047979283c3fa1077227085285429e7900755fc132423c	2135727	ANE Visual Dictionary	CC BY 4.0	
+tablets	sanctuary	H3871	לוּחַ	tablets.usdz	Tablets	tablets.usdz	4d5267c62e61a1f41d9aec537258ef4099c44536a2a04b4328e672be01f0522c	2556180	ANE Visual Dictionary	CC BY 4.0	
+ephod	sanctuary	H646	אֵפֹד	ephod.usdz	Ephod	ephod.usdz	58211d6b02930e7f5c44e57ba50581da1e08e3c5355bccfae8551868906519f1	2775340	ANE Visual Dictionary	CC BY 4.0	
+breastpiece	sanctuary	H2833	חֹשֶׁן	breastpiece.usdz	High priest's breastpiece	breastpiece.usdz	553d985a186b009b2789cd0fc0d7cc977f133cf7f67eec5af52dbff92138be17	2347138	ANE Visual Dictionary	CC BY 4.0	
+oven	household	H8574	תַּנּוּר	oven.usdz	Oven	oven.usdz	9ecd32a832ca0681f608851ba33ee7cd892de2200d03857f058d31d99ea4124a	1580319	ANE Visual Dictionary	CC BY 4.0	
+table	household	H7979	שֻׁלְחָן	table.usdz	Table	table.usdz	9ada8bd170c31f1fefa125adb570ae9c6a9f3c0ebf69391410c9a6b555e56531	2388571	ANE Visual Dictionary	CC BY 4.0	
+bed	household	H4296	מִטָּה	bed.usdz	Bed	bed.usdz	735f44f3ce4c07f2ae22a07f24965e9051b625fc5356feec0192a1aef5efaff6	2662186	ANE Visual Dictionary	CC BY 4.0	
+chest	household	H727	אָרוֹן	chest.usdz	Chest	chest.usdz	1a2a67863df85599cdc663a5cb5d39e1fd3831eb6d1f2910bdc8d481b5549e2f	2163863	ANE Visual Dictionary	CC BY 4.0	
+basket	household	H5536	סַל	basket.usdz	Basket	basket.usdz	f1f98d764e89d734ee9b170910a1c8ddc0ecae29228c03ed57945b67a52d5d48	2410828	ANE Visual Dictionary	CC BY 4.0	
+pot	household	H5518	סִיר	pot.usdz	Cooking pot	pot.usdz	50b834c52113d9ca4a4618ec3eb33da5f370ebf667657333757099ebdb8080e7	1829586	ANE Visual Dictionary	CC BY 4.0	
+jug	household	H6835	צַפַּחַת	jug.usdz	Jug	jug.usdz	c630c52abeb69b30722069e2ee24bfc98145ccb94a4ce76f0657ad35b0308a9e	1888571	ANE Visual Dictionary	CC BY 4.0	
+flask	household	H6378	פַּךְ	flask.usdz	Flask	flask.usdz	fb951c4be091dafbbd4842b695746a4639472b0a6d6f72a8d1a9bfe4c895bd6b	2007821	ANE Visual Dictionary	CC BY 4.0	
+basin	household	H5592	סַף	basin.usdz	Basin	basin.usdz	c1e0bd2c931acc92cae453e9a6c69d9a48510fd690871d93b95309ce2f55ac1c	1903316	ANE Visual Dictionary	CC BY 4.0	
+goblet	household	H1375	גָּבִיעַ	goblet.usdz	Goblet	goblet.usdz	9dba8505fc6f90ae44c1bb4edc7eb2be609b4a0a119bc13d3a344e969db33f9c	1950331	ANE Visual Dictionary	CC BY 4.0	
+vessel	household	H3627	כְּלִי	vessel.usdz	Vessels	vessel.usdz	9555d683e0dd6c234524ce8dea6a3c47cec1c70df30399e0050f29895b47def1	1744551	ANE Visual Dictionary	CC BY 4.0	
+wineskin	household	H4997	נֹאד	wineskin.usdz	Wineskin	wineskin.usdz	804f78ef7aca13ab2492f2d22b382a0a7dc20dd66acf6f009e0a2bd249d51dd6	2023837	ANE Visual Dictionary	CC BY 4.0	
+millstone	household	H7347	רֵחַיִם	millstone.usdz	Hand mill	millstone.usdz	0447aa845379adc3dc543a44346c4da9194fdecbfc3b04baa9d732dc073cc2d2	2035487	ANE Visual Dictionary	CC BY 4.0	
+sack	household	H572	אַמְתַּחַת	sack.usdz	Sack	sack.usdz	69e1bfcb60c7d83200cbba4653e24aea091064151dcad03f72b42b25ce548738	2589886	ANE Visual Dictionary	CC BY 4.0	
+pouch	household	H6872	צְרוֹר	pouch.usdz	Pouch	pouch.usdz	afe5df18d9c7ffe31392d64e94122c90a0cd41d83c8811677ef05d21089bfd3a	2354752	ANE Visual Dictionary	CC BY 4.0	
+quilt	household	H3523	כְּבִיר	quilt.usdz	Quilt	quilt.usdz	91abaeffe663bb30cca9c6fe6e6c4d68f1007f84da92d3533a9e0f5ef8938c74	2539541	ANE Visual Dictionary	CC BY 4.0	
+knife	household	H3979	מַאֲכֶלֶת	knife.usdz	Knife	knife.usdz	abffd7d3fa6940b010fdf8907022b66cf52eb61df0a67b6298a45a52c25630c1	619973	ANE Visual Dictionary	CC BY 4.0	
+spindle	household	H6418	פֶּלֶךְ	spindle.usdz	Spindle	spindle.usdz	a0a1808817ca5c5d61eddfad97ab5e5ce9ceaa5955b661569f3ad902df28a48c	1378155	ANE Visual Dictionary	CC BY 4.0	
+letter	household	H5612	סֵפֶר	letter.usdz	Letter	letter.usdz	1e381be2bc5d451c57273f9119c04ac0760a15e0953b2e03d211ce15cb03fa0d	1380850	ANE Visual Dictionary	CC BY 4.0	
+seal	household	H2368	חֹתָם	seal.usdz	Seal	seal.usdz	47cddc8de7591a6cb80c09bf748216800c4734c98b6b3e2a7b1dead6484af268	2425983	ANE Visual Dictionary	CC BY 4.0	
+torch	household	H3940	לַפִּיד	torch.usdz	Torch	torch.usdz	c9d11186f726a3654313b27ec4adf1be20ae8ef8c5db45c970b450a500b50de2	1483199	ANE Visual Dictionary	CC BY 4.0	
+fire	household	H784	אֵשׁ	fire.usdz	Fire	fire.usdz	de164d871d301469f45cef83522cac0a326c5466ab43ec5f2e67be070788d1f0	2078814	ANE Visual Dictionary	CC BY 4.0	
+garment	clothing	H899	בֶּגֶד	garment.usdz	Garment	garment.usdz	d0d00a4bc47de88ec8c16f72b59614d06300ff0825167c5fe56648b17479d3a0	2654364	ANE Visual Dictionary	CC BY 4.0	
+tunic	clothing	H3801	כֻּתֹּנֶת	tunic.usdz	Tunic	tunic.usdz	40ade0233cdd17d91d594eb9fa81cfe479a9150b38aeb0d29f186b2efe65387f	1943655	ANE Visual Dictionary	CC BY 4.0	
+robe	clothing	H4598	מְעִיל	robe.usdz	Robe	robe.usdz	49908fbe4e00e18f530f534f1b956dfe4dada5646af9283476f452c19bcb71c8	2587960	ANE Visual Dictionary	CC BY 4.0	
+cloak	clothing	H155	אַדֶּרֶת	cloak.usdz	Cloak	cloak.usdz	a20fd166b88fee2ed48ee63d110c2cb41e69b2b5b42563d818ab82ed1fc37aec	3082729	ANE Visual Dictionary	CC BY 4.0	
+belt	clothing	H2290	חֲגוֹרָה	belt.usdz	Belt	belt.usdz	b807afe252d9531ef01688bc78c3c45a4aed4e075c73b88b79e86cc79617f987	2111490	ANE Visual Dictionary	CC BY 4.0	
+veil	clothing	H6809	צָעִיף	veil.usdz	Veil	veil.usdz	eadcd33c65c00b6b339eae5a99fada1094bce709e40be8e728e37e12956cbb5d	2184152	ANE Visual Dictionary	CC BY 4.0	
+sackcloth	clothing	H8242	שַׂק	sackcloth.usdz	Sackcloth	sackcloth.usdz	7a1b93b3b29cbf516f5a0b384a4768861df8ea2dd44850c5cca4d0ab60675b4b	2382691	ANE Visual Dictionary	CC BY 4.0	
+linen	clothing	H906	בַּד	linen.usdz	Linen	linen.usdz	aedd56637cc4fd62c9ec4e9caf4a2224b843a8283ff0ede0cac21e2ef1d3cf27	2555882	ANE Visual Dictionary	CC BY 4.0	
+scarlet_thread	clothing	H8144	שָׁנִי	scarlet_thread.usdz	Scarlet Thread	scarlet_thread.usdz	0e65e473218c4344323b34dba51caefc5f82611153dfa2303ea60ab50959e3be	2562330	ANE Visual Dictionary	CC BY 4.0	
+hide	clothing	H5785	עוֹר	hide.usdz	Skin, hide	hide.usdz	f023597e229969f78d79306ebe6c58455acfc562043b1ed4eea3d7a041409500	2462810	ANE Visual Dictionary	CC BY 4.0	
+ring	clothing	H5141	נֶזֶם	ring.usdz	Ring	ring.usdz	fcfaf03c5ed7f9771d7a969ad6c5f17c12af62f38dc7210ea668b08ec3c8d375	1178682	ANE Visual Dictionary	CC BY 4.0	
+bracelet	clothing	H6781	צָמִיד	bracelet.usdz	Bracelet	bracelet.usdz	8a0dd4aae04b9d807fe644b7a8e7e2ef2bfe41ade3a82d04a7468bf20281a6f3	1750250	ANE Visual Dictionary	CC BY 4.0	
+necklace	clothing	H7242	רָבִיד	necklace.usdz	Necklace	necklace.usdz	b842502e36728399ff74b3403f5e39b1529af481ca1855b793b0110d3df392a5	2362978	ANE Visual Dictionary	CC BY 4.0	
+crown	clothing	H5145	נֵזֶר	crown.usdz	Crown	crown.usdz	82a982017a9f47efbe4b238e3dc0610fe159cb25bb36654a4bcad61241eaf9ed	2433860	ANE Visual Dictionary	CC BY 4.0	
+cart	tools	H5699	עֲגָלָה	cart.usdz	Cart	cart.usdz	3f12a492c5d615994ae2cb733b1524793f6d84d86a5425f4660b810e6d62eecc	4128854	ANE Visual Dictionary	CC BY 4.0	
+chariot	tools	H4818	מֶרְכָּבָה	chariot.usdz	Chariot	chariot.usdz	1e63248abab4eeeb4251414f1578e5dd2ea2639d238b2d2a62896e937ee86ec3	3972355	ANE Visual Dictionary	CC BY 4.0	
+ship	tools	H591	אֳנִיָּה	ship.usdz	Ship	ship.usdz	c2377de266a415156d4e505a1f3df3800bb5762f39b588fcddb730c872b7fff7	4017950	ANE Visual Dictionary	CC BY 4.0	
+raft	tools	H1702	דֹּבְרָה	raft.usdz	Raft	raft.usdz	b2ccc7ae4d3dddcff635d5b22a6e6da8b782e5ade75d0c115bfeb8be76fe8373	2764246	ANE Visual Dictionary	CC BY 4.0	
+axe	tools	H1631	גַּרְזֶן	axe.usdz	Axe	axe.usdz	6931553fcf5503927b4dd6ebfca0727fbd999a6e0539dcc416cf627287bfd5ca	1025770	ANE Visual Dictionary	CC BY 4.0	
+hammer	tools	H6360	פַּטִּישׁ	hammer.usdz	Hammer	hammer.usdz	57b06c366fb1632d8a6ff3a1627514b0abd4fe568de65384c3a4de3939c742ad	1462092	ANE Visual Dictionary	CC BY 4.0	
+saw	tools	H4050	מְגֵרָה	saw.usdz	Saw	saw.usdz	47f316b850fce6d4a67c10cefc53e23ab7f69199e116a98efe4d8af4c25a4e60	861427	ANE Visual Dictionary	CC BY 4.0	
+file	tools	H6477	פְּצִירָה	file.usdz	File	file.usdz	d8bdb011066364be823cc673e0e4cafbe9c577752b905a6254cf2925510fded2	728396	ANE Visual Dictionary	CC BY 4.0	
+tongs	tools	H4457	מֶלְקַחַיִם	tongs.usdz	Tongs	tongs.usdz	457f859c0022e85dbb205a2c7aa935976af5db68102f972ef70fcc2c3368a0d0	838490	ANE Visual Dictionary	CC BY 4.0	
+rope	tools	H2256	חֶבֶל	rope.usdz	Rope	rope.usdz	587e6bb13df3bcd1e378d993296e70ebe571bc7f7776426cb22c442c8dcc911e	2603710	ANE Visual Dictionary	CC BY 4.0	
+chain	tools	H8333	שַׁרְשְׁרָה	chain.usdz	Chain	chain.usdz	4d2b442ed3b1fd3abee0366ce7c29f12c3ac7ab4aa1b33b93ec25d5a3674d3f8	965124	ANE Visual Dictionary	CC BY 4.0	
+snare	tools	H4170	מוֹקֵשׁ	snare.usdz	Snare	snare.usdz	d357ee2b01511db4959e536d0c0060075c7e29cf88d25f738e16d8414aba682a	1213608	ANE Visual Dictionary	CC BY 4.0	
+tent_peg	tools	H3489	יָתֵד	tent_peg.usdz	Tent peg	tent_peg.usdz	3bad4be88fbc424b44bab0ca3d6c1f027ef458499aeeb213a86be131e6caf248	712996	ANE Visual Dictionary	CC BY 4.0	
+staff	tools	H4294	מַטֶּה	staff.usdz	Staff	staff.usdz	9f4194514e653ec5f0add7117783dc0c64ebbe9844b392e97ab691b46d5ab138	804802	ANE Visual Dictionary	CC BY 4.0	
+rod	tools	H7626	שֵׁבֶט	rod.usdz	Rod	rod.usdz	a1f1b9510aa89a28c6bfb688d9a65c5671bfe9984e03e3e0f916146771f0ac8a	1098535	ANE Visual Dictionary	CC BY 4.0	
+whip	tools	H7752	שׁוֹט	whip.usdz	Whip	whip.usdz	2d2985fab6a75dd6fa3e15c97d3fe6d88bfd0499fe09f0406c9a080692d58a28	1593848	ANE Visual Dictionary	CC BY 4.0	
+bridle	tools	H4964	מֶתֶג	bridle.usdz	Bridle	bridle.usdz	7ce3e0b26911b9d0f31d1dd3a072e09956b17df7aca9c1bc612fa8a522c206a7	1790914	ANE Visual Dictionary	CC BY 4.0	
+load	tools	H4853	מַשָּׂא	load.usdz	Load	load.usdz	b51dae19f6df805f34b9bab129a4f2810e055d073da719e86657647c257d3fdf	2373218	ANE Visual Dictionary	CC BY 4.0	
+spear	weapons	H2595	חֲנִית	spear.usdz	Spear	spear.usdz	a4101dbe6fda3a3f7b4de72787346148f6ed863783cdf1a38d3f7ea9f13e8b6e	1279418	ANE Visual Dictionary	CC BY 4.0	
+arrow	weapons	H2671	חֵץ	arrow.usdz	Arrow	arrow.usdz	396636785498c0d61cd08fdee0031938e73cb2c6fbc29b78d374ef25e258ae72	1392555	ANE Visual Dictionary	CC BY 4.0	
+quiver	weapons	H8522	תְּלִי	quiver.usdz	Quiver	quiver.usdz	dc20a84548035a6a1a6d659ebae1bd3d3acc339a09d4f4fd4f523042e5837462	2385958	ANE Visual Dictionary	CC BY 4.0	
+sling	weapons	H7050	קֶלַע	sling.usdz	Sling	sling.usdz	7f90a2142c0164e54f6ab20384974db31136ec5e2d2eae3695bb94283c04875c	1386485	ANE Visual Dictionary	CC BY 4.0	
+shield	weapons	H4043	מָגֵן	shield.usdz	Shield	shield.usdz	a8a036d95c393233c1c451f3d67805493be8399bc5a2a14b5678cc21e6f06dc4	2298105	ANE Visual Dictionary	CC BY 4.0	
+body_shield	weapons	H6793	צִנָּה	body_shield.usdz	Body Shield	body_shield.usdz	7490c60ab19409e893b7619a8e6166ed2b960d19c409b3dbaa5db267269c1dfe	1728150	ANE Visual Dictionary	CC BY 4.0	
+helmet	weapons	H3553	כּוֹבַע	helmet.usdz	Helmet	helmet.usdz	715351610f6a2db534ee6bf04f20db816ae1be0812649df8546128162f968ddb	2381421	ANE Visual Dictionary	CC BY 4.0	
+armor	weapons	H8302	שִׁרְיוֹן	armor.usdz	Armor	armor.usdz	24e4bdf0756fbbddc4789332bfc8224b771e97f36984d1e877624504c29c8aae	2710091	ANE Visual Dictionary	CC BY 4.0	
+harp	music	H5035	נֵבֶל	harp.usdz	Harp	harp.usdz	546133097fc5acdb3c207d0b07e3903c9a3f55c1ef070ac82d483354b1180f9c	1705133	ANE Visual Dictionary	CC BY 4.0	
+drum	music	H8596	תֹּף	drum.usdz	Hand drum	drum.usdz	14a5c0f9f0a9083b3ba4ab0ae5df9b2c20d3fad11cf05f8aff88cc41e80e5eca	853182	ANE Visual Dictionary	CC BY 4.0	
+trumpet	music	H2689	חֲצֹצְרָה	trumpet.usdz	Trumpet	trumpet.usdz	bc74b05f7ce0d73a7284c44c6535fdb3d15d7d0cc6ce217c8d5f87bb81173a81	1355640	ANE Visual Dictionary	CC BY 4.0	
+flute	music	H2485	חָלִיל	flute.usdz	Flute	flute.usdz	f329f1cb5044264c46f82ab09fd5db928a188af6744f5150cb164a8226909372	1989765	ANE Visual Dictionary	CC BY 4.0	
+sistrum	music	H4517	מְנַעַנְעִים	sistrum.usdz	Sistrum	sistrum.usdz	6274fe3576bc920060a1b7c7a62cfa53075c0ce3b4536363504c469cb23dcbd5	1630546	ANE Visual Dictionary	CC BY 4.0	
+cymbals	music	H6767	צֶלְצְלִים	cymbals.usdz	Cymbals	cymbals.usdz	4c2a671208db6436c0b059f37115a4894f564d7d21e7a2a45dce279b8d731500	2048945	ANE Visual Dictionary	CC BY 4.0	
+horn	music	H7161	קֶרֶן	horn.usdz	Horn	horn.usdz	64bc6edc7862836994a5ee9504c69cd8d43701c59ccc2dda73cda47bb30c84dd	1510170	ANE Visual Dictionary	CC BY 4.0	
+silver	trade	H3701	כֶּסֶף	silver.usdz	Silver	silver.usdz	d6e332cb80e01a82d9128cf158212846b7c497070dc0549bdc20af494bb62ae6	1830270	ANE Visual Dictionary	CC BY 4.0	
+gold	trade	H2091	זָהָב	gold.usdz	Gold	gold.usdz	763edfd88b4f59b9ee295f3ea1aff77dd6002996fbc5c2d28eac83c9e8d35c02	2255129	ANE Visual Dictionary	CC BY 4.0	
+bronze	trade	H5178	נְחֹשֶׁת	bronze.usdz	Bronze	bronze.usdz	7e0d391bdab2c32efd738fdd2b2fb70884b4c114c171df2770e761373be9f77b	2177338	ANE Visual Dictionary	CC BY 4.0	
+iron	trade	H1270	בַּרְזֶל	iron.usdz	Iron	iron.usdz	820ad4706d37cd3458d1eef0b590ab2838451a8df7f004b395d6145de4f2917a	1164015	ANE Visual Dictionary	CC BY 4.0	
+ivory	trade	H8127	שֵׁן	ivory.usdz	Ivory	ivory.usdz	1ff94069cc331d59d1c146f4ea1bdccee50cdddf07daa188d0440fdb74804301	1134500	ANE Visual Dictionary	CC BY 4.0	
+almug	trade	H484	אַלְמֻגִּים	almug.usdz	Almug Wood	almug.usdz	41368bef8d13af807cf95a679667e6cab197d14ca03366c092dd001b54c38653	1383365	ANE Visual Dictionary	CC BY 4.0	
+talent	trade	H3603	כִּכָּר	talent.usdz	Talent	talent.usdz	d78261c831954ee38c7a7e533995db988f798e04cd74e3dca34577f8299e5317	2292936	ANE Visual Dictionary	CC BY 4.0	
+shekel	trade	H8255	שֶׁקֶל	shekel.usdz	Shekel	shekel.usdz	92181443e1a8710a37f6479cdf873887ac2904ad754401c2d7f00118ed22c27f	1358740	ANE Visual Dictionary	CC BY 4.0	
+scales	trade	H3976	מֹאזְנַיִם	scales.usdz	Balance scales	scales.usdz	d7ade378623fd7256cfb5be6f36580023ada09314630fdc010c9fab4290f219e	2320392	ANE Visual Dictionary	CC BY 4.0	
+ephah	trade	H374	אֵיפָה	ephah.usdz	Ephah	ephah.usdz	2e817bdec7dbb533ec4ded5376920a2e2d1b7dd101bd11c221dd15e844d0e307	2584333	ANE Visual Dictionary	CC BY 4.0	
+kab	trade	H6894	קַב	kab.usdz	Kab measure	kab.usdz	0c3b36504213fa17a96c5671404a8b952a4dea2a0d6f5d6c2251e6e5de7ec344	2537750	ANE Visual Dictionary	CC BY 4.0	
+cubit	trade	H520	אַמָּה	cubit.usdz	Cubit	cubit.usdz	e1ee7fae99280dc4748a3ec6dcead0819df97ff02e91b4926d34e5d547c6bedd	708416	ANE Visual Dictionary	CC BY 4.0	
+measuring_line	trade	H6957	קַו	measuring_line.usdz	Measuring line	measuring_line.usdz	b833edeb909b83cb1baa21fd002f4ed3973df4ecbd5fbe03b7bead92f66471fc	1293717	ANE Visual Dictionary	CC BY 4.0	
+plummet	trade	H4949	מִשְׁקֶלֶת	plummet.usdz	Plumb line	plummet.usdz	f136c1e2f9c2585752c44f123ed8042007975fae287c6730bf44f5f514b680b5	1199298	ANE Visual Dictionary	CC BY 4.0	
+spices	trade	H1314	בֶּשֶׂם	spices.usdz	Spices	spices.usdz	dd06b11b069284cc68cad32ac68689ea12876809d4e80e73ea549905ac579f9b	2373556	ANE Visual Dictionary	CC BY 4.0	
+balm	trade	H6875	צֳרִי	balm.usdz	Balm	balm.usdz	15a520c00664bad0c248a8c7f8f3e125132ec963c666bcebe43e6540cd6d3bbe	1701941	ANE Visual Dictionary	CC BY 4.0	
+ladanum	trade	H3910	לֹט	ladanum.usdz	Ladanum	ladanum.usdz	4ca6597eeaf3f0e57d794d094ff40bd24f40e0844e5ff178e39e156e0d69509a	2188693	ANE Visual Dictionary	CC BY 4.0	
+gum	trade	H5219	נְכֹאת	gum.usdz	Gum	gum.usdz	88b4f2f6d80cb2af13fdebf6ae39b0bbfd619b713c673d7b271034cf95a989be	2802101	ANE Visual Dictionary	CC BY 4.0	
+storage_jar	trade	H5035	נֵבֶל	storage_jar.usdz	Storage Jar	storage_jar.usdz	ce5dd410daa8642020c11ffb72ddfbefcad155e1b8e327ea1c2684f52979ee36	1647496	ANE Visual Dictionary	CC BY 4.0	
