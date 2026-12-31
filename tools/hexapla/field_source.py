@@ -206,6 +206,11 @@ def read_book(root, file):
                         "second": second_number(p["header"]), "parts": [page_part(page, p, missing, english, root)]}
                 entries.append(mine)
             elif mine is None:
+                # The first words of a list that goes on from the page before belong to that page's last sign.
+                lead = re.split(r"(?:^|\s)%s\.\s" % SIGN_PIECE, p["lines"][0], maxsplit=1)[0].strip() if "Forts." in p["header"] and p["lines"] else ""
+                before = [e for e in on_leaf["%04d" % (int(page["leaf"]) - 1)] if e["kind"] == "signs"]
+                if lead and before and not lead.startswith("Cap."):
+                    before[-1]["parts"].append(page_part(page, p, [lead], english, root))
                 for chapter, verse, piece in sign_pieces(p):
                     if not any(squash(piece) == squash(e["parts"][0]["text"]) for e in on_leaf[page["leaf"]]):
                         entries.append({"key": "%s@%d:%d" % (page["leaf"], chapter, verse), "missing": True,
