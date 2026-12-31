@@ -121,8 +121,9 @@ def dataset(root, d, release, facts, channel):
         "files": files,
         "notices": [asset(tag, release, n) for n in oa.NOTICES],
     }
-    if d.get("license_note"):
-        out["license_note"] = d["license_note"]
+    for key in ("license_note", "license_status"):
+        if d.get(key):
+            out[key] = d[key]
     return out
 
 
@@ -171,7 +172,8 @@ def lock_releases(raw, old):
         for name, digest in before.pop(r["tag_name"], {}).items():
             if now.get(name) != digest:
                 raise ValueError("published file changed or removed: %s/%s" % (r["tag_name"], name))
-        out.append({"tag": r["tag_name"], "published": r["published_at"][:10], "assets": assets})
+        out.append({"tag": r["tag_name"], "published": r["published_at"][:10], "title": r.get("name") or "",
+                    "description": (r.get("body") or "").replace("\r\n", "\n"), "assets": assets})
     if before:
         raise ValueError("published release removed: " + ", ".join(sorted(before)))
     return out

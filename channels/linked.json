@@ -5,5 +5,10 @@
   "base_url": "https://github.com/mmccray/open-antiquity/releases/download/linked-v2",
   "manifest": "manifest.tsv",
   "manifest_size": 9262,
-  "manifest_sha256": "72934fe83328a5f289148dfdddd6497652f1d46a481c4e80d9938c227f189f14"
+  "manifest_sha256": "72934fe83328a5f289148dfdddd6497652f1d46a481c4e80d9938c227f189f14",
+  "licenses": [
+    "CC-BY-SA-4.0"
+  ],
+  "license_status": "unclear",
+  "license_note": "The pack is labelled CC BY-SA 4.0, but the license of its Septuagint layer (lxx-morph) is unclear: the Greek text and its links to the Hebrew in the 12 files of the Minor Prophets, linked-hos to linked-mal. The other 27 files do not have it. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for that layer until this is settled. See REVIEW.md, item 1."
 }

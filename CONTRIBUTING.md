@@ -26,9 +26,10 @@ The maintainer publishes releases. A published release is never changed; a corre
 2. Run `python3 tools/build_catalog.py fetch`.
 3. Download the release's packs and those of the other releases, and run `python3 tools/build_catalog.py facts --packs FOLDER`. Skip this for models.
 4. Describe it in `catalog/datasets.json`. [docs/CATALOG.md](docs/CATALOG.md) explains the fields; an existing dataset makes a good example.
-5. Link to it in `README.md`.
-6. If a channel should point at it, update the channel file as the README describes.
-7. Run `python3 tools/build_catalog.py build` and the checks.
+5. Record the license of the release and of each new source in `catalog/licenses.json`, from what the source itself says, with the address and the date. Never copy it from our own labels.
+6. Link to it in `README.md`.
+7. If a channel should point at it, update the channel file as the README describes, with its `licenses`.
+8. Run `python3 tools/build_catalog.py build` and the checks.
 
 ## Compilers
 

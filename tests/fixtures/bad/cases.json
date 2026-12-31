@@ -1,6 +1,7 @@
 {
  "license-unknown": {
   "expect": [
+   "license-mismatch",
    "license-unknown"
   ],
   "rebuild": true,
@@ -20,6 +21,7 @@
  },
  "license-missing": {
   "expect": [
+   "license-mismatch",
    "license-unknown"
   ],
   "rebuild": false,
@@ -37,6 +39,7 @@
  },
  "license-noncommercial": {
   "expect": [
+   "license-mismatch",
    "license-restricted"
   ],
   "rebuild": true,
@@ -57,6 +60,7 @@
  },
  "license-noderivatives": {
   "expect": [
+   "license-mismatch",
    "license-restricted"
   ],
   "rebuild": true,
@@ -77,6 +81,7 @@
  },
  "license-source-restricted": {
   "expect": [
+   "license-mismatch",
    "license-restricted"
   ],
   "rebuild": true,
@@ -96,6 +101,7 @@
  },
  "license-source-odbl": {
   "expect": [
+   "license-mismatch",
    "license-restricted"
   ],
   "rebuild": true,
@@ -115,6 +121,7 @@
  },
  "license-share-alike-lost": {
   "expect": [
+   "license-mismatch",
    "license-share-alike"
   ],
   "rebuild": true,
@@ -445,6 +452,8 @@
   "expect": [
    "channel-broken",
    "checksum-mismatch",
+   "license-mismatch",
+   "license-restricted",
    "size-mismatch"
   ],
   "rebuild": true,
@@ -668,6 +677,7 @@
  "private-catalog-file": {
   "expect": [
    "file-unpublished",
+   "license-mismatch",
    "release-missing"
   ],
   "rebuild": false,
@@ -687,6 +697,7 @@
  },
  "private-file-name-escapes": {
   "expect": [
+   "license-mismatch",
    "private-path",
    "release-missing"
   ],

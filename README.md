@@ -48,7 +48,7 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 - [field-guide-v1](https://github.com/mmccray/open-antiquity/releases/tag/field-guide-v1): articles on animals, plants and objects in the Bible (CC BY-SA 4.0); current release: channels/field-guide.json.
 - [textual-notes-v1](https://github.com/mmccray/open-antiquity/releases/tag/textual-notes-v1): alternative readings and confidence ratings for difficult passages in the Hebrew Bible (CC BY-SA 4.0); current release: channels/textual-notes.json.
 - [linked-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-v1): linked word studies, starting with Jonah (CC BY-SA 4.0); current release: channels/linked.json.
-- [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2): linked word studies for all 39 books of the Hebrew Bible (CC BY-SA 4.0); current release: channels/linked.json.
+- [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2): linked word studies for all 39 books of the Hebrew Bible (CC BY-SA 4.0; **the license of the Greek text in the Minor Prophets is unclear**, see [REVIEW.md](REVIEW.md), item 1); current release: channels/linked.json.
 - [linked-greek-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-greek-v1): linked word studies for all 27 books of the Greek New Testament (CC BY-SA 4.0); current release: channels/linked-greek.json.
 - [parallels-v1](https://github.com/mmccray/open-antiquity/releases/tag/parallels-v1): passages that stand twice in the Hebrew Bible, joined word by word, with their differences (CC BY-SA 4.0); current release: channels/parallels.json.
 - [hexapla-v1](https://github.com/mmccray/open-antiquity/releases/tag/hexapla-v1): Field's Hexapla, what survives of the Greek translations of Aquila, Symmachus, Theodotion and others, from Frederick Field's edition of 1875 (CC BY 4.0); current release: channels/hexapla.json. [docs/HEXAPLA.md](docs/HEXAPLA.md) describes the data and how to build it.
@@ -59,7 +59,7 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 ### Maps
 
 - [atlas-levant-v2](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v2): unlabeled relief map tiles of the Levant (CC BY 4.0), made only from public-domain data: NASA/USGS SRTM elevation and Natural Earth coasts, lakes and rivers; current release: channels/atlas.json. `build.json` in `levant.zip` lists every source file with its address and SHA-256.
-- [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1): superseded. Its tiles are distributed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). They also contain, river courses from OpenBible.info, and Copernicus DEM GLO-30 heights and water. See that release's ATTRIBUTION.md and LICENSES.txt.
+- [atlas-levant-v1](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1): superseded. Its tiles are distributed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Its rivers are OpenStreetMap geometry, most of it by way of OpenBible.info, and its heights and water are from Copernicus DEM GLO-30, under its own license. The files inside the release still say CC BY 4.0; that label is wrong. See that release's ATTRIBUTION.md and LICENSES.txt.
 
 ## Manifest
 
@@ -103,6 +103,9 @@ https://raw.githubusercontent.com/mmccray/open-antiquity/main/channels/models.js
 | `manifest` | Name of the manifest file in that release |
 | `manifest_size` | Size of the manifest in bytes |
 | `manifest_sha256` | Lowercase SHA-256 checksum of the manifest |
+| `licenses` | Every license in the release, by the catalog's names. Where the manifest says something else, this is right |
+| `license_status` | `unclear` where the license of a source is in doubt; otherwise left out |
+| `license_note` | Explains the two fields above where needed |
 
 New fields may be added without a new `schema`; readers ignore fields they do not know.
 

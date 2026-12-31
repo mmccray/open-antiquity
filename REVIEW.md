@@ -2,17 +2,32 @@
 
 Open questions about published data. Nothing was hidden, relabeled or removed because of them.
 
-## 1. License of the Septuagint text in the linked word studies
+## 1. Open license problem: the Septuagint text in the linked word studies
 
-**Datasets:** `linked-hebrew-v1`, `linked-hebrew-v2` (Jonah and the other books of the Twelve).
+**This data is public now, and its license is not settled.** It is not cleared; it is a legacy issue.
 
-The packs take their Greek text and its links to the Hebrew from [lxx-morph](https://github.com/OpenScriptorium/lxx-morph) at commit `c91f6b1`, which is under CC BY 4.0. Its README says the Greek is derived from a public-domain digital edition by Eliran Wong. The repository [LXX-Rahlfs-1935](https://github.com/eliranwong/LXX-Rahlfs-1935) states CC BY-NC-SA 4.0 instead, and says its text comes from CCAT data that asks each user for a declaration. (Read on 30 December 2026.)
+| Where | What |
+|---|---|
+| `channels/linked.json` | A live channel. It points at `linked-v2` |
+| Release `linked-v2` (`linked-hebrew-v2`) | 12 of the 39 files: `linked-hos`, `linked-jol`, `linked-amo`, `linked-oba`, `linked-jon`, `linked-mic`, `linked-nam`, `linked-hab`, `linked-zep`, `linked-hag`, `linked-zec` and `linked-mal` (`.sqlite.xz`). Each holds the Greek verses (table `version`, text `lxx`; 1,050 in all) and their links to the Hebrew words (table `renders`). The other 27 files have no Greek |
+| Release `linked-v1` (`linked-hebrew-v1`) | `linked-jon.sqlite.xz`: 48 Greek verses and their links. No channel points at it |
 
-New publication of the lxx-morph layer is on hold until its license is clarified. It is not known whether lxx-morph used that repository or another edition. The 1935 text itself is a separate question from the digital edition. The catalog gives the license the packs give and carries a note. **To settle:** ask lxx-morph which files were used and under what terms. If they were the NonCommercial ones, the Greek layer needs another source in a new release.
+**The conflict** (read on December 31, 2026):
 
-## 2. who-is-he-v1 license — corrected
+- The layer comes from [lxx-morph](https://github.com/OpenScriptorium/lxx-morph), commit `c91f6b1`. Its `LICENSE-DATA` says CC BY 4.0, and its README says the Greek is "derived from the Eliran Wong public-domain digital edition of Rahlfs (1935)". It names no file or commit.
+- [LXX-Rahlfs-1935](https://github.com/eliranwong/LXX-Rahlfs-1935), the edition of that name by Eliran Wong, states CC BY-NC-SA 4.0. It says its text is derived from CCAT data and asks each reader to send CCAT's [user declaration](http://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/0-user-declaration.txt), which forbids commercial use without consent and asks that access be controlled.
+- Someone asked lxx-morph the same question in [its issue 1](https://github.com/OpenScriptorium/lxx-morph/issues/1). It was open and unanswered.
+- That the edition of 1935 itself is in the public domain does not settle the terms of the digital text.
 
-Resolved on December 30, 2026. The release description and this catalog now label the pack CC BY-SA 4.0 and credit Miqra according to the Masorah (Hebrew Wikisource), whose word positions appear in the table reader. Individual sources keep their original licenses. The original release assets and manifests remain unchanged for compatibility with existing apps.
+No new release may hold this layer, or links or word lists made from it, until its source is settled. Until then it is fit for free test builds only.
+
+**Proposed, not done:** publish `linked-v3` with the 27 other files as they are and the 12 made again without the text `lxx`, its links, and the source `lxx-morph`; then raise `channels/linked.json` to release 3. `linked-v1` and `linked-v2` would stay online until the public-release cleanup decides about them. If lxx-morph shows an open source, the layer can come back in a later release.
+
+## 2. who-is-he-v1 license: corrected
+
+The pack is CC BY-SA 4.0, because its table `reader` holds word positions counted in Miqra according to the Masorah (Hebrew Wikisource, CC BY-SA 4.0). The release description, the catalog and `channels/referents.json` say so. Individual sources keep their original licenses.
+
+**What still says CC BY 4.0 inside the release:** `manifest.tsv`, `manifest.json`, `ATTRIBUTION.md`, `LICENSES.txt`, and the key `license` of the table `meta` in `who-is-he.sqlite.xz`. They are unchanged, because apps check them by checksum. A second release would carry the right label inside.
 
 ## 3. Which Hebrew text `nt-salkinson-v1` was checked against
 
@@ -29,9 +44,16 @@ Resolved on December 30, 2026. The release description and this catalog now labe
 
 The model releases do not say who or what chose the Strong's number of each model, so the catalog says `unstated`.
 
-## 6. `atlas-levant-v1`
+## 6. `atlas-levant-v1`: corrected, and a legacy exception
 
-The release description was corrected on December 30, 2026 to ODbL 1.0 with OpenStreetMap attribution. Excluded from the catalog: its tiles contain OpenStreetMap data (ODbL 1.0) and Copernicus DEM data, though its manifest says CC BY 4.0. The atlas channel already points at `atlas-levant-v2`. The old release stays online for older apps.
+The tiles are under ODbL 1.0, © OpenStreetMap contributors. The atlas channel points at `atlas-levant-v2`, which has none of this data. The first release stays online for older apps, and the catalog does not offer it.
+
+- **What still says CC BY 4.0 inside the release:** `manifest.tsv`, `manifest.json`, `ATTRIBUTION.md`, `LICENSES.txt`, and the `ATTRIBUTION.md` in `levant.zip`.
+- **All the rivers are OpenStreetMap's, not only the Yarmuk.** The release credits the Jordan, Jabbok, Arnon, Kishon, Besor, Zered and Brook of Egypt to OpenBible.info under CC BY 4.0. In OpenBible.info's data at commit `7eb18a5`, each of the seven lines that were drawn has the format `osm` and an OpenStreetMap address, and its readme puts such geometry under ODbL 1.0. The catalog lists the addresses.
+- **Copernicus DEM** has its own free license, which is none of PD, CC0, CC BY and CC BY-SA. Its notice is given.
+- **ODbL section 4.6** asks whoever publishes a work made from a changed database to offer that database or the changes. The catalog names the OpenStreetMap objects and what was done to them. The version of the Yarmuk was not recorded. **To settle:** whether that is enough, or whether to publish the river lines, or to withdraw the release in the public-release cleanup.
+
+The validator lets this one file through by its checksum (`LEGACY_RESTRICTED` in `tools/check_licenses.py`). No new release can use the exception.
 
 ## 7. Releases without a channel
 
@@ -79,3 +101,20 @@ Points about the source at commit `7d1ceb0`. The text was left as it is.
 - **Verses that cannot be parted.** In 4 verses of the BSB (Matthew 25:16, Romans 3:25, Ephesians 2:15, Hebrews 3:9) and 6 of the King James Version (Mark 7:21, Acts 3:1 and 24:18, Ephesians 2:15, 1 Thessalonians 1:3 and 2:11) the words of two Greek verses are mixed. Both verses are named, without a place.
 - **21 verses in each are placed by number alone**, because one side has no words there to compare: Joshua 21:36-37, 16 verses of the Received Text such as Matthew 17:21, and Romans 16:25-27.
 - **Nehemiah 7:68** is not in the Hebrew text that Miqra shows. It is kept and marked `absent`.
+
+## 13. Models made by this project
+
+The models credited to ANE Visual Dictionary in `models-v1`, `models-v2` and `models-v3` are CC BY 4.0, as Mason McCray approved. On December 30, 2026 the dictionary's own record had no license for them; it now has one for each. All 55, 281 and 270 rows of the three manifests were compared with that record on December 31, 2026 and agree. Models adapted from Sketchfab works (CC BY 4.0) and from MakeHuman (CC0 1.0) keep their own.
+
+## 14. Sources that may not be published here yet
+
+They are listed so that nobody adds them by mistake. Only the first is in any release.
+
+- **Anything made from lxx-morph.** `linked-v1` and `linked-v2` have it; see item 1. It may not go into a new one.
+- **Mishnah.** The license depends on the edition. Of the Hebrew ones Sefaria lists, Kehati is under copyright, Torat Emet 357 is CC BY-NC, and Romm, Vilna 1913 is marked public domain. No edition has been chosen.
+- **Sifrei Devarim.** Sefaria marks the text taken from Hebrew Wikisource as public domain, though Wikisource gives its texts under CC BY-SA 4.0, and marks Finkelstein's edition (JTS, 1969) as CC BY without showing who granted that.
+- **Hebrew Bible recordings of Global Bible Tools.** It states no license for them. Copies of Rabbi Dan Be'eri's readings on archive.org are marked CC BY-SA 3.0; whether they are the same recordings was not checked. The copy of Abraham Shmueloff's readings there has no license.
+
+## 15. Numbers shared with a Septuagint database
+
+In `nt-sblgnt-v1` the ids of Greek words continue the numbering of a Septuagint database made with lxx-morph. The pack holds only the numbers, and dictionary entries from STEPBible for the words that are its own. No Septuagint text, parsing or link is in it.

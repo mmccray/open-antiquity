@@ -5,5 +5,8 @@
   "base_url": "https://github.com/mmccray/open-antiquity/releases/download/field-guide-v1",
   "manifest": "manifest.tsv",
   "manifest_size": 320,
-  "manifest_sha256": "8bb4513fca93ad8a6d7ea080b6d50c7a241c573967a84921801540cf9079ceda"
+  "manifest_sha256": "8bb4513fca93ad8a6d7ea080b6d50c7a241c573967a84921801540cf9079ceda",
+  "licenses": [
+    "CC-BY-SA-4.0"
+  ]
 }

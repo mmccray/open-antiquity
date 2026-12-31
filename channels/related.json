@@ -5,5 +5,8 @@
   "base_url": "https://github.com/mmccray/open-antiquity/releases/download/related-passages-v1",
   "manifest": "manifest.tsv",
   "manifest_size": 325,
-  "manifest_sha256": "519c22582c8d49a6333eb0d1f0cdde79ec1356d4b1a8ce5a48e65c8442d6646a"
+  "manifest_sha256": "519c22582c8d49a6333eb0d1f0cdde79ec1356d4b1a8ce5a48e65c8442d6646a",
+  "licenses": [
+    "CC-BY-SA-4.0"
+  ]
 }
