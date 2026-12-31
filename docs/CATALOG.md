@@ -121,4 +121,4 @@ The validator uses no network and gives the same answer every time. `--packs FOL
 | `catalog-stale` | `catalog.json` must be built again |
 | `duplicate-id`, `missing-field`, `missing-file`, `bad-json` | The catalog's own files are wrong |
 
-The two `private-` checks look for known kinds of file and text. They cannot recognize every private thing, so a person must still read what is added. `tools/hexapla/` is allowed because it holds a compiler and its small tables, not compiled data. If a new kind of file belongs here, add it to `ALLOWED_PATHS` in `tools/validate_catalog.py` and say why.
+The two `private-` checks look for known kinds of file and text. They cannot recognize every private thing, so a person must still read what is added. `tools/hexapla/` is allowed because it holds a compiler and its small tables, not compiled data, and `tools/english/` for the same reason. If a new kind of file belongs here, add it to `ALLOWED_PATHS` in `tools/validate_catalog.py` and say why.

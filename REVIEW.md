@@ -35,7 +35,7 @@ The release description was corrected on December 30, 2026 to ODbL 1.0 with Open
 
 ## 7. Releases without a channel
 
-No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is on purpose. `linked-v1` has been replaced by `linked-v2`.
+No channel points at `new-testament-v1`, `models-v2`, `bsb-v1` or `kjv-v1`. For all but the first this is on purpose. `linked-v1` has been replaced by `linked-v2`.
 
 ## 8. Field's Hexapla
 
@@ -56,3 +56,26 @@ Points about the source at commit `7d1ceb0`. The text was left as it is.
 - **`ibid.`** is read with the citation before it. That is a rule, not something the source states.
 - **Verse numbers.** The table from the edition's numbers to the Hebrew ones was written for this import. A program compared the 1,768 verses that the pack names, by their words, with the Greek that stands beside the same Hebrew verse in Miqra: 1,720 agree, and the other 48 are missing numbers, passages in another order, misprints or loosely divided verses. That comparison put right Exodus 21:16-17, 25:6-34 and Deuteronomy 14:14-28. No person has checked the table.
 - **Vertical bars** (`|`) stand in 37 sections. The source does not explain them.
+
+## 10. Berean Standard Bible
+
+- **License.** Confirmed on December 31, 2026 from the publisher's own [terms](https://berean.bible/terms.htm) and [licensing](https://berean.bible/licensing.htm) pages: public domain since April 30, 2023, the translation tables included. The quotations and checksums are in `tools/english/sources.json`. The publisher asks that works which vary from the official text not use the Berean name; the words here do not vary.
+- **Two files of the publisher differ.** In 1,395 verses the USFM and `bsb.txt` have the same words but other signs or blanks. Most are blanks beside dashes; some are slips of the conversion, such as `goodbye .`. The verses here are those of `bsb.txt`, and the USFM is kept whole beside them. In Deuteronomy 32:43 and 1 Chronicles 1:17 the USFM has brackets that `bsb.txt` lacks.
+- **Sixteen verses are empty** in `bsb.txt`, such as Matthew 17:21. The BSB gives their words in footnotes only. They are kept as empty verses.
+- **The tables' slips are kept.** 11 cells hold bits of HTML or a lone bracket. The tables have no cell for "of silver" in Exodus 38:28 and "Then she tightened it" in Judges 16:14.
+- **627 of 443,626 source words have no link**, because the edition behind the tables has a word that Miqra's text lacks, or the reverse (255 words). 593 of them are in the New Testament, where the tables follow other editions than the SBLGNT in places.
+- **No person has checked the links.** A program made them by the letters and the order of the words.
+
+## 11. King James Version
+
+- **United Kingdom.** The King James Version is in the public domain in most of the world. In the United Kingdom the Crown holds perpetual rights in it under letters patent, and printing it there, or importing printed copies, needs permission. eBible.org says so on its license page, and the pack says so in `ATTRIBUTION.md`, `LICENSES.txt` and its table `meta`. Nobody has given an opinion on whether a digital copy offered to readers there is affected. **To settle:** ask someone who knows that law before an app offers the pack in the United Kingdom.
+- **License of the electronic edition.** eBible.org marks `eng-kjv2006` as public domain without conditions (read on December 31, 2026).
+- **Strong's numbers left out.** The edition ties them to words. They are not part of the translation, and their terms are not stated apart from the text's.
+- **Some notes look later than 1611 or 1769.** Most are the translators' own from the margin. A few explain things in a modern way, such as `leviathan: probably an extinct animal of some kind` (Job 41:1), the note on behemoth (Job 40:15), and `selvedge: an edge of cloth so woven that it cannot unravel` (Exodus 26:4, 36:11). The source calls the whole edition public domain and does not say who wrote them. They stay as they are. **To settle:** compare the notes with a scan of an old printing.
+- **59 verses were placed by an AI.** Claude read them beside the Hebrew and Greek, because the King James Version divides them in another place than the BSB. They are in `tools/english/kjv-verses.tsv`. No person has checked them.
+
+## 12. English verse numbers
+
+- **Verses that cannot be parted.** In 4 verses of the BSB (Matthew 25:16, Romans 3:25, Ephesians 2:15, Hebrews 3:9) and 6 of the King James Version (Mark 7:21, Acts 3:1 and 24:18, Ephesians 2:15, 1 Thessalonians 1:3 and 2:11) the words of two Greek verses are mixed. Both verses are named, without a place.
+- **21 verses in each are placed by number alone**, because one side has no words there to compare: Joshua 21:36-37, 16 verses of the Received Text such as Matthew 17:21, and Romans 16:25-27.
+- **Nehemiah 7:68** is not in the Hebrew text that Miqra shows. It is kept and marked `absent`.

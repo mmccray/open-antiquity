@@ -824,6 +824,105 @@
     "reviewed": null,
     "note": "No links."
    }
+  },
+  {
+   "id": "bsb-v1",
+   "title": "Berean Standard Bible",
+   "category": "text",
+   "release": "bsb-v1",
+   "description": "The whole translation with its headings and footnotes, the Hebrew, Aramaic or Greek word behind each piece of the English, and the place of every verse and word in Hebrew and Greek verse numbers.",
+   "edition": "Berean Standard Bible, 4th printing, files of July to November 2026",
+   "languages": [
+    "en",
+    "hbo",
+    "arc",
+    "grc"
+   ],
+   "coverage": {
+    "summary": "The Old and New Testaments, 66 books, with 443,626 source words"
+   },
+   "license_note": "The Bible text is in the public domain and may be taken out and used for anything. The verse and word places in the Hebrew and Greek texts are CC BY-SA 4.0.",
+   "attribution": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+   "links": {
+    "made_by": [
+     "published",
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "The published links are the translators' own tables, from source word to English. A program found the verses and words in Miqra's Hebrew and Greek texts. No person has checked its work."
+   },
+   "sources": [
+    {
+     "id": "miqra",
+     "title": "Miqra according to the Masorah (verse numbers and word places only)",
+     "by": "Hebrew Wikisource contributors, ed. Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "the text whose SHA-256 is tanakh_text_sha256 in the pack's table meta",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0"
+    },
+    {
+     "id": "sblgnt",
+     "title": "SBLGNT (verse numbers and word places only)",
+     "by": "Michael W. Holmes; Logos Bible Software and the Society of Biblical Literature",
+     "license": "CC-BY-4.0",
+     "url": "https://sblgnt.com",
+     "version": "the text whose SHA-256 is greek_text_sha256 in the pack's table meta",
+     "credit": "SBLGNT, copyright 2010 Logos Bible Software and the Society of Biblical Literature, CC BY 4.0"
+    }
+   ],
+   "notes": [
+    "Verses keep the numbers the translation prints; the table map gives the Hebrew and Greek ones.",
+    "16 verses that the translation gives only in footnotes are empty."
+   ]
+  },
+  {
+   "id": "kjv-v1",
+   "title": "King James Version",
+   "category": "text",
+   "release": "kjv-v1",
+   "description": "The whole translation with the notes from its margin, and the place of every verse in Hebrew and Greek verse numbers.",
+   "edition": "King James (Authorized) Version, standardized text of 1769, 66 books; eBible.org eng-kjv2006, source files of 15 November 2026",
+   "languages": [
+    "en"
+   ],
+   "coverage": {
+    "summary": "The Old and New Testaments, 66 books"
+   },
+   "license_note": "The Bible text is in the public domain and may be taken out and used for anything. The verse and word places in the Hebrew and Greek texts are CC BY-SA 4.0. In the United Kingdom, printing the King James Version or importing printed copies needs permission under letters patent of the Crown.",
+   "attribution": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Links are from English verses to Hebrew and Greek ones. A program made them; Claude, an AI, read 59 verses whose bounds differ. No person has checked them. There are no word links."
+   },
+   "sources": [
+    {
+     "id": "miqra",
+     "title": "Miqra according to the Masorah (verse numbers and word places only)",
+     "by": "Hebrew Wikisource contributors, ed. Avi Kadish",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://he.wikisource.org/wiki/מקרא_על_פי_המסורה",
+     "version": "the text whose SHA-256 is tanakh_text_sha256 in the pack's table meta",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0"
+    },
+    {
+     "id": "sblgnt",
+     "title": "SBLGNT (verse numbers and word places only)",
+     "by": "Michael W. Holmes; Logos Bible Software and the Society of Biblical Literature",
+     "license": "CC-BY-4.0",
+     "url": "https://sblgnt.com",
+     "version": "the text whose SHA-256 is greek_text_sha256 in the pack's table meta",
+     "credit": "SBLGNT, copyright 2010 Logos Bible Software and the Society of Biblical Literature, CC BY 4.0"
+    }
+   ],
+   "notes": [
+    "Verses keep the numbers the translation prints; the table map gives the Hebrew and Greek ones.",
+    "The Strong's numbers of the electronic edition are left out."
+   ]
   }
  ],
  "excluded": [
