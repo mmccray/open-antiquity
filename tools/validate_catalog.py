@@ -42,6 +42,7 @@ ALLOWED_PATHS = [re.compile(p) for p in (
     r"tests/fixtures/.+\.(json|tsv|md|txt)",
     r"tests/fixtures/philo/.+\.xml",  # short made-up TEI files
     r"\.github/workflows/[a-z-]+\.yml",
+    r"\.github/ISSUE_TEMPLATE/(data-error|new-dataset)\.yml|\.github/pull_request_template\.md",
 )]
 JOB_FILES = {"PROGRESS.md"}
 PACK_NAMES = re.compile(r"\.(usdz|sqlite\.xz|zip)$")
