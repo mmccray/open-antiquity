@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "parallel-passages",
+      "title": "Parallel passages of the Hebrew Bible",
+      "file": "parallel-passages.sqlite.xz",
+      "url": "parallel-passages.sqlite.xz",
+      "sha256": "be5ea95d35342d12e101840c3a346fb3a3b3bbbc9cd4c58cd2b04bfebbe8ef1a",
+      "size": 2913148,
+      "unpacked_sha256": "e4a22edaa7f4169caf556f0ca300fd100330497cf20c48581a337de3f63d4afb",
+      "unpacked": 21172224,
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notices": [
+    {
+      "file": "ATTRIBUTION.md",
+      "sha256": "8ec1450b5ae37c6de9579469377d0a97a8ca3e37b373b8901370620d17db5f0a",
+      "size": 4978
+    },
+    {
+      "file": "LICENSES.txt",
+      "sha256": "55ae713b0cd1edca9ea6a13b1649686ec287bb4f95dfd1a2a78e229beb097135",
+      "size": 523
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Parallel passages of the Hebrew Bible
+
+The file as a whole: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Its parts keep their own terms, named in the tables "source" and "made" of the file and in ATTRIBUTION.md:
+  Creative Commons Attribution 4.0 International    https://creativecommons.org/licenses/by/4.0/legalcode
+  The text of the Westminster Leningrad Codex is in the public domain.
+
+All are provided as they are, without warranty of any kind.

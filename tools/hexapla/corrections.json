@@ -1,0 +1,40 @@
+{
+ "LEV 8:17#1": [
+  {
+   "leaf": "0294",
+   "from": "Ο΄.[?]",
+   "to": "Ο΄.",
+   "why": "The scan prints Ο΄ clearly."
+  }
+ ],
+ "DEU 22:11#0": [
+  {
+   "leaf": "0417",
+   "from": "σατανήζ[?]",
+   "to": "σατανήζ",
+   "why": "The scan prints σατανήζ clearly."
+  }
+ ],
+ "PSA 68:5#1": [
+  {
+   "leaf": "0216",
+   "from": "τοῦ ἸΑ΄[?]",
+   "to": "τοῦ ἸᾺ",
+   "why": "The scan prints ἸΑ with a grave accent."
+  },
+  {
+   "leaf": "0216",
+   "from": "τῷ ἸΑ΄[?]",
+   "to": "τῷ ἸᾺ",
+   "why": "The scan prints ἸΑ with a grave accent."
+  }
+ ],
+ "2CH 17:6#1": [
+  {
+   "leaf": "0854",
+   "from": "Θ΄.[?]",
+   "to": "Ο΄.",
+   "why": "The scan prints Ο΄; a hair on the page looks like the bar of Θ."
+  }
+ ]
+}

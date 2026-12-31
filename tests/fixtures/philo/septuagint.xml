@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc><titleStmt><title xml:lang="lat">Genesis</title><author>Philo Judaeus</author>
+<editor>Test Editor</editor><funder>Test Fund</funder>
+<respStmt><persName>Test Person</persName><resp>Corrected and encoded the text</resp></respStmt></titleStmt>
+<publicationStmt><authority>Test Library</authority><availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+ License</licence></availability></publicationStmt>
+<sourceDesc><listBibl><biblStruct><monogr><title>Opera</title><editor><persName><name>Test Editor</name></persName></editor>
+<imprint><publisher>Press</publisher><pubPlace>Berlin</pubPlace><date>1896</date></imprint><biblScope unit="volume">1</biblScope>
+</monogr></biblStruct></listBibl></sourceDesc></fileDesc>
+<revisionDesc><change who="Test Person" when="2023-08-01">Made more than 3 corrections.</change></revisionDesc></teiHeader>
+<text><body><div type="edition" n="urn:cts:greekLit:tlg0527.tlg001.1st1K-grc1"><div type="textpart" subtype="chapter" n="1"><head>ΓΕΝΕΣΙΣ</head>
+<div type="textpart" subtype="verse" n="1"><p>ΕΝ ΑΡΧΗ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν. <lb n="2"/></p></div>
+<div type="textpart" subtype="verse" n="3"><p>καὶ εἶπεν ὁ θεός <note type="marginal">A</note> Γενηθήτω φῶς· καὶ ἐγένετο φῶς.</p></div>
+</div></div></body></text></TEI>

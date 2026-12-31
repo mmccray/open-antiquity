@@ -1,0 +1,123 @@
+{
+ "GEN": {
+  "5:32#0": {"verse": "5:32", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "EXO": {
+  "8:4#0": {"verse": "7:29", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "20:13#0": {"verse": "20:13", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "21:14#0": {"verse": "21:14", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "25:14#0": {"verse": "25:15", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "25:24#2": {"verse": "25:25", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "38:11#0": {"verse": "38:10", "why": "Field prints this number; the source found the same letters in another verse."},
+  "38:11#1": {"verse": "38:11", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "38:17#0": {"verse": "38:17", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "38:9#0": {"verse": "38:9", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "39:22#0": {"verse": "39:22", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "39:28#0": {"verse": "39:28", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "LEV": {
+  "5:26#0": {"verse": "5:25", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "6:9#1": {"verse": "6:2", "why": "The Greek words belong to this verse; Field's number follows the Greek division."},
+  "16:7#0": {"verse": "16:5", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "NUM": {
+  "13:3#0": {"verse": "13:2", "why": "The Greek words belong to this verse; Field's number follows the Greek division."}
+ },
+ "DEU": {
+  "14:18#0": {"verse": "14:19", "why": "The Greek words belong to this verse; Field's number follows the Greek division."},
+  "23:25#0": {"verse": "23:25", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "24:3#0": {"verse": "24:1", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "24:13#0": {"verse": "24:11", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "29:1#1": {"verse": "28:69", "why": "The Greek words belong to this verse; Field's number follows the Greek division."},
+  "29:3#0": {"verse": "29:2", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "29:4#1": {"verse": "29:3", "why": "The Greek words belong to this verse; Field's number follows the Greek division."},
+  "0405@12:32": {"verse": "13:1", "why": "The Hebrew Bible counts this verse as 13:1."}
+ },
+ "JOS": {
+  "2:20#0": {"verse": "2:20", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "24:10#0": {"verse": "24:10", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "JDG": {
+  "20:34#3": {"verse": "21:12", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "1SA": {
+  "21:6#4": {"verse": "21:7", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "28:9#0": {"verse": "28:3", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "2SA": {
+  "11:11#0": {"verse": "11:1", "why": "Field prints this number; the source found the same letters in another verse."},
+  "16:13#0": {"verse": "16:10", "why": "Field prints this number; the source found the same letters in another verse."},
+  "21:6#3": {"verse": "21:18", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "1KI": {
+  "7:11#0": {"verse": "7:9", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "ISA": {
+  "19:14#0": {"verse": "19:13", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "JER": {
+  "6:26#0": {"verse": "6:14", "why": "Field prints this number; the source found the same letters in another verse."},
+  "26:16#0": {"verse": "26:7", "why": "Field prints this number; the source found the same letters in another verse."},
+  "26:18#4": {"verse": "27:3", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "EZK": {
+  "12:9#0": {"verse": "13:7", "why": "Field prints this number; the source found the same letters in another verse."},
+  "31:10#3": {"verse": "31:11", "why": "Field prints this number; the source found the same letters in another verse."},
+  "40:24#2": {"verse": "40:31", "why": "Field prints this number; the source found the same letters in another verse."},
+  "40:34#0": {"verse": "40:31", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "JOL": {
+  "2:27#0": {"verse": "2:27", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "AMO": {
+  "1:14#0": {"verse": "1:10", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "ZEC": {
+  "1:16#0": {"verse": "1:16", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "PSA": {
+  "2:12#0": {"verse": "2:12", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "2:12#1": {"verse": "2:12", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "41:14#0": {"verse": "41:14", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "42:12#0": {"verse": "42:6", "why": "The Greek words belong to this verse; Field's number follows the Greek division."},
+  "100:5#0": {"verse": "100:5", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "PRO": {
+  "6:2#0": {"verse": "6:2", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "13:25#0": {"verse": "13:25", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "13:25#1": {"verse": "13:25", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "SNG": {
+  "7:1#2": {"verse": "7:1", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "7:1#3": {"verse": "7:1", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."}
+ },
+ "LAM": {
+  "3:19#0": {"verse": "3:1", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "ECC": {
+  "7:3#0": {"verse": "7:3", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "0407@7:1 (Hebr. 6:11, 12)": {"verse": "6:11", "why": "Field's Hebrew number; the lemma starts there."}
+ },
+ "DAN": {
+  "2:29#0": {"verse": "2:29", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "6:1#0": {"verse": "6:1", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "0935@5:30": {"verse": "5:30", "why": "The same number in both; only the next verse, 5:31, is 6:1 in Hebrew."}
+ },
+ "EZR": {
+  "8:25#1": {"verse": "8:26", "why": "Field prints this number; the source found the same letters in another verse."}
+ },
+ "NEH": {
+  "7:69#4": {"verse": "7:70", "why": "The Greek words belong to this verse; Field's number follows the Greek division."},
+  "10:39#3": {"verse": "10:40", "why": "Field's second number, the Hebrew one, gives this verse."}
+ },
+ "1CH": {
+  "5:41#0": {"verse": "5:41", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "6:30#0": {"verse": "6:30", "why": "The source's place is right: the lemma stands only there, or Field's number agrees with it."},
+  "6:55#0": {"verse": "6:40", "why": "Field's second number, the Hebrew one, gives this verse."}
+ },
+ "2CH": {
+  "2:13#0": {"verse": "2:12", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "14:6#0": {"verse": "14:5", "why": "Field's second number, the Hebrew one, gives this verse."},
+  "15:8#0": {"verse": "15:1", "why": "Field prints this number; the source found the same letters in another verse."}
+ }
+}

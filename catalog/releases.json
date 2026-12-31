@@ -2,6 +2,99 @@
  "schema": 1,
  "releases": [
   {
+   "tag": "atlas-levant-v1",
+   "published": "2026-12-29",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 1874,
+     "sha256": "716336627da661c77109dfc34fc107ab79fe9d1a85d00524930257b09c355c6b"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 2055,
+     "sha256": "4cf138a54b34e1bfb4cc1fd4874ac2f087b5c243fc1f2ba718a933cd65cda81e"
+    },
+    {
+     "name": "levant.zip",
+     "size": 25778249,
+     "sha256": "8f4c0952b111034bef49dbbad136dece9e65c2cb92e615861e92d5e14c281e24"
+    },
+    {
+     "name": "manifest.json",
+     "size": 396,
+     "sha256": "4c73e67291e8255a3507b65e274642034b03add201c2f0ddac8bb624892104bd"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 228,
+     "sha256": "556e8bc53687cd84191577c1e0ed87b196f6c357f81222bed6beb1f1cb5ae36b"
+    }
+   ]
+  },
+  {
+   "tag": "field-guide-v1",
+   "published": "2026-12-29",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 4041,
+     "sha256": "99670211eecacd4115446550b76261b4f823b26565f2f96fe48c508bad6af72e"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 1846,
+     "sha256": "0d6a5bbfc222747e3ff5a0d34039f4466e8576850d15f4bfcbecae248fc88516"
+    },
+    {
+     "name": "field-guide.sqlite.xz",
+     "size": 892956,
+     "sha256": "cdefd92aee8a460cdf1cf7a89d69d6dc0b7e0157018a737fdc3991254f249f34"
+    },
+    {
+     "name": "manifest.json",
+     "size": 488,
+     "sha256": "eede07a0a04f074581172dbd16b6b1fee5f0c6e2735c903a63511d46573454ea"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 320,
+     "sha256": "8bb4513fca93ad8a6d7ea080b6d50c7a241c573967a84921801540cf9079ceda"
+    }
+   ]
+  },
+  {
+   "tag": "linked-v1",
+   "published": "2026-12-29",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 7301,
+     "sha256": "8f99c485fbf842fa08b0ce8f7588647dd7d5c2c72111754263d7bc2dfd985660"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 632,
+     "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
+    },
+    {
+     "name": "linked-jon.sqlite.xz",
+     "size": 503448,
+     "sha256": "5769e1992de37f5d8b08538fa2b1d9b416d60394cba9715439b0aaade8f1d659"
+    },
+    {
+     "name": "manifest.json",
+     "size": 792,
+     "sha256": "6045bfb445da94cf6d01be254407ae82ea58626875ca8204439e061bf7ad2d66"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 302,
+     "sha256": "8ac467106ccbb68e6b734bdeff45f6ac503342cbe5179720896638e270c2473f"
+    }
+   ]
+  },
+  {
    "tag": "models-v1",
    "published": "2026-12-29",
    "assets": [
@@ -303,37 +396,6 @@
    ]
   },
   {
-   "tag": "atlas-levant-v1",
-   "published": "2026-12-29",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 1874,
-     "sha256": "716336627da661c77109dfc34fc107ab79fe9d1a85d00524930257b09c355c6b"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 2055,
-     "sha256": "4cf138a54b34e1bfb4cc1fd4874ac2f087b5c243fc1f2ba718a933cd65cda81e"
-    },
-    {
-     "name": "levant.zip",
-     "size": 25778249,
-     "sha256": "8f4c0952b111034bef49dbbad136dece9e65c2cb92e615861e92d5e14c281e24"
-    },
-    {
-     "name": "manifest.json",
-     "size": 396,
-     "sha256": "4c73e67291e8255a3507b65e274642034b03add201c2f0ddac8bb624892104bd"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 228,
-     "sha256": "556e8bc53687cd84191577c1e0ed87b196f6c357f81222bed6beb1f1cb5ae36b"
-    }
-   ]
-  },
-  {
    "tag": "new-testament-v1",
    "published": "2026-12-29",
    "assets": [
@@ -366,68 +428,6 @@
      "name": "nt-sblgnt.sqlite.xz",
      "size": 1167996,
      "sha256": "9c85c17fa358f50e22584bb413b68b85d3d6ee48d0ce66164b1e4f012dacf08f"
-    }
-   ]
-  },
-  {
-   "tag": "related-passages-v1",
-   "published": "2026-12-29",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 2588,
-     "sha256": "86c4ad32df2563325dc6edbcc567c126f1a272d093a4a7466c80e0d05d87a4c3"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 1330,
-     "sha256": "7a20c5039e07f7697923a47d99e256cc12cd9f4fdc137ba3ffb0ed2e7d1d28a5"
-    },
-    {
-     "name": "manifest.json",
-     "size": 493,
-     "sha256": "cde53944deaac070be7685e6ddc9f70196c683c8954d5e404826e21ce177b731"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 325,
-     "sha256": "519c22582c8d49a6333eb0d1f0cdde79ec1356d4b1a8ce5a48e65c8442d6646a"
-    },
-    {
-     "name": "related-passages.sqlite.xz",
-     "size": 1916520,
-     "sha256": "5d8a6b49395c4afb6c5228bfb3c29d7fc7b7400905a5e84997b6f232fb2d25f8"
-    }
-   ]
-  },
-  {
-   "tag": "who-is-he-v1",
-   "published": "2026-12-29",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 1955,
-     "sha256": "4b8ba8e60719cbea4b0fe5f94989372e28697824df1cf89abde7d856506b0a6a"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 1416,
-     "sha256": "c4d5e76615e27efa8a6a29ee9c877aa464299515bc49115a1c3a3c53ee3b086d"
-    },
-    {
-     "name": "manifest.json",
-     "size": 472,
-     "sha256": "dfb02614535faf5b364f018e5406890e6bb074bebfeb555651f8a1f823fb6661"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 304,
-     "sha256": "a48489f89624f180025895d8ea9bd2d5473cdcb67a07a2e0be536982027264b4"
-    },
-    {
-     "name": "who-is-he.sqlite.xz",
-     "size": 2118140,
-     "sha256": "8b32cb748f570e302f84ecfb0cf0136dd7573d0b2517bbc24ce8df99bd8a762e"
     }
    ]
   },
@@ -468,33 +468,33 @@
    ]
   },
   {
-   "tag": "field-guide-v1",
+   "tag": "related-passages-v1",
    "published": "2026-12-29",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 4041,
-     "sha256": "99670211eecacd4115446550b76261b4f823b26565f2f96fe48c508bad6af72e"
+     "size": 2588,
+     "sha256": "86c4ad32df2563325dc6edbcc567c126f1a272d093a4a7466c80e0d05d87a4c3"
     },
     {
      "name": "LICENSES.txt",
-     "size": 1846,
-     "sha256": "0d6a5bbfc222747e3ff5a0d34039f4466e8576850d15f4bfcbecae248fc88516"
-    },
-    {
-     "name": "field-guide.sqlite.xz",
-     "size": 892956,
-     "sha256": "cdefd92aee8a460cdf1cf7a89d69d6dc0b7e0157018a737fdc3991254f249f34"
+     "size": 1330,
+     "sha256": "7a20c5039e07f7697923a47d99e256cc12cd9f4fdc137ba3ffb0ed2e7d1d28a5"
     },
     {
      "name": "manifest.json",
-     "size": 488,
-     "sha256": "eede07a0a04f074581172dbd16b6b1fee5f0c6e2735c903a63511d46573454ea"
+     "size": 493,
+     "sha256": "cde53944deaac070be7685e6ddc9f70196c683c8954d5e404826e21ce177b731"
     },
     {
      "name": "manifest.tsv",
-     "size": 320,
-     "sha256": "8bb4513fca93ad8a6d7ea080b6d50c7a241c573967a84921801540cf9079ceda"
+     "size": 325,
+     "sha256": "519c22582c8d49a6333eb0d1f0cdde79ec1356d4b1a8ce5a48e65c8442d6646a"
+    },
+    {
+     "name": "related-passages.sqlite.xz",
+     "size": 1916520,
+     "sha256": "5d8a6b49395c4afb6c5228bfb3c29d7fc7b7400905a5e84997b6f232fb2d25f8"
     }
    ]
   },
@@ -530,33 +530,194 @@
    ]
   },
   {
-   "tag": "linked-v1",
+   "tag": "who-is-he-v1",
    "published": "2026-12-29",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 7301,
-     "sha256": "8f99c485fbf842fa08b0ce8f7588647dd7d5c2c72111754263d7bc2dfd985660"
+     "size": 1955,
+     "sha256": "4b8ba8e60719cbea4b0fe5f94989372e28697824df1cf89abde7d856506b0a6a"
     },
     {
      "name": "LICENSES.txt",
-     "size": 632,
-     "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
-    },
-    {
-     "name": "linked-jon.sqlite.xz",
-     "size": 503448,
-     "sha256": "5769e1992de37f5d8b08538fa2b1d9b416d60394cba9715439b0aaade8f1d659"
+     "size": 1416,
+     "sha256": "c4d5e76615e27efa8a6a29ee9c877aa464299515bc49115a1c3a3c53ee3b086d"
     },
     {
      "name": "manifest.json",
-     "size": 792,
-     "sha256": "6045bfb445da94cf6d01be254407ae82ea58626875ca8204439e061bf7ad2d66"
+     "size": 472,
+     "sha256": "dfb02614535faf5b364f018e5406890e6bb074bebfeb555651f8a1f823fb6661"
     },
     {
      "name": "manifest.tsv",
-     "size": 302,
-     "sha256": "8ac467106ccbb68e6b734bdeff45f6ac503342cbe5179720896638e270c2473f"
+     "size": 304,
+     "sha256": "a48489f89624f180025895d8ea9bd2d5473cdcb67a07a2e0be536982027264b4"
+    },
+    {
+     "name": "who-is-he.sqlite.xz",
+     "size": 2118140,
+     "sha256": "8b32cb748f570e302f84ecfb0cf0136dd7573d0b2517bbc24ce8df99bd8a762e"
+    }
+   ]
+  },
+  {
+   "tag": "linked-greek-v1",
+   "published": "2026-12-30",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 4825,
+     "sha256": "94597730d005e7cc6543a894cb928a5d19f483f55a3489c00e52e5d0d122b64a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 547,
+     "sha256": "019cb95756a8d9bab817c95a210cba4d43f47cf305ddef3e91491170eaf8e0ab"
+    },
+    {
+     "name": "linked-1co.sqlite.xz",
+     "size": 864808,
+     "sha256": "7c68c4d0280a2940d1baf93960e437d38d1e9831e6e46979ae076daa4fd59acd"
+    },
+    {
+     "name": "linked-1jn.sqlite.xz",
+     "size": 364492,
+     "sha256": "400b0e69d38ef40b4e34574533ff2b35784a833bcd329736cc619827b6cda45e"
+    },
+    {
+     "name": "linked-1pe.sqlite.xz",
+     "size": 373784,
+     "sha256": "55ae44c0e73e0e8abc68b91edc9a75f154739bba67104c6548704821513f0dbf"
+    },
+    {
+     "name": "linked-1th.sqlite.xz",
+     "size": 375436,
+     "sha256": "5e35665a59c9d60b68f9f03977c637a6f53199fd3b33e22dc2fecd1b26763436"
+    },
+    {
+     "name": "linked-1ti.sqlite.xz",
+     "size": 403628,
+     "sha256": "033bb79344d44bdef5f21ea843d15631ba3b14ccc6b318c98bed826d08a296db"
+    },
+    {
+     "name": "linked-2co.sqlite.xz",
+     "size": 627452,
+     "sha256": "a6aa0475469d3c4661198841cdb544c0d0eb6243d53d5051e4869322a3f244ab"
+    },
+    {
+     "name": "linked-2jn.sqlite.xz",
+     "size": 190908,
+     "sha256": "a5b28adf3659ed03a22d264c306bc4a25d318e7394bf207ec4ccdb494abb29e6"
+    },
+    {
+     "name": "linked-2pe.sqlite.xz",
+     "size": 342908,
+     "sha256": "234325f67b16deeaed35c0f80b19ebe06b5baa76695aec542c677864bb75a36d"
+    },
+    {
+     "name": "linked-2th.sqlite.xz",
+     "size": 270696,
+     "sha256": "088adc299c772cf004a1db6bacc08ab3cf162c8a6f0bf1011c06f54c2fa9ef94"
+    },
+    {
+     "name": "linked-2ti.sqlite.xz",
+     "size": 357760,
+     "sha256": "1d1ed2cbc54da4ccdc254047179cb3a7e9ce38c1a176e776b2f5f32c0a1f91ec"
+    },
+    {
+     "name": "linked-3jn.sqlite.xz",
+     "size": 182164,
+     "sha256": "207f4863838b22d955162782c864c05cbab3ab0d4d2198c22844ed286011fb33"
+    },
+    {
+     "name": "linked-act.sqlite.xz",
+     "size": 1145612,
+     "sha256": "bc554bde1a8a198eae7424d78d7dfe176e2555e80dcbe6eb522a55836b8226a6"
+    },
+    {
+     "name": "linked-col.sqlite.xz",
+     "size": 398852,
+     "sha256": "8504cfd5118a5e916d1c36074e1b9757e5958a5ceb3201fb5ad1a92a4e5c69dc"
+    },
+    {
+     "name": "linked-eph.sqlite.xz",
+     "size": 362228,
+     "sha256": "348e848617aa39e098701db1475e7db2ecd97b5a3ef0d645507d0f8d5f11f228"
+    },
+    {
+     "name": "linked-gal.sqlite.xz",
+     "size": 439340,
+     "sha256": "c9786143c35e8a1948d1681c08d35bf00148bbb220f644e56e3c1dc877c1bcf4"
+    },
+    {
+     "name": "linked-heb.sqlite.xz",
+     "size": 718684,
+     "sha256": "061be4987951383b0130867864dce3a2caf873ab72dba2624d9c64439a29f3f8"
+    },
+    {
+     "name": "linked-jas.sqlite.xz",
+     "size": 402064,
+     "sha256": "1a799423f80a948d34f5cde645ed45607c739cc9d1a5dacda10e96860e7ae8a7"
+    },
+    {
+     "name": "linked-jhn.sqlite.xz",
+     "size": 932224,
+     "sha256": "004326e361e60e45066fd6286714ac6106563457f658ec1475816f221912a494"
+    },
+    {
+     "name": "linked-jud.sqlite.xz",
+     "size": 239788,
+     "sha256": "f0339f687457a76a56f94adfa444069ee911de525f2290c7a76cb69960a76615"
+    },
+    {
+     "name": "linked-luk.sqlite.xz",
+     "size": 1296532,
+     "sha256": "7539aa0c446630401435c279019fe4fa8a6cde162e5d2efe93cef7fcc6859526"
+    },
+    {
+     "name": "linked-mat.sqlite.xz",
+     "size": 1342128,
+     "sha256": "1d9185169bf372bfed909aa57b8d470731b387157a8929f7fd5d6bd702ec2f4f"
+    },
+    {
+     "name": "linked-mrk.sqlite.xz",
+     "size": 989284,
+     "sha256": "5425f091d7016a0f0493069e2b6d16bdf7417a2a42f6ed76f9f4a4f7d7bc1c44"
+    },
+    {
+     "name": "linked-phm.sqlite.xz",
+     "size": 199964,
+     "sha256": "638b243dd2077642ec9fceff9ff01d4ac71b738d894f7920534dcc214a1c6806"
+    },
+    {
+     "name": "linked-php.sqlite.xz",
+     "size": 350184,
+     "sha256": "aaf1f8f792f4a31ce335317d2cd4da442f7910be953d5187dba5aa87b7f62269"
+    },
+    {
+     "name": "linked-rev.sqlite.xz",
+     "size": 684120,
+     "sha256": "cd82867974ede4b8487c3f85c81b0a9c91acbb4c8513bc1db15cb14fcabb70b2"
+    },
+    {
+     "name": "linked-rom.sqlite.xz",
+     "size": 764276,
+     "sha256": "4c9d0ea4398bf099d951c0d9dfc82de0cf4da95b4b509a38ba281cbe6e1418f3"
+    },
+    {
+     "name": "linked-tit.sqlite.xz",
+     "size": 243652,
+     "sha256": "46e403990e234f89a17c27f2d5411141550a19322643e81040dbe9d5201ecf59"
+    },
+    {
+     "name": "manifest.json",
+     "size": 12029,
+     "sha256": "cfb299479e85d85d3c1b55e10d4d9b995136117bba5eed3d4513e4bb6dff164d"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 6495,
+     "sha256": "1e6cc4f9b6e6aef757e4f8177aff0625793d31b3393000cc10807571fa7936f5"
     }
    ]
   },
@@ -2213,167 +2374,6 @@
    ]
   },
   {
-   "tag": "linked-greek-v1",
-   "published": "2026-12-30",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 4825,
-     "sha256": "94597730d005e7cc6543a894cb928a5d19f483f55a3489c00e52e5d0d122b64a"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 547,
-     "sha256": "019cb95756a8d9bab817c95a210cba4d43f47cf305ddef3e91491170eaf8e0ab"
-    },
-    {
-     "name": "linked-1co.sqlite.xz",
-     "size": 864808,
-     "sha256": "7c68c4d0280a2940d1baf93960e437d38d1e9831e6e46979ae076daa4fd59acd"
-    },
-    {
-     "name": "linked-1jn.sqlite.xz",
-     "size": 364492,
-     "sha256": "400b0e69d38ef40b4e34574533ff2b35784a833bcd329736cc619827b6cda45e"
-    },
-    {
-     "name": "linked-1pe.sqlite.xz",
-     "size": 373784,
-     "sha256": "55ae44c0e73e0e8abc68b91edc9a75f154739bba67104c6548704821513f0dbf"
-    },
-    {
-     "name": "linked-1th.sqlite.xz",
-     "size": 375436,
-     "sha256": "5e35665a59c9d60b68f9f03977c637a6f53199fd3b33e22dc2fecd1b26763436"
-    },
-    {
-     "name": "linked-1ti.sqlite.xz",
-     "size": 403628,
-     "sha256": "033bb79344d44bdef5f21ea843d15631ba3b14ccc6b318c98bed826d08a296db"
-    },
-    {
-     "name": "linked-2co.sqlite.xz",
-     "size": 627452,
-     "sha256": "a6aa0475469d3c4661198841cdb544c0d0eb6243d53d5051e4869322a3f244ab"
-    },
-    {
-     "name": "linked-2jn.sqlite.xz",
-     "size": 190908,
-     "sha256": "a5b28adf3659ed03a22d264c306bc4a25d318e7394bf207ec4ccdb494abb29e6"
-    },
-    {
-     "name": "linked-2pe.sqlite.xz",
-     "size": 342908,
-     "sha256": "234325f67b16deeaed35c0f80b19ebe06b5baa76695aec542c677864bb75a36d"
-    },
-    {
-     "name": "linked-2th.sqlite.xz",
-     "size": 270696,
-     "sha256": "088adc299c772cf004a1db6bacc08ab3cf162c8a6f0bf1011c06f54c2fa9ef94"
-    },
-    {
-     "name": "linked-2ti.sqlite.xz",
-     "size": 357760,
-     "sha256": "1d1ed2cbc54da4ccdc254047179cb3a7e9ce38c1a176e776b2f5f32c0a1f91ec"
-    },
-    {
-     "name": "linked-3jn.sqlite.xz",
-     "size": 182164,
-     "sha256": "207f4863838b22d955162782c864c05cbab3ab0d4d2198c22844ed286011fb33"
-    },
-    {
-     "name": "linked-act.sqlite.xz",
-     "size": 1145612,
-     "sha256": "bc554bde1a8a198eae7424d78d7dfe176e2555e80dcbe6eb522a55836b8226a6"
-    },
-    {
-     "name": "linked-col.sqlite.xz",
-     "size": 398852,
-     "sha256": "8504cfd5118a5e916d1c36074e1b9757e5958a5ceb3201fb5ad1a92a4e5c69dc"
-    },
-    {
-     "name": "linked-eph.sqlite.xz",
-     "size": 362228,
-     "sha256": "348e848617aa39e098701db1475e7db2ecd97b5a3ef0d645507d0f8d5f11f228"
-    },
-    {
-     "name": "linked-gal.sqlite.xz",
-     "size": 439340,
-     "sha256": "c9786143c35e8a1948d1681c08d35bf00148bbb220f644e56e3c1dc877c1bcf4"
-    },
-    {
-     "name": "linked-heb.sqlite.xz",
-     "size": 718684,
-     "sha256": "061be4987951383b0130867864dce3a2caf873ab72dba2624d9c64439a29f3f8"
-    },
-    {
-     "name": "linked-jas.sqlite.xz",
-     "size": 402064,
-     "sha256": "1a799423f80a948d34f5cde645ed45607c739cc9d1a5dacda10e96860e7ae8a7"
-    },
-    {
-     "name": "linked-jhn.sqlite.xz",
-     "size": 932224,
-     "sha256": "004326e361e60e45066fd6286714ac6106563457f658ec1475816f221912a494"
-    },
-    {
-     "name": "linked-jud.sqlite.xz",
-     "size": 239788,
-     "sha256": "f0339f687457a76a56f94adfa444069ee911de525f2290c7a76cb69960a76615"
-    },
-    {
-     "name": "linked-luk.sqlite.xz",
-     "size": 1296532,
-     "sha256": "7539aa0c446630401435c279019fe4fa8a6cde162e5d2efe93cef7fcc6859526"
-    },
-    {
-     "name": "linked-mat.sqlite.xz",
-     "size": 1342128,
-     "sha256": "1d9185169bf372bfed909aa57b8d470731b387157a8929f7fd5d6bd702ec2f4f"
-    },
-    {
-     "name": "linked-mrk.sqlite.xz",
-     "size": 989284,
-     "sha256": "5425f091d7016a0f0493069e2b6d16bdf7417a2a42f6ed76f9f4a4f7d7bc1c44"
-    },
-    {
-     "name": "linked-phm.sqlite.xz",
-     "size": 199964,
-     "sha256": "638b243dd2077642ec9fceff9ff01d4ac71b738d894f7920534dcc214a1c6806"
-    },
-    {
-     "name": "linked-php.sqlite.xz",
-     "size": 350184,
-     "sha256": "aaf1f8f792f4a31ce335317d2cd4da442f7910be953d5187dba5aa87b7f62269"
-    },
-    {
-     "name": "linked-rev.sqlite.xz",
-     "size": 684120,
-     "sha256": "cd82867974ede4b8487c3f85c81b0a9c91acbb4c8513bc1db15cb14fcabb70b2"
-    },
-    {
-     "name": "linked-rom.sqlite.xz",
-     "size": 764276,
-     "sha256": "4c9d0ea4398bf099d951c0d9dfc82de0cf4da95b4b509a38ba281cbe6e1418f3"
-    },
-    {
-     "name": "linked-tit.sqlite.xz",
-     "size": 243652,
-     "sha256": "46e403990e234f89a17c27f2d5411141550a19322643e81040dbe9d5201ecf59"
-    },
-    {
-     "name": "manifest.json",
-     "size": 12029,
-     "sha256": "cfb299479e85d85d3c1b55e10d4d9b995136117bba5eed3d4513e4bb6dff164d"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 6495,
-     "sha256": "1e6cc4f9b6e6aef757e4f8177aff0625793d31b3393000cc10807571fa7936f5"
-    }
-   ]
-  },
-  {
    "tag": "atlas-levant-v2",
    "published": "2026-12-31",
    "assets": [
@@ -2401,6 +2401,1475 @@
      "name": "manifest.tsv",
      "size": 245,
      "sha256": "58549c909eefd04ff87e45dfb65dcac30b22d99c5dd5026376a804d3c8d5cacc"
+    }
+   ]
+  },
+  {
+   "tag": "hexapla-v1",
+   "published": "2026-12-31",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 2335,
+     "sha256": "377fc789038a24b33fe0907308b98c7b5faa15f87d07e54c980d522adb3d3028"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 898,
+     "sha256": "5c7492512d854e06fb22bd04c9a94cad4ad72b09db412f1e7904f45139fc145d"
+    },
+    {
+     "name": "hexapla.sqlite.xz",
+     "size": 5204304,
+     "sha256": "9263004097f9c4eb990bb060a7e3ab6f2013efd0add9ed930d1d60e62c08737a"
+    },
+    {
+     "name": "manifest.json",
+     "size": 476,
+     "sha256": "64c416c9bb12ec708c30ebcab678bb2f387a6dd9ee0bc54b053ccbaadd196e58"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 308,
+     "sha256": "3bde74324bf98587e564e88376ea7be4b41c5e197203817d066392daae28bf92"
+    }
+   ]
+  },
+  {
+   "tag": "models-v3",
+   "published": "2026-12-31",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 38637,
+     "sha256": "b35cdce965134c3130cefb0e7c0823e89c48332f9b8f72e75f513826b4bff7d3"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 21014,
+     "sha256": "14ccf9be7e821a1afaf0a3c02acdb6df66590ac7c445f4706e66d20c13e747cd"
+    },
+    {
+     "name": "acacia.usdz",
+     "size": 4796091,
+     "sha256": "a8137178f4c7bc50f1fe8a35a43e398fba08f4c057dea46baa15ee169ae0b67b"
+    },
+    {
+     "name": "almond.usdz",
+     "size": 4016993,
+     "sha256": "43557870282964bb7962e1d4b2f1be4da6f883acf8784677762c301db60435e2"
+    },
+    {
+     "name": "almug.usdz",
+     "size": 3942301,
+     "sha256": "11525fed27362e46049414e143a2b740035da13dd591d566f4bd873604e189a8"
+    },
+    {
+     "name": "arm.usdz",
+     "size": 3770086,
+     "sha256": "eca44d8cdf09593907512c7122ecb80d50e5c26da68b7a4f7c795712af25eb2b"
+    },
+    {
+     "name": "armor.usdz",
+     "size": 4043373,
+     "sha256": "037111a491f7651c30438b8d3781b1e0627882ef0024dd7ce6ff342e343bfb81"
+    },
+    {
+     "name": "arrow.usdz",
+     "size": 2873553,
+     "sha256": "da251d2200e3b7b484ce9690455e5854f1a799c136045d8134950fbf5f51d7d5"
+    },
+    {
+     "name": "ascent.usdz",
+     "size": 4530965,
+     "sha256": "9f263821a0eca8524396898f5a1e63abb5263af07977afac0acbc6107ac28f38"
+    },
+    {
+     "name": "ashes.usdz",
+     "size": 2628286,
+     "sha256": "d48ed782dde83d0c40c37771835ae5962fb0e1032dee12b805459c2cd87b2b02"
+    },
+    {
+     "name": "axe.usdz",
+     "size": 2992696,
+     "sha256": "904fb950afe7f08139dd25f788912d5e8eff30ca3a1ca89c8969176778abf35d"
+    },
+    {
+     "name": "barley.usdz",
+     "size": 3718428,
+     "sha256": "3c68a5765110045665fbf7e24b5e9832ca2ab9c1e56a7f6255ac92b40cd587f3"
+    },
+    {
+     "name": "basin.usdz",
+     "size": 3790984,
+     "sha256": "6e1c67017d8949f313014193476767c9ec47e171b9d0176f6659b7bd0d99eb2b"
+    },
+    {
+     "name": "basket.usdz",
+     "size": 2888369,
+     "sha256": "f19e28890054a9dfcef13468c148e8e29d8e55dd231f8e06e0a1689f4899b48f"
+    },
+    {
+     "name": "bear.usdz",
+     "size": 4951702,
+     "sha256": "e1f8447a51e48a9ffe0e65b4aef9e2dbb6509544c023117e03d0a2c115998c42"
+    },
+    {
+     "name": "bed.usdz",
+     "size": 4617221,
+     "sha256": "e6274ca8207474f36f769afb0df13d7bbe3f480d1b23e02df859a9fd2c30097f"
+    },
+    {
+     "name": "belt.usdz",
+     "size": 2487571,
+     "sha256": "f5ae0264ce6bb4ad11018f102b29db9a390e1215f0fd293636b1a46f28b6dab3"
+    },
+    {
+     "name": "birds.usdz",
+     "size": 4105968,
+     "sha256": "9ea8d4998c22374624601d15e9b4a8e898b85c5308029217f0448c08bd04872d"
+    },
+    {
+     "name": "blood.usdz",
+     "size": 2432253,
+     "sha256": "4e0953bb9deabd60ec8edcf6600d00a71a4674554f1cb2937b058c29ec03f0d3"
+    },
+    {
+     "name": "blossom.usdz",
+     "size": 2779814,
+     "sha256": "bfbe931c2c777b0d081a1bfa848adf26d15e92448779c7509bbf73f33297eeb1"
+    },
+    {
+     "name": "blue_wool.usdz",
+     "size": 4280316,
+     "sha256": "9a35bd8be7b158de4eb3d4eca5c5375231149ab63dadb2993ca5e9edbe4d2395"
+    },
+    {
+     "name": "body_shield.usdz",
+     "size": 2732004,
+     "sha256": "6998aa55f4234aac9b95f9a04cb42632640fe466ed809029b1b4339de92ca9c2"
+    },
+    {
+     "name": "bone.usdz",
+     "size": 3255105,
+     "sha256": "8ab1bc7e72ac4e96b547ef80d5a01f914edaf3bb6cfe4cbddbc0e351b75379e4"
+    },
+    {
+     "name": "booth.usdz",
+     "size": 4050682,
+     "sha256": "d69faaee75a48113ace72b3519c85a3a3deaa008779cfecc6013ac3934214666"
+    },
+    {
+     "name": "bow.usdz",
+     "size": 3304209,
+     "sha256": "c501ac7b80536a024e1cf51fe2ae21b83f2c01484c7f19ab2fbfa12f75040f79"
+    },
+    {
+     "name": "bowl.usdz",
+     "size": 4126805,
+     "sha256": "cae78e4cf654ccec4619f2bae2b7e5d7a8e448fd2a638927037eba6efdd9623b"
+    },
+    {
+     "name": "bracelet.usdz",
+     "size": 3536844,
+     "sha256": "e7e986a2cedfffdf84b6740510155dfc7c8ca754fe131a0b8f6e024c25d2de65"
+    },
+    {
+     "name": "breach.usdz",
+     "size": 2554580,
+     "sha256": "c1adc57a03e6e84f71e1bc0ddd667f4f3134c9030c86b1d2ea87c4580e580883"
+    },
+    {
+     "name": "bread.usdz",
+     "size": 4553061,
+     "sha256": "768153513fcd862794843c1bec07c9ce93e3b197184cbb6e761d59e87feec9fa"
+    },
+    {
+     "name": "breastpiece.usdz",
+     "size": 3900548,
+     "sha256": "41cd725d245c53f45e84a83cf41004d28b9a321f8c030df044ef1f8ccf8ce7d3"
+    },
+    {
+     "name": "brick_mold.usdz",
+     "size": 3966238,
+     "sha256": "e093250f722b92390433221cf607ca2471f7dcbc5b18cfb856002231e5862049"
+    },
+    {
+     "name": "bricks.usdz",
+     "size": 4751214,
+     "sha256": "dc9055766f607268d36734a4df9a0de053a5332db45f270912b513263eac45de"
+    },
+    {
+     "name": "bridle.usdz",
+     "size": 2052205,
+     "sha256": "a53943ed8580382134118f257602b9a5ad26b02ab9b010c129a4253c6abea889"
+    },
+    {
+     "name": "bronze.usdz",
+     "size": 4102165,
+     "sha256": "1d032f539cfc4a596010f0e78abf4b909c287bc407d4e511d2e0de7b1cee33cb"
+    },
+    {
+     "name": "broom_plant.usdz",
+     "size": 4495404,
+     "sha256": "e86ee1a73a11a41647fc3f0f9d2ecf3492d3ec1192a62ca90b32b6d2c6003650"
+    },
+    {
+     "name": "bull.usdz",
+     "size": 4357358,
+     "sha256": "359ce4beaf822f422f928dcd6aa88ad2def723312b1b708b58e842b15c857d70"
+    },
+    {
+     "name": "calf.usdz",
+     "size": 4549750,
+     "sha256": "32067295153f0395d24884541c1b0c6a879764799164ec9cb33a7fe3f89348ee"
+    },
+    {
+     "name": "camel.usdz",
+     "size": 4534548,
+     "sha256": "aa8b12b52451db5495e5f23f15d58cc69dcf63e497512f6470a0632468758744"
+    },
+    {
+     "name": "camp.usdz",
+     "size": 4001223,
+     "sha256": "a3c332199ac31384e0e0dfa360765a12d3a3db02f601719e347106458fda2728"
+    },
+    {
+     "name": "cart.usdz",
+     "size": 4128854,
+     "sha256": "3f12a492c5d615994ae2cb733b1524793f6d84d86a5425f4660b810e6d62eecc"
+    },
+    {
+     "name": "cattle.usdz",
+     "size": 4585089,
+     "sha256": "74aaf9ca1e9bb63e28e229fb07e3dfc7b8e1b74e1c74e6d3b2b17de60fd4ed5e"
+    },
+    {
+     "name": "chain.usdz",
+     "size": 3333453,
+     "sha256": "e04835c360b9031e29f215cc74bc50ce29e6128bbf3263a03f9928848d16153a"
+    },
+    {
+     "name": "chariot.usdz",
+     "size": 3972355,
+     "sha256": "1e63248abab4eeeb4251414f1578e5dd2ea2639d238b2d2a62896e937ee86ec3"
+    },
+    {
+     "name": "chest.usdz",
+     "size": 3902836,
+     "sha256": "e9097f5f933a9903b1c261d6f0efafb71e86f71cbcbbc12e87e4e0812f0fedb7"
+    },
+    {
+     "name": "city.usdz",
+     "size": 4652965,
+     "sha256": "729fc0f56c51b34b1ea8d9161373f2fe40a782a39f769c1368000aeeb3e44bb7"
+    },
+    {
+     "name": "city_wall.usdz",
+     "size": 4572380,
+     "sha256": "fd9975e6dbf31558b0cc47d5178f35d44a2e1fd47d77670ca1ac6179b5bc345a"
+    },
+    {
+     "name": "clay.usdz",
+     "size": 2773937,
+     "sha256": "26159489782adc80af77d0fd541a8b1862c4c2cbf1d8ebf2a9dd31ec1a51061c"
+    },
+    {
+     "name": "cloak.usdz",
+     "size": 3931804,
+     "sha256": "fcddae18391b5e577474f0e27c2e7ba39445161363252f464893a418eda5d4c1"
+    },
+    {
+     "name": "cloud.usdz",
+     "size": 4398400,
+     "sha256": "e2fad4f90be28bf5e413fa2a7eaa9f307bc9ca6e238c78af7738873cb4880990"
+    },
+    {
+     "name": "conduit.usdz",
+     "size": 4348289,
+     "sha256": "95bf2a403ab2b4c26de7bbe7fcfe7aa6f68e4ef8ba733b655fa8966843bca1ab"
+    },
+    {
+     "name": "courtyard.usdz",
+     "size": 2845024,
+     "sha256": "07ec5b2a8bac02b9764e6dd625c946f918c02a0cbac3696bce8922f47a9d60e4"
+    },
+    {
+     "name": "cow.usdz",
+     "size": 4748688,
+     "sha256": "6800f47a64c60c8178c7d20fe5f704d4b59d6dd622afc9ee32a38b9a320a8cb1"
+    },
+    {
+     "name": "crown.usdz",
+     "size": 3452804,
+     "sha256": "2274a98c62e0a2fed00755ebe42c9718e9e5020e240ec162338f425a1a9846f5"
+    },
+    {
+     "name": "cubit.usdz",
+     "size": 1311588,
+     "sha256": "030cd2ed2ac7936d13a1bdc78f1c332e2809b0378c2f1c397192fb0806538c8e"
+    },
+    {
+     "name": "cup.usdz",
+     "size": 3079745,
+     "sha256": "25b2b6dd6d34d6037694dc8d020949d1b210b070b684fac03ca5a6dd29c5e2d9"
+    },
+    {
+     "name": "curtain.usdz",
+     "size": 2915721,
+     "sha256": "b76013ed3cf5808eb60e753aa4b234a7de4e5a16615475e422ea398762acb2fb"
+    },
+    {
+     "name": "cymbals.usdz",
+     "size": 2398742,
+     "sha256": "428d518784d6c82627fa31425bbbca776125402e7b5519231bbff541a2482809"
+    },
+    {
+     "name": "cypress.usdz",
+     "size": 3739503,
+     "sha256": "50177028b96ce68b2966326daf59159813ee04b406c13afb0dd855db9083f7f2"
+    },
+    {
+     "name": "deer.usdz",
+     "size": 4706035,
+     "sha256": "017f82d4f53fc14d3e13cc76736e55b12b4b8b180174aff5ed0ab01ca8be5e48"
+    },
+    {
+     "name": "dew.usdz",
+     "size": 2342109,
+     "sha256": "2ad71b92eb46b2c582df309d8a1c12a5bff4a71cbd8dd6d04a68bb53d1c19220"
+    },
+    {
+     "name": "dog.usdz",
+     "size": 4555244,
+     "sha256": "3056cfbd376e5c77ad1fc8e893ebce0df3f5672a22f182347f5b0be414e63e87"
+    },
+    {
+     "name": "donkey.usdz",
+     "size": 4741686,
+     "sha256": "539bf3d25b197f6f2aab8f484a5012adaa53e84498d40bfed3e7640c9befb2d7"
+    },
+    {
+     "name": "door.usdz",
+     "size": 2228187,
+     "sha256": "fc2d778f1b687250f25756336c309d2f5c2a30a6f3bd72252ee1335a6f3024ee"
+    },
+    {
+     "name": "doorway.usdz",
+     "size": 3488382,
+     "sha256": "1e5ea9d854f106a228edb8467a694ed365f998db01cb15e1dda3bc9a471b26ac"
+    },
+    {
+     "name": "dove.usdz",
+     "size": 3721421,
+     "sha256": "9e51d5edd315effb28684d0ed29b054decfe379faea04f9d3e8020e3240308d2"
+    },
+    {
+     "name": "drum.usdz",
+     "size": 1744146,
+     "sha256": "d0cbd2a78ce84c8bb2bd3c2080db45900fb9e3d6ed86ab089d8fe0ee71293051"
+    },
+    {
+     "name": "ear.usdz",
+     "size": 4062257,
+     "sha256": "5a809a7cfc100b4fd4c017e56acdb30f6f5d04aecba5a17bdf1038ae7ea79d89"
+    },
+    {
+     "name": "ear_of_grain.usdz",
+     "size": 2759801,
+     "sha256": "eead3280c419193f887e8fd7c3d2d48c3a96af7a47817a7897939d6db4f858d0"
+    },
+    {
+     "name": "elder.usdz",
+     "size": 3369479,
+     "sha256": "7f9ff397626720f2a3feb7d05154a7c132a82827c3947bbb75a46fa677741fed"
+    },
+    {
+     "name": "ephah.usdz",
+     "size": 4059546,
+     "sha256": "5728a160da6341741e985c58e6731056588fc2c0b603640b83913ba939388113"
+    },
+    {
+     "name": "ephod.usdz",
+     "size": 4286648,
+     "sha256": "ab1f003c731640bc2cfe53267694bedd7de4809e46a3b0965ea273a8e4680d01"
+    },
+    {
+     "name": "ewe.usdz",
+     "size": 4887475,
+     "sha256": "69feebf4158cdcd5966ab8881af4bb41001f5e40351ac3c77092e71f863dbe1b"
+    },
+    {
+     "name": "eye.usdz",
+     "size": 3493831,
+     "sha256": "22591f88197963a92b089a673a0cb05cd238fd8b984c5fee26ba76b88a955435"
+    },
+    {
+     "name": "field.usdz",
+     "size": 4298575,
+     "sha256": "4e85d6b12a313fa54b2bcb705f8971df13623126372617973ec926cfdf0ff683"
+    },
+    {
+     "name": "fieldstone_altar.usdz",
+     "size": 4598449,
+     "sha256": "97a5531c2a564c6b1147a4f297b71b4c4e5ce8666744a85d1324806e350ae879"
+    },
+    {
+     "name": "fig.usdz",
+     "size": 2777153,
+     "sha256": "9cf189a125b4d938614d3e5f8c62ca51c1ce674bf5707dbc0fa0961d27e24365"
+    },
+    {
+     "name": "file.usdz",
+     "size": 2370437,
+     "sha256": "12cc3fde2ef2a4c8503ec9e2023c9f51be200e5df11e4dcc72152020301dd441"
+    },
+    {
+     "name": "fire.usdz",
+     "size": 3840974,
+     "sha256": "b9f47180fb4e981b8e395ef2232ad1b27b1789f414e25ee7016f1a3bb7e3f35b"
+    },
+    {
+     "name": "firepan.usdz",
+     "size": 3143295,
+     "sha256": "ffefcc1b4c9d3c0eb81b0306efa7ad508761fcbcf431780e540f24bf7ce8edfd"
+    },
+    {
+     "name": "fish.usdz",
+     "size": 3861980,
+     "sha256": "9e3b51f20f80d729db4fe7019685899f8c26ed6545dbdc5924a5332710dc30a9"
+    },
+    {
+     "name": "flask.usdz",
+     "size": 3326697,
+     "sha256": "8018bf714dc1ba00f6107becb504d8e1c9ddef3797b10633e7f6ebb68d555ff3"
+    },
+    {
+     "name": "flood.usdz",
+     "size": 2999803,
+     "sha256": "b9f7900f4103b7ae4ca88c64efe2de14a4f8e774c1969c0dec4dceaaaa09e634"
+    },
+    {
+     "name": "floor.usdz",
+     "size": 3780675,
+     "sha256": "030d3af958787eccd139e5a56b249cf602986ff60dd4aceb29c707cf691f8439"
+    },
+    {
+     "name": "flour.usdz",
+     "size": 3971867,
+     "sha256": "b6786fc52353219c36cd4d6c25bd05fc9fed7f8ba24e48ad10a4eabf44a79efb"
+    },
+    {
+     "name": "flute.usdz",
+     "size": 3303329,
+     "sha256": "d455c2caac81b0a6de0feab00228c13eac2983badf66b311aa1eac379591cfde"
+    },
+    {
+     "name": "food.usdz",
+     "size": 3914944,
+     "sha256": "987c65aea10aeb9a95d744cf7d37df236fec701eed7e3714395c420690e43249"
+    },
+    {
+     "name": "foot.usdz",
+     "size": 3890449,
+     "sha256": "8fee3f060c7ceeae1ee24835f5b24bf4c21d619d089d97def5dad635c8cefb40"
+    },
+    {
+     "name": "forest.usdz",
+     "size": 4591594,
+     "sha256": "3c06b5e791f4f9a1c00e952ee8f81e2aab9d3fd00d45e6f9bc1a57cc4a4fb9f0"
+    },
+    {
+     "name": "fork.usdz",
+     "size": 3391273,
+     "sha256": "9b6fa10ad372e5025cea71b1e744f15b8b923b9c695de597ee0571f4997580f9"
+    },
+    {
+     "name": "fortress.usdz",
+     "size": 4716327,
+     "sha256": "b7f04b7c0e366c25e65fbe632e405939a0f96c276708257037ecad686bd08e9d"
+    },
+    {
+     "name": "foundation.usdz",
+     "size": 4435585,
+     "sha256": "da7d3d6c037249dcecdd1f377762cea838c2cac8e425e4c987ca8ff5851149a7"
+    },
+    {
+     "name": "fox.usdz",
+     "size": 4916473,
+     "sha256": "70ddbb9198a55b4d2eea02fb411bc1de3e0b753be939bbdcb954fbffba346f12"
+    },
+    {
+     "name": "frog.usdz",
+     "size": 4232425,
+     "sha256": "667bb80a1187bd434cb05d32ccfdbd61c57eda93df5189f98edd5020a4a37a7f"
+    },
+    {
+     "name": "fruit.usdz",
+     "size": 3932390,
+     "sha256": "ba4d8b558af9729f5a3ff032c2718439817e3204b61693d27054e86832c72366"
+    },
+    {
+     "name": "garden.usdz",
+     "size": 4671161,
+     "sha256": "2f09bb5d4bd2685197631d54f379b4d97892ed9e40c3e177f5b9a53fce221a71"
+    },
+    {
+     "name": "garment.usdz",
+     "size": 4696270,
+     "sha256": "5697af315f4584aa688be262f003214857d934cfd3d8acc584d0dc4b4cf424c6"
+    },
+    {
+     "name": "gate.usdz",
+     "size": 4261927,
+     "sha256": "c5c085151bb89df19802f2e40946057983aaf9f96d4342b79fd9595c38472598"
+    },
+    {
+     "name": "goad.usdz",
+     "size": 2379748,
+     "sha256": "1023041080cbe286fce7f5c7f17c49483c90048f9396b2ccc0de483239b1cc03"
+    },
+    {
+     "name": "goat.usdz",
+     "size": 4708622,
+     "sha256": "b42ec8891ea30aca8ca88514a1ae3938953a5644772c15d86479f1b703b6e823"
+    },
+    {
+     "name": "goblet.usdz",
+     "size": 4141561,
+     "sha256": "0b706ebbefe9e0106fedac0f7ee0969ef5a9b305c82770ad6c0edd6a0966f9ac"
+    },
+    {
+     "name": "gold.usdz",
+     "size": 3506905,
+     "sha256": "3cdec2ff43cf6fdb8683571e63cd1c5947ea4cf35fd7b9de16618831ed756e66"
+    },
+    {
+     "name": "gourd.usdz",
+     "size": 2549004,
+     "sha256": "d3f271ea7ba28b7380ae36dac030e667560bdbbc17917a13eae393190a170b73"
+    },
+    {
+     "name": "grain_offering.usdz",
+     "size": 2581599,
+     "sha256": "422fe30ac312d73af9492c1c23368d802e7fa20eebada0b18248f95ac8c8c3e1"
+    },
+    {
+     "name": "grapes.usdz",
+     "size": 3006527,
+     "sha256": "83fa512d9fd0600a72182c313f0b09ef1b9558ff4043b8a97b9e8b27e848308f"
+    },
+    {
+     "name": "great_tree.usdz",
+     "size": 4602711,
+     "sha256": "b6c4fba757dd1eb9b29324a518ee2771d40d0c15eb0366fb0e0021319f11656e"
+    },
+    {
+     "name": "greenery.usdz",
+     "size": 2136904,
+     "sha256": "6cde8fa0cd93ea124022c1b88128c478abf226cda6734d827f48b9e669e42094"
+    },
+    {
+     "name": "gum.usdz",
+     "size": 4220953,
+     "sha256": "40544600e844e50173538d7dd0187bbce28925489e463768c219a2828984c647"
+    },
+    {
+     "name": "hammer.usdz",
+     "size": 3772991,
+     "sha256": "3dd576da5120d577a7f6c2ac76731e574c0f04309037ec867c308ad9b2e19c5e"
+    },
+    {
+     "name": "hand.usdz",
+     "size": 3833862,
+     "sha256": "31edb8e716e7b632d4222eba62875b73a84bccac2fd0d2723aacfd929b5b73d5"
+    },
+    {
+     "name": "harp.usdz",
+     "size": 3091152,
+     "sha256": "dc256e96ceff4888f3465d28dee15c1e2723f9c26f28647adab131dbae6a5220"
+    },
+    {
+     "name": "harvest.usdz",
+     "size": 4009613,
+     "sha256": "8bec39b6db0f6324f4109a596f3e712cc0b3200b4e946d3169447e55bbe16555"
+    },
+    {
+     "name": "head.usdz",
+     "size": 4817679,
+     "sha256": "5882ec036e0e19952aeade2fbb3b50119730d5ba0e9957c067c16842da01398a"
+    },
+    {
+     "name": "heart.usdz",
+     "size": 4622826,
+     "sha256": "497a69210296da3e2b67ac1ebd33c143b1b74793233627e0b6ef6433751bcd71"
+    },
+    {
+     "name": "herb.usdz",
+     "size": 2490606,
+     "sha256": "a8240a591a834ce700d4ec89ee82b6b908aee7ca4109a6c0ddae0d164e007e29"
+    },
+    {
+     "name": "hewn_stone.usdz",
+     "size": 3503506,
+     "sha256": "65e93f6131611b94f4eff8562fc8f3a54c5e71424447d963cf9e30908d2410f3"
+    },
+    {
+     "name": "hide.usdz",
+     "size": 3775244,
+     "sha256": "89ab7c7b26f4138576f12374cb941e6f53ba2f0943b25bca07472948731396c6"
+    },
+    {
+     "name": "high_place.usdz",
+     "size": 4573061,
+     "sha256": "dd97eac4d675f2c99d3557c75454b07002e1cf77f30fdc57b058cb96d6a8f81d"
+    },
+    {
+     "name": "highway.usdz",
+     "size": 4334423,
+     "sha256": "6df12449cccb724e8e6af883f96bb5584f5baa88c88f559cc181039bbd23c6d9"
+    },
+    {
+     "name": "hill.usdz",
+     "size": 4754897,
+     "sha256": "c4fb30a2abb4a2baae2abc2a90fc0c0adb14930355be1e591aacfb9ab0cfa253"
+    },
+    {
+     "name": "honey.usdz",
+     "size": 2929045,
+     "sha256": "ed583225947a820f6b728b7d5f840f7a5ccbd86775d9d700ba1019da3a7aff8e"
+    },
+    {
+     "name": "horn.usdz",
+     "size": 2830949,
+     "sha256": "e447e8b6f281b1f0d214d06fcb3b437ab24ca7ee6a92eb5be7cc91dcb10ec5a3"
+    },
+    {
+     "name": "horned_altar.usdz",
+     "size": 4228917,
+     "sha256": "f23249cfb051ecb9feabab47ff04ddc2f8e20a474fe73af8b1fe904a0a34e706"
+    },
+    {
+     "name": "horse.usdz",
+     "size": 4439018,
+     "sha256": "a5030f0eebc76b74ceb7d4af2722958bb44d55029888a2e0cf7e1b15b9680bbb"
+    },
+    {
+     "name": "house.usdz",
+     "size": 4773301,
+     "sha256": "23b6b59e3d9d30a3c893895203a518561c002f6d41c8af3d967f67bc30b3a179"
+    },
+    {
+     "name": "hyssop.usdz",
+     "size": 3766596,
+     "sha256": "a3fc9e19d3be8f5f6f5decca097895835b103b95a7b2f83360ad8c9ccc40bce3"
+    },
+    {
+     "name": "inner_sanctuary.usdz",
+     "size": 3992858,
+     "sha256": "1c39e98dda98cd064d1e2c552b53e464536de4b690a53e6be37b1ca2548b086f"
+    },
+    {
+     "name": "iron.usdz",
+     "size": 3532820,
+     "sha256": "77c4a6743c6ea97a7c54e93d0ae14a1b79b680f952ba3a5c59531183cc8c921e"
+    },
+    {
+     "name": "island.usdz",
+     "size": 3753119,
+     "sha256": "bcfb38b575df55eff4f3275f6e43b24110e5a88e07ed8489bff12b0bbfcc5f7f"
+    },
+    {
+     "name": "ivory.usdz",
+     "size": 2484727,
+     "sha256": "10d6981e88dde65e79647e1cf3df24890f18a6d95cbf9dcb29367c0877b9d642"
+    },
+    {
+     "name": "jug.usdz",
+     "size": 3581919,
+     "sha256": "030a927b07a45641a057cc4feccaef03cdcfc317d34ba12b7038e9f9ec49852d"
+    },
+    {
+     "name": "kab.usdz",
+     "size": 3899248,
+     "sha256": "fcb476243059138671c6973756b7d9583777569a4066cb26debfbd5682ebe959"
+    },
+    {
+     "name": "key.usdz",
+     "size": 2977726,
+     "sha256": "5b72d25692f893e5d96fe8bd0726122f51042a7f44b9b4a165e40c086419e204"
+    },
+    {
+     "name": "kiln.usdz",
+     "size": 4401773,
+     "sha256": "1e5345e131c0ba4eae731e3d37c3f3b128ed66ec3c33ab12eddcbcddf5089121"
+    },
+    {
+     "name": "king.usdz",
+     "size": 3511714,
+     "sha256": "9afd75ed01bd1cf857f5551af82df965b1d2cb545e347397041cacfec9699a89"
+    },
+    {
+     "name": "knee.usdz",
+     "size": 3720501,
+     "sha256": "9fe1755f682c175516156af1ccc08d6fa46532a6c85946eb229675c49af48115"
+    },
+    {
+     "name": "knife.usdz",
+     "size": 2329673,
+     "sha256": "4e568412861451f314f1e1875f9f563ed855a73824c2d7048d3f42b27785f908"
+    },
+    {
+     "name": "ladder.usdz",
+     "size": 4121628,
+     "sha256": "3c3e263ade4db71204c9afb210d7a2770521eaca4220de7d9a9bc091e02a2a9c"
+    },
+    {
+     "name": "lampstand.usdz",
+     "size": 4280269,
+     "sha256": "f948759465b5c260718c4a7ca03fd93f52bfcb6543939e652a0fc3800b2bd259"
+    },
+    {
+     "name": "laver.usdz",
+     "size": 4308925,
+     "sha256": "c3c6656dcecaf8ce4011706f57e42fd4885c2e8ce8fff2eeb328075400b1ecd2"
+    },
+    {
+     "name": "leek.usdz",
+     "size": 2233202,
+     "sha256": "86c59131500db1f1bd8a2e9aa9276fb923115bf600ed45936739985fa6b0afdc"
+    },
+    {
+     "name": "lentils.usdz",
+     "size": 3825294,
+     "sha256": "d48e7cd3dc4483f02386036940221856fe8b7ff911803802ea6caa0582a508b7"
+    },
+    {
+     "name": "letter.usdz",
+     "size": 2601787,
+     "sha256": "bc08e132119c1f2afd82ae40c04dee4b3dfd4047243c40d1ce008b52bc6fb94f"
+    },
+    {
+     "name": "lightning.usdz",
+     "size": 4391074,
+     "sha256": "43f315a0e6589bb971391d3036723e8c4d259a038c6a6aabf611bf78fc32e022"
+    },
+    {
+     "name": "linen.usdz",
+     "size": 4119534,
+     "sha256": "b6eb22d339df49eb59fce22997f9215f7b5a404b8cc2a6b0d71ff63c2d44c904"
+    },
+    {
+     "name": "locust.usdz",
+     "size": 4876144,
+     "sha256": "88ea176465da161da8b8b07df281ddea5169e2b4bd83b4e3359554a651daa096"
+    },
+    {
+     "name": "lot.usdz",
+     "size": 3431055,
+     "sha256": "2d039e18342943605ed0d95b8631159a96dc24131435851ae0a045f2b9a4d7ca"
+    },
+    {
+     "name": "lyre.usdz",
+     "size": 3184120,
+     "sha256": "1dbdb2803c46913b5f42fdc12f29cbe2aa798dff768c0bbed9738b7b4edd1b14"
+    },
+    {
+     "name": "man.usdz",
+     "size": 3028908,
+     "sha256": "35adab9b9dffe23a7a2e76d152bf459bb9d7caaa81800bde6e604666bbd3ec19"
+    },
+    {
+     "name": "mandrakes.usdz",
+     "size": 3450671,
+     "sha256": "747130346578d511b3e4a6bb46a0f663c5249a37e18cac8e0041f1616c0c94f0"
+    },
+    {
+     "name": "manifest.json",
+     "size": 113879,
+     "sha256": "31114a05cb8bbcc1a6332bf3c7122d0496211dede3b9a7739e43edc5f51d2179"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 48978,
+     "sha256": "df9b1c85d54e81032f25795d1ee1da61daf7e167e1c940e9cd736c0aa0b46ae9"
+    },
+    {
+     "name": "measuring_line.usdz",
+     "size": 2615133,
+     "sha256": "4a9eb5901d3dca6b0276670886ba3ec79f3c40076d4b62813208e1ab38025511"
+    },
+    {
+     "name": "meat.usdz",
+     "size": 2122029,
+     "sha256": "a13746f9680f47640c48b6adedda52d1e89e1040f62e71d7731fde4f12fc2c64"
+    },
+    {
+     "name": "milk.usdz",
+     "size": 2502065,
+     "sha256": "4a40759745379185e09d454e658e44467c424a821541c5818cc65e15da68979a"
+    },
+    {
+     "name": "moon.usdz",
+     "size": 4034019,
+     "sha256": "1c7c104f62bbff3de5a1a642b4364a509cb86bbc057b4e9cdff6d48013f21a70"
+    },
+    {
+     "name": "moth.usdz",
+     "size": 5179230,
+     "sha256": "db54f0d2e9ec5236b11c3072bfc90311402da056ce00a460b4f8944670f411a6"
+    },
+    {
+     "name": "mountain.usdz",
+     "size": 4322966,
+     "sha256": "7ca26761b455485fcb4611dfa19897ef10ebc0f1d72c57545649d770a8e5d504"
+    },
+    {
+     "name": "necklace.usdz",
+     "size": 3411465,
+     "sha256": "9f876f9c7695e0a8acc604fcda4adcac874fa52079bfffa36bb943b7426340c6"
+    },
+    {
+     "name": "nest.usdz",
+     "size": 4027138,
+     "sha256": "5c8c65d8abd2cab51e26341ce443b499f7720341fdf8fd32f6baf2bc0986f9a3"
+    },
+    {
+     "name": "net.usdz",
+     "size": 1474189,
+     "sha256": "aaba806b622ac510c3a32483bb17e818cd56daeb8103b50cafa3ca0371d8210f"
+    },
+    {
+     "name": "oil.usdz",
+     "size": 3528139,
+     "sha256": "015fa7228ad2471f158ec01b818666af14fe6f9c56daa556d7d9d2316097c38d"
+    },
+    {
+     "name": "oil_lamp.usdz",
+     "size": 2444199,
+     "sha256": "87015a37a6b6d1395339d4996f828980917ea0131ac7222b570899fccfaa2a96"
+    },
+    {
+     "name": "olive.usdz",
+     "size": 2243634,
+     "sha256": "9a47eafaad66ad45f3bb9e3e3520b7ba5862d4a3cfbd8ca86377614c24714b19"
+    },
+    {
+     "name": "ostrich.usdz",
+     "size": 4890005,
+     "sha256": "b7b97c25cb94013ab9408c9daaed6e9d7291a275cee6580e2cda830dcf8f2fa6"
+    },
+    {
+     "name": "oven.usdz",
+     "size": 4126869,
+     "sha256": "25a4f7c96004ca62e479d6520a22218082d0ba5e6ea4818f7befc584b99dab12"
+    },
+    {
+     "name": "palm_ornament.usdz",
+     "size": 4222013,
+     "sha256": "6502fed5ab791e8a36712983e4427d8f4054554500635499e0703138377c1d6b"
+    },
+    {
+     "name": "pedestal.usdz",
+     "size": 3170988,
+     "sha256": "d7eed42ef89962ebf707e6fb2db0d29d45eb599ec6e5e6f7e27c9e66ef78205d"
+    },
+    {
+     "name": "pillar.usdz",
+     "size": 3899765,
+     "sha256": "aa367defa4d031961ad6c6962a6df5a729180914dafa0eba6459649a8e19cfc9"
+    },
+    {
+     "name": "plank.usdz",
+     "size": 2779848,
+     "sha256": "2ab6a86117e1e3e1232b1fc6749654644feb3b276b69fa9979568cef50405f11"
+    },
+    {
+     "name": "plot.usdz",
+     "size": 4413328,
+     "sha256": "49c3a4daee68d65e38214ae59d440d1fb2acc0dd175a45bdc114667d336c7634"
+    },
+    {
+     "name": "plummet.usdz",
+     "size": 3132358,
+     "sha256": "151e195c031f383928bc7719f1b460480c8cfc84f171302dd55a43ecc8756b3c"
+    },
+    {
+     "name": "pomegranate.usdz",
+     "size": 4470529,
+     "sha256": "e5e1f5351f6dd046033b0e69dfe30787beda9be630cdc31197fae95cad2b5ffb"
+    },
+    {
+     "name": "portico.usdz",
+     "size": 3535270,
+     "sha256": "ff0960b6acfaa643369549375b456dbcd3ab79876abc737311f26a53b520d520"
+    },
+    {
+     "name": "pot.usdz",
+     "size": 3530382,
+     "sha256": "8b7cc61de13c58a3e1819aeba6a7884f21aea05fe44c1b38bf648435c019df33"
+    },
+    {
+     "name": "pouch.usdz",
+     "size": 4338192,
+     "sha256": "b7d7d22a43d898938da649d688944e270d6f704aa19ffc7d3eceda1a6010eb78"
+    },
+    {
+     "name": "prison.usdz",
+     "size": 2980820,
+     "sha256": "939931db9faf195388eac35f17e56156cdc6236112e5a3f69fa2cb15d5383005"
+    },
+    {
+     "name": "qiqayon.usdz",
+     "size": 4166703,
+     "sha256": "3c3cbe5e6ef1a020a3eb8d810e9e23bd0940f6d7db9b6c94138d24cfc326c604"
+    },
+    {
+     "name": "quilt.usdz",
+     "size": 3171047,
+     "sha256": "0e99d0eac058304eff9bc052ab15ae9ba1afe4dbaf2a48117e9dcc82687c922e"
+    },
+    {
+     "name": "quiver.usdz",
+     "size": 3864397,
+     "sha256": "8479fbe1beea54262225e226cd9db1531a986cd5a460b9f3a81c17ceb19b59a4"
+    },
+    {
+     "name": "raft.usdz",
+     "size": 4929238,
+     "sha256": "c57f6ddf35fd571dd331ba6da201b3d746efe0fd98909f63c5b01c070306f74b"
+    },
+    {
+     "name": "rain.usdz",
+     "size": 4534619,
+     "sha256": "c9457021a44416ad218ffb0c73027feed7b83f9388e194da2d70a3432f6c19e5"
+    },
+    {
+     "name": "raisins.usdz",
+     "size": 4185335,
+     "sha256": "1cdb996eeee116b25110123792eda5924a95605d147007f6db3271ccec1455b3"
+    },
+    {
+     "name": "raven.usdz",
+     "size": 3593967,
+     "sha256": "8a8180aa65a3dc87a580ef83616bd4977027f4465bddc46d32556b34763bcae1"
+    },
+    {
+     "name": "reed.usdz",
+     "size": 3650805,
+     "sha256": "97e6bcc6fe49c65fcd0364fd252d9f514fd1500a2503ecb0d733a3718f4430c8"
+    },
+    {
+     "name": "river.usdz",
+     "size": 4585761,
+     "sha256": "d639b3809ad6072fcb99f0e7fb4e428db89a30d43dfa3af593a7de2cac19e800"
+    },
+    {
+     "name": "road.usdz",
+     "size": 4039559,
+     "sha256": "154b84e0670f156571d502640b1c887bc3bff6112e42e198e69487035325926e"
+    },
+    {
+     "name": "roasted_grain.usdz",
+     "size": 4372499,
+     "sha256": "36656572c24b094f09ff5afa030a912e7c6e19e0c3a392065ac046caa63d21cd"
+    },
+    {
+     "name": "robe.usdz",
+     "size": 3974339,
+     "sha256": "c46206697a6dd76e349114b4413e9238d17f176e351025a3ec3a57a28985a69e"
+    },
+    {
+     "name": "roof.usdz",
+     "size": 3017469,
+     "sha256": "cf738777d3828b0643bfc363a3eb9a64007e280a3dbd842eda5fa79508382ee6"
+    },
+    {
+     "name": "room.usdz",
+     "size": 2110329,
+     "sha256": "d9ac085349e8ab88e752f2551ab20804e1bf7144933a8ffb0fb9016021f451b5"
+    },
+    {
+     "name": "rope.usdz",
+     "size": 4312619,
+     "sha256": "3a39caf99f70242d89cefb301d2fc61e814ba676001b8d2daf08147632f70b66"
+    },
+    {
+     "name": "sack.usdz",
+     "size": 4912069,
+     "sha256": "be0e573c74e351bd238121308ef3dd083a70a1aaea866cc43cc90c70fcb39e2a"
+    },
+    {
+     "name": "sackcloth.usdz",
+     "size": 4630574,
+     "sha256": "c0a16d52c83b89ff3cb25e4c40a5a28480a80a5c9d510f084adbc82a9f7d30dd"
+    },
+    {
+     "name": "salt.usdz",
+     "size": 3888854,
+     "sha256": "3b96aea1adb36b728f218731a7ef85a880537999c333896e6361bb6dc3bc9413"
+    },
+    {
+     "name": "sand.usdz",
+     "size": 3143219,
+     "sha256": "524180fe1d273b7a4e458015936e02f7eb8691922700124a6029128a8412c134"
+    },
+    {
+     "name": "sandal.usdz",
+     "size": 3885243,
+     "sha256": "fde14337f817616f0f76713fabf9d5686d3dba83df99160269d112472e91fb49"
+    },
+    {
+     "name": "scales.usdz",
+     "size": 3912095,
+     "sha256": "a7e17bf2adf2d1c80e2151d57c54211deb1abdadb359dc8af26c4a520b4c72b7"
+    },
+    {
+     "name": "scarlet_thread.usdz",
+     "size": 4516002,
+     "sha256": "13a24bc9e585e496ecc681bdd05933f61bfed284b3b663884d0a56b9e22f9a85"
+    },
+    {
+     "name": "scorpion.usdz",
+     "size": 4736543,
+     "sha256": "69b064d4f3f2a8d0696020524c5aaf28192d7cf91b48f4e0b364fa08148b0da5"
+    },
+    {
+     "name": "sea.usdz",
+     "size": 3447531,
+     "sha256": "2973084951b05d1b8d0c856a9825091231026a80f72967cc2333336fcd0146b5"
+    },
+    {
+     "name": "seed.usdz",
+     "size": 4254113,
+     "sha256": "ec03307c9f3b9c4ac9fdffac2e2ba1e72c22b70ff263dd5ecc51273d2b780a3a"
+    },
+    {
+     "name": "serpent.usdz",
+     "size": 5015970,
+     "sha256": "2ff5a99d83ecd913ebe68fa0b9780a627f057f8f7f205e5b9f96683905c0dfea"
+    },
+    {
+     "name": "shade.usdz",
+     "size": 3915152,
+     "sha256": "c0dc8e707dd7b7d85a5d1e2936bdce44640cadfd3ad949141331bbccee311c0a"
+    },
+    {
+     "name": "sheaf.usdz",
+     "size": 4729796,
+     "sha256": "5940ea27f64755ed558fc4f8d124693328532c5fd4b725fd2c7c19a0de3bb91b"
+    },
+    {
+     "name": "sheep.usdz",
+     "size": 3955726,
+     "sha256": "bbc99858fe8c891f807f6fba5ea81122e68485a80972eaa49f12919818273153"
+    },
+    {
+     "name": "shekel.usdz",
+     "size": 2970700,
+     "sha256": "d33131d925ea068c1cb0610d7586a626ce4b190f1e85282374084cce747576c2"
+    },
+    {
+     "name": "shield.usdz",
+     "size": 3690172,
+     "sha256": "d8be74e26d4e362a401c6ecf4609634ce4aba27cd53404ff385c60fa249bf8ad"
+    },
+    {
+     "name": "ship.usdz",
+     "size": 4017950,
+     "sha256": "c2377de266a415156d4e505a1f3df3800bb5762f39b588fcddb730c872b7fff7"
+    },
+    {
+     "name": "shofar.usdz",
+     "size": 2768637,
+     "sha256": "3c78a8144ce9521d9daba9369864389b9407330c63848e72a98e934e920032db"
+    },
+    {
+     "name": "sickle.usdz",
+     "size": 3231823,
+     "sha256": "d5dda1f8ad38c6de02ffa5176e22831941d5005291241bd9fa16bdebd2039a34"
+    },
+    {
+     "name": "side_chambers.usdz",
+     "size": 4000708,
+     "sha256": "0abc52c0c3626fb04739a54d0747e098c320b199b13152a227b88e939d158d22"
+    },
+    {
+     "name": "siege_ramp.usdz",
+     "size": 4345994,
+     "sha256": "8d44c3dd3f9f029668d8a537957cfcd0368474382f1ffeb0da8696ecfd467358"
+    },
+    {
+     "name": "silver.usdz",
+     "size": 3997695,
+     "sha256": "e449f7086b8d2ab2b0a13c76811351fbf8981a98f51ccf79ffdfe408e2be5d77"
+    },
+    {
+     "name": "sistrum.usdz",
+     "size": 3575405,
+     "sha256": "3d8e88468bf2c4371d94eef42d8f37137476f475c2048439352f92b8b78a1461"
+    },
+    {
+     "name": "sling.usdz",
+     "size": 3993736,
+     "sha256": "843b1389982f597d382ac36be948ae700b554e9dc825031bf5e9d7c4bb8ab733"
+    },
+    {
+     "name": "snare.usdz",
+     "size": 3655270,
+     "sha256": "a79c4d777773945976ee38b2b91f30a9b8da1886d682000615f1a1aab08ae6e4"
+    },
+    {
+     "name": "snow.usdz",
+     "size": 3900603,
+     "sha256": "7237559c0df2f2d8c9a419afcdb1fef08b5441188c407df7db72f7425b607b47"
+    },
+    {
+     "name": "snuffers.usdz",
+     "size": 3185538,
+     "sha256": "4f10bdeac35558ca3307c641afb166d5d3dad2c02f6fabf4ddeef8ae5369ebc5"
+    },
+    {
+     "name": "sparrow.usdz",
+     "size": 3645689,
+     "sha256": "dfb9bab12d8c700b50077b78b3160efada463f8107ed014825e51e1c1f0316d3"
+    },
+    {
+     "name": "spear.usdz",
+     "size": 2651528,
+     "sha256": "fc2e46d207bafd8d59de2e6ccac0ae2f03a12f5f07ab1cd0ec7c16930a2d4d33"
+    },
+    {
+     "name": "spices.usdz",
+     "size": 3830057,
+     "sha256": "183688a649a464a3e67dce2405280cf04ce89fb57ea44bfb6ccd7ee0596b7daa"
+    },
+    {
+     "name": "spindle.usdz",
+     "size": 4189672,
+     "sha256": "72a832a5d94f3d46191a6f946c0923f44d8a6c4ef0d887cd1e65e1da684552fe"
+    },
+    {
+     "name": "staff.usdz",
+     "size": 1976189,
+     "sha256": "6f47c3bb7353aeb92a98ede8753f3fe5f7ca7b0c12c48e34eda755f91e9d72f2"
+    },
+    {
+     "name": "stall.usdz",
+     "size": 3449261,
+     "sha256": "035d53d019539ec691c5b340dff4f4ca62c8acfde7565db301a7c95e43a0cf9a"
+    },
+    {
+     "name": "star.usdz",
+     "size": 3132227,
+     "sha256": "02576d4ee0b99beb7f26ff754ee86227f0726a615abe17cd00a099b647cb58a6"
+    },
+    {
+     "name": "steps.usdz",
+     "size": 4364036,
+     "sha256": "6193b7180fbf8ef2a7730835c37d88d5f592748fb63cbb04e50696a99835fb55"
+    },
+    {
+     "name": "stew.usdz",
+     "size": 4146263,
+     "sha256": "da8e01279bfd0f218d5c64af7d8a7389ebe9ce16dc610947e51bea876799f7ed"
+    },
+    {
+     "name": "stone.usdz",
+     "size": 3298611,
+     "sha256": "8e78b27da0add9a625afa234785b3788c0443300022377827bf0cadc7afb752f"
+    },
+    {
+     "name": "stone_heap.usdz",
+     "size": 4711000,
+     "sha256": "db1386078440b9a3015de7a01f047715f96804da7c4167d749fbe2e82f81fb46"
+    },
+    {
+     "name": "storehouse.usdz",
+     "size": 4636904,
+     "sha256": "01e93a55127abe3d634b4219c745c5467aa8aff2d0b92c3540aed885595d9378"
+    },
+    {
+     "name": "storm.usdz",
+     "size": 3426029,
+     "sha256": "2b1bf868f29c2a7ff2f9b76738519d0745433456b44ec31548b383a4855dac36"
+    },
+    {
+     "name": "street.usdz",
+     "size": 3979748,
+     "sha256": "b705066f8a636b3576235d097a24110d8d5ad0945dd301368c2f00f6dc5188af"
+    },
+    {
+     "name": "sun.usdz",
+     "size": 4086618,
+     "sha256": "702e9c17aac24b8c33f7ef6d8c10eef676b5ac63b11114628639a9383f583697"
+    },
+    {
+     "name": "sword.usdz",
+     "size": 3426953,
+     "sha256": "cdb895ad32cdcbb276305564c8b83b3ae9edc2593008d942a5608f89fd874223"
+    },
+    {
+     "name": "table.usdz",
+     "size": 3902300,
+     "sha256": "f538a21f3715edd1931d476c6abef4909b5e34f08097bd2ffd28e056d65394d3"
+    },
+    {
+     "name": "tablets.usdz",
+     "size": 3484829,
+     "sha256": "07887b28c70a8bb3bf4b4545836b0baafc1103dbf0af67b95214b3835f66d737"
+    },
+    {
+     "name": "talent.usdz",
+     "size": 3997096,
+     "sha256": "fed29d43e304c25be75359cdb48cbd041b17e97111ac3c31ac9d6fad8fb0bd45"
+    },
+    {
+     "name": "tamarisk.usdz",
+     "size": 3886155,
+     "sha256": "f134e8adee769d23911719dfa8db712d1be0a5ef9ba39712e9912a23b59ba562"
+    },
+    {
+     "name": "temple.usdz",
+     "size": 4311689,
+     "sha256": "c0ef9354c4cf30ef3a31ad55f52db4451c72b324c2ada811d4a07dbfe54821b3"
+    },
+    {
+     "name": "tent.usdz",
+     "size": 4818921,
+     "sha256": "118f00356bd765c088afcc6099e8eb3f52388c6ddd96be76ca3e1a8fbd88646c"
+    },
+    {
+     "name": "tent_peg.usdz",
+     "size": 2668477,
+     "sha256": "8d01e992a04f4677e378b15edd1a4396556384f301fcd474c2e0f9f52b9c0dae"
+    },
+    {
+     "name": "thornbush.usdz",
+     "size": 4513927,
+     "sha256": "ab393bb875c184604b005dfb4815e70e0e01070bc7ff4ec345815c6e721486f9"
+    },
+    {
+     "name": "threshing_floor.usdz",
+     "size": 4296809,
+     "sha256": "a4f86c363aa1ac38b840ba336d6b0e5cd4d958723d63ff171134375aa1a84858"
+    },
+    {
+     "name": "threshing_sledge.usdz",
+     "size": 3383433,
+     "sha256": "78063a92d222f60b62585331672becdb34958ea939344c2e572c9d5b82a802e3"
+    },
+    {
+     "name": "throne.usdz",
+     "size": 4192562,
+     "sha256": "d81a67e14f4ae0051ec7afa9503d01c1215ecff3f9a2da1d10bf093995008c3d"
+    },
+    {
+     "name": "tongs.usdz",
+     "size": 2975377,
+     "sha256": "0d196223b65a4bcc34a46a415e2e95b3b8280a9141bc13f00c8a25a353dbd7ba"
+    },
+    {
+     "name": "torch.usdz",
+     "size": 3152767,
+     "sha256": "39a3f68667058539aed550a72a2b95bc18aec2224f3232dee0a2dec37364af58"
+    },
+    {
+     "name": "tower.usdz",
+     "size": 4103440,
+     "sha256": "015d6f833e6659cddb2fd9e481904a29596d990688ee62e32992cf280f247df8"
+    },
+    {
+     "name": "tree.usdz",
+     "size": 4420391,
+     "sha256": "7c8fbd1febc9305cb1a12e68a3cb202a58b33226300b9f0d9ce996956b405a94"
+    },
+    {
+     "name": "trough.usdz",
+     "size": 3332807,
+     "sha256": "e7e5e0d0188869588d56a51d3b2e3e58f6728623bef3db184ae161271ed47698"
+    },
+    {
+     "name": "trumpet.usdz",
+     "size": 2106181,
+     "sha256": "7074c25524b8f42f90199d3225a90ecf5cbe8abc7bf285d37072f90546880b52"
+    },
+    {
+     "name": "tunic.usdz",
+     "size": 3480869,
+     "sha256": "de51c028f32de378ea139c6026f01f9d25428a283561318fd794d2d8a1a53ce8"
+    },
+    {
+     "name": "turtledove.usdz",
+     "size": 3859025,
+     "sha256": "b4ee6c204fabad1e9bcd28314943ad6174dfb55dd1780314f28a68aa301bd088"
+    },
+    {
+     "name": "unleavened_bread.usdz",
+     "size": 3174988,
+     "sha256": "9e417af2196e47df0677047575ea0c3f5e15b1806fcc751a0606520d67bb7271"
+    },
+    {
+     "name": "upper_room.usdz",
+     "size": 3671207,
+     "sha256": "c7024eafabc54000e05b3b06b1251622d5e178eee02442c52cfa4827f945471d"
+    },
+    {
+     "name": "valley.usdz",
+     "size": 4493551,
+     "sha256": "317153e256f9ee31839b6adeefea8acb31adca703889733579139a90538741cb"
+    },
+    {
+     "name": "veil.usdz",
+     "size": 3283717,
+     "sha256": "2bfb85b77632248c49560714ec2cf8318dc232bcf6acdebb249869dea7267894"
+    },
+    {
+     "name": "vine.usdz",
+     "size": 4174259,
+     "sha256": "4b7a1ad494c353965841c4f00ccfc1d118e85b5bd04b21c808a331e7b632ec4b"
+    },
+    {
+     "name": "vineyard.usdz",
+     "size": 4624227,
+     "sha256": "98e74398dd04c24c66fcfafa3f0778619ee14d0d888f8eee14a8eaba409039d0"
+    },
+    {
+     "name": "vulture.usdz",
+     "size": 4442340,
+     "sha256": "970dbd0a2508873a8378d325b5b713c5501f249953f94ffa78a184ed8a4be166"
+    },
+    {
+     "name": "wadi.usdz",
+     "size": 4711424,
+     "sha256": "5697b141d82942e71b3b48856eee9d4749037f1014edd662361aed5aa1ecf46b"
+    },
+    {
+     "name": "wall.usdz",
+     "size": 3791219,
+     "sha256": "5011f7a917e0091b9a573eaadc69373d7e6f82f964bbef814d0a3f861df9395b"
+    },
+    {
+     "name": "water_jar.usdz",
+     "size": 3353404,
+     "sha256": "4615ba6131ac6e0be6164389cd64189e98cb36eb88d7a01dc919878cb1136982"
+    },
+    {
+     "name": "well.usdz",
+     "size": 4783199,
+     "sha256": "2c63ed7a2d6bc3f0ac0c634507ac26c2085ef14ec2e59ad7c4bd153b3d983131"
+    },
+    {
+     "name": "wheat.usdz",
+     "size": 3496014,
+     "sha256": "a9b3be28e4c87838d55192b75c340af9e53167f8e3fb2fff20329d2220be0778"
+    },
+    {
+     "name": "wheel.usdz",
+     "size": 2675693,
+     "sha256": "42588c58de793a632d9ab36194139275f743b7f84336c50384719a376b3039c3"
+    },
+    {
+     "name": "wheeled_stand.usdz",
+     "size": 4045544,
+     "sha256": "35e572fea2a7b323407d8fb72ed1ea8cd216f42eb171df4dabda8ba32699d216"
+    },
+    {
+     "name": "whip.usdz",
+     "size": 3210328,
+     "sha256": "f0223d8aaf2ed6182b59aa4d1994ece4acbecd32a12a2e9941710c4d65999282"
+    },
+    {
+     "name": "wilderness.usdz",
+     "size": 4748470,
+     "sha256": "c13c844bdafcb3fe89106d621dc6791773635862248d7293429a938c286803d7"
+    },
+    {
+     "name": "window.usdz",
+     "size": 3961730,
+     "sha256": "37e4c153a2ae453c22a9377d67f78e421106a9c86cf0971b4f3644a73aa82f68"
+    },
+    {
+     "name": "wine.usdz",
+     "size": 3531778,
+     "sha256": "9b1507c12431e642d2ff74d5c39338b318d1eed65cb4e6fed37485236592c97f"
+    },
+    {
+     "name": "wineskin.usdz",
+     "size": 4108380,
+     "sha256": "73d0f211eda68868e4a95925c8ae89b2c69c663e8dc822369d6d9e423684c550"
+    },
+    {
+     "name": "worm.usdz",
+     "size": 3957743,
+     "sha256": "333c96de31c8662d6c6d27e5db17a2cb5912eecf6bcd7b0be5ee1e3dbe739dcf"
+    },
+    {
+     "name": "yoke.usdz",
+     "size": 2526513,
+     "sha256": "3c85d12537d68f621a0ea992419651e30cb3582875e6425847037207b5b25140"
+    }
+   ]
+  },
+  {
+   "tag": "parallels-v1",
+   "published": "2026-12-31",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 4978,
+     "sha256": "8ec1450b5ae37c6de9579469377d0a97a8ca3e37b373b8901370620d17db5f0a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 523,
+     "sha256": "55ae713b0cd1edca9ea6a13b1649686ec287bb4f95dfd1a2a78e229beb097135"
+    },
+    {
+     "name": "manifest.json",
+     "size": 815,
+     "sha256": "29c0034cf4add45005c2735e145f45b22e1176e2d60608560e78f321c7569ee6"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 335,
+     "sha256": "8707cafd6989690d3aa27ead3fb227b80c8243e4b60af78a96d1d021eca793b5"
+    },
+    {
+     "name": "parallel-passages.sqlite.xz",
+     "size": 2913148,
+     "sha256": "be5ea95d35342d12e101840c3a346fb3a3b3bbbc9cd4c58cd2b04bfebbe8ef1a"
+    }
+   ]
+  },
+  {
+   "tag": "philo-v1",
+   "published": "2026-12-31",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 15335,
+     "sha256": "5efbfbc773afd9b9b5437a701bf0a792b4f7d068695e2a78d1f556df69c8ce7f"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 469,
+     "sha256": "44d540edf1a7954904bbc9052c816532d7c308dc8e667f0fde6f36bdf56599b0"
+    },
+    {
+     "name": "manifest.json",
+     "size": 461,
+     "sha256": "f4f0eb83f908d5baf71db974f0074a6a532e77cd646db3414b187ed4eb9e2991"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 293,
+     "sha256": "bcfc1464960dd9d464de69a6c1c7e37f66eb81f3154b1e936520c229168bb01c"
+    },
+    {
+     "name": "philo.sqlite.xz",
+     "size": 1171148,
+     "sha256": "4d53fa2e7ac6525bf96b85855dfe29741c456d8f21deb274e7b1f1d21be51b85"
     }
    ]
   },

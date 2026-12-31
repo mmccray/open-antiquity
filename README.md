@@ -8,6 +8,8 @@ The first release, [models-v1](https://github.com/mmccray/open-antiquity/release
 
 [models-v2](https://github.com/mmccray/open-antiquity/releases/tag/models-v2) contains 281 3D models in USDZ format, licensed CC BY 4.0 or CC0 1.0. The models channel remains on the first release for compatibility with older apps.
 
+[models-v3](https://github.com/mmccray/open-antiquity/releases/tag/models-v3) contains the 270 models that a person has approved, in USDZ format, licensed CC BY 4.0 or CC0 1.0. Use this one.
+
 Open the release and download individual files under Assets, or download a model with curl:
 
 ```sh
@@ -48,6 +50,9 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 - [linked-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-v1): linked word studies, starting with Jonah (CC BY-SA 4.0); current release: channels/linked.json.
 - [linked-v2](https://github.com/mmccray/open-antiquity/releases/tag/linked-v2): linked word studies for all 39 books of the Hebrew Bible (CC BY-SA 4.0); current release: channels/linked.json.
 - [linked-greek-v1](https://github.com/mmccray/open-antiquity/releases/tag/linked-greek-v1): linked word studies for all 27 books of the Greek New Testament (CC BY-SA 4.0); current release: channels/linked-greek.json.
+- [parallels-v1](https://github.com/mmccray/open-antiquity/releases/tag/parallels-v1): passages that stand twice in the Hebrew Bible, joined word by word, with their differences (CC BY-SA 4.0); current release: channels/parallels.json.
+- [hexapla-v1](https://github.com/mmccray/open-antiquity/releases/tag/hexapla-v1): Field's Hexapla, what survives of the Greek translations of Aquila, Symmachus, Theodotion and others, from Frederick Field's edition of 1875 (CC BY 4.0); current release: channels/hexapla.json. [docs/HEXAPLA.md](docs/HEXAPLA.md) describes the data and how to build it.
+- [philo-v1](https://github.com/mmccray/open-antiquity/releases/tag/philo-v1): Philo of Alexandria's 31 Greek works from First1KGreek (CC BY-SA 4.0), with the Bible verses they cite; current release: channels/philo.json. [docs/PHILO.md](docs/PHILO.md) says how the text is imported.
 
 ### Maps
 

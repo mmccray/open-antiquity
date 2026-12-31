@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "philo",
+  "release": 1,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/philo-v1",
+  "manifest": "manifest.tsv",
+  "manifest_size": 293,
+  "manifest_sha256": "bcfc1464960dd9d464de69a6c1c7e37f66eb81f3154b1e936520c229168bb01c"
+}

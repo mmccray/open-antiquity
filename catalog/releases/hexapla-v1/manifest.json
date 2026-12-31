@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "hexapla",
+      "title": "Field's Hexapla: the ancient Greek versions",
+      "file": "hexapla.sqlite.xz",
+      "url": "hexapla.sqlite.xz",
+      "sha256": "9263004097f9c4eb990bb060a7e3ab6f2013efd0add9ed930d1d60e62c08737a",
+      "size": 5204304,
+      "unpacked_sha256": "c10aa97ef8877982542ecc2d2c54e54dec0609c529fc1b224914cdeb9c4723d9",
+      "unpacked": 34033664,
+      "license": "CC BY 4.0"
+    }
+  ]
+}

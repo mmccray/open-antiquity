@@ -5,6 +5,396 @@
    "levant.zip": {}
   }
  },
+ "field-guide-v1": {
+  "sources": [
+   {
+    "id": "FAUNA_1.1_en.xml",
+    "title": "FAUNA_1.1_en.xml",
+    "by": "Animals in the Bible © United Bible Societies, 2025. Adapted from: All Creatures Great and Small: Living Things in the Bible, by Edward R. Hope © 2005 United Bible Societies.",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FAUNA_1.1_en.xml",
+    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
+    "credit": "Animals in the Bible © United Bible Societies, 2025. Adapted from: All Creatures Great and Small: Living Things in the Bible, by Edward R. Hope © 2005 United Bible Societies.",
+    "pins": [
+     {
+      "name": "FAUNA_1.1_en.xml",
+      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FAUNA_1.1_en.xml",
+      "sha256": "714331c25b0871d6fd406438c30241e96d6fbe4bd4820fc77b35cf3296be9fb5"
+     }
+    ]
+   },
+   {
+    "id": "FLORA_1.1_en.xml",
+    "title": "FLORA_1.1_en.xml",
+    "by": "Plants and Trees in the Bible © United Bible Societies, 2025. Adapted from: Each According to its Kind: Plants and Trees in the Bible, by Robert Koops © 2012 United Bible Societies.",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FLORA_1.1_en.xml",
+    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
+    "credit": "Plants and Trees in the Bible © United Bible Societies, 2025. Adapted from: Each According to its Kind: Plants and Trees in the Bible, by Robert Koops © 2012 United Bible Societies.",
+    "pins": [
+     {
+      "name": "FLORA_1.1_en.xml",
+      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FLORA_1.1_en.xml",
+      "sha256": "b615f673c107124a2aa73ccabb3f221ec0b7aa0243bae32a3b9b0ca8acaf9769"
+     }
+    ]
+   },
+   {
+    "id": "REALIA_1.1_en.xml",
+    "title": "REALIA_1.1_en.xml",
+    "by": "Human-made Things in the Bible © United Bible Societies, 2025. Adapted from: The Works of Their Hands: Man-made Things in the Bible, by Ray Pritz © 2009 United Bible Societies.",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/REALIA_1.1_en.xml",
+    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
+    "credit": "Human-made Things in the Bible © United Bible Societies, 2025. Adapted from: The Works of Their Hands: Man-made Things in the Bible, by Ray Pritz © 2009 United Bible Societies.",
+    "pins": [
+     {
+      "name": "REALIA_1.1_en.xml",
+      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/REALIA_1.1_en.xml",
+      "sha256": "b09a434a85801cc9759fe00622042dd495dc566a0f8221fb5cf067172aca96ad"
+     }
+    ]
+   },
+   {
+    "id": "TAHOT-Gen-Deu.txt",
+    "title": "TAHOT-Gen-Deu.txt",
+    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "pins": [
+     {
+      "name": "TAHOT-Gen-Deu.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70"
+     }
+    ]
+   },
+   {
+    "id": "TAHOT-Isa-Mal.txt",
+    "title": "TAHOT-Isa-Mal.txt",
+    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Isa-Mal%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "pins": [
+     {
+      "name": "TAHOT-Isa-Mal.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Isa-Mal%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540"
+     }
+    ]
+   },
+   {
+    "id": "TAHOT-Job-Sng.txt",
+    "title": "TAHOT-Job-Sng.txt",
+    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "pins": [
+     {
+      "name": "TAHOT-Job-Sng.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8"
+     }
+    ]
+   },
+   {
+    "id": "TAHOT-Jos-Est.txt",
+    "title": "TAHOT-Jos-Est.txt",
+    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Jos-Est%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "pins": [
+     {
+      "name": "TAHOT-Jos-Est.txt",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Jos-Est%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "sha256": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7"
+     }
+    ]
+   },
+   {
+    "id": "UBSGreekNTDic-v1.1-en.JSON",
+    "title": "UBSGreekNTDic-v1.1-en.JSON",
+    "by": "UBS Dictionary of New Testament Greek © United Bible Societies, 2023. Adapted from Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023, which is adapted from Greek-English Lexicon of the New Testament: Based on Semantic Domains, Eds. J P Louw, Eugene Albert Nida © United Bible Societies 1988, 1989.",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/greek/JSON/UBSGreekNTDic-v1.1-en.JSON",
+    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
+    "credit": "UBS Dictionary of New Testament Greek © United Bible Societies, 2023. Adapted from Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023, which is adapted from Greek-English Lexicon of the New Testament: Based on Semantic Domains, Eds. J P Louw, Eugene Albert Nida © United Bible Societies 1988, 1989.",
+    "pins": [
+     {
+      "name": "UBSGreekNTDic-v1.1-en.JSON",
+      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/greek/JSON/UBSGreekNTDic-v1.1-en.JSON",
+      "sha256": "514427b044e7af3cb0b63406dc8583f5f062fbb9d6b7fa265cbfc845984101fb"
+     }
+    ]
+   },
+   {
+    "id": "UBSHebrewDic-v0.9.4-en.JSON",
+    "title": "UBSHebrewDic-v0.9.4-en.JSON",
+    "by": "UBS Dictionary of Biblical Hebrew © United Bible Societies, 2026. Adapted from Semantic Dictionary of Biblical Hebrew © 2000-2026 United Bible Societies.",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/hebrew/JSON/UBSHebrewDic-v0.9.4-en.JSON",
+    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
+    "credit": "UBS Dictionary of Biblical Hebrew © United Bible Societies, 2026. Adapted from Semantic Dictionary of Biblical Hebrew © 2000-2026 United Bible Societies.",
+    "pins": [
+     {
+      "name": "UBSHebrewDic-v0.9.4-en.JSON",
+      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/hebrew/JSON/UBSHebrewDic-v0.9.4-en.JSON",
+      "sha256": "1ab518870900029925992f5e4f67892f570facd1f230095bc30e70defa98dd6a"
+     }
+    ]
+   },
+   {
+    "id": "models-v1.tsv",
+    "title": "models-v1.tsv",
+    "by": "Open Antiquity, 3D models v1: manifest",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v1/manifest.tsv",
+    "version": "release models-v1",
+    "credit": "Open Antiquity, 3D models v1: manifest",
+    "pins": [
+     {
+      "name": "models-v1.tsv",
+      "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v1/manifest.tsv",
+      "sha256": "27b29d4f8ab81036a3a022f08cf1f76068575140b56f6cb9673e2f5330805f5a"
+     }
+    ]
+   }
+  ],
+  "files": {
+   "field-guide.sqlite.xz": {
+    "links": {
+     "published": 2370,
+     "automatic": 19778
+    },
+    "sources": [
+     "FAUNA_1.1_en.xml",
+     "FLORA_1.1_en.xml",
+     "REALIA_1.1_en.xml",
+     "UBSHebrewDic-v0.9.4-en.JSON",
+     "UBSGreekNTDic-v1.1-en.JSON",
+     "TAHOT-Gen-Deu.txt",
+     "TAHOT-Isa-Mal.txt",
+     "TAHOT-Job-Sng.txt",
+     "TAHOT-Jos-Est.txt",
+     "models-v1.tsv"
+    ]
+   }
+  }
+ },
+ "linked-v1": {
+  "sources": [
+   {
+    "id": "bdb-1906",
+    "title": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament (1906), full text",
+    "by": "F. Brown, S. R. Driver, C. A. Briggs; digitised by BibleAquifer; corrected by Lamp Bible",
+    "license": "CC0-1.0",
+    "published_license": "CC0 1.0",
+    "url": "https://github.com/BibleAquifer/BDBHebrewLexicon",
+    "version": "BibleAquifer v2026-11-20; corrections mattsbennett/lamp-bdb-lexicon@db9f5704af5446373c8fe386551ed882a6312b61",
+    "credit": "Brown-Driver-Briggs (1906, public domain), BibleAquifer digital edition (CC0 1.0), with corrections by Lamp Bible (CC0 1.0). No credit is asked for.",
+    "changes": "Lamp's corrections applied; articles cut into paragraphs by entry, verb stem and numbered meaning; only paragraphs that cite a book here are kept."
+   },
+   {
+    "id": "linked",
+    "title": "Links, tags and readings made for this dataset",
+    "by": "Open Antiquity linked dataset",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/mmccray/open-antiquity",
+    "version": "pilot",
+    "credit": "Open Antiquity linked dataset, CC BY 4.0.",
+    "changes": "Original."
+   },
+   {
+    "id": "lxx-morph",
+    "title": "lxx-morph: Rahlfs Septuagint (1935) with lemmas, parsing and links to the Hebrew",
+    "by": "Seth Kushniryk (Open Scriptorium)",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/OpenScriptorium/lxx-morph",
+    "version": "c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2",
+    "credit": "LXX morphology and MT-LXX links by Seth Kushniryk, CC BY 4.0, derived from the Rahlfs Septuagint (public domain; Eliran Wong digital edition).",
+    "changes": "Word links renumbered to MACULA word ids."
+   },
+   {
+    "id": "macula",
+    "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+    "by": "Clear Bible / Biblica, Inc.",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/Clear-Bible/macula-hebrew",
+    "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+    "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
+    "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
+   },
+   {
+    "id": "oshl",
+    "title": "Open Scriptures Hebrew Lexicon: Brown-Driver-Briggs and Lexical Index",
+    "by": "F. Brown, S. R. Driver, C. A. Briggs (1906, public domain); markup by Open Scriptures",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/openscriptures/HebrewLexicon",
+    "version": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
+    "credit": "Open Scriptures Hebrew Bible Project, HebrewLexicon, CC BY 4.0. The text of Brown, Driver and Briggs is public domain.",
+    "changes": "Markup removed; entries split by verb stem and numbered sense."
+   },
+   {
+    "id": "sefaria-ibn-ezra",
+    "title": "Ibn Ezra (Ibn Ezra on … -- Daat, Sefaria)",
+    "by": "Abraham ibn Ezra",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Ibn_Ezra",
+    "version": "Ibn Ezra on … -- Daat; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Ibn Ezra, Ibn Ezra on … -- Daat, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-metzudat-david",
+    "title": "Metzudat David (On Your Way, Sefaria)",
+    "by": "David and Yechiel Hillel Altschuler",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Metzudat_David",
+    "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Metzudat David, On Your Way, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-metzudat-zion",
+    "title": "Metzudat Zion (On Your Way, Sefaria)",
+    "by": "David and Yechiel Hillel Altschuler",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Metzudat_Zion",
+    "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Metzudat Zion, On Your Way, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-radak",
+    "title": "Radak (Radak on Nach, Sefaria)",
+    "by": "David Kimhi",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Radak",
+    "version": "Radak on Nach; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Radak, Radak on Nach, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-targum-jonathan",
+    "title": "Targum Jonathan (Mikraot Gedolot, Sefaria)",
+    "by": "Targum Jonathan ben Uzziel (traditional)",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Targum_Jonathan",
+    "version": "Mikraot Gedolot; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Targum Jonathan, Mikraot Gedolot, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "uw-academy",
+    "title": "unfoldingWord Translation Academy (articles the notes point to)",
+    "by": "unfoldingWord",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://git.door43.org/unfoldingWord/en_ta",
+    "version": "27e4678afc5b46563ab1d728699e3f6cda69892b",
+    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uta. CC BY-SA 4.0.",
+    "changes": "Markdown turned into plain text."
+   },
+   {
+    "id": "uw-grammar",
+    "title": "unfoldingWord Hebrew Grammar",
+    "by": "unfoldingWord",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://git.door43.org/unfoldingWord/en_uhg",
+    "version": "ddad74ff2632140569c8ab49cf2950bd4cccf768",
+    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uhg. CC BY-SA 4.0.",
+    "changes": "reStructuredText turned into plain text and split at its headings."
+   },
+   {
+    "id": "uw-notes",
+    "title": "unfoldingWord Translation Notes",
+    "by": "unfoldingWord",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://git.door43.org/unfoldingWord/en_tn",
+    "version": "2922a5eea9bcd0473b03ee8bb1ced39dfc1d4452",
+    "credit": "The original work by unfoldingWord is available from unfoldingword.org/utn. CC BY-SA 4.0.",
+    "changes": "English verse numbers turned into Hebrew ones; notes tied to word ids."
+   },
+   {
+    "id": "versification",
+    "title": "English to Hebrew verse numbers from STEPBible TAHOT, by way of Miqra",
+    "by": "Tyndale House Cambridge",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/STEPBible/STEPBible-Data",
+    "version": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c (Miqra 0.10.1 data/lex/versification.tsv)",
+    "credit": "Data from STEPBible.org, Tyndale House Cambridge, CC BY 4.0.",
+    "changes": "None."
+   },
+   {
+    "id": "vulgate-clementine",
+    "title": "Clementine Vulgate (1598)",
+    "by": "Jerome; Sixto-Clementine edition",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://ebible.org/find/details.php?id=latVUC",
+    "version": "eBible.org latVUC, file sha256 in raw/SHA256SUMS",
+    "credit": "Clementine Vulgate, eBible.org latVUC, public domain.",
+    "changes": "None."
+   }
+  ],
+  "files": {
+   "linked-jon.sqlite.xz": {
+    "books": 1,
+    "verses": 48,
+    "links": {
+     "automatic": 4221,
+     "ai": 2388
+    },
+    "sources": [
+     "bdb-1906",
+     "linked",
+     "lxx-morph",
+     "macula",
+     "oshl",
+     "sefaria-ibn-ezra",
+     "sefaria-metzudat-david",
+     "sefaria-metzudat-zion",
+     "sefaria-radak",
+     "sefaria-targum-jonathan",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes",
+     "versification",
+     "vulgate-clementine"
+    ]
+   }
+  }
+ },
  "new-testament-v1": {
   "sources": [],
   "files": {
@@ -18,53 +408,6 @@
    "nt-sblgnt.sqlite.xz": {
     "books": 27,
     "verses": 7939
-   }
-  }
- },
- "related-passages-v1": {
-  "sources": [
-   {
-    "id": "related-1",
-    "title": "Paratext Parallel Passages Database",
-    "by": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://github.com/ubsicap/ubs-open-license/tree/main/parallel%20passages",
-    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7, sha256 d43e7554556c1a1c5e2464e6b5ad8a4ab9118ada11060bf6b200abf3d0d0a394",
-    "credit": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
-    "changes": "Marks on single words left out; groups turned into links between verses, called a quotation where they join the two Testaments and a parallel elsewhere; the Ten Commandments renumbered; links that lead only to verses absent from the SBLGNT moved last"
-   },
-   {
-    "id": "related-2",
-    "title": "Bible Cross References",
-    "by": "Cross-references from OpenBible.info, CC BY 4.0",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://www.openbible.info/labs/cross-references/",
-    "version": "file dated 2026-12-28, sha256 3885875828b7211fe31c3f7a08fe310a4b866e21a1a534c492b37c4882e72358",
-    "credit": "Cross-references from OpenBible.info, CC BY 4.0",
-    "changes": "Links with negative votes left out; English verse numbers turned into Hebrew and Greek ones; links from or to Philippians 1:16 or 1:17 given to both verses, whose order differs between Bibles; links that then fell together joined, keeping the higher vote; ranges over two books split; links that lead only to verses absent from the SBLGNT moved last"
-   }
-  ],
-  "files": {
-   "related-passages.sqlite.xz": {
-    "links": {
-     "published": 356982
-    },
-    "sources": [
-     "related-1",
-     "related-2"
-    ]
-   }
-  }
- },
- "who-is-he-v1": {
-  "sources": [],
-  "files": {
-   "who-is-he.sqlite.xz": {
-    "links": {
-     "published": 125666
-    }
    }
   }
  },
@@ -483,196 +826,39 @@
    }
   }
  },
- "field-guide-v1": {
+ "related-passages-v1": {
   "sources": [
    {
-    "id": "FAUNA_1.1_en.xml",
-    "title": "FAUNA_1.1_en.xml",
-    "by": "Animals in the Bible © United Bible Societies, 2025. Adapted from: All Creatures Great and Small: Living Things in the Bible, by Edward R. Hope © 2005 United Bible Societies.",
+    "id": "related-1",
+    "title": "Paratext Parallel Passages Database",
+    "by": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
     "license": "CC-BY-SA-4.0",
     "published_license": "CC BY-SA 4.0",
-    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FAUNA_1.1_en.xml",
-    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
-    "credit": "Animals in the Bible © United Bible Societies, 2025. Adapted from: All Creatures Great and Small: Living Things in the Bible, by Edward R. Hope © 2005 United Bible Societies.",
-    "pins": [
-     {
-      "name": "FAUNA_1.1_en.xml",
-      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FAUNA_1.1_en.xml",
-      "sha256": "714331c25b0871d6fd406438c30241e96d6fbe4bd4820fc77b35cf3296be9fb5"
-     }
-    ]
+    "url": "https://github.com/ubsicap/ubs-open-license/tree/main/parallel%20passages",
+    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7, sha256 d43e7554556c1a1c5e2464e6b5ad8a4ab9118ada11060bf6b200abf3d0d0a394",
+    "credit": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
+    "changes": "Marks on single words left out; groups turned into links between verses, called a quotation where they join the two Testaments and a parallel elsewhere; the Ten Commandments renumbered; links that lead only to verses absent from the SBLGNT moved last"
    },
    {
-    "id": "FLORA_1.1_en.xml",
-    "title": "FLORA_1.1_en.xml",
-    "by": "Plants and Trees in the Bible © United Bible Societies, 2025. Adapted from: Each According to its Kind: Plants and Trees in the Bible, by Robert Koops © 2012 United Bible Societies.",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FLORA_1.1_en.xml",
-    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
-    "credit": "Plants and Trees in the Bible © United Bible Societies, 2025. Adapted from: Each According to its Kind: Plants and Trees in the Bible, by Robert Koops © 2012 United Bible Societies.",
-    "pins": [
-     {
-      "name": "FLORA_1.1_en.xml",
-      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/FLORA_1.1_en.xml",
-      "sha256": "b615f673c107124a2aa73ccabb3f221ec0b7aa0243bae32a3b9b0ca8acaf9769"
-     }
-    ]
-   },
-   {
-    "id": "REALIA_1.1_en.xml",
-    "title": "REALIA_1.1_en.xml",
-    "by": "Human-made Things in the Bible © United Bible Societies, 2025. Adapted from: The Works of Their Hands: Man-made Things in the Bible, by Ray Pritz © 2009 United Bible Societies.",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/REALIA_1.1_en.xml",
-    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
-    "credit": "Human-made Things in the Bible © United Bible Societies, 2025. Adapted from: The Works of Their Hands: Man-made Things in the Bible, by Ray Pritz © 2009 United Bible Societies.",
-    "pins": [
-     {
-      "name": "REALIA_1.1_en.xml",
-      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/flora-fauna-realia/XML/REALIA_1.1_en.xml",
-      "sha256": "b09a434a85801cc9759fe00622042dd495dc566a0f8221fb5cf067172aca96ad"
-     }
-    ]
-   },
-   {
-    "id": "TAHOT-Gen-Deu.txt",
-    "title": "TAHOT-Gen-Deu.txt",
-    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
+    "id": "related-2",
+    "title": "Bible Cross References",
+    "by": "Cross-references from OpenBible.info, CC BY 4.0",
     "license": "CC-BY-4.0",
     "published_license": "CC BY 4.0",
-    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
-    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
-    "pins": [
-     {
-      "name": "TAHOT-Gen-Deu.txt",
-      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-      "sha256": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70"
-     }
-    ]
-   },
-   {
-    "id": "TAHOT-Isa-Mal.txt",
-    "title": "TAHOT-Isa-Mal.txt",
-    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Isa-Mal%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
-    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
-    "pins": [
-     {
-      "name": "TAHOT-Isa-Mal.txt",
-      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Isa-Mal%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-      "sha256": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540"
-     }
-    ]
-   },
-   {
-    "id": "TAHOT-Job-Sng.txt",
-    "title": "TAHOT-Job-Sng.txt",
-    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
-    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
-    "pins": [
-     {
-      "name": "TAHOT-Job-Sng.txt",
-      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-      "sha256": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8"
-     }
-    ]
-   },
-   {
-    "id": "TAHOT-Jos-Est.txt",
-    "title": "TAHOT-Jos-Est.txt",
-    "by": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Jos-Est%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-    "version": "commit 5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
-    "credit": "TAHOT, Translators Amalgamated Hebrew Old Testament, Tyndale House Cambridge, www.STEPBible.org",
-    "pins": [
-     {
-      "name": "TAHOT-Jos-Est.txt",
-      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Jos-Est%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
-      "sha256": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7"
-     }
-    ]
-   },
-   {
-    "id": "UBSGreekNTDic-v1.1-en.JSON",
-    "title": "UBSGreekNTDic-v1.1-en.JSON",
-    "by": "UBS Dictionary of New Testament Greek © United Bible Societies, 2023. Adapted from Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023, which is adapted from Greek-English Lexicon of the New Testament: Based on Semantic Domains, Eds. J P Louw, Eugene Albert Nida © United Bible Societies 1988, 1989.",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/greek/JSON/UBSGreekNTDic-v1.1-en.JSON",
-    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
-    "credit": "UBS Dictionary of New Testament Greek © United Bible Societies, 2023. Adapted from Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023, which is adapted from Greek-English Lexicon of the New Testament: Based on Semantic Domains, Eds. J P Louw, Eugene Albert Nida © United Bible Societies 1988, 1989.",
-    "pins": [
-     {
-      "name": "UBSGreekNTDic-v1.1-en.JSON",
-      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/greek/JSON/UBSGreekNTDic-v1.1-en.JSON",
-      "sha256": "514427b044e7af3cb0b63406dc8583f5f062fbb9d6b7fa265cbfc845984101fb"
-     }
-    ]
-   },
-   {
-    "id": "UBSHebrewDic-v0.9.4-en.JSON",
-    "title": "UBSHebrewDic-v0.9.4-en.JSON",
-    "by": "UBS Dictionary of Biblical Hebrew © United Bible Societies, 2026. Adapted from Semantic Dictionary of Biblical Hebrew © 2000-2026 United Bible Societies.",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/hebrew/JSON/UBSHebrewDic-v0.9.4-en.JSON",
-    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7",
-    "credit": "UBS Dictionary of Biblical Hebrew © United Bible Societies, 2026. Adapted from Semantic Dictionary of Biblical Hebrew © 2000-2026 United Bible Societies.",
-    "pins": [
-     {
-      "name": "UBSHebrewDic-v0.9.4-en.JSON",
-      "url": "https://raw.githubusercontent.com/ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7/dictionaries/hebrew/JSON/UBSHebrewDic-v0.9.4-en.JSON",
-      "sha256": "1ab518870900029925992f5e4f67892f570facd1f230095bc30e70defa98dd6a"
-     }
-    ]
-   },
-   {
-    "id": "models-v1.tsv",
-    "title": "models-v1.tsv",
-    "by": "Open Antiquity, 3D models v1: manifest",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v1/manifest.tsv",
-    "version": "release models-v1",
-    "credit": "Open Antiquity, 3D models v1: manifest",
-    "pins": [
-     {
-      "name": "models-v1.tsv",
-      "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v1/manifest.tsv",
-      "sha256": "27b29d4f8ab81036a3a022f08cf1f76068575140b56f6cb9673e2f5330805f5a"
-     }
-    ]
+    "url": "https://www.openbible.info/labs/cross-references/",
+    "version": "file dated 2026-12-28, sha256 3885875828b7211fe31c3f7a08fe310a4b866e21a1a534c492b37c4882e72358",
+    "credit": "Cross-references from OpenBible.info, CC BY 4.0",
+    "changes": "Links with negative votes left out; English verse numbers turned into Hebrew and Greek ones; links from or to Philippians 1:16 or 1:17 given to both verses, whose order differs between Bibles; links that then fell together joined, keeping the higher vote; ranges over two books split; links that lead only to verses absent from the SBLGNT moved last"
    }
   ],
   "files": {
-   "field-guide.sqlite.xz": {
+   "related-passages.sqlite.xz": {
     "links": {
-     "published": 2370,
-     "automatic": 19778
+     "published": 356982
     },
     "sources": [
-     "FAUNA_1.1_en.xml",
-     "FLORA_1.1_en.xml",
-     "REALIA_1.1_en.xml",
-     "UBSHebrewDic-v0.9.4-en.JSON",
-     "UBSGreekNTDic-v1.1-en.JSON",
-     "TAHOT-Gen-Deu.txt",
-     "TAHOT-Isa-Mal.txt",
-     "TAHOT-Job-Sng.txt",
-     "TAHOT-Jos-Est.txt",
-     "models-v1.tsv"
+     "related-1",
+     "related-2"
     ]
    }
   }
@@ -687,117 +873,50 @@
    }
   }
  },
- "linked-v1": {
+ "who-is-he-v1": {
+  "sources": [],
+  "files": {
+   "who-is-he.sqlite.xz": {
+    "links": {
+     "published": 125666
+    }
+   }
+  }
+ },
+ "linked-greek-v1": {
   "sources": [
    {
-    "id": "bdb-1906",
-    "title": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament (1906), full text",
-    "by": "F. Brown, S. R. Driver, C. A. Briggs; digitised by BibleAquifer; corrected by Lamp Bible",
-    "license": "CC0-1.0",
-    "published_license": "CC0 1.0",
-    "url": "https://github.com/BibleAquifer/BDBHebrewLexicon",
-    "version": "BibleAquifer v2026-11-20; corrections mattsbennett/lamp-bdb-lexicon@db9f5704af5446373c8fe386551ed882a6312b61",
-    "credit": "Brown-Driver-Briggs (1906, public domain), BibleAquifer digital edition (CC0 1.0), with corrections by Lamp Bible (CC0 1.0). No credit is asked for.",
-    "changes": "Lamp's corrections applied; articles cut into paragraphs by entry, verb stem and numbered meaning; only paragraphs that cite a book here are kept."
+    "id": "abbott-smith",
+    "title": "Abbott-Smith, A Manual Greek Lexicon of the New Testament",
+    "by": "G. Abbott-Smith",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://github.com/translatable-exegetical-tools/Abbott-Smith",
+    "version": "8c00cb244761aa23659421a8cbbbf7a3b27b7d59",
+    "credit": "G. Abbott-Smith, A Manual Greek Lexicon of the New Testament, 1922. Public domain; marked up by the Translatable Exegetical Tools project, also in the public domain.",
+    "changes": "Only the entry for εἰμί, which the UBS dictionary lists without a sense: eight of its uses, with abbreviations written out and references left out. No use is tied to a verse."
    },
    {
-    "id": "linked",
-    "title": "Links, tags and readings made for this dataset",
-    "by": "Open Antiquity linked dataset",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/mmccray/open-antiquity",
-    "version": "pilot",
-    "credit": "Open Antiquity linked dataset, CC BY 4.0.",
-    "changes": "Original."
-   },
-   {
-    "id": "lxx-morph",
-    "title": "lxx-morph: Rahlfs Septuagint (1935) with lemmas, parsing and links to the Hebrew",
-    "by": "Seth Kushniryk (Open Scriptorium)",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/OpenScriptorium/lxx-morph",
-    "version": "c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2",
-    "credit": "LXX morphology and MT-LXX links by Seth Kushniryk, CC BY 4.0, derived from the Rahlfs Septuagint (public domain; Eliran Wong digital edition).",
-    "changes": "Word links renumbered to MACULA word ids."
-   },
-   {
-    "id": "macula",
-    "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+    "id": "macula-greek",
+    "title": "MACULA Greek Linguistic Datasets (SBL Greek New Testament)",
     "by": "Clear Bible / Biblica, Inc.",
     "license": "CC-BY-4.0",
     "published_license": "CC BY 4.0",
-    "url": "https://github.com/Clear-Bible/macula-hebrew",
-    "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
-    "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
-    "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
+    "url": "https://github.com/Clear-Bible/macula-greek",
+    "version": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+    "credit": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022-2024 Biblica, Inc. Word order from the SBLGNT © 2010 Society of Biblical Literature and Logos Bible Software (CC BY 4.0). Glosses: Berean Interlinear Bible (public domain) and Cherith Glosses © 2023 Cherith Analytics (CC BY 4.0). CC BY 4.0.",
+    "changes": "Dictionary forms, numbers and parsing turned into links. 800 words that stood under another word given their own (δεῖ, not δέω). Glosses counted book by book, without what stands in brackets. The columns ln, domain and frame are never read, and none of the text is included."
    },
    {
-    "id": "oshl",
-    "title": "Open Scriptures Hebrew Lexicon: Brown-Driver-Briggs and Lexical Index",
-    "by": "F. Brown, S. R. Driver, C. A. Briggs (1906, public domain); markup by Open Scriptures",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/openscriptures/HebrewLexicon",
-    "version": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
-    "credit": "Open Scriptures Hebrew Bible Project, HebrewLexicon, CC BY 4.0. The text of Brown, Driver and Briggs is public domain.",
-    "changes": "Markup removed; entries split by verb stem and numbered sense."
-   },
-   {
-    "id": "sefaria-ibn-ezra",
-    "title": "Ibn Ezra (Ibn Ezra on … -- Daat, Sefaria)",
-    "by": "Abraham ibn Ezra",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Ibn_Ezra",
-    "version": "Ibn Ezra on … -- Daat; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Ibn Ezra, Ibn Ezra on … -- Daat, from Sefaria.org.",
-    "changes": "None to the text; split into comments or words."
-   },
-   {
-    "id": "sefaria-metzudat-david",
-    "title": "Metzudat David (On Your Way, Sefaria)",
-    "by": "David and Yechiel Hillel Altschuler",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Metzudat_David",
-    "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Metzudat David, On Your Way, from Sefaria.org.",
-    "changes": "None to the text; split into comments or words."
-   },
-   {
-    "id": "sefaria-metzudat-zion",
-    "title": "Metzudat Zion (On Your Way, Sefaria)",
-    "by": "David and Yechiel Hillel Altschuler",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Metzudat_Zion",
-    "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Metzudat Zion, On Your Way, from Sefaria.org.",
-    "changes": "None to the text; split into comments or words."
-   },
-   {
-    "id": "sefaria-radak",
-    "title": "Radak (Radak on Nach, Sefaria)",
-    "by": "David Kimhi",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Radak",
-    "version": "Radak on Nach; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Radak, Radak on Nach, from Sefaria.org.",
-    "changes": "None to the text; split into comments or words."
-   },
-   {
-    "id": "sefaria-targum-jonathan",
-    "title": "Targum Jonathan (Mikraot Gedolot, Sefaria)",
-    "by": "Targum Jonathan ben Uzziel (traditional)",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Targum_Jonathan",
-    "version": "Mikraot Gedolot; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Targum Jonathan, Mikraot Gedolot, from Sefaria.org.",
-    "changes": "None to the text; split into comments or words."
+    "id": "ubs-greek",
+    "title": "UBS Dictionary of New Testament Greek",
+    "by": "United Bible Societies",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://github.com/ubsicap/ubs-open-license",
+    "version": "1.1, cead258c2b143966d9890bbe8e38d375b5fff6a7",
+    "credit": "UBS Dictionary of New Testament Greek © United Bible Societies, 2023. Adapted from Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023, which is adapted from Greek-English Lexicon of the New Testament: Based on Semantic Domains, Eds. J P Louw, Eugene Albert Nida © United Bible Societies 1988, 1989. CC BY-SA 4.0.",
+    "changes": "Only definitions, glosses and verses. The comments for translators, the domains, and the lists of words a word is derived from are left out. Where two words of one spelling share an entry, each has only its own senses. Each verse named for a sense is tied to that word in the SBLGNT."
    },
    {
     "id": "uw-academy",
@@ -806,20 +925,20 @@
     "license": "CC-BY-SA-4.0",
     "published_license": "CC BY-SA 4.0",
     "url": "https://git.door43.org/unfoldingWord/en_ta",
-    "version": "27e4678afc5b46563ab1d728699e3f6cda69892b",
+    "version": "93, 27e4678afc5b46563ab1d728699e3f6cda69892b",
     "credit": "The original work by unfoldingWord is available from unfoldingword.org/uta. CC BY-SA 4.0.",
     "changes": "Markdown turned into plain text."
    },
    {
     "id": "uw-grammar",
-    "title": "unfoldingWord Hebrew Grammar",
+    "title": "unfoldingWord Greek Grammar",
     "by": "unfoldingWord",
     "license": "CC-BY-SA-4.0",
     "published_license": "CC BY-SA 4.0",
-    "url": "https://git.door43.org/unfoldingWord/en_uhg",
-    "version": "ddad74ff2632140569c8ab49cf2950bd4cccf768",
-    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uhg. CC BY-SA 4.0.",
-    "changes": "reStructuredText turned into plain text and split at its headings."
+    "url": "https://git.door43.org/unfoldingWord/en_ugg",
+    "version": "1.0, 20a8df4aaa8f259cee14d0efd9680498eda71ead",
+    "credit": "The original work by unfoldingWord is available from unfoldingword.org/ugg. CC BY-SA 4.0.",
+    "changes": "Only the articles on a word’s form. Titles put in plain order, reStructuredText turned into plain text and split at its headings; pictures, links to pages outside and the authors’ notes to themselves left out."
    },
    {
     "id": "uw-notes",
@@ -828,57 +947,415 @@
     "license": "CC-BY-SA-4.0",
     "published_license": "CC BY-SA 4.0",
     "url": "https://git.door43.org/unfoldingWord/en_tn",
-    "version": "2922a5eea9bcd0473b03ee8bb1ced39dfc1d4452",
+    "version": "93, 2922a5eea9bcd0473b03ee8bb1ced39dfc1d4452",
     "credit": "The original work by unfoldingWord is available from unfoldingword.org/utn. CC BY-SA 4.0.",
-    "changes": "English verse numbers turned into Hebrew ones; notes tied to word ids."
-   },
-   {
-    "id": "versification",
-    "title": "English to Hebrew verse numbers from STEPBible TAHOT, by way of Miqra",
-    "by": "Tyndale House Cambridge",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/STEPBible/STEPBible-Data",
-    "version": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c (Miqra 0.10.1 data/lex/versification.tsv)",
-    "credit": "Data from STEPBible.org, Tyndale House Cambridge, CC BY 4.0.",
-    "changes": "None."
-   },
-   {
-    "id": "vulgate-clementine",
-    "title": "Clementine Vulgate (1598)",
-    "by": "Jerome; Sixto-Clementine edition",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://ebible.org/find/details.php?id=latVUC",
-    "version": "eBible.org latVUC, file sha256 in raw/SHA256SUMS",
-    "credit": "Clementine Vulgate, eBible.org latVUC, public domain.",
-    "changes": "None."
+    "changes": "Notes tied to the words of the SBLGNT that they quote. Markdown turned into plain text, words in bold set in quotation marks, and links to pages outside left out."
    }
   ],
   "files": {
-   "linked-jon.sqlite.xz": {
+   "linked-1co.sqlite.xz": {
     "books": 1,
-    "verses": 48,
+    "verses": 437,
     "links": {
-     "automatic": 4221,
-     "ai": 2388
+     "automatic": 29490
     },
     "sources": [
-     "bdb-1906",
-     "linked",
-     "lxx-morph",
-     "macula",
-     "oshl",
-     "sefaria-ibn-ezra",
-     "sefaria-metzudat-david",
-     "sefaria-metzudat-zion",
-     "sefaria-radak",
-     "sefaria-targum-jonathan",
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
      "uw-academy",
      "uw-grammar",
-     "uw-notes",
-     "versification",
-     "vulgate-clementine"
+     "uw-notes"
+    ]
+   },
+   "linked-1jn.sqlite.xz": {
+    "books": 1,
+    "verses": 105,
+    "links": {
+     "automatic": 9216
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-1pe.sqlite.xz": {
+    "books": 1,
+    "verses": 105,
+    "links": {
+     "automatic": 6767
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-1th.sqlite.xz": {
+    "books": 1,
+    "verses": 89,
+    "links": {
+     "automatic": 6598
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-1ti.sqlite.xz": {
+    "books": 1,
+    "verses": 113,
+    "links": {
+     "automatic": 6563
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-2co.sqlite.xz": {
+    "books": 1,
+    "verses": 256,
+    "links": {
+     "automatic": 18854
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-2jn.sqlite.xz": {
+    "books": 1,
+    "verses": 13,
+    "links": {
+     "automatic": 1220
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-2pe.sqlite.xz": {
+    "books": 1,
+    "verses": 61,
+    "links": {
+     "automatic": 5163
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-2th.sqlite.xz": {
+    "books": 1,
+    "verses": 47,
+    "links": {
+     "automatic": 3319
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-2ti.sqlite.xz": {
+    "books": 1,
+    "verses": 83,
+    "links": {
+     "automatic": 5311
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-3jn.sqlite.xz": {
+    "books": 1,
+    "verses": 15,
+    "links": {
+     "automatic": 1047
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-act.sqlite.xz": {
+    "books": 1,
+    "verses": 1002,
+    "links": {
+     "automatic": 63992
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-col.sqlite.xz": {
+    "books": 1,
+    "verses": 95,
+    "links": {
+     "automatic": 7166
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-eph.sqlite.xz": {
+    "books": 1,
+    "verses": 155,
+    "links": {
+     "automatic": 8310
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-gal.sqlite.xz": {
+    "books": 1,
+    "verses": 149,
+    "links": {
+     "automatic": 9316
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-heb.sqlite.xz": {
+    "books": 1,
+    "verses": 303,
+    "links": {
+     "automatic": 20489
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-jas.sqlite.xz": {
+    "books": 1,
+    "verses": 108,
+    "links": {
+     "automatic": 8047
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-jhn.sqlite.xz": {
+    "books": 1,
+    "verses": 878,
+    "links": {
+     "automatic": 52279
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-jud.sqlite.xz": {
+    "books": 1,
+    "verses": 25,
+    "links": {
+     "automatic": 2064
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-luk.sqlite.xz": {
+    "books": 1,
+    "verses": 1149,
+    "links": {
+     "automatic": 72297
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-mat.sqlite.xz": {
+    "books": 1,
+    "verses": 1068,
+    "links": {
+     "automatic": 72304
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-mrk.sqlite.xz": {
+    "books": 1,
+    "verses": 673,
+    "links": {
+     "automatic": 43938
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-phm.sqlite.xz": {
+    "books": 1,
+    "verses": 25,
+    "links": {
+     "automatic": 1474
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-php.sqlite.xz": {
+    "books": 1,
+    "verses": 104,
+    "links": {
+     "automatic": 6588
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-rev.sqlite.xz": {
+    "books": 1,
+    "verses": 405,
+    "links": {
+     "automatic": 29245
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-rom.sqlite.xz": {
+    "books": 1,
+    "verses": 430,
+    "links": {
+     "automatic": 31637
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
+    ]
+   },
+   "linked-tit.sqlite.xz": {
+    "books": 1,
+    "verses": 46,
+    "links": {
+     "automatic": 2642
+    },
+    "sources": [
+     "abbott-smith",
+     "macula-greek",
+     "ubs-greek",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes"
     ]
    }
   }
@@ -1802,483 +2279,6 @@
    }
   }
  },
- "linked-greek-v1": {
-  "sources": [
-   {
-    "id": "abbott-smith",
-    "title": "Abbott-Smith, A Manual Greek Lexicon of the New Testament",
-    "by": "G. Abbott-Smith",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://github.com/translatable-exegetical-tools/Abbott-Smith",
-    "version": "8c00cb244761aa23659421a8cbbbf7a3b27b7d59",
-    "credit": "G. Abbott-Smith, A Manual Greek Lexicon of the New Testament, 1922. Public domain; marked up by the Translatable Exegetical Tools project, also in the public domain.",
-    "changes": "Only the entry for εἰμί, which the UBS dictionary lists without a sense: eight of its uses, with abbreviations written out and references left out. No use is tied to a verse."
-   },
-   {
-    "id": "macula-greek",
-    "title": "MACULA Greek Linguistic Datasets (SBL Greek New Testament)",
-    "by": "Clear Bible / Biblica, Inc.",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/Clear-Bible/macula-greek",
-    "version": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
-    "credit": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/. © 2022-2024 Biblica, Inc. Word order from the SBLGNT © 2010 Society of Biblical Literature and Logos Bible Software (CC BY 4.0). Glosses: Berean Interlinear Bible (public domain) and Cherith Glosses © 2023 Cherith Analytics (CC BY 4.0). CC BY 4.0.",
-    "changes": "Dictionary forms, numbers and parsing turned into links. 800 words that stood under another word given their own (δεῖ, not δέω). Glosses counted book by book, without what stands in brackets. The columns ln, domain and frame are never read, and none of the text is included."
-   },
-   {
-    "id": "ubs-greek",
-    "title": "UBS Dictionary of New Testament Greek",
-    "by": "United Bible Societies",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://github.com/ubsicap/ubs-open-license",
-    "version": "1.1, cead258c2b143966d9890bbe8e38d375b5fff6a7",
-    "credit": "UBS Dictionary of New Testament Greek © United Bible Societies, 2023. Adapted from Semantic Dictionary of Biblical Greek © United Bible Societies 2018-2023, which is adapted from Greek-English Lexicon of the New Testament: Based on Semantic Domains, Eds. J P Louw, Eugene Albert Nida © United Bible Societies 1988, 1989. CC BY-SA 4.0.",
-    "changes": "Only definitions, glosses and verses. The comments for translators, the domains, and the lists of words a word is derived from are left out. Where two words of one spelling share an entry, each has only its own senses. Each verse named for a sense is tied to that word in the SBLGNT."
-   },
-   {
-    "id": "uw-academy",
-    "title": "unfoldingWord Translation Academy (articles the notes point to)",
-    "by": "unfoldingWord",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://git.door43.org/unfoldingWord/en_ta",
-    "version": "93, 27e4678afc5b46563ab1d728699e3f6cda69892b",
-    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uta. CC BY-SA 4.0.",
-    "changes": "Markdown turned into plain text."
-   },
-   {
-    "id": "uw-grammar",
-    "title": "unfoldingWord Greek Grammar",
-    "by": "unfoldingWord",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://git.door43.org/unfoldingWord/en_ugg",
-    "version": "1.0, 20a8df4aaa8f259cee14d0efd9680498eda71ead",
-    "credit": "The original work by unfoldingWord is available from unfoldingword.org/ugg. CC BY-SA 4.0.",
-    "changes": "Only the articles on a word’s form. Titles put in plain order, reStructuredText turned into plain text and split at its headings; pictures, links to pages outside and the authors’ notes to themselves left out."
-   },
-   {
-    "id": "uw-notes",
-    "title": "unfoldingWord Translation Notes",
-    "by": "unfoldingWord",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://git.door43.org/unfoldingWord/en_tn",
-    "version": "93, 2922a5eea9bcd0473b03ee8bb1ced39dfc1d4452",
-    "credit": "The original work by unfoldingWord is available from unfoldingword.org/utn. CC BY-SA 4.0.",
-    "changes": "Notes tied to the words of the SBLGNT that they quote. Markdown turned into plain text, words in bold set in quotation marks, and links to pages outside left out."
-   }
-  ],
-  "files": {
-   "linked-1co.sqlite.xz": {
-    "books": 1,
-    "verses": 437,
-    "links": {
-     "automatic": 29490
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-1jn.sqlite.xz": {
-    "books": 1,
-    "verses": 105,
-    "links": {
-     "automatic": 9216
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-1pe.sqlite.xz": {
-    "books": 1,
-    "verses": 105,
-    "links": {
-     "automatic": 6767
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-1th.sqlite.xz": {
-    "books": 1,
-    "verses": 89,
-    "links": {
-     "automatic": 6598
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-1ti.sqlite.xz": {
-    "books": 1,
-    "verses": 113,
-    "links": {
-     "automatic": 6563
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-2co.sqlite.xz": {
-    "books": 1,
-    "verses": 256,
-    "links": {
-     "automatic": 18854
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-2jn.sqlite.xz": {
-    "books": 1,
-    "verses": 13,
-    "links": {
-     "automatic": 1220
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-2pe.sqlite.xz": {
-    "books": 1,
-    "verses": 61,
-    "links": {
-     "automatic": 5163
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-2th.sqlite.xz": {
-    "books": 1,
-    "verses": 47,
-    "links": {
-     "automatic": 3319
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-2ti.sqlite.xz": {
-    "books": 1,
-    "verses": 83,
-    "links": {
-     "automatic": 5311
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-3jn.sqlite.xz": {
-    "books": 1,
-    "verses": 15,
-    "links": {
-     "automatic": 1047
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-act.sqlite.xz": {
-    "books": 1,
-    "verses": 1002,
-    "links": {
-     "automatic": 63992
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-col.sqlite.xz": {
-    "books": 1,
-    "verses": 95,
-    "links": {
-     "automatic": 7166
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-eph.sqlite.xz": {
-    "books": 1,
-    "verses": 155,
-    "links": {
-     "automatic": 8310
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-gal.sqlite.xz": {
-    "books": 1,
-    "verses": 149,
-    "links": {
-     "automatic": 9316
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-heb.sqlite.xz": {
-    "books": 1,
-    "verses": 303,
-    "links": {
-     "automatic": 20489
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-jas.sqlite.xz": {
-    "books": 1,
-    "verses": 108,
-    "links": {
-     "automatic": 8047
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-jhn.sqlite.xz": {
-    "books": 1,
-    "verses": 878,
-    "links": {
-     "automatic": 52279
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-jud.sqlite.xz": {
-    "books": 1,
-    "verses": 25,
-    "links": {
-     "automatic": 2064
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-luk.sqlite.xz": {
-    "books": 1,
-    "verses": 1149,
-    "links": {
-     "automatic": 72297
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-mat.sqlite.xz": {
-    "books": 1,
-    "verses": 1068,
-    "links": {
-     "automatic": 72304
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-mrk.sqlite.xz": {
-    "books": 1,
-    "verses": 673,
-    "links": {
-     "automatic": 43938
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-phm.sqlite.xz": {
-    "books": 1,
-    "verses": 25,
-    "links": {
-     "automatic": 1474
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-php.sqlite.xz": {
-    "books": 1,
-    "verses": 104,
-    "links": {
-     "automatic": 6588
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-rev.sqlite.xz": {
-    "books": 1,
-    "verses": 405,
-    "links": {
-     "automatic": 29245
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-rom.sqlite.xz": {
-    "books": 1,
-    "verses": 430,
-    "links": {
-     "automatic": 31637
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   },
-   "linked-tit.sqlite.xz": {
-    "books": 1,
-    "verses": 46,
-    "links": {
-     "automatic": 2642
-    },
-    "sources": [
-     "abbott-smith",
-     "macula-greek",
-     "ubs-greek",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes"
-    ]
-   }
-  }
- },
  "atlas-levant-v2": {
   "sources": [
    {
@@ -2419,6 +2419,34 @@
      "natural-earth",
      "srtm"
     ]
+   }
+  }
+ },
+ "hexapla-v1": {
+  "sources": [],
+  "files": {
+   "hexapla.sqlite.xz": {}
+  }
+ },
+ "parallels-v1": {
+  "sources": [],
+  "files": {
+   "parallel-passages.sqlite.xz": {
+    "links": {
+     "automatic": 34463,
+     "ai": 169
+    }
+   }
+  }
+ },
+ "philo-v1": {
+  "sources": [],
+  "files": {
+   "philo.sqlite.xz": {
+    "links": {
+     "published": 2426,
+     "automatic": 172
+    }
    }
   }
  },

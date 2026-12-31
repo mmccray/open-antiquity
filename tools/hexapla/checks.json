@@ -1,0 +1,555 @@
+{
+ "about": "Readings compared by eye with the page images of the archive.org scans on 2026-12-31: name, Greek text and verse. The Hebrew lemma's vowels, the notes and the Syriac were not checked. Nothing else in the data has been checked.",
+ "scans": [
+  "https://archive.org/details/origenhexapla01unknuoft",
+  "https://archive.org/details/origenhexapla02unknuoft"
+ ],
+ "checks": [
+  {
+   "id": "EXO.1.11.4.3",
+   "translator": "aquila",
+   "text": "τὴν _Phitho._",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 193 (vol. I, p. 81)"
+   ]
+  },
+  {
+   "id": "EXO.8.22.1.2",
+   "translator": "aquila",
+   "text": "ὅτι τὸ βδέλυγμα Αἰγύπτου θύσομεν (s. θυσιάσομεν) κυρίῳ τῷ θεῷ ἡμῶν· ἐὰν θύσωμεν τὸ βδέλυγμα Αἰγύπτου εἰς ὀφθαλμοὺς αὐτῶν, καὶ οὐ λιθοβολήσουσιν ἡμᾶς;",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 206 (vol. I, p. 94)"
+   ]
+  },
+  {
+   "id": "EXO.10.10.1.2",
+   "translator": "aquila",
+   "text": "τὰ νήπια ὑμῶν.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 210 (vol. I, p. 98)"
+   ]
+  },
+  {
+   "id": "EXO.16.22.1.2",
+   "translator": "aquila",
+   "text": "ἄρτον δεύτερον (s. δισσόν).",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 222 (vol. I, p. 110)"
+   ]
+  },
+  {
+   "id": "EXO.7.13.1.2",
+   "translator": "symmachus",
+   "text": "(καὶ) ἀντέστη.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 203 (vol. I, p. 91)"
+   ]
+  },
+  {
+   "id": "GEN.19.21.1.3",
+   "translator": "symmachus",
+   "text": "ὅρα εἰ ἐδυσωπήθην τὸ πρόσωπόν σου.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 147 (vol. I, p. 35)"
+   ]
+  },
+  {
+   "id": "DEU.11.19.2.5",
+   "translator": "symmachus",
+   "text": "καθημένου ἐν οἴκῳ σου, καὶ πορευομένου ἐν ὁδῷ, καὶ κοιταζομένου, καὶ διανισταμένου.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 402 (vol. I, p. 290)"
+   ]
+  },
+  {
+   "id": "EXO.35.11.3.2",
+   "translator": "symmachus",
+   "text": "καὶ τὰς σανίδας αὐτῆς",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 258 (vol. I, p. 146)"
+   ]
+  },
+  {
+   "id": "EXO.13.13.1.4",
+   "translator": "theodotion",
+   "text": "λυτρώσῃ ἐκ ποιμνίου· καὶ ἐὰν μὴ λυτρώσῃ αὐτὸ, νωτοκοπήσεις αὐτό.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 215 (vol. I, p. 103)"
+   ]
+  },
+  {
+   "id": "DEU.21.22.1.6",
+   "translator": "theodotion",
+   "text": "καὶ ὅτι ἔσται ἐν ἀνδρὶ ἁμαρτία εἰς κρίμα θανάτου, καὶ ἀποθανεῖται, καὶ κρεμάσεις αὐτὸν ἐν ξύλῳ, οὐ κοιμηθήσεται θνησιμαῖον αὐτοῦ ἐπὶ τοῦ ξύλου, ὅτι ταφῇ θάψεις αὐτὸν ἐν αὐτῇ τῇ ἡμέρᾳ, ὅτι κατάρα θεοῦ κρεμάμενος· καὶ οὐ μὴ μιάνῃς ἀδαμά σου, ἣν κύριος ὁ θεός σου δώσει σοι κληρονομίαν.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 416 (vol. I, p. 304)",
+    "origenhexapla01unknuoft leaf 417 (vol. I, p. 305)"
+   ]
+  },
+  {
+   "id": "LEV.6.19.1.3",
+   "translator": "theodotion",
+   "text": "ὁ ἱλάζων . .",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 291 (vol. I, p. 179)"
+   ]
+  },
+  {
+   "id": "EXO.28.6.1.5",
+   "translator": "theodotion",
+   "text": ". . διαφόρου . .",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 242 (vol. I, p. 130)",
+    "origenhexapla01unknuoft leaf 243 (vol. I, p. 131)"
+   ]
+  },
+  {
+   "id": "JER.6.20.2.3",
+   "translator": "aquila",
+   "text": "κάλαμον ἀγαθόν.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 604 (vol. II, p. 588)"
+   ]
+  },
+  {
+   "id": "ISA.55.13.2.2",
+   "translator": "aquila",
+   "text": "ἐξολοθρευθήσεται.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 555 (vol. II, p. 539)"
+   ]
+  },
+  {
+   "id": "2SA.3.27.3.3",
+   "translator": "aquila",
+   "text": "εἰς τὸν ἐνοπλισμόν.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 664 (vol. I, p. 552)"
+   ]
+  },
+  {
+   "id": "ISA.7.14.1.6",
+   "translator": "aquila",
+   "text": "διὰ τοῦτο δώσει (κύριος) αὐτὸς ὑμῖν σημεῖον· ἰδοὺ ἡ νεᾶνις ἐν γαστρὶ συλλαμβάνει, καὶ τίκτει υἱὸν, καὶ καλέσεις ὄνομα αὐτοῦ, Ἐμμανουήλ.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 459 (vol. II, p. 443)"
+   ]
+  },
+  {
+   "id": "ISA.55.11.3.3",
+   "translator": "symmachus",
+   "text": "(καὶ) κατορθώσει ὅσα ἀπέστειλα αὐτόν.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 555 (vol. II, p. 539)"
+   ]
+  },
+  {
+   "id": "JER.2.23.2.3",
+   "translator": "symmachus",
+   "text": "δρομὰς κούφη.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 593 (vol. II, p. 577)"
+   ]
+  },
+  {
+   "id": "ISA.50.4.2.3",
+   "translator": "symmachus",
+   "text": "ἔθηκέ μοι πρωῒ †γυρω.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 543 (vol. II, p. 527)"
+   ]
+  },
+  {
+   "id": "ISA.33.20.1.6",
+   "translator": "symmachus",
+   "text": ".. τῶν ἑορτῶν..",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 511 (vol. II, p. 495)",
+    "origenhexapla02unknuoft leaf 512 (vol. II, p. 496)"
+   ]
+  },
+  {
+   "id": "JER.48.44.1.2",
+   "translator": "theodotion",
+   "text": "ᾧ ἐπεσκεψάμην αὐτοὺς, φησὶ κύριος.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 732 (vol. II, p. 716)"
+   ]
+  },
+  {
+   "id": "JDG.6.26.2.4",
+   "translator": "theodotion",
+   "text": "τοῦ Μανὼζ τοῦ ὄρους.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla01unknuoft leaf 534 (vol. I, p. 422)"
+   ]
+  },
+  {
+   "id": "ISA.16.13.1.4",
+   "translator": "theodotion",
+   "text": "ἀπὸ τότε καὶ νῦν ἐλάλησε κύριος λέγων· ἐν τρισὶν ἔτεσιν ὡς ἐνιαυτοῖς μισθωτοῦ.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 476 (vol. II, p. 460)"
+   ]
+  },
+  {
+   "id": "OBA.1.18.1.3",
+   "translator": "theodotion",
+   "text": "ὁμοίως τοῖς Ο΄.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 998 (vol. II, p. 982)"
+   ]
+  },
+  {
+   "id": "PSA.5.10.2.3",
+   "translator": "aquila",
+   "text": "ἐν τοῖς ἐντέροις (s. ἐγκάτοις) αὐτοῦ ἐπιβουλή.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 108 (vol. II, p. 92)"
+   ]
+  },
+  {
+   "id": "DAN.9.26.4.3",
+   "translator": "aquila",
+   "text": "πόλεμος τέτμηται ἐρημώσεων. καὶ δυναμώσει συνθήκην πολλοῖς ἑβδομὰς μία· ἥμισυ δὲ τῆς ἑβδομάδος παύσεται θυσία καὶ δῶρον, καὶ ἐπὶ τῆς ἀρχῆς τῶν βδελυγμάτων ἐρημωθήσεται, καὶ ἕως συντελείας καὶ τομῆς, καὶ στάξει ἐπὶ τὸ ἠρημωμένον.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 943 (vol. II, p. 927)"
+   ]
+  },
+  {
+   "id": "DAN.1.17.1.3",
+   "translator": "aquila",
+   "text": "ἐν παντὶ βιβλίῳ.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 925 (vol. II, p. 909)"
+   ]
+  },
+  {
+   "id": "PSA.69.27.1.2",
+   "translator": "aquila",
+   "text": ". . τετραυματισμένων σου διηγήσονται.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 223 (vol. II, p. 207)"
+   ]
+  },
+  {
+   "id": "JOB.41.13.1.2",
+   "translator": "symmachus",
+   "text": ". . (ἄνθρακας) φλέξει.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 90 (vol. II, p. 78)"
+   ]
+  },
+  {
+   "id": "JOB.19.17.1.2",
+   "translator": "symmachus",
+   "text": ".. υἱοὺς παίδων μου.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 47 (vol. II, p. 35)"
+   ]
+  },
+  {
+   "id": "ECC.11.8.1.2",
+   "translator": "symmachus",
+   "text": "_Si annis multis vixerit homo, et in omnibus his laetatus fuerit_ (καὶ διὰ πάντων εὐφρανθήσεται).",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 418 (vol. II, p. 402)"
+   ]
+  },
+  {
+   "id": "ECC.6.2.1.2",
+   "translator": "symmachus",
+   "text": "καὶ οὐκ ἀναλίσκει εἰς ἑαυτὸν ἀπὸ πάντων ὧν ἂν ἐπιθυμήσῃ, καὶ οὐ δίδωσιν αὐτῷ ἐξουσίαν ὁ θεὸς τοῦ φαγεῖν ἀπ᾽ αὐτοῦ.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 406 (vol. II, p. 390)"
+   ]
+  },
+  {
+   "id": "PSA.48.10.2.5",
+   "translator": "theodotion",
+   "text": "ἐν μέσῳ τοῦ ναοῦ σου.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 184 (vol. II, p. 168)"
+   ]
+  },
+  {
+   "id": "PSA.103.3.1.4",
+   "translator": "theodotion",
+   "text": "τὸν ἱλατεύοντα.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 274 (vol. II, p. 258)"
+   ]
+  },
+  {
+   "id": "DAN.8.26.1.1",
+   "translator": "theodotion",
+   "text": "καὶ ἡ ὅρασις.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 940 (vol. II, p. 924)"
+   ]
+  },
+  {
+   "id": "PSA.19.8.2.4",
+   "translator": "theodotion",
+   "text": "ὁμοίως τοῖς Ο΄.",
+   "result": "match",
+   "why_chosen": "random sample",
+   "scan": [
+    "origenhexapla02unknuoft leaf 130 (vol. II, p. 114)"
+   ]
+  },
+  {
+   "id": "DAN.3.25.2.4",
+   "translator": "symmachus",
+   "text": "ἡ δὲ ὅρασις τοῦ τετάρτου ὁμοίωμα υἱῶν θεῶν.",
+   "result": "match",
+   "why_chosen": "restored entry",
+   "scan": [
+    "origenhexapla02unknuoft leaf 932 (vol. II, p. 916)"
+   ]
+  },
+  {
+   "id": "JOS.3.16.3.4",
+   "translator": "symmachus",
+   "text": "ἀπὸ Ἀδόμ.",
+   "result": "match",
+   "why_chosen": "restored entry",
+   "scan": [
+    "origenhexapla01unknuoft leaf 453 (vol. I, p. 341)"
+   ]
+  },
+  {
+   "id": "JOB.9.24.2.3",
+   "translator": "symmachus",
+   "text": ". . καὶ νῦν τίς ἐστιν.",
+   "result": "match",
+   "why_chosen": "restored entry",
+   "scan": [
+    "origenhexapla02unknuoft leaf 31 (vol. II, p. 19)"
+   ]
+  },
+  {
+   "id": "DAN.7.8.2.1",
+   "translator": "theodotion",
+   "text": "ἐξερριζώθη ἀπὸ προσώπου αὐτοῦ.",
+   "result": "match",
+   "why_chosen": "restored entry",
+   "scan": [
+    "origenhexapla02unknuoft leaf 937 (vol. II, p. 921)"
+   ]
+  },
+  {
+   "id": "JOB.16.8.1.3",
+   "translator": "symmachus",
+   "text": "κατέδησάς με ἀδιαλείπτως ἐν ζυγῷ, καὶ ἀνέστη μοι καταψευδόμενος, κατὰ πρόσωπόν μου ἀντιλέγων μοι.",
+   "result": "match",
+   "why_chosen": "text continued on the next page",
+   "scan": [
+    "origenhexapla02unknuoft leaf 42 (vol. II, p. 30)",
+    "origenhexapla02unknuoft leaf 43 (vol. II, p. 31)"
+   ]
+  },
+  {
+   "id": "PRO.13.11.1.5",
+   "translator": "theodotion",
+   "text": "πλοῦτος ἀπὸ ἀτμοῦ (s. ἀτμῖδος) ἐλαττωθήσεται.",
+   "result": "match",
+   "why_chosen": "text continued on the next page",
+   "scan": [
+    "origenhexapla02unknuoft leaf 352 (vol. II, p. 336)",
+    "origenhexapla02unknuoft leaf 353 (vol. II, p. 337)"
+   ]
+  },
+  {
+   "id": "LAM.4.18.1.4",
+   "translator": "symmachus",
+   "text": "ἐθήρευσαν τὰ διαβήματα ἡμῶν . . .",
+   "result": "match",
+   "why_chosen": "text continued on the next page",
+   "scan": [
+    "origenhexapla02unknuoft leaf 775 (vol. II, p. 759)",
+    "origenhexapla02unknuoft leaf 776 (vol. II, p. 760)"
+   ]
+  },
+  {
+   "id": "JOB.22.8.1.4",
+   "translator": "theodotion",
+   "text": "καὶ ἀνὴρ βραχίονος, αὐτοῦ ἡ γῆ, καὶ τεθαυμασμένος προσώπῳ κατοικήσει ἐν αὐτῇ.",
+   "result": "match",
+   "why_chosen": "text continued on the next page",
+   "scan": [
+    "origenhexapla02unknuoft leaf 53 (vol. II, p. 41)",
+    "origenhexapla02unknuoft leaf 54 (vol. II, p. 42)"
+   ]
+  },
+  {
+   "id": "PSA.48.10.2.7",
+   "translator": "sexta",
+   "text": "ἐν μέσῳ τοῦ ναοῦ σου.",
+   "result": "match",
+   "why_chosen": "sign of the Sexta",
+   "scan": [
+    "origenhexapla02unknuoft leaf 184 (vol. II, p. 168)"
+   ],
+   "remark": "Printed S΄, transcribed as Ϛ΄."
+  },
+  {
+   "id": "EXO.7.9.1.3",
+   "translator": "sexta",
+   "text": "τέρας.",
+   "result": "match",
+   "why_chosen": "sign of the Sexta",
+   "scan": [
+    "origenhexapla01unknuoft leaf 203 (vol. I, p. 91)"
+   ],
+   "remark": "Printed S΄, transcribed as Ϛ΄. The note's Syriac letter for six confirms it."
+  },
+  {
+   "id": "LEV.8.17.2.2",
+   "translator": "aquila",
+   "text": "ἐνέπρησεν.",
+   "result": "corrected",
+   "why_chosen": "transcription marked [?]",
+   "scan": [
+    "origenhexapla01unknuoft leaf 294 (vol. I, p. 182)"
+   ],
+   "remark": "Ο΄ after Σ. is printed clearly; the [?] is gone."
+  },
+  {
+   "id": "LEV.8.17.2.3",
+   "translator": "symmachus",
+   "text": "ἐνέπρησεν.",
+   "result": "corrected",
+   "why_chosen": "transcription marked [?]",
+   "scan": [
+    "origenhexapla01unknuoft leaf 294 (vol. I, p. 182)"
+   ],
+   "remark": "Ο΄ after Σ. is printed clearly; the [?] is gone."
+  },
+  {
+   "id": "DEU.22.11.1.4",
+   "translator": "theodotion",
+   "text": "σατανήζ.",
+   "result": "corrected",
+   "why_chosen": "transcription marked [?]",
+   "scan": [
+    "origenhexapla01unknuoft leaf 417 (vol. I, p. 305)"
+   ],
+   "remark": "σατανήζ is printed clearly; the [?] is gone."
+  },
+  {
+   "id": "PSA.68.5.2.2",
+   "translator": "symmachus",
+   "text": "διὰ τοῦ ἸᾺ ἡ ὀνομασία αὐτοῦ.",
+   "result": "corrected",
+   "why_chosen": "transcription marked [?]",
+   "scan": [
+    "origenhexapla02unknuoft leaf 216 (vol. II, p. 200)"
+   ],
+   "remark": "ἸᾺ, transcribed ἸΑ΄[?]."
+  },
+  {
+   "id": "PSA.68.5.2.3",
+   "translator": "quinta",
+   "text": "ἐν τῷ ἸᾺ τὸ ὄνομα αὐτοῦ.",
+   "result": "corrected",
+   "why_chosen": "transcription marked [?]",
+   "scan": [
+    "origenhexapla02unknuoft leaf 216 (vol. II, p. 200)"
+   ],
+   "remark": "ἸᾺ, transcribed ἸΑ΄[?]."
+  },
+  {
+   "id": "2CH.17.6.2.1",
+   "translator": "septuagint",
+   "text": "καὶ ἐξῆρε.",
+   "result": "corrected",
+   "why_chosen": "transcription marked [?]",
+   "scan": [
+    "origenhexapla01unknuoft leaf 854 (vol. I, p. 742)"
+   ],
+   "remark": "Ο΄, transcribed Θ΄[?]: a hair lies across the letter. The reading belongs to the Septuagint, not to Theodotion."
+  },
+  {
+   "id": "PSA.43.5.1.3",
+   "translator": "quinta",
+   "text": "(τί) ταπεινοῦσαι[?] . . .",
+   "result": "unresolved",
+   "why_chosen": "transcription marked [?]",
+   "scan": [
+    "origenhexapla02unknuoft leaf 173 (vol. II, p. 157)"
+   ],
+   "remark": "A blot covers the end of ταπεινοῦσαι in this scan."
+  }
+ ]
+}

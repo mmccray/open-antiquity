@@ -1,0 +1,11 @@
+Philo of Alexandria: Greek works
+================================
+
+Every file in this pack: Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Source: First1KGreek, https://github.com/OpenGreekAndLatin/First1KGreek
+Commit 7d1ceb0a8849a07f79705836bd573917432bd173
+Each of its source files states CC BY-SA 4.0 in its own header.
+
+The license is given without warranties; see its section 5.

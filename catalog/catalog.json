@@ -912,7 +912,7 @@
    "published": "2026-12-30",
    "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/models-v2",
    "channel": null,
-   "superseded_by": null,
+   "superseded_by": "models-v3",
    "edition": "Open Antiquity 3D models, release 2",
    "languages": [
     "he"
@@ -947,7 +947,7 @@
     }
    ],
    "notes": [
-    "No channel points here yet: the models channel stays on models-v1 for older apps.",
+    "No channel points here.",
     "The release does not give the versions of the Sketchfab and MakeHuman originals; the checksums pin the adapted files only."
    ],
    "total_size": 651883208,
@@ -4992,6 +4992,3919 @@
    ]
   },
   {
+   "id": "models-v3",
+   "title": "3D models, third release",
+   "category": "models",
+   "description": "USDZ models of animals, plants, people, buildings, tools and everyday objects of the ancient Near East, each tied to a Hebrew word. Every model was looked at and approved by a person.",
+   "release": "models-v3",
+   "version": 3,
+   "published": "2026-12-31",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/models-v3",
+   "channel": null,
+   "superseded_by": null,
+   "edition": "Open Antiquity 3D models, release 3",
+   "languages": [
+    "he"
+   ],
+   "coverage": {
+    "summary": "270 models in 22 groups",
+    "models": 270
+   },
+   "licenses": [
+    "CC-BY-4.0",
+    "CC0-1.0"
+   ],
+   "published_license": "CC BY 4.0; CC0 1.0",
+   "attribution": "ANE Visual Dictionary, MakeHuman Community and the makers named for each file; see ATTRIBUTION.md.",
+   "links": {
+    "made_by": [
+     "unstated"
+    ],
+    "reviewed": null,
+    "note": "Each model is tied to a Strong's number and a Hebrew word. The release does not say how that was done."
+   },
+   "sources": [
+    {
+     "id": "ane-visual-dictionary",
+     "title": "ANE Visual Dictionary (models/stylized-museum)",
+     "by": "ANE Visual Dictionary",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mmccray/open-antiquity",
+     "version": "commit 222c3ab, with the licenses recorded in commit b6c97f7",
+     "credit": "ANE Visual Dictionary, CC BY 4.0",
+     "role": "The collection the models were compiled from. Each file names its own maker, license and source."
+    }
+   ],
+   "notes": [
+    "The release does not give the versions of the Sketchfab and MakeHuman originals; the checksums pin the adapted files only."
+   ],
+   "total_size": 1009138243,
+   "files": [
+    {
+     "name": "ewe.usdz",
+     "title": "Ewe",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ewe.usdz",
+     "size": 4887475,
+     "sha256": "69feebf4158cdcd5966ab8881af4bb41001f5e40351ac3c77092e71f863dbe1b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "rt699448",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca"
+     ],
+     "original": false
+    },
+    {
+     "name": "goat.usdz",
+     "title": "Goat",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/goat.usdz",
+     "size": 4708622,
+     "sha256": "b42ec8891ea30aca8ca88514a1ae3938953a5644772c15d86479f1b703b6e823",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "GerardoA400",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59"
+     ],
+     "original": false
+    },
+    {
+     "name": "sheep.usdz",
+     "title": "Sheep",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sheep.usdz",
+     "size": 3955726,
+     "sha256": "bbc99858fe8c891f807f6fba5ea81122e68485a80972eaa49f12919818273153",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "rt699448, victorberdugo1, GerardoA400",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2",
+      "https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca",
+      "https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf",
+      "https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59"
+     ],
+     "original": false
+    },
+    {
+     "name": "bull.usdz",
+     "title": "Bull",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bull.usdz",
+     "size": 4357358,
+     "sha256": "359ce4beaf822f422f928dcd6aa88ad2def723312b1b708b58e842b15c857d70",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "stealth86",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b"
+     ],
+     "original": false
+    },
+    {
+     "name": "cow.usdz",
+     "title": "Cow",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cow.usdz",
+     "size": 4748688,
+     "sha256": "6800f47a64c60c8178c7d20fe5f704d4b59d6dd622afc9ee32a38b9a320a8cb1",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "Asheraf",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943"
+     ],
+     "original": false
+    },
+    {
+     "name": "calf.usdz",
+     "title": "Calf",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/calf.usdz",
+     "size": 4549750,
+     "sha256": "32067295153f0395d24884541c1b0c6a879764799164ec9cb33a7fe3f89348ee",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "shikimika",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d"
+     ],
+     "original": false
+    },
+    {
+     "name": "cattle.usdz",
+     "title": "Cattle",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cattle.usdz",
+     "size": 4585089,
+     "sha256": "74aaf9ca1e9bb63e28e229fb07e3dfc7b8e1b74e1c74e6d3b2b17de60fd4ed5e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "stealth86, Asheraf, shikimika",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b",
+      "https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943",
+      "https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d"
+     ],
+     "original": false
+    },
+    {
+     "name": "donkey.usdz",
+     "title": "Donkey",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/donkey.usdz",
+     "size": 4741686,
+     "sha256": "539bf3d25b197f6f2aab8f484a5012adaa53e84498d40bfed3e7640c9befb2d7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "triaz686",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9"
+     ],
+     "original": false
+    },
+    {
+     "name": "horse.usdz",
+     "title": "Horse",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/horse.usdz",
+     "size": 4439018,
+     "sha256": "a5030f0eebc76b74ceb7d4af2722958bb44d55029888a2e0cf7e1b15b9680bbb",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "SleepyPineapple",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/horse-e9f1f7d5684c4e8881eb24a1d57e71b3"
+     ],
+     "original": false
+    },
+    {
+     "name": "camel.usdz",
+     "title": "Camel",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/camel.usdz",
+     "size": 4534548,
+     "sha256": "aa8b12b52451db5495e5f23f15d58cc69dcf63e497512f6470a0632468758744",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "omarme37",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98"
+     ],
+     "original": false
+    },
+    {
+     "name": "vulture.usdz",
+     "title": "Vulture",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/vulture.usdz",
+     "size": 4442340,
+     "sha256": "970dbd0a2508873a8378d325b5b713c5501f249953f94ffa78a184ed8a4be166",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "CeDRI",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/griffon-vulture-gyps-fulvus-2af94d00d668444b82ef2289c9d45dc6"
+     ],
+     "original": false
+    },
+    {
+     "name": "bear.usdz",
+     "title": "Bear",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bear.usdz",
+     "size": 4951702,
+     "sha256": "e1f8447a51e48a9ffe0e65b4aef9e2dbb6509544c023117e03d0a2c115998c42",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "WildMesh_3D",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1"
+     ],
+     "original": false
+    },
+    {
+     "name": "frog.usdz",
+     "title": "Frog",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/frog.usdz",
+     "size": 4232425,
+     "sha256": "667bb80a1187bd434cb05d32ccfdbd61c57eda93df5189f98edd5020a4a37a7f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "hafil.favas",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/realistic-green-frog-3d-model-cf509cdd94194a779898282f896915b6"
+     ],
+     "original": false
+    },
+    {
+     "name": "fox.usdz",
+     "title": "Fox",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fox.usdz",
+     "size": 4916473,
+     "sha256": "70ddbb9198a55b4d2eea02fb411bc1de3e0b753be939bbdcb954fbffba346f12",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "raven-woods",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/red-fox-3513a82e241f4033acc86b54c2e64bdf"
+     ],
+     "original": false
+    },
+    {
+     "name": "raven.usdz",
+     "title": "Raven",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/raven.usdz",
+     "size": 3593967,
+     "sha256": "8a8180aa65a3dc87a580ef83616bd4977027f4465bddc46d32556b34763bcae1",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "clintonabbott.art",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/low-poly-crow-2e24c954890d4616adc990ba2fdf6c62"
+     ],
+     "original": false
+    },
+    {
+     "name": "dog.usdz",
+     "title": "Dog",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/dog.usdz",
+     "size": 4555244,
+     "sha256": "3056cfbd376e5c77ad1fc8e893ebce0df3f5672a22f182347f5b0be414e63e87",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "Tim0",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/dog-a89b49b3d9c647a8805d8d5287f47f48"
+     ],
+     "original": false
+    },
+    {
+     "name": "dove.usdz",
+     "title": "Dove",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/dove.usdz",
+     "size": 3721421,
+     "sha256": "9e51d5edd315effb28684d0ed29b054decfe379faea04f9d3e8020e3240308d2",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "nmcbc",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/pigeon-1-640af0b61ea9454da08d4b75cb6bb6ae"
+     ],
+     "original": false
+    },
+    {
+     "name": "deer.usdz",
+     "title": "Deer",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/deer.usdz",
+     "size": 4706035,
+     "sha256": "017f82d4f53fc14d3e13cc76736e55b12b4b8b180174aff5ed0ab01ca8be5e48",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "animals",
+     "attribution": "rt699448",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/realistic-stag-deer-animal-3d-model-free-f27d14c45f2848059377cb9d7d35334f"
+     ],
+     "original": false
+    },
+    {
+     "name": "hand.usdz",
+     "title": "Hand",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/hand.usdz",
+     "size": 3833862,
+     "sha256": "31edb8e716e7b632d4222eba62875b73a84bccac2fd0d2723aacfd929b5b73d5",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "body_parts",
+     "attribution": "MakeHuman Community",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "foot.usdz",
+     "title": "Foot",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/foot.usdz",
+     "size": 3890449,
+     "sha256": "8fee3f060c7ceeae1ee24835f5b24bf4c21d619d089d97def5dad635c8cefb40",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "body_parts",
+     "attribution": "MakeHuman Community",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "head.usdz",
+     "title": "Head",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/head.usdz",
+     "size": 4817679,
+     "sha256": "5882ec036e0e19952aeade2fbb3b50119730d5ba0e9957c067c16842da01398a",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "body_parts",
+     "attribution": "MakeHuman Community",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "eye.usdz",
+     "title": "Eye",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/eye.usdz",
+     "size": 3493831,
+     "sha256": "22591f88197963a92b089a673a0cb05cd238fd8b984c5fee26ba76b88a955435",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "body_parts",
+     "attribution": "MakeHuman Community",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "ear.usdz",
+     "title": "Ear",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ear.usdz",
+     "size": 4062257,
+     "sha256": "5a809a7cfc100b4fd4c017e56acdb30f6f5d04aecba5a17bdf1038ae7ea79d89",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "body_parts",
+     "attribution": "MakeHuman Community",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "heart.usdz",
+     "title": "Heart",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/heart.usdz",
+     "size": 4622826,
+     "sha256": "497a69210296da3e2b67ac1ebd33c143b1b74793233627e0b6ef6433751bcd71",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "body_parts",
+     "attribution": "tinkerlane_studio",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/human-heart-realistic-anatomical-model-adb2c91ec8194b24b7ba431aa573a906"
+     ],
+     "original": false
+    },
+    {
+     "name": "bone.usdz",
+     "title": "Bone",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bone.usdz",
+     "size": 3255105,
+     "sha256": "8ab1bc7e72ac4e96b547ef80d5a01f914edaf3bb6cfe4cbddbc0e351b75379e4",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "body_parts",
+     "attribution": "sebaualde",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/femur-ebeaa853101a46529556ac7782d23296"
+     ],
+     "original": false
+    },
+    {
+     "name": "arm.usdz",
+     "title": "Arm",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/arm.usdz",
+     "size": 3770086,
+     "sha256": "eca44d8cdf09593907512c7122ecb80d50e5c26da68b7a4f7c795712af25eb2b",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "body_parts",
+     "attribution": "MakeHuman Community",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "knee.usdz",
+     "title": "Knee",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/knee.usdz",
+     "size": 3720501,
+     "sha256": "9fe1755f682c175516156af1ccc08d6fa46532a6c85946eb229675c49af48115",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "body_parts",
+     "attribution": "MakeHuman Community",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "road.usdz",
+     "title": "Road",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/road.usdz",
+     "size": 4039559,
+     "sha256": "154b84e0670f156571d502640b1c887bc3bff6112e42e198e69487035325926e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "field.usdz",
+     "title": "Field",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/field.usdz",
+     "size": 4298575,
+     "sha256": "4e85d6b12a313fa54b2bcb705f8971df13623126372617973ec926cfdf0ff683",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sea.usdz",
+     "title": "Sea",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sea.usdz",
+     "size": 3447531,
+     "sha256": "2973084951b05d1b8d0c856a9825091231026a80f72967cc2333336fcd0146b5",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wilderness.usdz",
+     "title": "Wilderness",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wilderness.usdz",
+     "size": 4748470,
+     "sha256": "c13c844bdafcb3fe89106d621dc6791773635862248d7293429a938c286803d7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "hill.usdz",
+     "title": "Hill",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/hill.usdz",
+     "size": 4754897,
+     "sha256": "c4fb30a2abb4a2baae2abc2a90fc0c0adb14930355be1e591aacfb9ab0cfa253",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "river.usdz",
+     "title": "River",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/river.usdz",
+     "size": 4585761,
+     "sha256": "d639b3809ad6072fcb99f0e7fb4e428db89a30d43dfa3af593a7de2cac19e800",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "garden.usdz",
+     "title": "Garden",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/garden.usdz",
+     "size": 4671161,
+     "sha256": "2f09bb5d4bd2685197631d54f379b4d97892ed9e40c3e177f5b9a53fce221a71",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "vineyard.usdz",
+     "title": "Vineyard",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/vineyard.usdz",
+     "size": 4624227,
+     "sha256": "98e74398dd04c24c66fcfafa3f0778619ee14d0d888f8eee14a8eaba409039d0",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "valley.usdz",
+     "title": "Valley",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/valley.usdz",
+     "size": 4493551,
+     "sha256": "317153e256f9ee31839b6adeefea8acb31adca703889733579139a90538741cb",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "mountain.usdz",
+     "title": "Mountain",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/mountain.usdz",
+     "size": 4322966,
+     "sha256": "7ca26761b455485fcb4611dfa19897ef10ebc0f1d72c57545649d770a8e5d504",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wadi.usdz",
+     "title": "Wadi",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wadi.usdz",
+     "size": 4711424,
+     "sha256": "5697b141d82942e71b3b48856eee9d4749037f1014edd662361aed5aa1ecf46b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "flood.usdz",
+     "title": "Flood",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/flood.usdz",
+     "size": 2999803,
+     "sha256": "b9f7900f4103b7ae4ca88c64efe2de14a4f8e774c1969c0dec4dceaaaa09e634",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "stone.usdz",
+     "title": "Stone",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/stone.usdz",
+     "size": 3298611,
+     "sha256": "8e78b27da0add9a625afa234785b3788c0443300022377827bf0cadc7afb752f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "stone_heap.usdz",
+     "title": "Stone heap",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/stone_heap.usdz",
+     "size": 4711000,
+     "sha256": "db1386078440b9a3015de7a01f047715f96804da7c4167d749fbe2e82f81fb46",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "moon.usdz",
+     "title": "Moon",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/moon.usdz",
+     "size": 4034019,
+     "sha256": "1c7c104f62bbff3de5a1a642b4364a509cb86bbc057b4e9cdff6d48013f21a70",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "nest.usdz",
+     "title": "Bird's nest",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/nest.usdz",
+     "size": 4027138,
+     "sha256": "5c8c65d8abd2cab51e26341ce443b499f7720341fdf8fd32f6baf2bc0986f9a3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "landscapes",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "tent.usdz",
+     "title": "Tent",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tent.usdz",
+     "size": 4818921,
+     "sha256": "118f00356bd765c088afcc6099e8eb3f52388c6ddd96be76ca3e1a8fbd88646c",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "oil_lamp.usdz",
+     "title": "Oil lamp",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/oil_lamp.usdz",
+     "size": 2444199,
+     "sha256": "87015a37a6b6d1395339d4996f828980917ea0131ac7222b570899fccfaa2a96",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "water_jar.usdz",
+     "title": "Water jar",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/water_jar.usdz",
+     "size": 3353404,
+     "sha256": "4615ba6131ac6e0be6164389cd64189e98cb36eb88d7a01dc919878cb1136982",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bread.usdz",
+     "title": "Bread",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bread.usdz",
+     "size": 4553061,
+     "sha256": "768153513fcd862794843c1bec07c9ce93e3b197184cbb6e761d59e87feec9fa",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sword.usdz",
+     "title": "Sword",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sword.usdz",
+     "size": 3426953,
+     "sha256": "cdb895ad32cdcbb276305564c8b83b3ae9edc2593008d942a5608f89fd874223",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bow.usdz",
+     "title": "Bow",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bow.usdz",
+     "size": 3304209,
+     "sha256": "c501ac7b80536a024e1cf51fe2ae21b83f2c01484c7f19ab2fbfa12f75040f79",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "horned_altar.usdz",
+     "title": "Horned altar",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/horned_altar.usdz",
+     "size": 4228917,
+     "sha256": "f23249cfb051ecb9feabab47ff04ddc2f8e20a474fe73af8b1fe904a0a34e706",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "lyre.usdz",
+     "title": "Lyre",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/lyre.usdz",
+     "size": 3184120,
+     "sha256": "1dbdb2803c46913b5f42fdc12f29cbe2aa798dff768c0bbed9738b7b4edd1b14",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sandal.usdz",
+     "title": "Sandals",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sandal.usdz",
+     "size": 3885243,
+     "sha256": "fde14337f817616f0f76713fabf9d5686d3dba83df99160269d112472e91fb49",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "cup.usdz",
+     "title": "Cup",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cup.usdz",
+     "size": 3079745,
+     "sha256": "25b2b6dd6d34d6037694dc8d020949d1b210b070b684fac03ca5a6dd29c5e2d9",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wheel.usdz",
+     "title": "Chariot wheel",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wheel.usdz",
+     "size": 2675693,
+     "sha256": "42588c58de793a632d9ab36194139275f743b7f84336c50384719a376b3039c3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "shofar.usdz",
+     "title": "Shofar",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/shofar.usdz",
+     "size": 2768637,
+     "sha256": "3c78a8144ce9521d9daba9369864389b9407330c63848e72a98e934e920032db",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "throne.usdz",
+     "title": "Throne",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/throne.usdz",
+     "size": 4192562,
+     "sha256": "d81a67e14f4ae0051ec7afa9503d01c1215ecff3f9a2da1d10bf093995008c3d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "objects",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "man.usdz",
+     "title": "Man",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/man.usdz",
+     "size": 3028908,
+     "sha256": "35adab9b9dffe23a7a2e76d152bf459bb9d7caaa81800bde6e604666bbd3ec19",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "people",
+     "attribution": "MakeHuman Community / project scripts",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "king.usdz",
+     "title": "King",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/king.usdz",
+     "size": 3511714,
+     "sha256": "9afd75ed01bd1cf857f5551af82df965b1d2cb545e347397041cacfec9699a89",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "people",
+     "attribution": "MakeHuman Community / project scripts",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "elder.usdz",
+     "title": "Elder",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/elder.usdz",
+     "size": 3369479,
+     "sha256": "7f9ff397626720f2a3feb7d05154a7c132a82827c3947bbb75a46fa677741fed",
+     "licenses": [
+      "CC0-1.0"
+     ],
+     "group": "people",
+     "attribution": "MakeHuman Community / project scripts",
+     "source_urls": [
+      "https://static.makehumancommunity.org/mpfb.html"
+     ],
+     "original": false
+    },
+    {
+     "name": "tree.usdz",
+     "title": "Tree",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tree.usdz",
+     "size": 4420391,
+     "sha256": "7c8fbd1febc9305cb1a12e68a3cb202a58b33226300b9f0d9ce996956b405a94",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "great_tree.usdz",
+     "title": "Great Tree",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/great_tree.usdz",
+     "size": 4602711,
+     "sha256": "b6c4fba757dd1eb9b29324a518ee2771d40d0c15eb0366fb0e0021319f11656e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "cypress.usdz",
+     "title": "Cypress",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cypress.usdz",
+     "size": 3739503,
+     "sha256": "50177028b96ce68b2966326daf59159813ee04b406c13afb0dd855db9083f7f2",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "acacia.usdz",
+     "title": "Acacia tree",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/acacia.usdz",
+     "size": 4796091,
+     "sha256": "a8137178f4c7bc50f1fe8a35a43e398fba08f4c057dea46baa15ee169ae0b67b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "tamarisk.usdz",
+     "title": "Tamarisk",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tamarisk.usdz",
+     "size": 3886155,
+     "sha256": "f134e8adee769d23911719dfa8db712d1be0a5ef9ba39712e9912a23b59ba562",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "olive.usdz",
+     "title": "Olive",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/olive.usdz",
+     "size": 2243634,
+     "sha256": "9a47eafaad66ad45f3bb9e3e3520b7ba5862d4a3cfbd8ca86377614c24714b19",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "fig.usdz",
+     "title": "Fig",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fig.usdz",
+     "size": 2777153,
+     "sha256": "9cf189a125b4d938614d3e5f8c62ca51c1ce674bf5707dbc0fa0961d27e24365",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "almond.usdz",
+     "title": "Almond branch",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/almond.usdz",
+     "size": 4016993,
+     "sha256": "43557870282964bb7962e1d4b2f1be4da6f883acf8784677762c301db60435e2",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "pomegranate.usdz",
+     "title": "Pomegranate",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/pomegranate.usdz",
+     "size": 4470529,
+     "sha256": "e5e1f5351f6dd046033b0e69dfe30787beda9be630cdc31197fae95cad2b5ffb",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "vine.usdz",
+     "title": "Vine",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/vine.usdz",
+     "size": 4174259,
+     "sha256": "4b7a1ad494c353965841c4f00ccfc1d118e85b5bd04b21c808a331e7b632ec4b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "forest.usdz",
+     "title": "Forest",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/forest.usdz",
+     "size": 4591594,
+     "sha256": "3c06b5e791f4f9a1c00e952ee8f81e2aab9d3fd00d45e6f9bc1a57cc4a4fb9f0",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "reed.usdz",
+     "title": "Reed",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/reed.usdz",
+     "size": 3650805,
+     "sha256": "97e6bcc6fe49c65fcd0364fd252d9f514fd1500a2503ecb0d733a3718f4430c8",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "broom_plant.usdz",
+     "title": "Broom plant",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/broom_plant.usdz",
+     "size": 4495404,
+     "sha256": "e86ee1a73a11a41647fc3f0f9d2ecf3492d3ec1192a62ca90b32b6d2c6003650",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "thornbush.usdz",
+     "title": "Thornbush",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/thornbush.usdz",
+     "size": 4513927,
+     "sha256": "ab393bb875c184604b005dfb4815e70e0e01070bc7ff4ec345815c6e721486f9",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "gourd.usdz",
+     "title": "Wild gourds",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/gourd.usdz",
+     "size": 2549004,
+     "sha256": "d3f271ea7ba28b7380ae36dac030e667560bdbbc17917a13eae393190a170b73",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "hyssop.usdz",
+     "title": "Hyssop",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/hyssop.usdz",
+     "size": 3766596,
+     "sha256": "a3fc9e19d3be8f5f6f5decca097895835b103b95a7b2f83360ad8c9ccc40bce3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "herb.usdz",
+     "title": "Herb",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/herb.usdz",
+     "size": 2490606,
+     "sha256": "a8240a591a834ce700d4ec89ee82b6b908aee7ca4109a6c0ddae0d164e007e29",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "greenery.usdz",
+     "title": "Greenery",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/greenery.usdz",
+     "size": 2136904,
+     "sha256": "6cde8fa0cd93ea124022c1b88128c478abf226cda6734d827f48b9e669e42094",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "blossom.usdz",
+     "title": "Blossom",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/blossom.usdz",
+     "size": 2779814,
+     "sha256": "bfbe931c2c777b0d081a1bfa848adf26d15e92448779c7509bbf73f33297eeb1",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "mandrakes.usdz",
+     "title": "Mandrakes",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/mandrakes.usdz",
+     "size": 3450671,
+     "sha256": "747130346578d511b3e4a6bb46a0f663c5249a37e18cac8e0041f1616c0c94f0",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "plot.usdz",
+     "title": "Plot",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/plot.usdz",
+     "size": 4413328,
+     "sha256": "49c3a4daee68d65e38214ae59d440d1fb2acc0dd175a45bdc114667d336c7634",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "plants",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wheat.usdz",
+     "title": "Wheat",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wheat.usdz",
+     "size": 3496014,
+     "sha256": "a9b3be28e4c87838d55192b75c340af9e53167f8e3fb2fff20329d2220be0778",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "barley.usdz",
+     "title": "Barley",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/barley.usdz",
+     "size": 3718428,
+     "sha256": "3c68a5765110045665fbf7e24b5e9832ca2ab9c1e56a7f6255ac92b40cd587f3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ear_of_grain.usdz",
+     "title": "Ear of grain",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ear_of_grain.usdz",
+     "size": 2759801,
+     "sha256": "eead3280c419193f887e8fd7c3d2d48c3a96af7a47817a7897939d6db4f858d0",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sheaf.usdz",
+     "title": "Sheaf",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sheaf.usdz",
+     "size": 4729796,
+     "sha256": "5940ea27f64755ed558fc4f8d124693328532c5fd4b725fd2c7c19a0de3bb91b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "harvest.usdz",
+     "title": "Harvest",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/harvest.usdz",
+     "size": 4009613,
+     "sha256": "8bec39b6db0f6324f4109a596f3e712cc0b3200b4e946d3169447e55bbe16555",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "seed.usdz",
+     "title": "Seed",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/seed.usdz",
+     "size": 4254113,
+     "sha256": "ec03307c9f3b9c4ac9fdffac2e2ba1e72c22b70ff263dd5ecc51273d2b780a3a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "fruit.usdz",
+     "title": "Fruit",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fruit.usdz",
+     "size": 3932390,
+     "sha256": "ba4d8b558af9729f5a3ff032c2718439817e3204b61693d27054e86832c72366",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "grapes.usdz",
+     "title": "Grapes",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/grapes.usdz",
+     "size": 3006527,
+     "sha256": "83fa512d9fd0600a72182c313f0b09ef1b9558ff4043b8a97b9e8b27e848308f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "lentils.usdz",
+     "title": "Lentils",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/lentils.usdz",
+     "size": 3825294,
+     "sha256": "d48e7cd3dc4483f02386036940221856fe8b7ff911803802ea6caa0582a508b7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "leek.usdz",
+     "title": "Leeks",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/leek.usdz",
+     "size": 2233202,
+     "sha256": "86c59131500db1f1bd8a2e9aa9276fb923115bf600ed45936739985fa6b0afdc",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "raisins.usdz",
+     "title": "Raisins",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/raisins.usdz",
+     "size": 4185335,
+     "sha256": "1cdb996eeee116b25110123792eda5924a95605d147007f6db3271ccec1455b3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "roasted_grain.usdz",
+     "title": "Roasted Grain",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/roasted_grain.usdz",
+     "size": 4372499,
+     "sha256": "36656572c24b094f09ff5afa030a912e7c6e19e0c3a392065ac046caa63d21cd",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "flour.usdz",
+     "title": "Flour",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/flour.usdz",
+     "size": 3971867,
+     "sha256": "b6786fc52353219c36cd4d6c25bd05fc9fed7f8ba24e48ad10a4eabf44a79efb",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "food.usdz",
+     "title": "Food",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/food.usdz",
+     "size": 3914944,
+     "sha256": "987c65aea10aeb9a95d744cf7d37df236fec701eed7e3714395c420690e43249",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "stew.usdz",
+     "title": "Stew",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/stew.usdz",
+     "size": 4146263,
+     "sha256": "da8e01279bfd0f218d5c64af7d8a7389ebe9ce16dc610947e51bea876799f7ed",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "honey.usdz",
+     "title": "Honey",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/honey.usdz",
+     "size": 2929045,
+     "sha256": "ed583225947a820f6b728b7d5f840f7a5ccbd86775d9d700ba1019da3a7aff8e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "milk.usdz",
+     "title": "Milk",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/milk.usdz",
+     "size": 2502065,
+     "sha256": "4a40759745379185e09d454e658e44467c424a821541c5818cc65e15da68979a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wine.usdz",
+     "title": "Wine",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wine.usdz",
+     "size": 3531778,
+     "sha256": "9b1507c12431e642d2ff74d5c39338b318d1eed65cb4e6fed37485236592c97f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "oil.usdz",
+     "title": "Olive oil",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/oil.usdz",
+     "size": 3528139,
+     "sha256": "015fa7228ad2471f158ec01b818666af14fe6f9c56daa556d7d9d2316097c38d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "salt.usdz",
+     "title": "Salt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/salt.usdz",
+     "size": 3888854,
+     "sha256": "3b96aea1adb36b728f218731a7ef85a880537999c333896e6361bb6dc3bc9413",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "food",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "city.usdz",
+     "title": "City",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/city.usdz",
+     "size": 4652965,
+     "sha256": "729fc0f56c51b34b1ea8d9161373f2fe40a782a39f769c1368000aeeb3e44bb7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "house.usdz",
+     "title": "House",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/house.usdz",
+     "size": 4773301,
+     "sha256": "23b6b59e3d9d30a3c893895203a518561c002f6d41c8af3d967f67bc30b3a179",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "tower.usdz",
+     "title": "Tower",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tower.usdz",
+     "size": 4103440,
+     "sha256": "015d6f833e6659cddb2fd9e481904a29596d990688ee62e32992cf280f247df8",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "fortress.usdz",
+     "title": "Fortress",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fortress.usdz",
+     "size": 4716327,
+     "sha256": "b7f04b7c0e366c25e65fbe632e405939a0f96c276708257037ecad686bd08e9d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "city_wall.usdz",
+     "title": "City Wall",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/city_wall.usdz",
+     "size": 4572380,
+     "sha256": "fd9975e6dbf31558b0cc47d5178f35d44a2e1fd47d77670ca1ac6179b5bc345a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "gate.usdz",
+     "title": "City gate",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/gate.usdz",
+     "size": 4261927,
+     "sha256": "c5c085151bb89df19802f2e40946057983aaf9f96d4342b79fd9595c38472598",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wall.usdz",
+     "title": "Wall",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wall.usdz",
+     "size": 3791219,
+     "sha256": "5011f7a917e0091b9a573eaadc69373d7e6f82f964bbef814d0a3f861df9395b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "roof.usdz",
+     "title": "Roof",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/roof.usdz",
+     "size": 3017469,
+     "sha256": "cf738777d3828b0643bfc363a3eb9a64007e280a3dbd842eda5fa79508382ee6",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "room.usdz",
+     "title": "Room",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/room.usdz",
+     "size": 2110329,
+     "sha256": "d9ac085349e8ab88e752f2551ab20804e1bf7144933a8ffb0fb9016021f451b5",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "upper_room.usdz",
+     "title": "Upper Room",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/upper_room.usdz",
+     "size": 3671207,
+     "sha256": "c7024eafabc54000e05b3b06b1251622d5e178eee02442c52cfa4827f945471d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "street.usdz",
+     "title": "Street",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/street.usdz",
+     "size": 3979748,
+     "sha256": "b705066f8a636b3576235d097a24110d8d5ad0945dd301368c2f00f6dc5188af",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "courtyard.usdz",
+     "title": "Courtyard",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/courtyard.usdz",
+     "size": 2845024,
+     "sha256": "07ec5b2a8bac02b9764e6dd625c946f918c02a0cbac3696bce8922f47a9d60e4",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "storehouse.usdz",
+     "title": "Storehouse",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/storehouse.usdz",
+     "size": 4636904,
+     "sha256": "01e93a55127abe3d634b4219c745c5467aa8aff2d0b92c3540aed885595d9378",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "prison.usdz",
+     "title": "Prison",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/prison.usdz",
+     "size": 2980820,
+     "sha256": "939931db9faf195388eac35f17e56156cdc6236112e5a3f69fa2cb15d5383005",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "stall.usdz",
+     "title": "Stall",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/stall.usdz",
+     "size": 3449261,
+     "sha256": "035d53d019539ec691c5b340dff4f4ca62c8acfde7565db301a7c95e43a0cf9a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "booth.usdz",
+     "title": "Booth",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/booth.usdz",
+     "size": 4050682,
+     "sha256": "d69faaee75a48113ace72b3519c85a3a3deaa008779cfecc6013ac3934214666",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "camp.usdz",
+     "title": "Camp",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/camp.usdz",
+     "size": 4001223,
+     "sha256": "a3c332199ac31384e0e0dfa360765a12d3a3db02f601719e347106458fda2728",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "siege_ramp.usdz",
+     "title": "Siege Ramp",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/siege_ramp.usdz",
+     "size": 4345994,
+     "sha256": "8d44c3dd3f9f029668d8a537957cfcd0368474382f1ffeb0da8696ecfd467358",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "conduit.usdz",
+     "title": "Conduit",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/conduit.usdz",
+     "size": 4348289,
+     "sha256": "95bf2a403ab2b4c26de7bbe7fcfe7aa6f68e4ef8ba733b655fa8966843bca1ab",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "buildings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "door.usdz",
+     "title": "Door",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/door.usdz",
+     "size": 2228187,
+     "sha256": "fc2d778f1b687250f25756336c309d2f5c2a30a6f3bd72252ee1335a6f3024ee",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "doorway.usdz",
+     "title": "Doorway",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/doorway.usdz",
+     "size": 3488382,
+     "sha256": "1e5ea9d854f106a228edb8467a694ed365f998db01cb15e1dda3bc9a471b26ac",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "window.usdz",
+     "title": "Window",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/window.usdz",
+     "size": 3961730,
+     "sha256": "37e4c153a2ae453c22a9377d67f78e421106a9c86cf0971b4f3644a73aa82f68",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "steps.usdz",
+     "title": "Steps",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/steps.usdz",
+     "size": 4364036,
+     "sha256": "6193b7180fbf8ef2a7730835c37d88d5f592748fb63cbb04e50696a99835fb55",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ladder.usdz",
+     "title": "Ladder",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ladder.usdz",
+     "size": 4121628,
+     "sha256": "3c3e263ade4db71204c9afb210d7a2770521eaca4220de7d9a9bc091e02a2a9c",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "floor.usdz",
+     "title": "Floor",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/floor.usdz",
+     "size": 3780675,
+     "sha256": "030d3af958787eccd139e5a56b249cf602986ff60dd4aceb29c707cf691f8439",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "pillar.usdz",
+     "title": "Pillar",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/pillar.usdz",
+     "size": 3899765,
+     "sha256": "aa367defa4d031961ad6c6962a6df5a729180914dafa0eba6459649a8e19cfc9",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "kiln.usdz",
+     "title": "Kiln",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/kiln.usdz",
+     "size": 4401773,
+     "sha256": "1e5345e131c0ba4eae731e3d37c3f3b128ed66ec3c33ab12eddcbcddf5089121",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bricks.usdz",
+     "title": "Bricks",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bricks.usdz",
+     "size": 4751214,
+     "sha256": "dc9055766f607268d36734a4df9a0de053a5332db45f270912b513263eac45de",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "brick_mold.usdz",
+     "title": "Brick mold",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/brick_mold.usdz",
+     "size": 3966238,
+     "sha256": "e093250f722b92390433221cf607ca2471f7dcbc5b18cfb856002231e5862049",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "hewn_stone.usdz",
+     "title": "Hewn Stone",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/hewn_stone.usdz",
+     "size": 3503506,
+     "sha256": "65e93f6131611b94f4eff8562fc8f3a54c5e71424447d963cf9e30908d2410f3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "key.usdz",
+     "title": "Key",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/key.usdz",
+     "size": 2977726,
+     "sha256": "5b72d25692f893e5d96fe8bd0726122f51042a7f44b9b4a165e40c086419e204",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "building_parts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "well.usdz",
+     "title": "Well",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/well.usdz",
+     "size": 4783199,
+     "sha256": "2c63ed7a2d6bc3f0ac0c634507ac26c2085ef14ec2e59ad7c4bd153b3d983131",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "farm",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "trough.usdz",
+     "title": "Watering trough",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/trough.usdz",
+     "size": 3332807,
+     "sha256": "e7e5e0d0188869588d56a51d3b2e3e58f6728623bef3db184ae161271ed47698",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "farm",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "threshing_floor.usdz",
+     "title": "Threshing floor",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/threshing_floor.usdz",
+     "size": 4296809,
+     "sha256": "a4f86c363aa1ac38b840ba336d6b0e5cd4d958723d63ff171134375aa1a84858",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "farm",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "yoke.usdz",
+     "title": "Yoke",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/yoke.usdz",
+     "size": 2526513,
+     "sha256": "3c85d12537d68f621a0ea992419651e30cb3582875e6425847037207b5b25140",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "farm",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "goad.usdz",
+     "title": "Ox goad",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/goad.usdz",
+     "size": 2379748,
+     "sha256": "1023041080cbe286fce7f5c7f17c49483c90048f9396b2ccc0de483239b1cc03",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "farm",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sickle.usdz",
+     "title": "Sickle",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sickle.usdz",
+     "size": 3231823,
+     "sha256": "d5dda1f8ad38c6de02ffa5176e22831941d5005291241bd9fa16bdebd2039a34",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "farm",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "threshing_sledge.usdz",
+     "title": "Threshing sledge",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/threshing_sledge.usdz",
+     "size": 3383433,
+     "sha256": "78063a92d222f60b62585331672becdb34958ea939344c2e572c9d5b82a802e3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "farm",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "fieldstone_altar.usdz",
+     "title": "Fieldstone altar",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fieldstone_altar.usdz",
+     "size": 4598449,
+     "sha256": "97a5531c2a564c6b1147a4f297b71b4c4e5ce8666744a85d1324806e350ae879",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "high_place.usdz",
+     "title": "High Place",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/high_place.usdz",
+     "size": 4573061,
+     "sha256": "dd97eac4d675f2c99d3557c75454b07002e1cf77f30fdc57b058cb96d6a8f81d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "temple.usdz",
+     "title": "Temple",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/temple.usdz",
+     "size": 4311689,
+     "sha256": "c0ef9354c4cf30ef3a31ad55f52db4451c72b324c2ada811d4a07dbfe54821b3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "portico.usdz",
+     "title": "Portico",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/portico.usdz",
+     "size": 3535270,
+     "sha256": "ff0960b6acfaa643369549375b456dbcd3ab79876abc737311f26a53b520d520",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "inner_sanctuary.usdz",
+     "title": "Inner Sanctuary",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/inner_sanctuary.usdz",
+     "size": 3992858,
+     "sha256": "1c39e98dda98cd064d1e2c552b53e464536de4b690a53e6be37b1ca2548b086f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "side_chambers.usdz",
+     "title": "Side Chambers",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/side_chambers.usdz",
+     "size": 4000708,
+     "sha256": "0abc52c0c3626fb04739a54d0747e098c320b199b13152a227b88e939d158d22",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "palm_ornament.usdz",
+     "title": "Palm Ornament",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/palm_ornament.usdz",
+     "size": 4222013,
+     "sha256": "6502fed5ab791e8a36712983e4427d8f4054554500635499e0703138377c1d6b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "lampstand.usdz",
+     "title": "Lampstand",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/lampstand.usdz",
+     "size": 4280269,
+     "sha256": "f948759465b5c260718c4a7ca03fd93f52bfcb6543939e652a0fc3800b2bd259",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "laver.usdz",
+     "title": "Laver",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/laver.usdz",
+     "size": 4308925,
+     "sha256": "c3c6656dcecaf8ce4011706f57e42fd4885c2e8ce8fff2eeb328075400b1ecd2",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wheeled_stand.usdz",
+     "title": "Wheeled Stand",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wheeled_stand.usdz",
+     "size": 4045544,
+     "sha256": "35e572fea2a7b323407d8fb72ed1ea8cd216f42eb171df4dabda8ba32699d216",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "snuffers.usdz",
+     "title": "Snuffers",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/snuffers.usdz",
+     "size": 3185538,
+     "sha256": "4f10bdeac35558ca3307c641afb166d5d3dad2c02f6fabf4ddeef8ae5369ebc5",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "firepan.usdz",
+     "title": "Fire pan",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/firepan.usdz",
+     "size": 3143295,
+     "sha256": "ffefcc1b4c9d3c0eb81b0306efa7ad508761fcbcf431780e540f24bf7ce8edfd",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "fork.usdz",
+     "title": "Fork",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fork.usdz",
+     "size": 3391273,
+     "sha256": "9b6fa10ad372e5025cea71b1e744f15b8b923b9c695de597ee0571f4997580f9",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bowl.usdz",
+     "title": "Bowl",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bowl.usdz",
+     "size": 4126805,
+     "sha256": "cae78e4cf654ccec4619f2bae2b7e5d7a8e448fd2a638927037eba6efdd9623b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "pedestal.usdz",
+     "title": "Pedestal socket",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/pedestal.usdz",
+     "size": 3170988,
+     "sha256": "d7eed42ef89962ebf707e6fb2db0d29d45eb599ec6e5e6f7e27c9e66ef78205d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "plank.usdz",
+     "title": "Upright board",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/plank.usdz",
+     "size": 2779848,
+     "sha256": "2ab6a86117e1e3e1232b1fc6749654644feb3b276b69fa9979568cef50405f11",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "curtain.usdz",
+     "title": "Tent curtain",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/curtain.usdz",
+     "size": 2915721,
+     "sha256": "b76013ed3cf5808eb60e753aa4b234a7de4e5a16615475e422ea398762acb2fb",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "tablets.usdz",
+     "title": "Tablets",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tablets.usdz",
+     "size": 3484829,
+     "sha256": "07887b28c70a8bb3bf4b4545836b0baafc1103dbf0af67b95214b3835f66d737",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ephod.usdz",
+     "title": "Ephod",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ephod.usdz",
+     "size": 4286648,
+     "sha256": "ab1f003c731640bc2cfe53267694bedd7de4809e46a3b0965ea273a8e4680d01",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "breastpiece.usdz",
+     "title": "High priest's breastpiece",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/breastpiece.usdz",
+     "size": 3900548,
+     "sha256": "41cd725d245c53f45e84a83cf41004d28b9a321f8c030df044ef1f8ccf8ce7d3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sanctuary",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "oven.usdz",
+     "title": "Oven",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/oven.usdz",
+     "size": 4126869,
+     "sha256": "25a4f7c96004ca62e479d6520a22218082d0ba5e6ea4818f7befc584b99dab12",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "table.usdz",
+     "title": "Table",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/table.usdz",
+     "size": 3902300,
+     "sha256": "f538a21f3715edd1931d476c6abef4909b5e34f08097bd2ffd28e056d65394d3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bed.usdz",
+     "title": "Bed",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bed.usdz",
+     "size": 4617221,
+     "sha256": "e6274ca8207474f36f769afb0df13d7bbe3f480d1b23e02df859a9fd2c30097f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "chest.usdz",
+     "title": "Chest",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/chest.usdz",
+     "size": 3902836,
+     "sha256": "e9097f5f933a9903b1c261d6f0efafb71e86f71cbcbbc12e87e4e0812f0fedb7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "basket.usdz",
+     "title": "Basket",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/basket.usdz",
+     "size": 2888369,
+     "sha256": "f19e28890054a9dfcef13468c148e8e29d8e55dd231f8e06e0a1689f4899b48f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "pot.usdz",
+     "title": "Cooking pot",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/pot.usdz",
+     "size": 3530382,
+     "sha256": "8b7cc61de13c58a3e1819aeba6a7884f21aea05fe44c1b38bf648435c019df33",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "jug.usdz",
+     "title": "Jug",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/jug.usdz",
+     "size": 3581919,
+     "sha256": "030a927b07a45641a057cc4feccaef03cdcfc317d34ba12b7038e9f9ec49852d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "flask.usdz",
+     "title": "Flask",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/flask.usdz",
+     "size": 3326697,
+     "sha256": "8018bf714dc1ba00f6107becb504d8e1c9ddef3797b10633e7f6ebb68d555ff3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "basin.usdz",
+     "title": "Basin",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/basin.usdz",
+     "size": 3790984,
+     "sha256": "6e1c67017d8949f313014193476767c9ec47e171b9d0176f6659b7bd0d99eb2b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "goblet.usdz",
+     "title": "Goblet",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/goblet.usdz",
+     "size": 4141561,
+     "sha256": "0b706ebbefe9e0106fedac0f7ee0969ef5a9b305c82770ad6c0edd6a0966f9ac",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "wineskin.usdz",
+     "title": "Wineskin",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/wineskin.usdz",
+     "size": 4108380,
+     "sha256": "73d0f211eda68868e4a95925c8ae89b2c69c663e8dc822369d6d9e423684c550",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sack.usdz",
+     "title": "Sack",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sack.usdz",
+     "size": 4912069,
+     "sha256": "be0e573c74e351bd238121308ef3dd083a70a1aaea866cc43cc90c70fcb39e2a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "pouch.usdz",
+     "title": "Pouch",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/pouch.usdz",
+     "size": 4338192,
+     "sha256": "b7d7d22a43d898938da649d688944e270d6f704aa19ffc7d3eceda1a6010eb78",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "quilt.usdz",
+     "title": "Quilt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/quilt.usdz",
+     "size": 3171047,
+     "sha256": "0e99d0eac058304eff9bc052ab15ae9ba1afe4dbaf2a48117e9dcc82687c922e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "knife.usdz",
+     "title": "Knife",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/knife.usdz",
+     "size": 2329673,
+     "sha256": "4e568412861451f314f1e1875f9f563ed855a73824c2d7048d3f42b27785f908",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "spindle.usdz",
+     "title": "Spindle",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/spindle.usdz",
+     "size": 4189672,
+     "sha256": "72a832a5d94f3d46191a6f946c0923f44d8a6c4ef0d887cd1e65e1da684552fe",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "letter.usdz",
+     "title": "Letter",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/letter.usdz",
+     "size": 2601787,
+     "sha256": "bc08e132119c1f2afd82ae40c04dee4b3dfd4047243c40d1ce008b52bc6fb94f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "torch.usdz",
+     "title": "Torch",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/torch.usdz",
+     "size": 3152767,
+     "sha256": "39a3f68667058539aed550a72a2b95bc18aec2224f3232dee0a2dec37364af58",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "fire.usdz",
+     "title": "Fire",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fire.usdz",
+     "size": 3840974,
+     "sha256": "b9f47180fb4e981b8e395ef2232ad1b27b1789f414e25ee7016f1a3bb7e3f35b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "household",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "garment.usdz",
+     "title": "Garment",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/garment.usdz",
+     "size": 4696270,
+     "sha256": "5697af315f4584aa688be262f003214857d934cfd3d8acc584d0dc4b4cf424c6",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "tunic.usdz",
+     "title": "Tunic",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tunic.usdz",
+     "size": 3480869,
+     "sha256": "de51c028f32de378ea139c6026f01f9d25428a283561318fd794d2d8a1a53ce8",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "robe.usdz",
+     "title": "Robe",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/robe.usdz",
+     "size": 3974339,
+     "sha256": "c46206697a6dd76e349114b4413e9238d17f176e351025a3ec3a57a28985a69e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "cloak.usdz",
+     "title": "Cloak",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cloak.usdz",
+     "size": 3931804,
+     "sha256": "fcddae18391b5e577474f0e27c2e7ba39445161363252f464893a418eda5d4c1",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "belt.usdz",
+     "title": "Belt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/belt.usdz",
+     "size": 2487571,
+     "sha256": "f5ae0264ce6bb4ad11018f102b29db9a390e1215f0fd293636b1a46f28b6dab3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "veil.usdz",
+     "title": "Veil",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/veil.usdz",
+     "size": 3283717,
+     "sha256": "2bfb85b77632248c49560714ec2cf8318dc232bcf6acdebb249869dea7267894",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sackcloth.usdz",
+     "title": "Sackcloth",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sackcloth.usdz",
+     "size": 4630574,
+     "sha256": "c0a16d52c83b89ff3cb25e4c40a5a28480a80a5c9d510f084adbc82a9f7d30dd",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "linen.usdz",
+     "title": "Linen",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/linen.usdz",
+     "size": 4119534,
+     "sha256": "b6eb22d339df49eb59fce22997f9215f7b5a404b8cc2a6b0d71ff63c2d44c904",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "scarlet_thread.usdz",
+     "title": "Scarlet Thread",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/scarlet_thread.usdz",
+     "size": 4516002,
+     "sha256": "13a24bc9e585e496ecc681bdd05933f61bfed284b3b663884d0a56b9e22f9a85",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "hide.usdz",
+     "title": "Skin, hide",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/hide.usdz",
+     "size": 3775244,
+     "sha256": "89ab7c7b26f4138576f12374cb941e6f53ba2f0943b25bca07472948731396c6",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bracelet.usdz",
+     "title": "Bracelet",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bracelet.usdz",
+     "size": 3536844,
+     "sha256": "e7e986a2cedfffdf84b6740510155dfc7c8ca754fe131a0b8f6e024c25d2de65",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "necklace.usdz",
+     "title": "Necklace",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/necklace.usdz",
+     "size": 3411465,
+     "sha256": "9f876f9c7695e0a8acc604fcda4adcac874fa52079bfffa36bb943b7426340c6",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "crown.usdz",
+     "title": "Crown",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/crown.usdz",
+     "size": 3452804,
+     "sha256": "2274a98c62e0a2fed00755ebe42c9718e9e5020e240ec162338f425a1a9846f5",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "clothing",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "cart.usdz",
+     "title": "Cart",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cart.usdz",
+     "size": 4128854,
+     "sha256": "3f12a492c5d615994ae2cb733b1524793f6d84d86a5425f4660b810e6d62eecc",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "chariot.usdz",
+     "title": "Chariot",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/chariot.usdz",
+     "size": 3972355,
+     "sha256": "1e63248abab4eeeb4251414f1578e5dd2ea2639d238b2d2a62896e937ee86ec3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ship.usdz",
+     "title": "Ship",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ship.usdz",
+     "size": 4017950,
+     "sha256": "c2377de266a415156d4e505a1f3df3800bb5762f39b588fcddb730c872b7fff7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "raft.usdz",
+     "title": "Raft",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/raft.usdz",
+     "size": 4929238,
+     "sha256": "c57f6ddf35fd571dd331ba6da201b3d746efe0fd98909f63c5b01c070306f74b",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "axe.usdz",
+     "title": "Axe",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/axe.usdz",
+     "size": 2992696,
+     "sha256": "904fb950afe7f08139dd25f788912d5e8eff30ca3a1ca89c8969176778abf35d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "hammer.usdz",
+     "title": "Hammer",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/hammer.usdz",
+     "size": 3772991,
+     "sha256": "3dd576da5120d577a7f6c2ac76731e574c0f04309037ec867c308ad9b2e19c5e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "file.usdz",
+     "title": "File",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/file.usdz",
+     "size": 2370437,
+     "sha256": "12cc3fde2ef2a4c8503ec9e2023c9f51be200e5df11e4dcc72152020301dd441",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "tongs.usdz",
+     "title": "Tongs",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tongs.usdz",
+     "size": 2975377,
+     "sha256": "0d196223b65a4bcc34a46a415e2e95b3b8280a9141bc13f00c8a25a353dbd7ba",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "rope.usdz",
+     "title": "Rope",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/rope.usdz",
+     "size": 4312619,
+     "sha256": "3a39caf99f70242d89cefb301d2fc61e814ba676001b8d2daf08147632f70b66",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "chain.usdz",
+     "title": "Chain",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/chain.usdz",
+     "size": 3333453,
+     "sha256": "e04835c360b9031e29f215cc74bc50ce29e6128bbf3263a03f9928848d16153a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "snare.usdz",
+     "title": "Snare",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/snare.usdz",
+     "size": 3655270,
+     "sha256": "a79c4d777773945976ee38b2b91f30a9b8da1886d682000615f1a1aab08ae6e4",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "tent_peg.usdz",
+     "title": "Tent peg",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/tent_peg.usdz",
+     "size": 2668477,
+     "sha256": "8d01e992a04f4677e378b15edd1a4396556384f301fcd474c2e0f9f52b9c0dae",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "staff.usdz",
+     "title": "Staff",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/staff.usdz",
+     "size": 1976189,
+     "sha256": "6f47c3bb7353aeb92a98ede8753f3fe5f7ca7b0c12c48e34eda755f91e9d72f2",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "whip.usdz",
+     "title": "Whip",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/whip.usdz",
+     "size": 3210328,
+     "sha256": "f0223d8aaf2ed6182b59aa4d1994ece4acbecd32a12a2e9941710c4d65999282",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bridle.usdz",
+     "title": "Bridle",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bridle.usdz",
+     "size": 2052205,
+     "sha256": "a53943ed8580382134118f257602b9a5ad26b02ab9b010c129a4253c6abea889",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "tools",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "spear.usdz",
+     "title": "Spear",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/spear.usdz",
+     "size": 2651528,
+     "sha256": "fc2e46d207bafd8d59de2e6ccac0ae2f03a12f5f07ab1cd0ec7c16930a2d4d33",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "weapons",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "arrow.usdz",
+     "title": "Arrow",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/arrow.usdz",
+     "size": 2873553,
+     "sha256": "da251d2200e3b7b484ce9690455e5854f1a799c136045d8134950fbf5f51d7d5",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "weapons",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "quiver.usdz",
+     "title": "Quiver",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/quiver.usdz",
+     "size": 3864397,
+     "sha256": "8479fbe1beea54262225e226cd9db1531a986cd5a460b9f3a81c17ceb19b59a4",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "weapons",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sling.usdz",
+     "title": "Sling",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sling.usdz",
+     "size": 3993736,
+     "sha256": "843b1389982f597d382ac36be948ae700b554e9dc825031bf5e9d7c4bb8ab733",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "weapons",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "shield.usdz",
+     "title": "Shield",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/shield.usdz",
+     "size": 3690172,
+     "sha256": "d8be74e26d4e362a401c6ecf4609634ce4aba27cd53404ff385c60fa249bf8ad",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "weapons",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "body_shield.usdz",
+     "title": "Body Shield",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/body_shield.usdz",
+     "size": 2732004,
+     "sha256": "6998aa55f4234aac9b95f9a04cb42632640fe466ed809029b1b4339de92ca9c2",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "weapons",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "armor.usdz",
+     "title": "Armor",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/armor.usdz",
+     "size": 4043373,
+     "sha256": "037111a491f7651c30438b8d3781b1e0627882ef0024dd7ce6ff342e343bfb81",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "weapons",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "harp.usdz",
+     "title": "Harp",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/harp.usdz",
+     "size": 3091152,
+     "sha256": "dc256e96ceff4888f3465d28dee15c1e2723f9c26f28647adab131dbae6a5220",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "music",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "drum.usdz",
+     "title": "Hand drum",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/drum.usdz",
+     "size": 1744146,
+     "sha256": "d0cbd2a78ce84c8bb2bd3c2080db45900fb9e3d6ed86ab089d8fe0ee71293051",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "music",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "trumpet.usdz",
+     "title": "Trumpet",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/trumpet.usdz",
+     "size": 2106181,
+     "sha256": "7074c25524b8f42f90199d3225a90ecf5cbe8abc7bf285d37072f90546880b52",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "music",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "flute.usdz",
+     "title": "Flute",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/flute.usdz",
+     "size": 3303329,
+     "sha256": "d455c2caac81b0a6de0feab00228c13eac2983badf66b311aa1eac379591cfde",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "music",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sistrum.usdz",
+     "title": "Sistrum",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sistrum.usdz",
+     "size": 3575405,
+     "sha256": "3d8e88468bf2c4371d94eef42d8f37137476f475c2048439352f92b8b78a1461",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "music",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "cymbals.usdz",
+     "title": "Cymbals",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cymbals.usdz",
+     "size": 2398742,
+     "sha256": "428d518784d6c82627fa31425bbbca776125402e7b5519231bbff541a2482809",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "music",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "horn.usdz",
+     "title": "Horn",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/horn.usdz",
+     "size": 2830949,
+     "sha256": "e447e8b6f281b1f0d214d06fcb3b437ab24ca7ee6a92eb5be7cc91dcb10ec5a3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "music",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sparrow.usdz",
+     "title": "Small bird (sparrow)",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sparrow.usdz",
+     "size": 3645689,
+     "sha256": "dfb9bab12d8c700b50077b78b3160efada463f8107ed014825e51e1c1f0316d3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "turtledove.usdz",
+     "title": "Turtledove",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/turtledove.usdz",
+     "size": 3859025,
+     "sha256": "b4ee6c204fabad1e9bcd28314943ad6174dfb55dd1780314f28a68aa301bd088",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ostrich.usdz",
+     "title": "Ostrich",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ostrich.usdz",
+     "size": 4890005,
+     "sha256": "b7b97c25cb94013ab9408c9daaed6e9d7291a275cee6580e2cda830dcf8f2fa6",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "birds.usdz",
+     "title": "Birds",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/birds.usdz",
+     "size": 4105968,
+     "sha256": "9ea8d4998c22374624601d15e9b4a8e898b85c5308029217f0448c08bd04872d",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "clintonabbott.art, nmcbc, ANE Visual Dictionary",
+     "source_urls": [
+      "https://sketchfab.com/3d-models/low-poly-crow-2e24c954890d4616adc990ba2fdf6c62",
+      "https://sketchfab.com/3d-models/pigeon-1-640af0b61ea9454da08d4b75cb6bb6ae"
+     ],
+     "original": false
+    },
+    {
+     "name": "fish.usdz",
+     "title": "Fish",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/fish.usdz",
+     "size": 3861980,
+     "sha256": "9e3b51f20f80d729db4fe7019685899f8c26ed6545dbdc5924a5332710dc30a9",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "serpent.usdz",
+     "title": "Serpent",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/serpent.usdz",
+     "size": 5015970,
+     "sha256": "2ff5a99d83ecd913ebe68fa0b9780a627f057f8f7f205e5b9f96683905c0dfea",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "scorpion.usdz",
+     "title": "Scorpion",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/scorpion.usdz",
+     "size": 4736543,
+     "sha256": "69b064d4f3f2a8d0696020524c5aaf28192d7cf91b48f4e0b364fa08148b0da5",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "locust.usdz",
+     "title": "Locust",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/locust.usdz",
+     "size": 4876144,
+     "sha256": "88ea176465da161da8b8b07df281ddea5169e2b4bd83b4e3359554a651daa096",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "moth.usdz",
+     "title": "Moth",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/moth.usdz",
+     "size": 5179230,
+     "sha256": "db54f0d2e9ec5236b11c3072bfc90311402da056ce00a460b4f8944670f411a6",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "worm.usdz",
+     "title": "Worm",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/worm.usdz",
+     "size": 3957743,
+     "sha256": "333c96de31c8662d6c6d27e5db17a2cb5912eecf6bcd7b0be5ee1e3dbe739dcf",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "creatures",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sun.usdz",
+     "title": "Sun",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sun.usdz",
+     "size": 4086618,
+     "sha256": "702e9c17aac24b8c33f7ef6d8c10eef676b5ac63b11114628639a9383f583697",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "star.usdz",
+     "title": "Star",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/star.usdz",
+     "size": 3132227,
+     "sha256": "02576d4ee0b99beb7f26ff754ee86227f0726a615abe17cd00a099b647cb58a6",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "cloud.usdz",
+     "title": "Cloud",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cloud.usdz",
+     "size": 4398400,
+     "sha256": "e2fad4f90be28bf5e413fa2a7eaa9f307bc9ca6e238c78af7738873cb4880990",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "shade.usdz",
+     "title": "Shade",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/shade.usdz",
+     "size": 3915152,
+     "sha256": "c0dc8e707dd7b7d85a5d1e2936bdce44640cadfd3ad949141331bbccee311c0a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "rain.usdz",
+     "title": "Rain",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/rain.usdz",
+     "size": 4534619,
+     "sha256": "c9457021a44416ad218ffb0c73027feed7b83f9388e194da2d70a3432f6c19e5",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "dew.usdz",
+     "title": "Dew",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/dew.usdz",
+     "size": 2342109,
+     "sha256": "2ad71b92eb46b2c582df309d8a1c12a5bff4a71cbd8dd6d04a68bb53d1c19220",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "snow.usdz",
+     "title": "Snow",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/snow.usdz",
+     "size": 3900603,
+     "sha256": "7237559c0df2f2d8c9a419afcdb1fef08b5441188c407df7db72f7425b607b47",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "storm.usdz",
+     "title": "Storm",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/storm.usdz",
+     "size": 3426029,
+     "sha256": "2b1bf868f29c2a7ff2f9b76738519d0745433456b44ec31548b383a4855dac36",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "lightning.usdz",
+     "title": "Lightning",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/lightning.usdz",
+     "size": 4391074,
+     "sha256": "43f315a0e6589bb971391d3036723e8c4d259a038c6a6aabf611bf78fc32e022",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "sky",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "grain_offering.usdz",
+     "title": "Grain offering",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/grain_offering.usdz",
+     "size": 2581599,
+     "sha256": "422fe30ac312d73af9492c1c23368d802e7fa20eebada0b18248f95ac8c8c3e1",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "offerings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "meat.usdz",
+     "title": "Meat",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/meat.usdz",
+     "size": 2122029,
+     "sha256": "a13746f9680f47640c48b6adedda52d1e89e1040f62e71d7731fde4f12fc2c64",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "offerings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "blood.usdz",
+     "title": "Blood",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/blood.usdz",
+     "size": 2432253,
+     "sha256": "4e0953bb9deabd60ec8edcf6600d00a71a4674554f1cb2937b058c29ec03f0d3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "offerings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "unleavened_bread.usdz",
+     "title": "Unleavened bread",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/unleavened_bread.usdz",
+     "size": 3174988,
+     "sha256": "9e417af2196e47df0677047575ea0c3f5e15b1806fcc751a0606520d67bb7271",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "offerings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ashes.usdz",
+     "title": "Ashes",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ashes.usdz",
+     "size": 2628286,
+     "sha256": "d48ed782dde83d0c40c37771835ae5962fb0e1032dee12b805459c2cd87b2b02",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "offerings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "lot.usdz",
+     "title": "Lot",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/lot.usdz",
+     "size": 3431055,
+     "sha256": "2d039e18342943605ed0d95b8631159a96dc24131435851ae0a045f2b9a4d7ca",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "offerings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "blue_wool.usdz",
+     "title": "Blue-violet wool",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/blue_wool.usdz",
+     "size": 4280316,
+     "sha256": "9a35bd8be7b158de4eb3d4eca5c5375231149ab63dadb2993ca5e9edbe4d2395",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "offerings",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "highway.usdz",
+     "title": "Highway",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/highway.usdz",
+     "size": 4334423,
+     "sha256": "6df12449cccb724e8e6af883f96bb5584f5baa88c88f559cc181039bbd23c6d9",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ascent.usdz",
+     "title": "Ascent",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ascent.usdz",
+     "size": 4530965,
+     "sha256": "9f263821a0eca8524396898f5a1e63abb5263af07977afac0acbc6107ac28f38",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "island.usdz",
+     "title": "Island",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/island.usdz",
+     "size": 3753119,
+     "sha256": "bcfb38b575df55eff4f3275f6e43b24110e5a88e07ed8489bff12b0bbfcc5f7f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "sand.usdz",
+     "title": "Sand",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/sand.usdz",
+     "size": 3143219,
+     "sha256": "524180fe1d273b7a4e458015936e02f7eb8691922700124a6029128a8412c134",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "clay.usdz",
+     "title": "Clay",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/clay.usdz",
+     "size": 2773937,
+     "sha256": "26159489782adc80af77d0fd541a8b1862c4c2cbf1d8ebf2a9dd31ec1a51061c",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "foundation.usdz",
+     "title": "Foundation",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/foundation.usdz",
+     "size": 4435585,
+     "sha256": "da7d3d6c037249dcecdd1f377762cea838c2cac8e425e4c987ca8ff5851149a7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "breach.usdz",
+     "title": "Breach",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/breach.usdz",
+     "size": 2554580,
+     "sha256": "c1adc57a03e6e84f71e1bc0ddd667f4f3134c9030c86b1d2ea87c4580e580883",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "qiqayon.usdz",
+     "title": "Qiqayon",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/qiqayon.usdz",
+     "size": 4166703,
+     "sha256": "3c3cbe5e6ef1a020a3eb8d810e9e23bd0940f6d7db9b6c94138d24cfc326c604",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "ground",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "net.usdz",
+     "title": "Net",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/net.usdz",
+     "size": 1474189,
+     "sha256": "aaba806b622ac510c3a32483bb17e818cd56daeb8103b50cafa3ca0371d8210f",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "crafts",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "silver.usdz",
+     "title": "Silver",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/silver.usdz",
+     "size": 3997695,
+     "sha256": "e449f7086b8d2ab2b0a13c76811351fbf8981a98f51ccf79ffdfe408e2be5d77",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "gold.usdz",
+     "title": "Gold",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/gold.usdz",
+     "size": 3506905,
+     "sha256": "3cdec2ff43cf6fdb8683571e63cd1c5947ea4cf35fd7b9de16618831ed756e66",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "bronze.usdz",
+     "title": "Bronze",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/bronze.usdz",
+     "size": 4102165,
+     "sha256": "1d032f539cfc4a596010f0e78abf4b909c287bc407d4e511d2e0de7b1cee33cb",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "iron.usdz",
+     "title": "Iron",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/iron.usdz",
+     "size": 3532820,
+     "sha256": "77c4a6743c6ea97a7c54e93d0ae14a1b79b680f952ba3a5c59531183cc8c921e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ivory.usdz",
+     "title": "Ivory",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ivory.usdz",
+     "size": 2484727,
+     "sha256": "10d6981e88dde65e79647e1cf3df24890f18a6d95cbf9dcb29367c0877b9d642",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "almug.usdz",
+     "title": "Almug Wood",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/almug.usdz",
+     "size": 3942301,
+     "sha256": "11525fed27362e46049414e143a2b740035da13dd591d566f4bd873604e189a8",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "talent.usdz",
+     "title": "Talent",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/talent.usdz",
+     "size": 3997096,
+     "sha256": "fed29d43e304c25be75359cdb48cbd041b17e97111ac3c31ac9d6fad8fb0bd45",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "shekel.usdz",
+     "title": "Shekel",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/shekel.usdz",
+     "size": 2970700,
+     "sha256": "d33131d925ea068c1cb0610d7586a626ce4b190f1e85282374084cce747576c2",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "scales.usdz",
+     "title": "Balance scales",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/scales.usdz",
+     "size": 3912095,
+     "sha256": "a7e17bf2adf2d1c80e2151d57c54211deb1abdadb359dc8af26c4a520b4c72b7",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "ephah.usdz",
+     "title": "Ephah",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ephah.usdz",
+     "size": 4059546,
+     "sha256": "5728a160da6341741e985c58e6731056588fc2c0b603640b83913ba939388113",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "kab.usdz",
+     "title": "Kab measure",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/kab.usdz",
+     "size": 3899248,
+     "sha256": "fcb476243059138671c6973756b7d9583777569a4066cb26debfbd5682ebe959",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "cubit.usdz",
+     "title": "Cubit",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/cubit.usdz",
+     "size": 1311588,
+     "sha256": "030cd2ed2ac7936d13a1bdc78f1c332e2809b0378c2f1c397192fb0806538c8e",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "measuring_line.usdz",
+     "title": "Measuring line",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/measuring_line.usdz",
+     "size": 2615133,
+     "sha256": "4a9eb5901d3dca6b0276670886ba3ec79f3c40076d4b62813208e1ab38025511",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "plummet.usdz",
+     "title": "Plumb line",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/plummet.usdz",
+     "size": 3132358,
+     "sha256": "151e195c031f383928bc7719f1b460480c8cfc84f171302dd55a43ecc8756b3c",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "spices.usdz",
+     "title": "Spices",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/spices.usdz",
+     "size": 3830057,
+     "sha256": "183688a649a464a3e67dce2405280cf04ce89fb57ea44bfb6ccd7ee0596b7daa",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    },
+    {
+     "name": "gum.usdz",
+     "title": "Gum",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/gum.usdz",
+     "size": 4220953,
+     "sha256": "40544600e844e50173538d7dd0187bbce28925489e463768c219a2828984c647",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "group": "trade",
+     "attribution": "ANE Visual Dictionary",
+     "source_urls": [],
+     "original": true
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/ATTRIBUTION.md",
+     "size": 38637,
+     "sha256": "b35cdce965134c3130cefb0e7c0823e89c48332f9b8f72e75f513826b4bff7d3"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/models-v3/LICENSES.txt",
+     "size": 21014,
+     "sha256": "14ccf9be7e821a1afaf0a3c02acdb6df66590ac7c445f4706e66d20c13e747cd"
+    }
+   ]
+  },
+  {
    "id": "nt-sblgnt-v1",
    "title": "Greek New Testament (SBLGNT) with word analysis",
    "category": "text",
@@ -8800,6 +12713,297 @@
      "url": "https://github.com/mmccray/open-antiquity/releases/download/linked-greek-v1/LICENSES.txt",
      "size": 547,
      "sha256": "019cb95756a8d9bab817c95a210cba4d43f47cf305ddef3e91491170eaf8e0ab"
+    }
+   ]
+  },
+  {
+   "id": "parallels-v1",
+   "title": "Parallel passages of the Hebrew Bible",
+   "category": "alignment",
+   "description": "Passages that stand twice in the Hebrew Bible, such as Chronicles beside Samuel and Kings, joined word by word, with their differences.",
+   "release": "parallels-v1",
+   "version": 1,
+   "published": "2026-12-31",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/parallels-v1",
+   "channel": "parallels",
+   "superseded_by": null,
+   "edition": "Miqra Linked Data, parallel passages (30 December 2026)",
+   "languages": [
+    "hbo",
+    "arc"
+   ],
+   "coverage": {
+    "summary": "1,182 parallels in the Hebrew Bible",
+    "parallels": 1182
+   },
+   "licenses": [
+    "CC-BY-SA-4.0"
+   ],
+   "published_license": "CC BY-SA 4.0",
+   "attribution": "Miqra Linked Data; MACULA Hebrew Linguistic Datasets © 2022-2024 Biblica, Inc.; Open Scriptures Hebrew Bible; Miqra according to the Masorah, Hebrew Wikisource; Hebrew Old Testament Text Project © United Bible Societies.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "A program matched the words. An AI (Claude) set the limits of 249 passages and read the doubtful pairs. The counts are of joined verses and joined words. No person has checked them.",
+    "counts": {
+     "automatic": 34463,
+     "ai": 169
+    }
+   },
+   "sources": [
+    {
+     "id": "macula",
+     "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew",
+     "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0)."
+    },
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Seth (Avi) Kadish, with Erel Segal-Halevi and Benjamin Denckla; Hebrew Wikisource",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://en.wikisource.org/wiki/User:Dovi/Miqra_according_to_the_Masorah",
+     "version": "MAM-basics, folder MAM-parsed, commit ee74ff5dacd5e08fc74d4102fb9496fdc02fb84b",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0"
+    },
+    {
+     "id": "miqra-parallels",
+     "title": "Parallel passages of the Hebrew Bible, word by word",
+     "by": "Miqra Linked Data",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mmccray/open-antiquity/releases/tag/parallels-v1",
+     "version": "10fc0a3 (30 December 2026)",
+     "credit": "Miqra Linked Data, CC BY 4.0. Hebrew words from MACULA Hebrew (CC BY 4.0) and the Westminster Leningrad Codex (public domain)."
+    },
+    {
+     "id": "oshb",
+     "title": "Open Scriptures Hebrew Bible (Westminster Leningrad Codex)",
+     "by": "Westminster Hebrew Institute; Open Scriptures Hebrew Bible project",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/openscriptures/morphhb",
+     "version": "commit db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+     "credit": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb, CC BY 4.0. The text of the Westminster Leningrad Codex is in the public domain."
+    },
+    {
+     "id": "textual-notes",
+     "title": "Textual notes: Hebrew Old Testament Text Project (Open Antiquity)",
+     "by": "United Bible Societies; Open Antiquity",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/mmccray/open-antiquity/releases/tag/textual-notes-v1",
+     "version": "textual-notes-v1, sha256 7935a91031885fd0a8549820f8aaf3a5b92930b7d89a9d68473bac5b00ab20de",
+     "credit": "Preliminary and Interim Report on the Hebrew Old Testament Text Project © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0; compiled by Open Antiquity."
+    }
+   ],
+   "notes": [],
+   "total_size": 2913148,
+   "files": [
+    {
+     "name": "parallel-passages.sqlite.xz",
+     "title": "Parallel passages of the Hebrew Bible",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/parallels-v1/parallel-passages.sqlite.xz",
+     "size": 2913148,
+     "sha256": "be5ea95d35342d12e101840c3a346fb3a3b3bbbc9cd4c58cd2b04bfebbe8ef1a",
+     "licenses": [
+      "CC-BY-SA-4.0"
+     ],
+     "unpacked_size": 21172224,
+     "unpacked_sha256": "e4a22edaa7f4169caf556f0ca300fd100330497cf20c48581a337de3f63d4afb",
+     "links": {
+      "automatic": 34463,
+      "ai": 169
+     }
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/parallels-v1/ATTRIBUTION.md",
+     "size": 4978,
+     "sha256": "8ec1450b5ae37c6de9579469377d0a97a8ca3e37b373b8901370620d17db5f0a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/parallels-v1/LICENSES.txt",
+     "size": 523,
+     "sha256": "55ae713b0cd1edca9ea6a13b1649686ec287bb4f95dfd1a2a78e229beb097135"
+    }
+   ]
+  },
+  {
+   "id": "hexapla-v1",
+   "title": "Field's Hexapla: the ancient Greek versions",
+   "category": "text",
+   "description": "What survives of Aquila, Symmachus, Theodotion and the other Greek versions set side by side in Origen's Hexapla, with Field's footnotes in Latin and English.",
+   "release": "hexapla-v1",
+   "version": 1,
+   "published": "2026-12-31",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/hexapla-v1",
+   "channel": "hexapla",
+   "superseded_by": null,
+   "edition": "Frederick Field, Origenis Hexaplorum quae supersunt (Oxford 1875)",
+   "languages": [
+    "grc",
+    "hbo",
+    "la",
+    "en",
+    "syr"
+   ],
+   "coverage": {
+    "summary": "66,241 readings on 15,960 verses of the Hebrew Bible",
+    "readings": 66241,
+    "notes": 33531
+   },
+   "licenses": [
+    "CC-BY-4.0"
+   ],
+   "published_license": "CC BY 4.0",
+   "attribution": "Igor Mendel Itkin (ed.), Field's Hexapla: a digital transcription, version 1.1.0, CC BY 4.0; changed. Edition of Frederick Field (1875), public domain.",
+   "links": {
+    "made_by": [
+     "published"
+    ],
+    "reviewed": null,
+    "note": "Readings stand at the verses the transcription gives, by Hebrew numbers. A program and a table of 69 entries placed by hand put right those that disagreed. 141 readings have no verse."
+   },
+   "sources": [
+    {
+     "id": "field",
+     "title": "Origenis Hexaplorum quae supersunt, 2 volumes",
+     "by": "Frederick Field",
+     "license": "Public-Domain",
+     "url": "https://archive.org/details/origenhexapla01unknuoft",
+     "version": "Oxford: Clarendon Press, 1875",
+     "credit": "Frederick Field, 1875, public domain"
+    },
+    {
+     "id": "field-hexapla",
+     "title": "Field's Hexapla: a digital transcription",
+     "by": "Igor Mendel Itkin (ed.)",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mitkin89/field-hexapla",
+     "version": "1.1.0, commit 365f2a2d1339eae8e334a4af39328af2812b5fb1",
+     "credit": "Igor Mendel Itkin (ed.), Field's Hexapla: a digital transcription, version 1.1.0, 2026, https://doi.org/10.5281/zenodo.24519472, CC BY 4.0"
+    }
+   ],
+   "notes": [
+    "The transcription and the English footnotes were made with Claude and are not fully proofread. Only readings marked as verified were compared with the scans."
+   ],
+   "total_size": 5204304,
+   "files": [
+    {
+     "name": "hexapla.sqlite.xz",
+     "title": "Field's Hexapla: the ancient Greek versions",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v1/hexapla.sqlite.xz",
+     "size": 5204304,
+     "sha256": "9263004097f9c4eb990bb060a7e3ab6f2013efd0add9ed930d1d60e62c08737a",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "unpacked_size": 34033664,
+     "unpacked_sha256": "c10aa97ef8877982542ecc2d2c54e54dec0609c529fc1b224914cdeb9c4723d9"
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v1/ATTRIBUTION.md",
+     "size": 2335,
+     "sha256": "377fc789038a24b33fe0907308b98c7b5faa15f87d07e54c980d522adb3d3028"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v1/LICENSES.txt",
+     "size": 898,
+     "sha256": "5c7492512d854e06fb22bd04c9a94cad4ad72b09db412f1e7904f45139fc145d"
+    }
+   ]
+  },
+  {
+   "id": "philo-v1",
+   "title": "Philo of Alexandria: Greek works",
+   "category": "text",
+   "description": "Philo's 31 Greek works, section by section, with the Bible verses that the edition cites and likely quotations found by a program.",
+   "release": "philo-v1",
+   "version": 1,
+   "published": "2026-12-31",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/philo-v1",
+   "channel": "philo",
+   "superseded_by": null,
+   "edition": "L. Cohn, P. Wendland and S. Reiter (Berlin 1896-1915), from First1KGreek",
+   "languages": [
+    "grc"
+   ],
+   "coverage": {
+    "summary": "31 works in 7,901 sections",
+    "works": 31,
+    "sections": 7901
+   },
+   "licenses": [
+    "CC-BY-SA-4.0"
+   ],
+   "published_license": "CC BY-SA 4.0",
+   "attribution": "Philo Judaeus, ed. L. Cohn, P. Wendland and S. Reiter. Digital text: First1KGreek, University of Leipzig and Perseus Digital Library, CC BY-SA 4.0, with corrections by Gregory Crane.",
+   "links": {
+    "made_by": [
+     "published",
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "The published links are the edition's citations, given Hebrew verse numbers by a program. The automatic ones are runs of words shared with Swete's Septuagint. No person has checked either.",
+    "counts": {
+     "published": 2426,
+     "automatic": 172
+    }
+   },
+   "sources": [
+    {
+     "id": "first1kgreek",
+     "title": "First1KGreek, data/tlg0018 (Philo) and data/tlg0527 (Swete's Septuagint, for comparison only)",
+     "by": "Open Greek and Latin Project, University of Leipzig",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/OpenGreekAndLatin/First1KGreek",
+     "version": "commit 7d1ceb0a8849a07f79705836bd573917432bd173",
+     "credit": "First1KGreek, University of Leipzig and Perseus Digital Library, CC BY-SA 4.0, with corrections by Gregory Crane"
+    }
+   ],
+   "notes": [],
+   "total_size": 1171148,
+   "files": [
+    {
+     "name": "philo.sqlite.xz",
+     "title": "Philo of Alexandria: Greek works",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/philo-v1/philo.sqlite.xz",
+     "size": 1171148,
+     "sha256": "4d53fa2e7ac6525bf96b85855dfe29741c456d8f21deb274e7b1f1d21be51b85",
+     "licenses": [
+      "CC-BY-SA-4.0"
+     ],
+     "unpacked_size": 7274496,
+     "unpacked_sha256": "0b97bbf77c6e7835002ba081e3e2095c63e26e9135e4508af589d1a1cb629688",
+     "links": {
+      "published": 2426,
+      "automatic": 172
+     }
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/philo-v1/ATTRIBUTION.md",
+     "size": 15335,
+     "sha256": "5efbfbc773afd9b9b5437a701bf0a792b4f7d068695e2a78d1f556df69c8ce7f"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/philo-v1/LICENSES.txt",
+     "size": 469,
+     "sha256": "44d540edf1a7954904bbc9052c816532d7c308dc8e667f0fde6f36bdf56599b0"
     }
    ]
   },

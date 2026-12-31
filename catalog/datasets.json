@@ -80,7 +80,48 @@
     "ANE Visual Dictionary"
    ],
    "notes": [
-    "No channel points here yet: the models channel stays on models-v1 for older apps.",
+    "No channel points here.",
+    "The release does not give the versions of the Sketchfab and MakeHuman originals; the checksums pin the adapted files only."
+   ],
+   "superseded_by": "models-v3"
+  },
+  {
+   "id": "models-v3",
+   "title": "3D models, third release",
+   "category": "models",
+   "release": "models-v3",
+   "description": "USDZ models of animals, plants, people, buildings, tools and everyday objects of the ancient Near East, each tied to a Hebrew word. Every model was looked at and approved by a person.",
+   "edition": "Open Antiquity 3D models, release 3",
+   "languages": [
+    "he"
+   ],
+   "coverage": {
+    "summary": "270 models in 22 groups"
+   },
+   "attribution": "ANE Visual Dictionary, MakeHuman Community and the makers named for each file; see ATTRIBUTION.md.",
+   "links": {
+    "made_by": [
+     "unstated"
+    ],
+    "reviewed": null,
+    "note": "Each model is tied to a Strong's number and a Hebrew word. The release does not say how that was done."
+   },
+   "sources": [
+    {
+     "id": "ane-visual-dictionary",
+     "title": "ANE Visual Dictionary (models/stylized-museum)",
+     "by": "ANE Visual Dictionary",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mmccray/open-antiquity",
+     "version": "commit 222c3ab, with the licenses recorded in commit b6c97f7",
+     "credit": "ANE Visual Dictionary, CC BY 4.0",
+     "role": "The collection the models were compiled from. Each file names its own maker, license and source."
+    }
+   ],
+   "original_authors": [
+    "ANE Visual Dictionary"
+   ],
+   "notes": [
     "The release does not give the versions of the Sketchfab and MakeHuman originals; the checksums pin the adapted files only."
    ]
   },
@@ -597,6 +638,165 @@
     "note": "A program made the links by rule. No person has checked them."
    },
    "sources": []
+  },
+  {
+   "id": "parallels-v1",
+   "title": "Parallel passages of the Hebrew Bible",
+   "category": "alignment",
+   "release": "parallels-v1",
+   "description": "Passages that stand twice in the Hebrew Bible, such as Chronicles beside Samuel and Kings, joined word by word, with their differences.",
+   "edition": "Miqra Linked Data, parallel passages (30 December 2026)",
+   "languages": [
+    "hbo",
+    "arc"
+   ],
+   "coverage": {
+    "summary": "1,182 parallels in the Hebrew Bible",
+    "parallels": 1182
+   },
+   "attribution": "Miqra Linked Data; MACULA Hebrew Linguistic Datasets © 2022-2024 Biblica, Inc.; Open Scriptures Hebrew Bible; Miqra according to the Masorah, Hebrew Wikisource; Hebrew Old Testament Text Project © United Bible Societies.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "A program matched the words. An AI (Claude) set the limits of 249 passages and read the doubtful pairs. The counts are of joined verses and joined words. No person has checked them."
+   },
+   "sources": [
+    {
+     "id": "macula",
+     "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew",
+     "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0)."
+    },
+    {
+     "id": "mam",
+     "title": "Miqra according to the Masorah",
+     "by": "Seth (Avi) Kadish, with Erel Segal-Halevi and Benjamin Denckla; Hebrew Wikisource",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://en.wikisource.org/wiki/User:Dovi/Miqra_according_to_the_Masorah",
+     "version": "MAM-basics, folder MAM-parsed, commit ee74ff5dacd5e08fc74d4102fb9496fdc02fb84b",
+     "credit": "Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0"
+    },
+    {
+     "id": "miqra-parallels",
+     "title": "Parallel passages of the Hebrew Bible, word by word",
+     "by": "Miqra Linked Data",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mmccray/open-antiquity/releases/tag/parallels-v1",
+     "version": "10fc0a3 (30 December 2026)",
+     "credit": "Miqra Linked Data, CC BY 4.0. Hebrew words from MACULA Hebrew (CC BY 4.0) and the Westminster Leningrad Codex (public domain)."
+    },
+    {
+     "id": "oshb",
+     "title": "Open Scriptures Hebrew Bible (Westminster Leningrad Codex)",
+     "by": "Westminster Hebrew Institute; Open Scriptures Hebrew Bible project",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/openscriptures/morphhb",
+     "version": "commit db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+     "credit": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb, CC BY 4.0. The text of the Westminster Leningrad Codex is in the public domain."
+    },
+    {
+     "id": "textual-notes",
+     "title": "Textual notes: Hebrew Old Testament Text Project (Open Antiquity)",
+     "by": "United Bible Societies; Open Antiquity",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/mmccray/open-antiquity/releases/tag/textual-notes-v1",
+     "version": "textual-notes-v1, sha256 7935a91031885fd0a8549820f8aaf3a5b92930b7d89a9d68473bac5b00ab20de",
+     "credit": "Preliminary and Interim Report on the Hebrew Old Testament Text Project © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0; compiled by Open Antiquity."
+    }
+   ]
+  },
+  {
+   "id": "hexapla-v1",
+   "title": "Field's Hexapla: the ancient Greek versions",
+   "category": "text",
+   "release": "hexapla-v1",
+   "description": "What survives of Aquila, Symmachus, Theodotion and the other Greek versions set side by side in Origen's Hexapla, with Field's footnotes in Latin and English.",
+   "edition": "Frederick Field, Origenis Hexaplorum quae supersunt (Oxford 1875)",
+   "languages": [
+    "grc",
+    "hbo",
+    "la",
+    "en",
+    "syr"
+   ],
+   "coverage": {
+    "summary": "66,241 readings on 15,960 verses of the Hebrew Bible",
+    "readings": 66241,
+    "notes": 33531
+   },
+   "attribution": "Igor Mendel Itkin (ed.), Field's Hexapla: a digital transcription, version 1.1.0, CC BY 4.0; changed. Edition of Frederick Field (1875), public domain.",
+   "links": {
+    "made_by": [
+     "published"
+    ],
+    "reviewed": null,
+    "note": "Readings stand at the verses the transcription gives, by Hebrew numbers. A program and a table of 69 entries placed by hand put right those that disagreed. 141 readings have no verse."
+   },
+   "sources": [
+    {
+     "id": "field",
+     "title": "Origenis Hexaplorum quae supersunt, 2 volumes",
+     "by": "Frederick Field",
+     "license": "Public-Domain",
+     "url": "https://archive.org/details/origenhexapla01unknuoft",
+     "version": "Oxford: Clarendon Press, 1875",
+     "credit": "Frederick Field, 1875, public domain"
+    },
+    {
+     "id": "field-hexapla",
+     "title": "Field's Hexapla: a digital transcription",
+     "by": "Igor Mendel Itkin (ed.)",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/mitkin89/field-hexapla",
+     "version": "1.1.0, commit 365f2a2d1339eae8e334a4af39328af2812b5fb1",
+     "credit": "Igor Mendel Itkin (ed.), Field's Hexapla: a digital transcription, version 1.1.0, 2026, https://doi.org/10.5281/zenodo.24519472, CC BY 4.0"
+    }
+   ],
+   "notes": [
+    "The transcription and the English footnotes were made with Claude and are not fully proofread. Only readings marked as verified were compared with the scans."
+   ]
+  },
+  {
+   "id": "philo-v1",
+   "title": "Philo of Alexandria: Greek works",
+   "category": "text",
+   "release": "philo-v1",
+   "description": "Philo's 31 Greek works, section by section, with the Bible verses that the edition cites and likely quotations found by a program.",
+   "edition": "L. Cohn, P. Wendland and S. Reiter (Berlin 1896-1915), from First1KGreek",
+   "languages": [
+    "grc"
+   ],
+   "coverage": {
+    "summary": "31 works in 7,901 sections",
+    "works": 31,
+    "sections": 7901
+   },
+   "attribution": "Philo Judaeus, ed. L. Cohn, P. Wendland and S. Reiter. Digital text: First1KGreek, University of Leipzig and Perseus Digital Library, CC BY-SA 4.0, with corrections by Gregory Crane.",
+   "links": {
+    "made_by": [
+     "published",
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "The published links are the edition's citations, given Hebrew verse numbers by a program. The automatic ones are runs of words shared with Swete's Septuagint. No person has checked either."
+   },
+   "sources": [
+    {
+     "id": "first1kgreek",
+     "title": "First1KGreek, data/tlg0018 (Philo) and data/tlg0527 (Swete's Septuagint, for comparison only)",
+     "by": "Open Greek and Latin Project, University of Leipzig",
+     "license": "CC-BY-SA-4.0",
+     "url": "https://github.com/OpenGreekAndLatin/First1KGreek",
+     "version": "commit 7d1ceb0a8849a07f79705836bd573917432bd173",
+     "credit": "First1KGreek, University of Leipzig and Perseus Digital Library, CC BY-SA 4.0, with corrections by Gregory Crane"
+    }
+   ]
   },
   {
    "id": "atlas-levant-v2",

@@ -1,0 +1,24 @@
+Field's Hexapla
+===============
+
+The data (all files here): Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+See ATTRIBUTION.md for what was taken from the sources and what was changed.
+
+----------------------------------------------------------------------
+Frederick Field, Origenis Hexaplorum quae supersunt (Oxford 1875)
+
+Public domain.
+
+----------------------------------------------------------------------
+Field's Hexapla: a digital transcription
+
+Igor Mendel Itkin (ed.), version 1.1.0, 2026. Licensed under CC BY 4.0.
+https://github.com/mitkin89/field-hexapla
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Not included: that repository's morphology/ folder, which is under CC BY-SA.
+
+----------------------------------------------------------------------
+The license is given without warranties; see its section 5.

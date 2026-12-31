@@ -28,7 +28,7 @@ class Build(unittest.TestCase):
 
     def test_ai_links_are_declared(self):
         for d in oa.read_json(ROOT / "catalog/catalog.json")["datasets"]:
-            self.assertEqual("ai" in d["links"]["made_by"], d["id"].startswith("linked-hebrew"), d["id"])
+            self.assertEqual("ai" in d["links"]["made_by"], d["id"].startswith(("linked-hebrew", "parallels")), d["id"])
 
 
 class Facts(unittest.TestCase):
@@ -48,6 +48,21 @@ class Facts(unittest.TestCase):
             f = b.database_facts(c)
         self.assertEqual((f["books"], f["verses"], f["links"]), (1, 2, {"automatic": 2, "ai": 2}))
         self.assertEqual(f["source_rows"][0]["license"], "CC-BY-SA-4.0")
+
+    def test_link_methods_of_parallels_and_of_philo(self):
+        with closing(sqlite3.connect(":memory:")) as c:
+            c.executescript("""
+                create table meta (key, value);
+                create table made (id, method);
+                insert into made values (1, 'ai-generated'), (2, 'automatic'), (3, '');
+                create table pair (made); insert into pair values (1), (2);
+                create table aligned (made); insert into aligned values (2), (2), (3);""")
+            self.assertEqual(b.database_facts(c), {"links": {"automatic": 3, "ai": 1, "unstated": 1}})
+        with closing(sqlite3.connect(":memory:")) as c:
+            c.executescript("""
+                create table meta (key, value); insert into meta values ('id', 'philo');
+                create table citation (kind); insert into citation values ('source'), ('source'), ('inferred');""")
+            self.assertEqual(b.database_facts(c), {"links": {"published": 2, "automatic": 1}})
 
     def test_same_source_in_two_files(self):
         kept, row = {}, {"id": "s", "license": "CC0-1.0", "changes": "None."}

@@ -22,7 +22,7 @@ Resolved on December 30, 2026. The release description and this catalog now labe
 
 - The Sefaria and Vulgate texts in `linked-hebrew-v1` and `linked-hebrew-v2` are pinned by "sha256 in raw/SHA256SUMS", but that file is not published.
 - The dataset's own links have the version `pilot`.
-- `models-v1` and `models-v2` do not give the versions or download dates of the Sketchfab and MakeHuman originals.
+- `models-v1`, `models-v2` and `models-v3` do not give the versions or download dates of the Sketchfab and MakeHuman originals.
 - `textual-notes-v1` does not give the revision of Miqra according to the Masorah that its verse numbers follow.
 
 ## 5. How models were tied to Hebrew words
@@ -37,7 +37,27 @@ The release description was corrected on December 30, 2026 to ODbL 1.0 with Open
 
 No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is on purpose. `linked-v1` has been replaced by `linked-v2`.
 
-## 8. Words of `maps-gazetteer-v1` that name one place and are linked to another
+## 8. Field's Hexapla
+
+- **Greek put back by Field.** Field prints in smaller type the Greek that he made himself from Syriac or Latin witnesses. The transcription does not record the type size, so the data cannot say which readings these are. The footnotes name the witness (often "Syro-hex."). **To settle:** ask the transcription's editor to mark the small type, or mark it from the scans.
+- **Numbering described differently.** The source's README says its verse numbers follow the Westminster Leningrad Codex. In Exodus 20 and Deuteronomy 5 they follow the numbering with 23 and 30 verses, which is also Miqra's. The numbers are used as they are.
+- **Little of it is checked.** 53 of 66,241 readings were compared with the scans. The transcription and the English notes were made with Claude and, by the editor's own account, not proofread completely.
+- **One reading set apart.** Psalm 43:5, Quinta, ταπεινοῦσαι: a blot covers the end of the word in the scan. **To settle:** look at another copy.
+- **Readings the transcriber doubted.** 49 more hold `[?]`, mostly signs and Syriac words. They stay as they are.
+- **Entries placed by hand.** 69 entries where the printed number, the Hebrew words and the neighbours disagree are listed with reasons in `tools/hexapla/placements.json`.
+
+## 9. Philo pack
+
+Points about the source at commit `7d1ceb0`. The text was left as it is.
+
+- **Broken readings.** A few words are garbled in the source, mostly where a bracketed word was typed over itself: `tlg001` 24, `tlg009` 133 (`διττὰιὰ στόματος`), `tlg014` 196, `tlg019` 1.15, `tlg024` 1.330 and 2.235, `tlg030` 74. `tlg025` 14 has a stray backslash. `tlg023` 123 and 145 have a closing bracket without an opening one in the same section.
+- **Headings and apparatus** were corrected less than the text. Some headings mix Latin and Greek letters, one contains `x003E;`, and the apparatus has many misreadings, such as `Lev. 236` for 23,6. A misread number that still names a real verse cannot be noticed.
+- **Misprinted or misread citations:** `Deut. 33,39` (`tlg006` 167), `Gen. 38, 31` (`tlg019` 1.221), `Gen. 50. 19` (`tlg021`), `Gen. 21,ὁ` (`tlg018` 137) and `(10, 23)` without a book (`tlg019` 1.117). They have no link.
+- **`ibid.`** is read with the citation before it. That is a rule, not something the source states.
+- **Verse numbers.** The table from the edition's numbers to the Hebrew ones was written for this import. A program compared the 1,768 verses that the pack names, by their words, with the Greek that stands beside the same Hebrew verse in Miqra: 1,720 agree, and the other 48 are missing numbers, passages in another order, misprints or loosely divided verses. That comparison put right Exodus 21:16-17, 25:6-34 and Deuteronomy 14:14-28. No person has checked the table.
+- **Vertical bars** (`|`) stand in 37 sections. The source does not explain them.
+
+## 10. Words of `maps-gazetteer-v1` that name one place and are linked to another
 
 **Datasets:** `places-v1`, `places-mam-v1`. The links follow OpenBible.info and STEPBible's TIPNR, which agree on each, and are kept as they give them.
 
@@ -47,7 +67,7 @@ No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is 
 
 An app should not show such a Hebrew word as the place's own name. **To settle:** say in a later release, on the link itself, that the reading is not the Hebrew text's.
 
-## 9. Names of peoples and places in `maps-gazetteer-v1`
+## 11. Names of peoples and places in `maps-gazetteer-v1`
 
 **Datasets:** `places-v1`, `places-mam-v1`. Every form and link the sources give is kept. The questions are only about which name is marked as preferred. What names a people and what names a place is read from STEPBible's grammar tags.
 
@@ -55,12 +75,12 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 - **Ethiopia and Nineveh in the Greek New Testament:** only Αἰθίοψ (Acts 8:27) and Νινευίτης (Luke 11:32) are linked, both names of people. Neither is preferred.
 - **Libya, Hebrew:** STEPBible tags לוּב as a people. Its other word for the place, כּוּב (Ezekiel 30:5), is therefore the preferred name of the `tipnr` edition, though it is rare and debated.
 - **Zela (Joshua 18:28):** the word linked in the Westminster text is הָאֶלֶף, which many read as a separate town, Haeleph. The link is kept as sourced, but the word is not preferred.
-- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 8), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
+- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 10), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
 - **Names joined from several words** stand as in the text where the nominative is not certain: Ἐρυθρᾷ Θαλάσσῃ (Acts 7:36) and Ἀππίου Φόρου (Acts 28:15).
 
 **To settle:** a person who reads Hebrew and Greek should check these preferred names.
 
-## 10. River points in `maps-gazetteer-v1`
+## 12. River points in `maps-gazetteer-v1`
 
 **Dataset:** `places-v1`. OpenBible.info and Wikidata give many rivers and wadis only the point where they end. Those 35 now have a point along their course instead, which is only representative: Natural Earth's line nearest to a place the river runs by, a site or structure on it, or a point up the wadi's bed traced in NASA's heights. `source_id` says whose point it is.
 
