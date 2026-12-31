@@ -9025,7 +9025,7 @@
    "coverage": {
     "summary": "1,293 places in the Old and New Testaments",
     "places": 1293,
-    "names": 5355
+    "names": 5348
    },
    "licenses": [
     "CC-BY-4.0"
@@ -9038,7 +9038,7 @@
      "automatic"
     ],
     "reviewed": false,
-    "note": "Of the 8,747 links from verses to places, 9 are STEPBible's and the rest OpenBible.info's. A program found the 7,384 links to words, where OpenBible.info, STEPBible and MACULA agree; words they do not settle are left out."
+    "note": "Of the 8,747 links from verses to places, 9 are STEPBible's and the rest OpenBible.info's. A program found the 7,380 links to words, where OpenBible.info, STEPBible and MACULA agree; words they do not settle are left out."
    },
    "sources": [
     {
@@ -9102,14 +9102,14 @@
     "Verses are named as in English Bibles; versification.json gives the numbers of the Hebrew and Greek editions.",
     "A river's point from Wikidata is its mouth."
    ],
-   "total_size": 3231665,
+   "total_size": 3230021,
    "files": [
     {
      "name": "place-links.zip",
      "title": "Verses and words that name each place",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1/place-links.zip",
-     "size": 1890591,
-     "sha256": "5d72ef3cb229eb4a606faeedb333a26506a25cb8ac473f27f3e799b6ebc4c410",
+     "size": 1890060,
+     "sha256": "55187e9554a62aeaff27411993f9e5f2b33440f89a8dc5e759f2446d75550761",
      "licenses": [
       "CC-BY-4.0"
      ]
@@ -9118,8 +9118,8 @@
      "name": "place-names.zip",
      "title": "Names of the places, by language and edition",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1/place-names.zip",
-     "size": 846767,
-     "sha256": "1b9fb14877942457d7a6d59e8fbef14caa1e79f2fd9971d11937b650bdf521fc",
+     "size": 845654,
+     "sha256": "faf973882cbf6e3fba14861866eda05daef9c822714c9e0b7c36639d62c1e918",
      "licenses": [
       "CC-BY-4.0"
      ]
@@ -9168,7 +9168,7 @@
    ],
    "coverage": {
     "summary": "Hebrew Bible",
-    "names": 579
+    "names": 576
    },
    "licenses": [
     "CC-BY-SA-4.0"
@@ -9180,7 +9180,7 @@
      "automatic"
     ],
     "reviewed": false,
-    "note": "A program carried 6,504 word links over from the Westminster Leningrad Codex, and left out those it could not place."
+    "note": "A program carried 6,500 word links over from the Westminster Leningrad Codex, and left out those it could not place."
    },
    "sources": [
     {
@@ -9231,14 +9231,14 @@
    "notes": [
     "Kept apart from places-v1 because its text is share-alike."
    ],
-   "total_size": 1050189,
+   "total_size": 1049271,
    "files": [
     {
      "name": "place-links-mam.zip",
      "title": "Words that name each place in Miqra according to the Masorah",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1/place-links-mam.zip",
-     "size": 956708,
-     "sha256": "804eb79066f1b93dbe2a4464486a6d337099d3c18bcac4117016706501c6ddcf",
+     "size": 956217,
+     "sha256": "361af3c88284acb692d8b7af250b77260a160d54a364d51d237779feeb5b6af8",
      "licenses": [
       "CC-BY-SA-4.0"
      ]
@@ -9247,8 +9247,8 @@
      "name": "place-names-mam.zip",
      "title": "Names of the places in Miqra according to the Masorah",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1/place-names-mam.zip",
-     "size": 93481,
-     "sha256": "2f0c8ece3f8d82f9bc1b07ca9ba4bfe2ce3b1ac12771ca3643b267ba72c0a5d1",
+     "size": 93054,
+     "sha256": "db6389be12c634eb7aa548cc05f490e5809955b10997f88d5208265b37859edb",
      "licenses": [
       "CC-BY-SA-4.0"
      ]

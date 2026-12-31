@@ -1,6 +1,6 @@
 id	kind	title	file	url	sha256	size	license
-place-links-mam	verse-links	Words that name each place in Miqra according to the Masorah	place-links-mam.zip	place-links-mam.zip	804eb79066f1b93dbe2a4464486a6d337099d3c18bcac4117016706501c6ddcf	956708	CC BY-SA 4.0
-place-links	verse-links	Verses and words that name each place	place-links.zip	place-links.zip	5d72ef3cb229eb4a606faeedb333a26506a25cb8ac473f27f3e799b6ebc4c410	1890591	CC BY 4.0
-place-names-mam	names	Names of the places in Miqra according to the Masorah	place-names-mam.zip	place-names-mam.zip	2f0c8ece3f8d82f9bc1b07ca9ba4bfe2ce3b1ac12771ca3643b267ba72c0a5d1	93481	CC BY-SA 4.0
-place-names	names	Names of the places, by language and edition	place-names.zip	place-names.zip	1b9fb14877942457d7a6d59e8fbef14caa1e79f2fd9971d11937b650bdf521fc	846767	CC BY 4.0
+place-links-mam	verse-links	Words that name each place in Miqra according to the Masorah	place-links-mam.zip	place-links-mam.zip	361af3c88284acb692d8b7af250b77260a160d54a364d51d237779feeb5b6af8	956217	CC BY-SA 4.0
+place-links	verse-links	Verses and words that name each place	place-links.zip	place-links.zip	55187e9554a62aeaff27411993f9e5f2b33440f89a8dc5e759f2446d75550761	1890060	CC BY 4.0
+place-names-mam	names	Names of the places in Miqra according to the Masorah	place-names-mam.zip	place-names-mam.zip	db6389be12c634eb7aa548cc05f490e5809955b10997f88d5208265b37859edb	93054	CC BY-SA 4.0
+place-names	names	Names of the places, by language and edition	place-names.zip	place-names.zip	faf973882cbf6e3fba14861866eda05daef9c822714c9e0b7c36639d62c1e918	845654	CC BY 4.0
 places	places	Places of the Bible	places.zip	places.zip	215523743f33cc8798e00ad1dc5f8a1702c0cdaeb40ab963be12fc5ba5b86600	494307	CC BY 4.0

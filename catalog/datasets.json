@@ -646,7 +646,7 @@
    "coverage": {
     "summary": "1,293 places in the Old and New Testaments",
     "places": 1293,
-    "names": 5355
+    "names": 5348
    },
    "attribution": "Bible Geocoding Data by OpenBible.info; STEP Bible, www.STEPBible.org, Tyndale House Cambridge; MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; Wikidata contributors.",
    "links": {
@@ -655,7 +655,7 @@
      "automatic"
     ],
     "reviewed": false,
-    "note": "Of the 8,747 links from verses to places, 9 are STEPBible's and the rest OpenBible.info's. A program found the 7,384 links to words, where OpenBible.info, STEPBible and MACULA agree; words they do not settle are left out."
+    "note": "Of the 8,747 links from verses to places, 9 are STEPBible's and the rest OpenBible.info's. A program found the 7,380 links to words, where OpenBible.info, STEPBible and MACULA agree; words they do not settle are left out."
    },
    "sources": [
     {
@@ -737,7 +737,7 @@
    ],
    "coverage": {
     "summary": "Hebrew Bible",
-    "names": 579
+    "names": 576
    },
    "attribution": "Miqra according to the Masorah, by way of Sefaria, CC BY-SA 4.0; Bible Geocoding Data by OpenBible.info; STEP Bible, www.STEPBible.org, Tyndale House Cambridge; MACULA Hebrew Linguistic Datasets © 2022-2024 Biblica, Inc.",
    "links": {
@@ -745,7 +745,7 @@
      "automatic"
     ],
     "reviewed": false,
-    "note": "A program carried 6,504 word links over from the Westminster Leningrad Codex, and left out those it could not place."
+    "note": "A program carried 6,500 word links over from the Westminster Leningrad Codex, and left out those it could not place."
    },
    "sources": [
     {

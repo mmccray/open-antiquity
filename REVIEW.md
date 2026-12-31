@@ -36,3 +36,13 @@ The release description was corrected on December 30, 2026 to ODbL 1.0 with Open
 ## 7. Releases without a channel
 
 No channel points at `new-testament-v1` or `models-v2`. For `models-v2` this is on purpose. `linked-v1` has been replaced by `linked-v2`.
+
+## 8. Words of `maps-gazetteer-v1` that name one place and are linked to another
+
+**Datasets:** `places-v1`, `places-mam-v1`. The links follow OpenBible.info and STEPBible's TIPNR, which agree on each, and are kept as they give them.
+
+- **2 Samuel 8:12-13 and 2 Chronicles 20:2:** the Hebrew text has ארם (Aram). Both sources read Edom, and the word is linked to `edom`.
+- **Joshua 12:23:** the Hebrew text has גלגל (Gilgal). Both sources read Galilee, and the word is linked to `galilee-2`.
+- **Psalm 72:10:** Sheba and Seba stand side by side. OpenBible.info has one place there, `sheba-1`, and gives Seba as another of its names, so both words are linked to it.
+
+An app should not show such a Hebrew word as the place's own name. **To settle:** say in a later release, on the link itself, that the reading is not the Hebrew text's.
