@@ -12,7 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gate  # noqa: E402
 import readers  # noqa: E402
-import english_gate  # noqa: E402
+import english  # noqa: E402
 from gate import exact, words  # noqa: E402
 from readers import at, guide_words, span  # noqa: E402
 
@@ -417,7 +417,7 @@ def lock(path, pack, digest, date, reason):
     path.write_text("\n".join([lines[0], *(rows[k] for k in sorted(rows))]) + "\n", encoding="utf-8")
 
 
-english_gate.register_derivers(sys.modules[__name__])
+english.register_derivers(sys.modules[__name__])
 
 if __name__ == "__main__":
     main()

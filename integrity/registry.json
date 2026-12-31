@@ -1,7 +1,7 @@
 {
   "about": "Every pack that is published, the channel that names it, and the files here that pin its sources. A pack that is not here fails the check. integrity/README.md: 'A new pack'.",
   "modules": [
-    "english_gate"
+    "english"
   ],
   "channels": {
     "linked": {
