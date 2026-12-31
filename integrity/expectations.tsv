@@ -1,7 +1,9 @@
 # pack	sha256 of expected/PACK.json	date	reason
 atlas	4962dd74719ce1c91c96cfd5fe0086730cedca1be4fe0257859094acca5de697	2026-12-31	First expectations, derived from the pinned sources of every published pack
+bsb	e7a658fec43956dcdd3e6883b83ca8b1f4d8cfef654b39a46ea7050e74c18b5f	2026-12-31	Register BSB and KJV public releases from pinned sources
 field-guide	e257d20940335e885fa92ad03556521ec315447f0ec9f0765b752dd1942d1721	2026-12-31	First expectations, derived from the pinned sources of every published pack
 hexapla	e6b341f0e061392b56c9414af566ebb38371ec13e4c480299d2d35e9c8d6de26	2026-12-31	First expectations, derived from the pinned sources of every published pack
+kjv	176c4a50605bcc0537c738f48f039b6263678ae23bcee669d0055432c3c22189	2026-12-31	Register BSB and KJV public releases from pinned sources
 linked-1ch	04405e770287e15241f2080a7e09804528503a5d8f846dc1a91a4b3f12332b1b	2026-12-31	First expectations, derived from the pinned sources of every published pack
 linked-1co	822756b8bcc8e5ace231ebe913b22f86688584214fadac90651be579ebeba2f1	2026-12-31	First expectations, derived from the pinned sources of every published pack
 linked-1jn	1e9c53591a9e24b41b2081679397e0d12122c9ef4db8b1039c74448c5c6a6649	2026-12-31	First expectations, derived from the pinned sources of every published pack

@@ -1,6 +1,8 @@
 {
   "about": "Every pack that is published, the channel that names it, and the files here that pin its sources. A pack that is not here fails the check. integrity/README.md: 'A new pack'.",
-  "modules": [],
+  "modules": [
+    "english_gate"
+  ],
   "channels": {
     "linked": {
       "pointer": "channels/linked.json",
@@ -96,6 +98,21 @@
       "reader": "tables",
       "sources": [],
       "from": "the makers that each row names"
+    },
+    "bsb": {
+      "manifest": "catalog/releases/bsb-v1/manifest.tsv",
+      "reader": "english",
+      "sources": [
+        "tools/english/sources.json"
+      ]
+    },
+    "kjv": {
+      "manifest": "catalog/releases/kjv-v1/manifest.tsv",
+      "reader": "english",
+      "sources": [
+        "tools/english/sources.json",
+        "tools/english/kjv-verses.tsv"
+      ]
     }
   },
   "made": {

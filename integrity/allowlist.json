@@ -73,6 +73,23 @@
    "document": "catalog/releases/field-guide-v1/ATTRIBUTION.md"
   },
   {
+   "id": "kjv-strongs-tags",
+   "channel": "kjv",
+   "packs": [
+    "kjv"
+   ],
+   "effect": "text",
+   "category": "licence-hold",
+   "where": "Strong's number word tags in eBible.org eng-kjv2006 USFM",
+   "records": 66,
+   "fields": [
+    "usfm.usfm"
+   ],
+   "reason": "The Strong's numbers in eBible.org eng-kjv2006 have no stated license apart from the text's, so \\w ...\\w* tags are stripped while all words remain.",
+   "date": "2026-12-31",
+   "document": "docs/ENGLISH.md"
+  },
+  {
    "id": "linked-dictionary-not-read",
    "channel": "linked",
    "packs": [
