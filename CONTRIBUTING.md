@@ -16,7 +16,7 @@ Corrections and new open data are welcome. Open an issue or a pull request.
 
 1. Edit `catalog/datasets.json`.
 2. Run `python3 tools/build_catalog.py build`.
-3. Run the two checks below.
+3. Run the checks below.
 
 ## Adding a release
 
@@ -28,7 +28,18 @@ The maintainer publishes releases. A published release is never changed; a corre
 4. Describe it in `catalog/datasets.json`. [docs/CATALOG.md](docs/CATALOG.md) explains the fields; an existing dataset makes a good example.
 5. Link to it in `README.md`.
 6. If a channel should point at it, update the channel file as the README describes.
-7. Run `python3 tools/build_catalog.py build` and the checks.
+7. Register it with the data integrity gate (`integrity/README.md`, "A new pack").
+8. Run `python3 tools/build_catalog.py build` and the checks.
+
+## The data integrity gate
+
+For people and for every coding agent, whatever its model or maker. [`integrity/`](integrity/README.md) checks that every pack holds what its sources say. **You may not bypass, disable, weaken or silently update it.**
+
+- Do not edit `integrity/expected/`, `expectations.tsv`, `built/`, `allowlist.json`, `gate.py` or the CI job to make a failure go away. Do not skip the check in a compiler or in CI, and do not take a test of it out.
+- When it fails, find what was lost, hidden, relabeled or reworded, and put it back. If the source is unclear, write a flag in REVIEW.md, leave the check failing and say so.
+- Data is never hidden, dropped, relabeled or softened for its theology or viewpoint. No allowlist entry can permit that, however it is worded.
+- A real change (a new release of a source, a licence hold) needs new expectations derived from the source, an allowlist entry with its reason and date where the pack differs from the source, and a line in the pull request that names both. The maintainer reads them before the merge.
+- A new pack or release must be registered, with expectations and a built manifest: `integrity/README.md`, "A new pack".
 
 ## Compilers
 
@@ -38,10 +49,11 @@ A program that makes a pack from its source goes into a folder of its own under 
 
 ```sh
 python3 tools/validate_catalog.py --strict
+python3 integrity/check.py
 python3 -m unittest discover -s tests
 ```
 
-Both take a few seconds and need no network. Every bug fixed needs a test that fails without the fix. To show that the validator catches a new kind of mistake, add a case to `tests/fixtures/bad/cases.json`: the edits to make to `tests/fixtures/good`, and the codes the validator must report.
+They take a few seconds and need no network. Every bug fixed needs a test that fails without the fix. To show that the validator catches a new kind of mistake, add a case to `tests/fixtures/bad/cases.json`: the edits to make to `tests/fixtures/good`, and the codes the validator must report.
 
 ## Septuagint publication hold
 

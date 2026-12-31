@@ -705,7 +705,14 @@ def main(argv=None):
     for p in problems:
         print("problem: " + p, file=sys.stderr)
     print("%d works compared with the source, %d problems" % (len(counts), len(problems)))
-    return 1 if problems else 0
+    if problems:
+        return 1
+    # The gate of integrity/README.md: nothing lost, hidden, relabeled or changed.
+    sys.path.append(str(ROOT / "integrity"))
+    from check import held
+    for pack, folder in (("philo-whole", NATIVE), ("philo-exchange", EXCHANGE)):
+        held(pack, Path(args.out) / folder)
+    return 0
 
 
 if __name__ == "__main__":

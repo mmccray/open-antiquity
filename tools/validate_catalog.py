@@ -35,6 +35,7 @@ ALLOWED_PATHS = [re.compile(p) for p in (
     r"tools/(build_catalog|oalib|open_antiquity|validate_catalog)\.py",
     r"tools/hexapla/[a-z_]+\.(py|json|tsv)|tools/hexapla/release/(ATTRIBUTION\.md|LICENSES\.txt)",
     r"tools/(import_philo|philo_quotes|scripture_refs|tei_flow)\.py",
+    r"integrity/(README\.md|[a-z]+\.py|(registry|allowlist)\.json|expectations\.tsv|(expected|built)/[a-z0-9-]+\.json)",
     r"sources/[a-z0-9-]+\.json",  # pinned source files: address, commit and checksums, never their contents
     r"tests/test_[a-z_]+\.py|tests/support\.py",
     r"tests/fixtures/.+\.(json|tsv|md|txt)",

@@ -505,6 +505,10 @@ def main():
     print(json.dumps({k: len(v) if isinstance(v, list) else v for k, v in work.report.items() if k != "books"}, ensure_ascii=False, indent=1))
     for path in sorted(q for q in given.out.rglob("*") if q.is_file()):
         print("%10d  %s  %s" % (path.stat().st_size, sha256(path.read_bytes()), path.relative_to(given.out)))
+    # The gate of integrity/README.md: nothing lost, hidden, relabeled or changed.
+    sys.path.append(str(HERE.parent.parent / "integrity"))
+    from check import compiled
+    compiled(given.out / ("%s-v%d" % (NAME, given.release)), "hexapla")
 
 
 if __name__ == "__main__":

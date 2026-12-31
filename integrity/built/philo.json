@@ -1,0 +1,41 @@
+{
+ "pack": "philo",
+ "sha256": "0b97bbf77c6e7835002ba081e3e2095c63e26e9135e4508af589d1a1cb629688",
+ "streams": {
+  "citation": {
+   "n": 2598,
+   "hidden": 0,
+   "labels": {"confidence": {"": 2426, "high": 34, "low": 81, "medium": 57}, "kind": {"inferred": 172, "source": 2426}},
+   "ids": "a22580b0bd9c7e25ada1c259725334a9eb1b74789c3f3a2beecbe96607b078d9",
+   "records": "1c74a9d3090ade1d755b56636b7d9fa008f72b488b02421db53b297b7b79309d",
+   "texts": {},
+   "groups": {"tlg001": [16, "e7b60c0973c042fe"], "tlg002": [310, "058b17b1e0b2608c"], "tlg003": [38, "a8c0e381d666fc11"], "tlg004": [77, "6ed477970c637ee2"], "tlg005": [93, "b433141962f4d422"], "tlg006": [111, "37647ebd657f0b91"], "tlg007": [21, "6fca02044dda6b18"], "tlg008": [66, "aebc020e5ad57fe8"], "tlg009": [42, "41ac07898e756496"], "tlg010": [58, "307b6ee183062395"], "tlg011": [81, "f54f6658ec7e46b3"], "tlg012": [28, "42f28984979762a9"], "tlg013": [91, "9ac5f1fc6bb97bd4"], "tlg014": [152, "a8e763cf8aeed895"], "tlg015": [162, "09226fd5127724d1"], "tlg016": [84, "f2707cba75535d0f"], "tlg017": [142, "de82c81ec99855fa"], "tlg018": [166, "a1e387938f9af023"], "tlg019": [272, "669111f8522a231e"], "tlg020": [27, "7a1fabdcb1dab71c"], "tlg021": [7, "3522f452dd8274fa"], "tlg022": [68, "3f33dd83db8cac71"], "tlg023": [4, "9c4bd8c9f7f300b6"], "tlg024": [356, "758e928da36b9a91"], "tlg025": [70, "be8065fb1672fdb2"], "tlg026": [48, "66c9b46d02b032f9"], "tlg027": [4, "b9d7d388acadeda0"], "tlg029": [4, "5d6cb2cad52ef1bc"]}
+  },
+  "doubtful": {
+   "n": 246,
+   "hidden": 246,
+   "labels": {"kind": {"inferred": 6, "source": 240}, "reason": {"a whole chapter, or a verse number that cannot be read": 45, "it stands on a printed line that several sections may share, or whose number cannot be read": 175, "no such verse: a misprint, or misread when the text was digitised": 7, "the Greek is in another order, and no one Hebrew verse is sure": 19}},
+   "ids": "3d93936514957a8844d1997b7294165c683f5c075d8ae12a2cc54642d48e22e0",
+   "records": "7848bf1cf50612cb91eb098530142b6efc9aba5705f3430ffbe8898046bf05c0",
+   "texts": {"said": "8576b9bde09b96996119bbc388bf61577098344356b168329f838d0287516130", "sections": "8a7d9093d9987b7fde7e1d1f8f76d47b9cd0bd7e4f43a3d85b18c5d2075cd879"}
+  },
+  "section": {
+   "n": 7901,
+   "hidden": 0,
+   "labels": {},
+   "ids": "7653e257f3d326f3d6b3456e07c9c813fe285b2f699d878000a0a7843a6a3e97",
+   "records": "5132a2a6e66745ca5bbf8cb57024fa6995c202ce7b59dbb78f5469aaf8a3f460",
+   "texts": {"place": "5dba458263035ae5621551af539ceb367a03c7c50cc7a80dd2f62a15b4fc4810", "text": "463a78226ef0110c4429621133bcdab2841d5eb08e66e41fd72db4e846ff43bd"},
+   "groups": {"tlg001": [172, "9046a65838b58593"], "tlg002": [469, "373a138e54caa603"], "tlg003": [130, "b38f80e8c426ac7a"], "tlg004": [139, "98920263209a6140"], "tlg005": [178, "efaafc0977910bf6"], "tlg006": [185, "552f96d313b50578"], "tlg007": [67, "e063716fdcd87105"], "tlg008": [183, "b6e21897081237d1"], "tlg009": [181, "81249b49061f8c0d"], "tlg010": [177, "b120dd03cb7bee87"], "tlg011": [224, "5272e48d23cc40f7"], "tlg012": [69, "349a98bcdb4be9ad"], "tlg013": [198, "7ae2217d7ec043e6"], "tlg014": [225, "ae5371bc2e1a56dc"], "tlg015": [316, "692334dcb1fcc957"], "tlg016": [180, "6136ea5c082c2783"], "tlg017": [213, "211650ef97bff449"], "tlg018": [270, "09b54b7c0b2ff869"], "tlg019": [558, "d575e417b52cbb24"], "tlg020": [276, "458f4cc4bc5b1716"], "tlg021": [270, "41d1f297fcf8d853"], "tlg022": [626, "3976ce81b90a9d85"], "tlg023": [178, "b67d8cb64913ca7f"], "tlg024": [1054, "9503e48031baa9ed"], "tlg025": [227, "2dc89f798d1457dc"], "tlg026": [172, "077398df9170f3c3"], "tlg027": [160, "ed4472ea15a4d5ed"], "tlg028": [90, "cdadf326f1caa51a"], "tlg029": [150, "aac6824d0598b190"], "tlg030": [191, "25cf45e6b0d7da3a"], "tlg031": [373, "e72e3a51aa8f25b2"]}
+  },
+  "work": {
+   "n": 31,
+   "hidden": 0,
+   "labels": {},
+   "ids": "4d76868fab420abea5b59d1bb85da158603b496f0dd1473622dea5800bcf8240",
+   "records": "1f6bd1fd4de52767f1360808f4f01f0f864baec252753160210d98c9fb264b7a",
+   "texts": {"title": "91581e7d7c56613d9bccce8aac9c90136245ce26e0eddf7f1eb9232aa6dae131"},
+   "groups": {"tlg001": [1, "d4f8be289001e29b"], "tlg002": [1, "d97352d0f094e74d"], "tlg003": [1, "34cfc38ffeb6fd98"], "tlg004": [1, "81a34699b46bbc90"], "tlg005": [1, "c217ac9ebb2f4462"], "tlg006": [1, "c7a961a0d1df713c"], "tlg007": [1, "d3118fa5ea1cda33"], "tlg008": [1, "e5b072c61ccf36d7"], "tlg009": [1, "ec665c60e41bad0c"], "tlg010": [1, "0d94176987df4b62"], "tlg011": [1, "2dcf6987549a1aec"], "tlg012": [1, "6f60ed77c9ee9de8"], "tlg013": [1, "478ccbaf1c1a97c8"], "tlg014": [1, "c4f1a72db6fd60c0"], "tlg015": [1, "623904ff6b1825c3"], "tlg016": [1, "8e98e279652b6486"], "tlg017": [1, "dae60970b555bdb6"], "tlg018": [1, "d10ff745b291bc7a"], "tlg019": [1, "4ae94895077c6e9f"], "tlg020": [1, "c1047169fe39b57e"], "tlg021": [1, "c7df614dde40059c"], "tlg022": [1, "60243f29196ef9ab"], "tlg023": [1, "7a9ff7204d23af92"], "tlg024": [1, "47b9b8c39b29e195"], "tlg025": [1, "cbf26cfa81e0c61d"], "tlg026": [1, "626750187189ff08"], "tlg027": [1, "008b557f27d30764"], "tlg028": [1, "2a95c9b90409e800"], "tlg029": [1, "ad84364fef0a6944"], "tlg030": [1, "c15d52a68feafafe"], "tlg031": [1, "78f110bd6c7a6108"]}
+  }
+ }
+}

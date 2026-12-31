@@ -1,0 +1,138 @@
+{
+ "pack": "field-guide",
+ "channel": "field-guide",
+ "sources": {},
+ "computed": ["article-word", "dictionary-word", "phrase"],
+ "streams": {
+  "article": {
+   "n": 759,
+   "hidden": 0,
+   "labels": {},
+   "ids": "f91929e84ae24e641b1ff41ada2a977b15d02d0c399cebddd46a56d674e97f7b",
+   "records": "38e198f3dc00e2d8f77e3c70732bcf3ffd1f552c21f29278b0c1bce8b48d7421",
+   "texts": {"above": "23d1b6b70a42ccb259bf1683f314fe9a2585a07cf7d6b1c500f3208065fde83b", "title": "9f61e103ca48c6a79019ae1f6b7886d971a9f9cc095840425dc555ffe61d8c00"},
+   "groups": {"FAUNA": [113, "65b3bed355bbb45e"], "FLORA": [140, "9d32f3532d00e3b4"], "REALIA": [506, "35fae6cd59444ac6"]}
+  },
+  "article-word": {
+   "n": 1915,
+   "hidden": 0,
+   "labels": {},
+   "ids": "b0e6f4606e67c00f1fbe0593cb191ab486eaa05a1ae5b4be265ca352cb20938b",
+   "records": "37ff17704cae1935a7733f61016b8098285c0dcd1acf7288a46c54487dcd6442",
+   "texts": {"refs": "5b66fd8b5b90a86ef539bf229e7c9e0ff8b6d9ba31de131e7a508cee9334ca8c"},
+   "groups": {"FAUNA": [265, "d6e93dd58b4e3ebd"], "FLORA": [253, "f730a27c55e15ff9"], "REALIA": [1397, "69e5371e6b7e7a7e"]}
+  },
+  "dictionary-word": {
+   "n": 22148,
+   "hidden": 0,
+   "labels": {"how": {"0": 2370, "1": 19323, "2": 177, "3": 278}},
+   "ids": "6e2fd752b98e07436d7b0920fbdba77fd9846ae67bb5c0a8adf43d6834e9edf5",
+   "records": "acd8c50fa61455d960e66bb4a703a250f669e2ecdd4fa4deebb40275a9f6562e",
+   "texts": {"strongs": "0b296de5eab0a959792b2e640560a53699f2bd48db7e9ef2856834cd2e087ae1", "word": "12748a0757f163d9075265136bc462f2484d6b128093cfe8d58dd4b713345bc2"},
+   "groups": {"FAUNA": [3561, "bbd14e7027e224b7"], "FLORA": [1919, "e690fdc15bf2551a"], "REALIA": [16668, "0a7678de223fdc07"]}
+  },
+  "lemma": {
+   "n": 2205,
+   "hidden": 0,
+   "labels": {"doubtful": {"0": 2204, "1": 1}, "language": {"Aramaic": 42, "Greek": 797, "Hebrew": 1274, "Latin": 92}},
+   "ids": "0995c0522909ab6a751e9d4cd32158b794b9ca374e2dec19bfacfba7731d4f4f",
+   "records": "64161641c717969294381be81c3a9f97915821fe366e60cab4d944b217619a12",
+   "texts": {"lemma": "23816838a2620b6d04e30ff28f19e9a7b0bf613272ffe28c7625661994fc7854", "translit": "7315b515f7e08c78e8c0057bef680e2c4d6f3efb202ce04302a728cdab6847eb"},
+   "groups": {"FAUNA": [303, "78c463231a006772"], "FLORA": [283, "47660ce3d49e5413"], "REALIA": [1619, "a3eba63ad878db0c"]}
+  },
+  "mention": {
+   "n": 3688,
+   "hidden": 0,
+   "labels": {"linked": {"no": 203, "yes": 3485}},
+   "ids": "23ebbe3e96ca9eed32d6e3059baaafc4d96ccb31433a55e91929c534c8893270",
+   "records": "a891c3b6b22aa84dca0ce77e3e7d505cbbc9a036e12107eafd1f492c39f9cd13",
+   "texts": {"verse": "aa40c0d34cde5e69f0127b6c1f9ab310462e6e03bef7eec39d6754179d1054f2"},
+   "groups": {"FAUNA": [439, "282c3baff4c20d1a"], "FLORA": [1032, "7da2ddabf26c6f80"], "REALIA": [2217, "02c2aa5acafc2bb3"]}
+  },
+  "model": {
+   "n": 60,
+   "hidden": 0,
+   "labels": {},
+   "ids": "dac92de606be4f78374a0078a4989ff563f5e9736264f65c089e464601cb6dc9",
+   "records": "72181a1096269feea4c4d02486aa0bec5e99ecada8ffebfaf5389a3def92e33a",
+   "texts": {"lemma": "58e35d5ecd1e9aeca5999d9c8b504809a8dd7105f2ec8b73296ee47d6b56d03d", "strongs": "328116741716b00e97176aaaf0d9883584fc00c1074c6a8918341c5998410abe"},
+   "groups": {"ark=REALIA": [3, "667cdc8733634f50"], "bear=FAUNA": [1, "f7dba53603a19725"], "bow=REALIA": [1, "d00424a22425416a"], "bread=FLORA": [1, "869d4c944917b1f6"], "bread=REALIA": [2, "c46700b70793b4ee"], "bull=FAUNA": [1, "72a3e84326870e7d"], "calf=FAUNA": [1, "804b9bbe270891bf"], "camel=FAUNA": [1, "b62d59a82ff9fa97"], "cattle=FAUNA": [1, "a2d1fe18fd83f039"], "cow=FAUNA": [1, "8c489d339cf57d6c"], "cup=FAUNA": [1, "8a3e152f41ae344d"], "cup=REALIA": [1, "8e428061feabb003"], "dog=FAUNA": [1, "d95a11dee1b8b1fe"], "donkey=FAUNA": [1, "be831ccaf85ad07b"], "dove=FAUNA": [1, "5323b39b2dafe93f"], "ewe=FAUNA": [1, "41b0a78e26346126"], "fox=FAUNA": [1, "c767612df85a9aaf"], "frog=FAUNA": [1, "f14764b51a8e5a63"], "goat=FAUNA": [1, "cb9561d54dcbd4ad"], "hand=REALIA": [2, "439fecd400633dda"], "head=REALIA": [1, "de733f38e7466119"], "horned_altar=REALIA": [3, "10b3a320abdeba60"], "horse=FAUNA": [2, "b8e3f14ff5524a27"], "lamb=FAUNA": [1, "1040c6631be9d6c2"], "lion=FAUNA": [1, "26dd15e2b46e48b3"], "lyre=REALIA": [1, "5d29190568a448e3"], "oil_lamp=REALIA": [1, "692ad11e205cee03"], "plain=REALIA": [2, "4920f5b4cfff43fd"], "ram=FAUNA": [1, "a0212fc7b8010339"], "ram=FLORA": [1, "64afb927be55aefd"], "ram=REALIA": [1, "f51e6cfec053f4cd"], "raven=FAUNA": [1, "840f9789a4fd168e"], "river=REALIA": [1, "a7ac4a19edb078e1"], "road=REALIA": [1, "6e948deab4e39219"], "sandal=REALIA": [1, "07ad3fa048c5bc3a"], "scroll=REALIA": [1, "b33e705b78ceb6b3"], "sea=REALIA": [1, "dd0d61293f1fce9a"], "sheep=FAUNA": [1, "72f6bd4e89fd76b1"], "shofar=REALIA": [1, "74896eb92b8fb357"], "signet_ring=REALIA": [4, "2d58af456525807f"], "sword=REALIA": [2, "0c971a14881dde9e"], "tent=REALIA": [1, "8e53a4703f09702d"], "throne=REALIA": [2, "ce3c93b239efe5dd"], "vineyard=FLORA": [1, "c0034eeb427507db"], "vulture=FAUNA": [1, "4045a7e9936fd57d"], "water_jar=REALIA": [1, "2a79352582a16e43"], "wheel=REALIA": [1, "4fd0b9975dd41b04"]}
+  },
+  "phrase": {
+   "n": 2205,
+   "hidden": 0,
+   "labels": {"phrase": {"0": 2094, "1": 111}},
+   "ids": "46c1ac350ce87d50604dd4ee4c924eb887871d73c5acd9f8e12edbc38ceab00c",
+   "records": "69a29f792fd97ff2b69338afddd0de4fcd3bf38033f08eec856a80d288119f73",
+   "texts": {},
+   "groups": {"FAUNA": [303, "905e5ab7fce95d8e"], "FLORA": [283, "d164346c539cbd10"], "REALIA": [1619, "07e01054df536553"]}
+  },
+  "picture": {
+   "n": 758,
+   "hidden": 0,
+   "labels": {},
+   "ids": "31c6718ac6d57d55ddb7d694d78190691506eb2cfd7bb05f51510f5374cb02f1",
+   "records": "b5d93744169007635eb34f88f9706a9d0b44c10d46afa718b1351691f96621e3",
+   "texts": {"copyright": "5f629305b31402fb4cbf9b52294f15dbfa43f8d5bc2e9999460ba6af05eb8ef1"},
+   "groups": {"FAUNA": [160, "8b1cb23fd33da4a2"], "FLORA": [202, "5a4657100bf5f302"], "REALIA": [396, "d0762df4375c6fbf"]}
+  },
+  "reference": {
+   "n": 22209,
+   "hidden": 0,
+   "labels": {},
+   "ids": "ba811cbdaf24c911054c0193d230d2eafa1a00c85c5965bad7c29b4796fbe501",
+   "records": "90eaee6ae1c1cf98ba12732ec1856fbb89a2aeb0f47152cd8148e224f4787b1a",
+   "texts": {"verse": "89a2f85349f665cd5ef0e7c066ef2ab103c13e3814aff8a70006a1e352cb211a"},
+   "groups": {"FAUNA": [3576, "790fc6bfbf5f4bd2"], "FLORA": [1924, "a207708511411ba1"], "REALIA": [16709, "75d3b72611216824"]}
+  },
+  "section": {
+   "n": 2425,
+   "hidden": 0,
+   "labels": {"kind": {"description": 567, "discussion": 201, "other": 241, "reference": 668, "significance": 84, "translation": 585, "usage": 79}},
+   "ids": "21cff6f7480cf1f43628676b00e20ad14e59d9af3f9faf9b127d94f414e6a6e6",
+   "records": "d059d64c49e10541735a6020f92be0dd2426d4d94fa4ccc6be3f5c369ee73d7f",
+   "texts": {"text": "dd27bd2e3b6a097ca72ce44610c073429d4322b57c67c4a01ab6a636a60b0748"},
+   "groups": {"FAUNA": [486, "f3288cbc8f1b836c"], "FLORA": [538, "2ca2ac018bddd356"], "REALIA": [1401, "b08e9d8e2ee7ae7e"]}
+  },
+  "see-also": {
+   "n": 556,
+   "hidden": 0,
+   "labels": {},
+   "ids": "bcce86c97effd1aef57f52ad32f27816a18e76ff5233b1e0be5b942f55d0ecfa",
+   "records": "54fb9039a4b90a47224bcad64b61a406e482188d8fb0f875d70e3512c960e3f3",
+   "texts": {"to": "1c8a1af5c84b4058f2841634a95dbfc9d9cccb09f95b607b7c2a7b9c1c6f9549"},
+   "groups": {"FAUNA": [53, "e749d86e6cb9a4ca"], "FLORA": [93, "9a34a57f6f48f949"], "REALIA": [410, "d37d124bc8b66c33"]}
+  },
+  "see-the-picture": {
+   "n": 30,
+   "hidden": 0,
+   "labels": {},
+   "ids": "923654cfa2bff1302dfc051b0e5075cba76da5fe311852c1ccfc11f27d4e364e",
+   "records": "8f4b94d1f984b73c4432a4525f5819239e8e3e0e8bef0049b9a29f92804311a1",
+   "texts": {},
+   "groups": {"FAUNA": [3, "a9ff725f0bde0ad7"], "REALIA": [27, "e54c2272eda6ac64"]}
+  }
+ },
+ "allowed": {
+  "field-guide-model-of-another-thing": {
+   "removed": {"model": {"n": 27, "hidden": 0, "labels": {}, "ids": "def5d662b4677a83303b8499bf86972988de88843164e5390b9c900d60b09ad0", "records": "e9cc1977c476b96cc0a1db74cb58e759ca0c60c85478d31e57bd62f6bb5153c5", "texts": {"lemma": "6212677a7c24c419cc60464c134734d510578eb4cccf717d3e8cf07840828cee", "strongs": "b621743cb2cb34f2fe011a2a855bfd50714c3cd3f0b1beb986ee9cb7ef66329f"}}},
+   "added": {}
+  },
+  "field-guide-other-word": {
+   "removed": {"reference": {"n": 61, "hidden": 0, "labels": {}, "ids": "d28cc95f0ecdd45ef117e5b3445d3245b2b3c617561a2d84c489e92368a7bebe", "records": "41819a5c06a110eac07105cfe911e5b9bf3e636fe3a69149c3e6d47f54ce7aaa", "texts": {"verse": "6cc57dfb5c150786927f5e297b2c59551a90888dd290675a134680a620a98c73"}}},
+   "added": {}
+  },
+  "field-guide-picture-links": {
+   "removed": {"see-the-picture": {"n": 30, "hidden": 0, "labels": {}, "ids": "923654cfa2bff1302dfc051b0e5075cba76da5fe311852c1ccfc11f27d4e364e", "records": "8f4b94d1f984b73c4432a4525f5819239e8e3e0e8bef0049b9a29f92804311a1", "texts": {}}},
+   "added": {}
+  },
+  "field-guide-picture-pointers": {
+   "removed": {"section": {"n": 50, "hidden": 0, "labels": {"kind": {"description": 35, "discussion": 2, "other": 4, "translation": 9}}, "ids": "03e71db4390cc4b4129f9dc2603e672a431b0dc6f1b54299fbc7da68995e2e9a", "records": "a0c440446cda3758f86f21846bedf8083904db8dd6b9425ed6f833079d1d97da", "texts": {"text": "76408065ede827a56cdede146bda9f28a28522825e1b4b9fe398714a89115c89"}}},
+   "added": {"section": {"n": 50, "hidden": 0, "labels": {"kind": {"description": 35, "discussion": 2, "other": 4, "translation": 9}}, "ids": "03e71db4390cc4b4129f9dc2603e672a431b0dc6f1b54299fbc7da68995e2e9a", "records": "89321dabaa88b036ff8e6a76f5c4341d8a918d4dec5999b897d15452d37dd3d5", "texts": {"text": "1410aed1851a8e29e4486a620082eb19bb3e0199eae95e2815b56c50c35d7179"}}}
+  },
+  "field-guide-pictures": {
+   "removed": {"picture": {"n": 758, "hidden": 0, "labels": {}, "ids": "31c6718ac6d57d55ddb7d694d78190691506eb2cfd7bb05f51510f5374cb02f1", "records": "b5d93744169007635eb34f88f9706a9d0b44c10d46afa718b1351691f96621e3", "texts": {"copyright": "5f629305b31402fb4cbf9b52294f15dbfa43f8d5bc2e9999460ba6af05eb8ef1"}}},
+   "added": {}
+  }
+ }
+}

@@ -56,3 +56,14 @@ Points about the source at commit `7d1ceb0`. The text was left as it is.
 - **`ibid.`** is read with the citation before it. That is a rule, not something the source states.
 - **Verse numbers.** The table from the edition's numbers to the Hebrew ones was written for this import. A program compared the 1,768 verses that the pack names, by their words, with the Greek that stands beside the same Hebrew verse in Miqra: 1,720 agree, and the other 48 are missing numbers, passages in another order, misprints or loosely divided verses. That comparison put right Exodus 21:16-17, 25:6-34 and Deuteronomy 14:14-28. No person has checked the table.
 - **Vertical bars** (`|`) stand in 37 sections. The source does not explain them.
+
+## 10. Faults that the data integrity gate found in two releases
+
+Both are corrected in the compilers. The releases stay as they were published, and `integrity/check.py` prints their faults until the corrections are out.
+
+- **`hexapla-v1`.** 491 English footnotes and 14 Latin ones stop where their page ends, and Numbers 25:4 lacks the words after a page break. The rest is in the source. The compiler now reads on over the page, with tests. The next release, `hexapla-v2`, waits for the maintainer.
+- **`linked-v2`.** In eight books of the Twelve the Vulgate has a space before a closing mark ("suum !"). The mark was given to the next word, so that 97 links led to the wrong Latin word in an app, and ten verses lost their last mark. The app's compiler is corrected. The corrected packs still hold the Septuagint text of point 1, so they are not published while that is on hold.
+
+## 11. What the gate cannot prove here
+
+Only Philo and the Hexapla are compiled in this repository, and `integrity/derive.py` derives their expectations from the pinned sources. The expectations of the other packs were derived in the app's private repository from the public sources that each release names. No open program here repeats that yet.

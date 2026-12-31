@@ -1,0 +1,136 @@
+{
+ "pack": "parallel-passages",
+ "channel": "parallels",
+ "sources": {},
+ "computed": [],
+ "streams": {
+  "aligned": {
+   "n": 30891,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 30891}, "maker": {"Claude (AI)": 169, "parallel passages (parallels/src/parallels.py)": 30722}, "method": {"ai-generated": 169, "automatic": 30722}, "source": {"miqra-parallels": 30891}, "sure": {"": 29315, "moved": 169, "place": 1135, "similar": 272}},
+   "ids": "42ba4c551ea6546b6729057b294f9f94617c541257a7fdfd17f2745e5a25aee1",
+   "records": "0fec638df4c27474a3fe63fed6f25a3cc73f51c81504952759ca7f912ceede7f",
+   "texts": {}
+  },
+  "difference": {
+   "n": 12686,
+   "hidden": 0,
+   "labels": {"class": {"addition": 2533, "omission": 2739, "spelling": 1646, "substitution": 5599, "word order": 169}, "detail": {"divine name": 3, "form": 2143, "form, same letters": 81, "letters": 19, "name": 470, "name, similar letters": 72, "number": 203, "phrase": 1166, "points": 519, "prefix": 2119, "rewritten": 399, "similar word": 109, "verse": 81, "vowel letters": 1084, "word": 2877, "words": 1341}, "license": {"CC BY 4.0": 12686}, "maker": {"parallel passages (parallels/src/parallels.py)": 12686}, "method": {"automatic": 12686}, "source": {"miqra-parallels": 12686}, "sure": {"": 9450, "block": 1878, "moved": 223, "place": 1135}},
+   "ids": "aaeaffdae9c8c965eb11c69da4b7508616513dffe0aa40739f0252318459fcd6",
+   "records": "5f2df730c3be6af0701526d5a90c5d4f780c168adc5206f87ebc4b6f346a5634",
+   "texts": {"a": "d8914513c3e06c5ac7195233b14bab3f90a18f150a8f6aa484cec546108742fd", "b": "4972ffbdee17769f3abdd7ba6e7a889ad89e23baf5c0c13d963bd90d62c09ae4"}
+  },
+  "elsewhere": {
+   "n": 20343,
+   "hidden": 0,
+   "labels": {"type": {"cites": 7488, "comments": 4577, "passage": 8278}},
+   "ids": "e002d9fca57c2a7d164632715241c71af3e33dcb189df4c47079eaea83ebcaf7",
+   "records": "efdcaf4b76cf4389c0a1850133a9af1ea58c2ebc06b00a1bbaf6224d69d5e85d",
+   "texts": {},
+   "groups": {"hottp": [4534, "63b06d65f588cac2"], "l": [12065, "42fabc41004e5411"], "parallels": [3744, "493185a480f824b6"]}
+  },
+  "kind": {
+   "n": 6,
+   "hidden": 0,
+   "labels": {},
+   "ids": "5ba387ed03ec618e414941f475deba1b92694e393629f8d9c308da23f24cf2a9",
+   "records": "f572f8ca84f35bc9c083cfbd15c3465abc2e5e3cd59f56b1c5e37e9b072c67b0",
+   "texts": {"meaning": "73a29a9cbc8338b33f6df06543c1ef2fc709019123077105dedd5ddc4f0ee8bb"},
+   "groups": {"condensed": [1, "a91b5c81e406664f"], "doublet": [1, "fedafeb1ab183920"], "parallel": [1, "a1338fce9a7d900e"], "pattern": [1, "70c9feff57b8812f"], "phrase": [1, "044c699fc2c96a18"], "retelling": [1, "3732a52940d54104"]}
+  },
+  "note": {
+   "n": 5146,
+   "hidden": 0,
+   "labels": {"text": {"mam-notes": 3934, "oshb-notes": 1212}},
+   "ids": "a0ee1a0ed7c154d4cd48aae09881d6e48eec1c818b4b89a20130c57fd71f16cc",
+   "records": "94e205780069cddfbb9ec95fd3d88e4ddb810fb849650807718e4859b1d32f9f",
+   "texts": {"body": "dc82ee819fd45e923e01673a147133979dfdad07fb110c4a9f1e95408d89e123", "heading": "c5a02dde60a3c98798f59594e09344b0af87f3fbe1002f9e9317e95a2676d756"},
+   "groups": {"mam": [3934, "eed2763eecd5fadd"], "oshb-note": [1212, "a60f8f391393d301"]}
+  },
+  "note-word": {
+   "n": 6257,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 1212, "CC BY-SA 4.0": 5045}, "maker": {"parallel passages (parallels/src/parallels.py)": 6257}, "method": {"automatic": 6257}, "source": {"mam": 5045, "oshb": 1212}, "sure": {"": 5257, "matched": 580, "verse-fallback": 420}},
+   "ids": "30ac3825e4432f19d5994f6fbf9a283a67737ee60ef66aa6f02c4e886529c66d",
+   "records": "1f3a81d1f0dbe721fa877ee78ea0ef005ee841bdde261a87ab0475ea9ad0ba6a",
+   "texts": {},
+   "groups": {"mam": [5045, "f86386e87831fb60"], "oshb-note": [1212, "26d6fae978a9ebc1"]}
+  },
+  "parallel": {
+   "n": 1182,
+   "hidden": 0,
+   "labels": {"kind": {"condensed": 11, "doublet": 71, "parallel": 160, "pattern": 47, "phrase": 862, "retelling": 31}, "license": {"CC BY 4.0": 1182}, "maker": {"Claude (AI)": 249, "parallel passages (parallels/src/parallels.py)": 933}, "method": {"ai-generated": 249, "automatic": 933}, "source": {"miqra-parallels": 1182}},
+   "ids": "a469d5a373f0afda15ea1adf9f5d75e69428d7d6fb0776f0148bb64196b7654f",
+   "records": "36c63e275265d6bbc72d04025039d8997f3f174b28dcd71b065ff09f2478207a",
+   "texts": {"refs": "7b690282ce42ad466f57d13d423ef0f8012a1370f99af57009c361a03538cd26", "title": "edd0e9b6f2ce8276b51849a3dcc9cbbe6e3108f164d7a9302c756005fd6b5fb4"}
+  },
+  "reading": {
+   "n": 5404,
+   "hidden": 0,
+   "labels": {"level": {"accents": 1580, "agrees": 2050, "letters": 529, "points": 1208, "word division": 37}, "sure": {"": 4967, "doubtful": 437}},
+   "ids": "a96e0d9f9c61c230f5d31dd13a906c9a82ae9512a2f4b9afc6fb9bc2c7ad06f2",
+   "records": "48718179fee84dcdec8701f3808207f232b46591eee08576293beffcd5afa59c",
+   "texts": {"remark": "0b43c1d99fe6f544d10cb1c814400a54d555fb7e8f2f80fd829cc2c4d0cf49d9", "text": "138c952f39c6abe35da779d4553f4ed78436c3139df7ec1b6429a59c422151d6", "witnesses": "bed0df2b0c95b9e0ac87927213d0ce3b6543e763a474f6288e984da34f670461"}
+  },
+  "source": {
+   "n": 5,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 3, "CC BY-SA 4.0": 2}},
+   "ids": "7a544ab981ad0e163f28c535bc660cfdfbe12c6d2d6be0560a23d2658fc586a1",
+   "records": "c1b49e9f82f8d7d15430578715830eb9256de76182e585a39c66bbcb8b7ab984",
+   "texts": {"credit": "fd1215c84ba18da6b0a3ff651a67fcd13b02b9d457386cd7ff5145b72c50ddd7"},
+   "groups": {"macula": [1, "4f656a70c6af259e"], "mam": [1, "b7c289af2a2a9049"], "miqra-parallels": [1, "ad2f8eece77bc938"], "oshb": [1, "e621eb370e13830b"], "textual-notes": [1, "273b305b9c8fd5a5"]}
+  },
+  "spelling": {
+   "n": 21115,
+   "hidden": 0,
+   "labels": {"corpus": {"former-prophets": 4639, "latter-prophets": 5584, "torah": 3953, "writings": 6939}, "level": {"other form": 421, "other letters": 77, "usual": 15248, "vowel letters": 5369}, "license": {"CC BY 4.0": 21115}, "maker": {"": 21115}, "method": {"": 21115}, "period": {"biblical": 17832, "persian-hellenistic": 3283}, "source": {"miqra-parallels": 21115}},
+   "ids": "d213e7386e727847fa1e5c4bef0ed6651e28725bce8c8259cfff47214273eae3",
+   "records": "9a754a4efe43bcbcf0221dcf4db4e6ce1a7e03fdad075954309603a7f53a8f8e",
+   "texts": {"count": "52cfad605d528d309998896cc5da2bbe9733ed1b8a8dac655c570a5fd8d15491", "words": "7405ed88a50afc7b7a6e35aa3b6df567dfe2e30eb39490f6cead9ac1f8127092"}
+  },
+  "spelling-form": {
+   "n": 3390,
+   "hidden": 0,
+   "labels": {"kind": {"name": 38, "other form": 310, "vowel letters": 3042}, "language": {"arc-biblical": 107, "hbo": 3283}, "license": {"CC BY 4.0": 3390}, "maker": {"parallel passages (parallels/src/parallels.py)": 3390}, "method": {"automatic": 3390}, "source": {"miqra-parallels": 3390}},
+   "ids": "347d2622d4a52f7c21bb24d78c34a52d7240b0aab51ebca9c8c8e042bba316a0",
+   "records": "14bd54daed12beb8df602a06b6a98ce431b5deadea944072c4233b4d9d10743c",
+   "texts": {"entry": "ad331c5a6c164d84c288e5de72bf5fb5b14a371f3a2783161acd808d394dbe25", "usual": "5dc0d10af52e161f864e85727015bf45b062454b8b6baf8be4ba1f1b0ce96937"}
+  },
+  "treats": {
+   "n": 432,
+   "hidden": 0,
+   "labels": {"license": {"CC BY-SA 4.0": 432}, "maker": {"parallel passages (parallels/src/parallels.py)": 432}, "method": {"automatic": 432}, "source": {"miqra-parallels": 432}},
+   "ids": "ac42dd2780f5c4129fc3fa51821632c648e3e37f478bbbb0b345db8eb97b4cba",
+   "records": "09b60c51a23253d6533774cc715d3f2fa308fa2e409d6235f64613b26f4a4af2",
+   "texts": {"basis": "f6792fa5e22773f36dc14e3f37d5e373fc840c11ce96e2b4495965b9b61103ec"}
+  },
+  "variant": {
+   "n": 3070,
+   "hidden": 0,
+   "labels": {"class": {"addition": 12, "omission": 13, "spelling": 2290, "substitution": 755}, "detail": {"form": 526, "letters": 32, "letters, other order": 2, "points": 760, "similar letters": 65, "similar word": 143, "vowel letters": 1417, "word": 43, "word division": 79, "words": 3}, "kind": {"edition": 1735, "ketiv-qere": 1317, "read, not written": 10, "written, not read": 8}, "license": {"CC BY 4.0": 1260, "CC BY-SA 4.0": 1810}, "maker": {"parallel passages (parallels/src/parallels.py)": 3070}, "method": {"automatic": 3070}, "source": {"mam": 1810, "oshb": 1260}, "witness": {"Leningrad codex: `other` is written in the text (ketiv), `text` is read (qere)": 1260, "Miqra according to the Masorah: `other` is written (ketiv), `text` is read (qere); the Open Scriptures text gives another ketiv": 32, "Miqra according to the Masorah: `other` is written (ketiv), `text` is read (qere); the Open Scriptures text gives no ketiv here": 43, "`other` is the text of Miqra according to the Masorah, `text` the Leningrad codex as MACULA has it": 1735}},
+   "ids": "23a14d4ad40581d070efd6a6ccb77dbaa7216a1e1563b51f0f26ab941b2abeb3",
+   "records": "fb540d86819b93b115d2ef6d83f800258f0614806ef19bc1fcc2fdea9cb79d13",
+   "texts": {"other": "18ea37194182341754c61dd525bbbd15960ea1255614cd7d8427c5fafb6e9b09", "text": "ca256f3681424c8be9eea13430d111220929131c9152136851ab2ee6cc06cfee", "verse": "fed0ff0b3afae6f8b56991f896e34fc89fdc6cf8eb86b518fa68a29360f9aba6"},
+   "groups": {"kq": [1260, "71b39cda67a93741"], "mam-kq": [75, "e0dabb558d746c20"], "mam-text": [1735, "a8c5b5568c7df04e"]}
+  },
+  "verses": {
+   "n": 3741,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 3741}, "maker": {"parallel passages (parallels/src/parallels.py)": 3741}, "method": {"automatic": 3741}, "source": {"miqra-parallels": 3741}},
+   "ids": "79e24afd65e282872ea7d91dc26d574d26feb35d6320b8227150bf4516c12ab6",
+   "records": "7529d5d5b26697a3b73250a5de864409818984d6c6965b78c90ea270305a0e18",
+   "texts": {"words": "d0a1309684bce890b46cf6082547771130db1fe0e8569abfb87dac847b4b640e"}
+  }
+ },
+ "allowed": {
+  "parallels-notes-in-their-own-pack": {
+   "removed": {"elsewhere": {"n": 9111, "hidden": 0, "labels": {"type": {"comments": 4577, "passage": 4534}}, "ids": "b20927285ff4a5c3fb6a256e17a740f27b713179e7d3c16854e860f624048696", "records": "016c32247e7210f6c2e91bebb6343f50f275d72d29a9f10739cb2fe723da3c19", "texts": {}}},
+   "added": {}
+  },
+  "parallels-verse-pairs-in-lines": {
+   "removed": {"elsewhere": {"n": 11232, "hidden": 0, "labels": {"type": {"cites": 7488, "passage": 3744}}, "ids": "2df9b2d4458784b91adc0d033a9a862878720c5130ca335c1b9189f45fe74461", "records": "ee707d26f85d3292fdb869157d756fcdb316578edd061914812af26645fbac44", "texts": {}}},
+   "added": {}
+  }
+ }
+}

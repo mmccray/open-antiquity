@@ -1,0 +1,148 @@
+{
+ "pack": "linked-1co",
+ "sha256": "3b268fa61d3fdf54fe3441857cb3d8404231f377d097ae7b86750e13bc5f1414",
+ "streams": {
+  "comments": {
+   "n": 9848,
+   "hidden": 0,
+   "labels": {"claimant": {"unfoldingWord": 9848}, "license": {"CC BY-SA 4.0": 9848}, "maker": {"Miqra (compile_greek.py)": 9848}, "method": {"automatic": 9848}, "source": {"uw-notes": 9848}, "sure": {"exact": 9522, "matched": 290, "verse-fallback": 36}},
+   "ids": "96737aa723df65e3273a55a05c5d9cf9e3c7039439cd32721254cfe202dee010",
+   "records": "dcc236d7358cf0fb92c7f5566bcdfedc51806fe02fbff62c803b24737661db3b",
+   "texts": {}
+  },
+  "entry": {
+   "n": 955,
+   "hidden": 0,
+   "labels": {"binyan": {"": 955}, "pos": {"adjective": 134, "adverb": 45, "article": 1, "conjunction": 37, "name": 29, "noun": 306, "number": 4, "particle": 11, "preposition": 22, "pronoun": 20, "verb": 346}},
+   "ids": "24f068596673c1f39469c720096e78e824786d99a920dd44d93611f9c3f5e178",
+   "records": "f596869b30f2ef1712bf3c18340f4955d196a0f9a16dc84f9687114c33277e93",
+   "texts": {"lemma": "95438ae580ff4237027260349b2907821cbe7ffed52f62da98f59fb6f44af883", "strong": "a2926dd36a633ec48b41c90827816f17b14f175b2422319f2a8522d71bb2dbe6"}
+  },
+  "fits": {
+   "n": 6678,
+   "hidden": 0,
+   "labels": {"claimant": {"United Bible Societies": 6678}, "license": {"CC BY-SA 4.0": 6678}, "maker": {"Miqra (compile_greek.py)": 6678}, "method": {"automatic": 6678}, "source": {"ubs-greek": 6678}, "sure": {"verse": 6678}},
+   "ids": "e4844990e5d362220446bcaef1636beee9eb24f2016ba814e6a7c6c8bff741d7",
+   "records": "d8b22b5d028db901d2e7a86846e03a0fcf89966a2e5e2f151c89a5e5ec9f25ed",
+   "texts": {"quote": "df4a03185c94950b6a022ad5c1fcd453ed27ec4d1a81f8b93924d3ac6a2f0893"}
+  },
+  "leads": {
+   "n": 2460,
+   "hidden": 0,
+   "labels": {"claimant": {"unfoldingWord": 2460}, "license": {"CC BY-SA 4.0": 2460}, "maker": {"Miqra (compile_greek.py)": 2460}, "method": {"automatic": 2460}, "source": {"uw-grammar": 29, "uw-notes": 2431}},
+   "ids": "677ed7c15fa1aa85dc588224389109fb6a4078b2118672be493457510ba1add7",
+   "records": "4685b409c7b900b7f4f7b80e244f4aa66d6c394e2e83c29530442435cfaec597",
+   "texts": {},
+   "groups": {"tag": [29, "d1bf6a43d8fe0360"], "utn": [2431, "74c649c5eebafd57"]}
+  },
+  "names": {
+   "n": 1275,
+   "hidden": 0,
+   "labels": {"claimant": {"unfoldingWord": 1275}, "license": {"CC BY-SA 4.0": 1275}, "maker": {"Miqra (compile_greek.py)": 1275}, "method": {"automatic": 1275}, "source": {"uw-academy": 364, "uw-grammar": 185, "uw-notes": 726}, "sure": {"exact": 1275}},
+   "ids": "b0159e5d7671cf9f253028837d74c11a32bd73b398839e60aa15f09d3b1bbdb9",
+   "records": "71d920232849c5597c8bcc13108bc06a26a71c8ba36b572aef185a2ba29a2d29",
+   "texts": {},
+   "groups": {"ugg": [185, "3d767781906f9ac5"], "uta": [364, "6e0aa698caa9b16c"], "utn": [726, "c6580208cd307928"]}
+  },
+  "note": {
+   "n": 2524,
+   "hidden": 0,
+   "labels": {"text": {"utn": 2524}},
+   "ids": "024ac06eeea6b4cbf9c47b2de59cc4a07d31f5f47ceaef105411c6810f764cc1",
+   "records": "7ad2b84fa1dbefc2c465e342edca3093f11f40274c9cc4a66afc548d64ff094b",
+   "texts": {"words": "75ba39ca88202a935beced2a07da97eacc4117b9d3f580716103d483be3e37ca"}
+  },
+  "part": {
+   "n": 6812,
+   "hidden": 0,
+   "labels": {},
+   "ids": "49dd6929073798f965d0b8d50489950f805d007d51a43fc3cfd05814c65f4cd3",
+   "records": "fdf5de4dfe7ac39949bad610e9835537257f9cd18679fd523c17602863217a94",
+   "texts": {"about": "e00d3a8ba31d1f6256c284581c86c1a48c9246548949aa4b782232e6f7cdfd33", "entry": "25c17635585a0d5ca48f37dfef1308b88df48c00529f43d7ea0e6c3db30d77ea"}
+  },
+  "passage": {
+   "n": 414,
+   "hidden": 0,
+   "labels": {"text": {"ugg": 347, "uta": 67}},
+   "ids": "e1c77792bb31900b140b4992b4e8f4459e8786dd8bb73b347c2c39b6efad5498",
+   "records": "da6e16d98bb2068e58871ce3cd420c14a5e87000e4d47c3b69692f7236450625",
+   "texts": {"parent": "b8e0469225268079fe97d76e5ffc69924919b8756e6c0ea30f61c907369eebee", "verse": "2a467f8242d4edf57a08e30d3650a9dd37937a766ae3a004a930dd9d01e57968", "words": "99581ab400bdded00b2048eacf766d95bcca5c07433b03f4a2d27ae10561ab99"},
+   "groups": {"ugg": [347, "1332bbc75a33710c"], "uta": [67, "c73b5b12317e9582"]}
+  },
+  "place": {
+   "n": 6812,
+   "hidden": 0,
+   "labels": {},
+   "ids": "d28a2fb720f90373987f3e7e54f14a18e05035673345f44af0e0a3a10ee1052d",
+   "records": "edb9b1bb096184f1dd42eb848c4457e5c5690a85f58fe8785535499601bee55e",
+   "texts": {"place": "c9e358aa17884e223126b492001cb645979bc4cc3275263ccafdd27c9a170522"}
+  },
+  "sense": {
+   "n": 2862,
+   "hidden": 0,
+   "labels": {"source": {"abbott-smith": 8, "ubs-greek": 2854}},
+   "ids": "ea6c618520c88678224f30247a269cb8e68a4ef25c85e32ac8a0eb9432f47b36",
+   "records": "1d1c75fd26b3bb1cbc3b70c147e76acbdad24880171990be4e0b5729f7b97cae",
+   "texts": {"about": "fb313c4dea7511cc09a042ae81b4ce2904cb33f6ea4a8f6c1244580d13c40789", "entry": "313d7672594218cc0ada2940fe205fb9c29e55d98e2478fc6b013e29842e4b50", "gloss": "71a018b4fa144eebe96453074a65108600dfc433922c7a4b7591cb62b37048f4"},
+   "groups": {"abbott": [8, "b7c302fe8a6809bf"], "ubs": [2854, "655972fe9c4bb15d"]}
+  },
+  "sense-here": {
+   "n": 6678,
+   "hidden": 0,
+   "labels": {},
+   "ids": "139d3d868f868679369818206d0d016e96759a4457c2efb32c4b676ca2cd4606",
+   "records": "d5e18cc7c8a57fa73c0dbe3e1431b58876478cd953167dc28f139f96a5b1435f",
+   "texts": {}
+  },
+  "source": {
+   "n": 6,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 1, "CC BY-SA 4.0": 4, "Public Domain": 1}},
+   "ids": "b11967a5acc39b97a767a814dc003601d84f3d171999904567cd4b0e057d75ea",
+   "records": "9978ee6139024666a2dadfd237807a6ae694c7e6a61d450a82cd5c62192528aa",
+   "texts": {"author": "43830751ebaecb0136abf7c8403fe352b0fa9100bab3d31ea9e80a47d7fceace", "changes": "22e8b0f3b1e4cee206c0dcd4ecfed47a3d568a110bda105f1d4b2d6a050ab027", "credit": "d979d54843f67a493aaf6f38c23f061780bafb8fd046737ef150315b0f21d469", "license_url": "00981daffcc1d00c3260d78e3e64b3a1cdc63746e607ad80012320b6a12a6218", "title": "12c79bac680b96e3dbe549d67287cd316414074b51503ac84273d92fc6694085", "url": "3d691aa386f542ebfc1ad99c6fa9e1dc87f6844f7adb73c924e1adad6f0e0f63", "version": "e7780fb73696f56af108e966d26600ed8003fa40255bf0fd091fe4729750865e"},
+   "groups": {"abbott-smith": [1, "3b4dae172a433a0f"], "macula-greek": [1, "e29bd2d399e85163"], "ubs-greek": [1, "c9adddcc444483ba"], "uw-academy": [1, "d3a0bbedb0f9797f"], "uw-grammar": [1, "572354671c6f3615"], "uw-notes": [1, "871d7f55632987a3"]}
+  },
+  "tag": {
+   "n": 29,
+   "hidden": 0,
+   "labels": {"kind": {"form": 29}, "label": {"Accusative case": 1, "Adjective used as a noun": 1, "Adverb": 1, "Aorist tense": 1, "Article": 1, "Comparative": 1, "Dative case": 1, "Demonstrative pronoun": 1, "Future tense": 1, "Genitive case": 1, "Imperative mood": 1, "Imperfect tense": 1, "Indefinite pronoun": 1, "Indicative mood": 1, "Infinitive": 1, "Interrogative pronoun": 1, "Middle voice": 1, "Nominative case": 1, "Optative mood": 1, "Participle": 1, "Passive voice": 1, "Perfect tense": 1, "Personal pronoun": 1, "Preposition": 1, "Present tense": 1, "Relative pronoun": 1, "Subjunctive mood": 1, "Superlative": 1, "Vocative case": 1}},
+   "ids": "a3124c5e9ffbfa8da8a2bb9c1acdc698b8dcd4d3b1bd20d1785bf2b8e31dcc90",
+   "records": "cfdf9e82455c9ef33dde490b598ebba82aa8d555bb0a7f730befacd0549b412b",
+   "texts": {"about": "97e6279201904557224d395f6db63886247af0115fe19d2ae662856b068d8acc"}
+  },
+  "tagged": {
+   "n": 9229,
+   "hidden": 0,
+   "labels": {"claimant": {"Clear Bible / Biblica, Inc.": 9229}, "license": {"CC BY 4.0": 9229}, "maker": {"Miqra (compile_greek.py)": 9229}, "method": {"automatic": 9229}, "source": {"macula-greek": 9229}, "sure": {"": 9229}, "tag": {"tag:adverb": 453, "tag:case_accusative": 899, "tag:case_dative": 628, "tag:case_genitive": 764, "tag:case_nominative": 1333, "tag:case_vocative": 27, "tag:comparative": 21, "tag:determiner_article": 866, "tag:mood_imperative": 100, "tag:mood_indicative": 773, "tag:mood_infinitive": 100, "tag:mood_optative": 3, "tag:mood_participle": 182, "tag:mood_subjunctive": 153, "tag:noun_substantive_adj": 165, "tag:preposition": 442, "tag:pronoun_demonstrative": 84, "tag:pronoun_indefinite": 56, "tag:pronoun_interrogative": 32, "tag:pronoun_personal": 387, "tag:pronoun_relative": 67, "tag:superlative": 13, "tag:tense_aorist": 315, "tag:tense_future": 83, "tag:tense_imperfect": 20, "tag:tense_perfect": 96, "tag:tense_present": 797, "tag:voice_middle": 166, "tag:voice_passive": 204}},
+   "ids": "3105bc2bb1a1f230cd523822b4973257576e719b95590352edde2cb57614e7c5",
+   "records": "d75ddb5d7bda7a4663f133360edc82d6c8fe0cd2dcc87a0f1c5ed2893d717c76",
+   "texts": {}
+  },
+  "text": {
+   "n": 3,
+   "hidden": 0,
+   "labels": {"kind": {"grammar": 2, "notes": 1}, "language": {"en": 3}, "license": {"CC BY-SA 4.0": 3}, "source": {"uw-academy": 1, "uw-grammar": 1, "uw-notes": 1}},
+   "ids": "52bcd3a26b85444dfab46c8172e56fb85fb821d0adb27ec815e852f11ced98df",
+   "records": "da90cae0ad7b17c6f59ebf69ca0d43896473c252b0c84d49644efcba54c04661",
+   "texts": {"title": "95243134fa62d26c3020c6e5e0325e9f33d386d43395a8984d811b67eec299a8"},
+   "groups": {"ugg": [1, "c8b81b38684a0475"], "uta": [1, "b4a78fb6d3622dbf"], "utn": [1, "5d311ff171cee591"]}
+  },
+  "usual": {
+   "n": 559,
+   "hidden": 0,
+   "labels": {"side": {"en": 559}},
+   "ids": "451e1823fc0c6efdad1eb86592c99dc501326723111f0f11fc52001fec3b8c50",
+   "records": "0132bad90a477e21910fe74f3665681523e77e85c9a34a1de2fe6cf1663a305a",
+   "texts": {"n": "4a3d7d07710846c52d63da58d7bb069707047590900fc5238c44c32a6de194fb"}
+  },
+  "word": {
+   "n": 6812,
+   "hidden": 0,
+   "labels": {},
+   "ids": "22a0cca472ee2a166a15628fa98344280f2740624e6d8acf5cb15ee10d8ac2e7",
+   "records": "f934c652b8973eb24f64d4534ef313928bbe501481dff46e8293d4a5c3e7cc15",
+   "texts": {}
+  }
+ }
+}

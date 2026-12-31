@@ -1,0 +1,72 @@
+{
+ "pack": "hexapla",
+ "channel": "hexapla",
+ "sources": {"tools/hexapla/sources.json": "f718b5cb7fbba946b30b77876379cd1ab1ec183ef366ed7c01ad8cfe76531b1d", "tools/hexapla/corrections.json": "29e1f2bea3e596af6de545a98c4e017dad390ab17af7a25a8f6da953ceea6372"},
+ "computed": ["entry", "loose-note", "page", "reading", "reading-note", "translator"],
+ "streams": {
+  "entry": {
+   "n": 26765,
+   "hidden": 0,
+   "labels": {"kind": {"addition": 2251, "lemma": 24397, "signs": 117}, "placed": {"no": 69, "yes": 26696}},
+   "ids": "aabbac3414c059589d95cb37f74f57bd041e58cf23a2c49480c8cbf256659d93",
+   "records": "2b02804730ad0d04db3f37613739375125103682b99205c0a52c755c91a77c10",
+   "texts": {"field": "3bea10cbca459514caeaeb3dbc108ab29cc1f668fbe86e5977f88f484ae7b599", "hebrew": "3504cd99236a47a3096e26b6a159fbf25db01ff280f2a4e2917d5b9e02c698d6", "latin": "62d93f77c2472fe6a4b3c051091121779fb63931f000b716d84b1c5371c2d8b6", "printed": "fd5a93911d93eb02f791348d171fd1525e34087d58efd32107605fc056a410e2"},
+   "groups": {"1CH": [479, "b43d4d519e89d3e1"], "1KI": [947, "6143cf7efe73acc3"], "1SA": [978, "90d441d45052e78e"], "2CH": [559, "b5b923045bd8ada2"], "2KI": [895, "4b1ab6029642353d"], "2SA": [733, "75c773011d7e37b6"], "AMO": [193, "bde586aafacec2cf"], "DAN": [373, "04b9eb167e6d7a2d"], "DEU": [1196, "ad4f297317fc33b4"], "ECC": [373, "10d75c3613f19d1a"], "EST": [282, "476789547cd649c2"], "EXO": [1360, "1ee5593931233b96"], "EZK": [1943, "9dda75e551276a84"], "EZR": [200, "2dbdfcf29e9c7def"], "GEN": [923, "303c456b15f311b7"], "HAB": [68, "509deb2227b35019"], "HAG": [23, "9662049affff4f0d"], "HOS": [291, "fd788515bcd3d308"], "ISA": [2024, "8fd1e66a1316e4a6"], "JDG": [1182, "b8b8859d6df48118"], "JER": [2493, "ffeef21d8410ba0d"], "JOB": [1182, "18e20e29399f1d28"], "JOL": [63, "06234e5f122a6b82"], "JON": [50, "4af11e292f1e5be4"], "JOS": [1001, "068d8d23a7471a79"], "LAM": [202, "cb8337cafd9f4b02"], "LEV": [948, "d5615d08dcad0325"], "MAL": [46, "c9e0c639f695f479"], "MIC": [135, "d448e439a625babb"], "NAM": [37, "7bdbcc76d01ed139"], "NEH": [323, "3f103f71bc201787"], "NUM": [950, "496c332db08fb61f"], "OBA": [30, "67371e5c098eefe4"], "PRO": [1222, "42f1503654462236"], "PSA": [2601, "3b1e5e41b37991bd"], "RUT": [57, "d3f575014efa9292"], "SNG": [202, "78ee97ba7a084e4c"], "ZEC": [160, "5c02785176e02775"], "ZEP": [41, "bc209852ca0f237c"]}
+  },
+  "loose-note": {
+   "n": 81,
+   "hidden": 0,
+   "labels": {"book": {"0": 5, "11": 2, "12": 1, "13": 4, "24": 41, "26": 25, "3": 1, "4": 1, "9": 1}},
+   "ids": "49c2445f7874f50542eff0a72f8ce7563f5c5ac288f440359a5b1e473124119d",
+   "records": "fc6fa1722c7fa6c5f259ee0ecb645fd5eb89495640b54374c51df907df3f10df",
+   "texts": {},
+   "groups": {"1": [8, "ab8abe60fc78bbaa"], "2": [73, "50e4e3113006eb1b"]}
+  },
+  "note": {
+   "n": 33531,
+   "hidden": 0,
+   "labels": {},
+   "ids": "f1c86495bfa62dce60c60ad5ac04c879a63f1d622c4a25bf3ada8631f2d898fc",
+   "records": "109abcb5d4d10c3bc8b46fb3758a4e77d96f7bc1450564c32a1c48c4772ad71a",
+   "texts": {"english": "335558839db174cbf935158f5b9196c8f9436af43575f36147144c6323ea767a", "latin": "bbc2b0b60d84b205974e32ae90591ae9fece21eb7bbf8e71f43f0e4fafd92075"},
+   "groups": {"1": [16044, "38d26d70a70ee04f"], "2": [17487, "d7c84f452dc22beb"]}
+  },
+  "page": {
+   "n": 27278,
+   "hidden": 0,
+   "labels": {"volume": {"1": 13194, "2": 14084}},
+   "ids": "83abaccf05fb1d890a49af5a525a03ac9c4c5281226d4e2feabe58ec3d068154",
+   "records": "789c59092077739c5bb1ca76b29bc57b957df88d03e624d7d4c96e1dd2704d77",
+   "texts": {"leaf": "508ca684a6580ba61d2e0313e79cc9f098e8301ed7938aba5bf3e16ee4c69b8f", "page": "e0963d69fd97a400c7c7098f8d3c1d4ba45893dba767ff0ee5b6f1ddc3296264"},
+   "groups": {"1CH": [483, "c5b86a7b22d098ec"], "1KI": [969, "8e0336ff5d6d189f"], "1SA": [990, "80e90db87ad004e9"], "2CH": [565, "f3ab7e7d943e2c25"], "2KI": [907, "ef474a0c67a50efc"], "2SA": [740, "bce32ce5a6ceaa47"], "AMO": [195, "91334f0005406d29"], "DAN": [383, "e67c1f7fba8a2cb9"], "DEU": [1212, "bbfee17df9a78d84"], "ECC": [382, "b43cf0231d21df1a"], "EST": [282, "25bf55b9073dce08"], "EXO": [1382, "2495feb98e6b85d1"], "EZK": [1978, "90f8cc98e93dc643"], "EZR": [201, "3fd0e73ae5eeab03"], "GEN": [940, "773eea881606b75e"], "HAB": [73, "e39e6d791b225b47"], "HAG": [23, "5d1f0a0c76741732"], "HOS": [297, "cdeb361c440e630c"], "ISA": [2079, "03521cd0b5eb0615"], "JDG": [1200, "411c3a5c0ac16877"], "JER": [2549, "c6b4ecafe78f20fa"], "JOB": [1207, "b7fefcfd54bd3454"], "JOL": [63, "6061e740fc244951"], "JON": [50, "0b689ee6dfd8f6fa"], "JOS": [1019, "3793ff2f539df850"], "LAM": [207, "b5fe995d0fb4ff7b"], "LEV": [957, "84cc9af08b3d84ee"], "MAL": [47, "1ab6738b7c7da94b"], "MIC": [142, "94e7d30f7830f86c"], "NAM": [37, "8d6cf2296333cc39"], "NEH": [327, "2254119dc1653b1e"], "NUM": [963, "2052401d9e63c112"], "OBA": [30, "059d85aa0d10202a"], "PRO": [1244, "7d1581c836bea5e9"], "PSA": [2689, "792256b679912a80"], "RUT": [57, "6de5262acbf7e583"], "SNG": [204, "ee4b7beb52e8e524"], "ZEC": [163, "e75d3c3babcbbd46"], "ZEP": [42, "1acf125c54641bae"]}
+  },
+  "reading": {
+   "n": 66241,
+   "hidden": 0,
+   "labels": {"aliter": {"0": 65083, "1": 1158}, "bracketed": {"0": 66182, "1": 59}, "edition": {"": 66203, "juxta ed. 1mam": 15, "juxta ed. 2dam": 23}, "kind": {"column": 55455, "lead": 2229, "supplied": 2739, "variant": 5818}, "label": {"*distinct": 105, "*sum": "2281d2bf156ca19d8c5ee90c37c3c519ef213b1e08a7ebbe53bd60d972c1e1ef"}, "named": {"": 65954, "anonymous": 4, "aquila": 131, "hebr": 1, "hebrew": 1, "quinta": 1, "scholion": 1, "septima": 3, "septuagint": 2, "sexta": 4, "symmachus": 81, "the-rest": 3, "theodotion": 55}, "sign": {"": 63502, "÷": 9, "※": 2730}, "status": {"isolated": 1, "unchecked": 66188, "verified": 52}, "together": {"*distinct": 178, "*sum": "641396a516ec9891cf29d8e47a2cf2d00665e828dfbb6aac044ca391d062767c"}, "translator": {"all": 137, "anonymous": 2805, "aquila": 9371, "double-reading": 10, "hebr": 157, "hebrew": 217, "hebrew-text": 18, "josephus": 1, "lucian": 6, "origen": 1, "other-copies": 7325, "quinta": 652, "samaritan": 49, "scholion": 142, "septima": 1, "septuagint": 25192, "sexta": 176, "symmachus": 10288, "syrian": 80, "the-rest": 699, "the-three": 461, "theodotion": 5937, "uncertain": 287, "unlabeled": 2229}},
+   "ids": "ad0b418f7138b9f5b37792acae53cab8944c4424c3eb829d5beef52afeef74ba",
+   "records": "d0b9ba1c25ee6a05eae6d8f52a346b65163a4a95051daa970feac97625dac83d",
+   "texts": {"text": "65ebf9fb5b29e961e4e26ae0a985098144a38a235856c0a44110d5a67c65ce04"},
+   "groups": {"1CH": [1027, "a37a6ad1d23c9027"], "1KI": [2054, "ec7862f3a68a3768"], "1SA": [2499, "312efc6c51047384"], "2CH": [1168, "26691ed63acf9e71"], "2KI": [2204, "641c041e473607fb"], "2SA": [1710, "1f5584a9f58b5c3b"], "AMO": [591, "8005d575ac7312cf"], "DAN": [943, "55fee49fbb6c8785"], "DEU": [2352, "5047d00b476484d4"], "ECC": [999, "07dbeeb2cf988df5"], "EST": [566, "29562183f3457481"], "EXO": [3296, "79c6d04cacbadfc3"], "EZK": [5031, "c429b5ca46a0cb14"], "EZR": [416, "bc5b83e2d283d74d"], "GEN": [2118, "53a03c79920dc1d0"], "HAB": [227, "6a5f43f9e62e75ef"], "HAG": [39, "7211c23e8bb812da"], "HOS": [915, "58a493857b2ff5c0"], "ISA": [5802, "935de3e36c8ca60d"], "JDG": [2795, "c501c693386411cb"], "JER": [6367, "a47df6a0d3463752"], "JOB": [2883, "9455edefedd88443"], "JOL": [174, "66307b5969d4607a"], "JON": [133, "87f3bb522873edf8"], "JOS": [1940, "4abec70f199830ec"], "LAM": [479, "b287430ee6ac525f"], "LEV": [2046, "9a95d57837d70918"], "MAL": [149, "447060c277cb1698"], "MIC": [412, "6b5f849b688b4073"], "NAM": [96, "6669bca8e5108264"], "NEH": [666, "db5c375b24f94653"], "NUM": [1594, "64237af9862c49a1"], "OBA": [97, "977c11a516f5600e"], "PRO": [3519, "6122354f9affc5b0"], "PSA": [7740, "b0c86ebe3ed22f1e"], "RUT": [98, "f4c2db4ab7a9043a"], "SNG": [560, "8fd8ebfbd60a974d"], "ZEC": [438, "0c2c4863ab8dd958"], "ZEP": [98, "e4210ec16263c6bd"]}
+  },
+  "reading-note": {
+   "n": 38735,
+   "hidden": 0,
+   "labels": {},
+   "ids": "bef4f5e9265f30ef2cc281235cb6d2972ed7872bef187bb309d77e13a977b267",
+   "records": "c4cf382a7713360891a3148ae137ad3371c1c3019e6b730471694f65d6e90e03",
+   "texts": {"note": "83c3dc84d969048f03cf1d0e7d5f0775c3a097da8c321f2ac0f6ce519f49d810"},
+   "groups": {"1CH": [530, "74b6d805039af8b6"], "1KI": [1375, "4adb832f5eb6aef2"], "1SA": [1277, "901e8efac03b2247"], "2CH": [592, "5422971a659236ae"], "2KI": [1316, "0b13dd3cd6d493d7"], "2SA": [920, "30243420aada59d8"], "AMO": [301, "64f0afc192831e2f"], "DAN": [464, "38d8e526977d2c46"], "DEU": [1532, "fe9ef8e31b25bd49"], "ECC": [571, "de8e9faca41af55c"], "EST": [283, "2c803f84f0930f1d"], "EXO": [2004, "b562617d3e5d0e31"], "EZK": [2923, "a1d831179a08f792"], "EZR": [205, "2dc75e376162be74"], "GEN": [1214, "be5030c69631d966"], "HAB": [125, "94e660a7e09f9d8e"], "HAG": [22, "eb4db392367ddc4d"], "HOS": [441, "c7d826bdca464320"], "ISA": [3225, "a41a819428b0e64f"], "JDG": [1678, "87472cf79c732e35"], "JER": [3920, "1ac09fad85cc35fb"], "JOB": [1727, "c87c600ca0e2ca85"], "JOL": [90, "a6bb68d3d5b6d3ae"], "JON": [70, "d4a00d3f8af95e81"], "JOS": [1592, "7990364adf8d446f"], "LAM": [275, "9e66360e2ce3467c"], "LEV": [1214, "942b56889c73f091"], "MAL": [92, "90ec2edfd0652517"], "MIC": [218, "5d2fb1d7d00bbbc5"], "NAM": [49, "68272beb2f001c8d"], "NEH": [338, "a55f5f6071c9a84b"], "NUM": [1166, "257a38c7cf089576"], "OBA": [48, "5d9245a89edbf8eb"], "PRO": [2054, "1009b16ccf9b49ae"], "PSA": [4229, "164186b92abc195c"], "RUT": [67, "6eaa2e7304dd9c9f"], "SNG": [309, "82973baffe35c708"], "ZEC": [229, "53e42b70c2c46bde"], "ZEP": [50, "92b23c937d5cb786"]}
+  },
+  "translator": {
+   "n": 24,
+   "hidden": 0,
+   "labels": {"name": {"A second reading in the same source": 1, "All the versions": 1, "Aquila": 1, "Hebr.": 1, "Josephus": 1, "Lucian's edition of the Septuagint": 1, "No name": 1, "Origen": 1, "Other copies of the Septuagint": 1, "Quinta, the fifth version": 1, "Scholion, an old marginal note": 1, "Septima, the seventh version": 1, "Septuagint": 1, "Sexta, the sixth version": 1, "Symmachus": 1, "The Hebrew": 1, "The Hebrew text": 1, "The Samaritan": 1, "The Syrian": 1, "The others": 1, "The three together": 1, "Theodotion": 1, "Uncertain": 1, "Unnamed": 1}},
+   "ids": "bd2f2a8904837ce438fce567989b367cf652f091427df628910d062e88e4b40c",
+   "records": "c0eb1a9afe75e456a0cbc7d3b10a746bf214b44f6a161d5eb991bc3c000f5b33",
+   "texts": {"meaning": "592eb2e7b918232532e63d589a6735047e3c812410887db49d49729f22da0a4e"},
+   "groups": {"all": [1, "de4cfca712a932ed"], "anonymous": [1, "4f3b0689bacdacbf"], "aquila": [1, "5ed71217d84a4c31"], "double-reading": [1, "891ed007a54d3543"], "hebr": [1, "2237d2aebf4e0831"], "hebrew": [1, "c60cf45a506f345c"], "hebrew-text": [1, "a7dfe8c96deed7e4"], "josephus": [1, "c33ce9feffed4262"], "lucian": [1, "ca976edbf2ba9216"], "origen": [1, "e900d9f5ed28a67e"], "other-copies": [1, "32bca746f8b9f0e9"], "quinta": [1, "0988eaa101f9cc09"], "samaritan": [1, "1a4c9eea28a281cf"], "scholion": [1, "82bbaf5de89a2dbd"], "septima": [1, "618c1dfd09b3837b"], "septuagint": [1, "990c702c9d74109c"], "sexta": [1, "d149d6e1556a0f50"], "symmachus": [1, "f7c20a7981239bf5"], "syrian": [1, "c02a4be9f5e692b7"], "the-rest": [1, "7a432d5b3482d068"], "the-three": [1, "696298b7cfcc3ed3"], "theodotion": [1, "fd6ae84f3272f6c8"], "uncertain": [1, "f55ff193e4cb82c7"], "unlabeled": [1, "70e61712bad12c66"]}
+  }
+ },
+ "allowed": {}
+}

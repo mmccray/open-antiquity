@@ -1,0 +1,83 @@
+{
+ "pack": "linked-lev",
+ "channel": "linked",
+ "sources": {},
+ "computed": ["entry", "names", "part", "place", "source", "text", "usual"],
+ "streams": {
+  "cites": {
+   "n": 273,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 273}, "license": {"CC BY 4.0": 273}, "maker": {"linked pipeline (src/commentaries.py)": 273}, "method": {"automatic": 273}, "source": {"sefaria-ibn-ezra-torah": 273}, "sure": {"matched": 273}},
+   "ids": "e6631bb8bcd5966ba13f5a74dde40e00df58eff93bca9829ddf59f146ee1be76",
+   "records": "cc7bf09f2acdbaa7615d1e10907da36bb755f72fa2d14461d11770eb4835846b",
+   "texts": {}
+  },
+  "comments": {
+   "n": 2333,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 2333}, "license": {"CC BY 4.0": 2333}, "maker": {"linked pipeline (src/commentaries.py)": 2333}, "method": {"automatic": 2333}, "source": {"sefaria-ibn-ezra-torah": 2333}, "sure": {"close": 44, "discussed": 38, "exact": 2183, "verse-fallback": 68}},
+   "ids": "11ca6836bc6315a31cb90573fec3d169ff8e95bbeec1e2c90742ec366407f99b",
+   "records": "549480051503841a5a235aa1c32669e6e997693e237f90528e23062a30d08e92",
+   "texts": {}
+  },
+  "left-out": {
+   "n": 381,
+   "hidden": 0,
+   "labels": {"kind": {"comments": 1, "explains": 303, "tag": 77}},
+   "ids": "5deeb1cf63d45818726ed815eacab9a751a7816700219c13568af17fe77de0f8",
+   "records": "99beb31983469deed1adb23a40fd74cc9ee623bf54eea43ae85659f4ab12a89c",
+   "texts": {},
+   "groups": {"l": [304, "12f5cfe7c2fc9fac"], "tag": [77, "86c8e331c049fe41"]}
+  },
+  "passage": {
+   "n": 1023,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 1023}},
+   "ids": "b8499537b09daec47c76765a43c65d56303d65a157f2d0bf364164c4efd7aa18",
+   "records": "f3c1dcd7cc6a9b62b5d60e5f3be4aaf1d7189d97895d5d6378a4cb84f60200d8",
+   "texts": {"parent": "337f91909cdd88177abb1fab0b0647d2065b1a1be056bd5c5d48e55c4ca297fb", "verse": "20c0b307a5b3b303d006694cfbf7489c1a19ba24736c2246ca8181ad765ad6ec", "words": "c74aa576a8d0a69c5c8c5eb3bf52e91409fcdc47915193a350b640b4974391ce"}
+  },
+  "place": {
+   "n": 11947,
+   "hidden": 0,
+   "labels": {},
+   "ids": "cf5066c2a7611bf19a6b6f3a208c65d5518050a04704c31a4010f9f187c9c1a1",
+   "records": "fc66d807e456ba4e72c594676585c0cc641ef536f4e78437ed651650f1a91e9b",
+   "texts": {"place": "4afd68a1d904273b94a557725480884d09c2eb735428253c8965b2a330a8efc8"}
+  },
+  "source": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"license": {"Public Domain": 1}},
+   "ids": "aed30ac9560277edafef36bd2ef6e272e718ab6439f824caee472fbb813d8a01",
+   "records": "79f9f47c9ff63d33996ac4a5d1f3aedd2d39c8da777412580ad29b29c62edd58",
+   "texts": {"author": "2a24203707fafe2a88b4451adde1a5c8578314f153e3dc2898d7dd5b7857d925", "changes": "0c1cb55a10d6bcc668ed9f941950156edccf239636a6e815e9fbc6c790587c5c", "credit": "bad3362198fd0f96d5c10da5ff742139a31efd5e954b7e2f9c1aef2d73bde853", "license_url": "f148e83ecef9117f2946344d6b9d620abe02f25a24b608a83f543ebfdd873579", "title": "13a77e4bcf3dd6ae11720c1f0bfb6c372ab5b96a80a9d43463dcda02b5554a20", "url": "8874d95d60928f3c624b1a343e1521d39eef8bdb0edbace5a0ec2325d31b32f0", "version": "ec1e503ab9226babc43dfe7447b0eafba5fdc3d54131833b8ec7d29e5b443bbc"}
+  },
+  "text": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 1}, "language": {"he": 1}, "license": {"Public Domain": 1}, "source": {"sefaria-ibn-ezra-torah": 1}},
+   "ids": "2f2ee801ab94d8a56e7e35a7ee47cc96a8c805018a94c34d2d47be3e011fad1e",
+   "records": "8006b795472ef98375baf841af45253244f8861bb9e0cf6e746d67462e9bdbc6",
+   "texts": {"title": "40a3aafa674f7817b69b110902f8ce4d26475645eaf98579e7cf08a0c0429995"}
+  },
+  "word": {
+   "n": 11950,
+   "hidden": 0,
+   "labels": {},
+   "ids": "a1bcb295c85cfe036a7adb6b626202d9c0b482c4ebd25fb014b85a201cfec51c",
+   "records": "eb12e6ec832d8802c3bc9d8025902f1e06a7ab9ce9274571bf98b2e588e0818b",
+   "texts": {}
+  }
+ },
+ "allowed": {
+  "linked-tag-on-no-word": {
+   "removed": {"left-out": {"n": 380, "hidden": 0, "labels": {"kind": {"explains": 303, "tag": 77}}, "ids": "19219e19207139cb62b6729498d9b84237b61e921bb2e18cb1cda99d404facd7", "records": "a0b969fa382fe91436c96eb6998efc23c8aff5ecaa32e58caca5333d6942278a", "texts": {}}},
+   "added": {}
+  },
+  "linked-word-not-in-text": {
+   "removed": {"left-out": {"n": 1, "hidden": 0, "labels": {"kind": {"comments": 1}}, "ids": "44cd13b643631e4d0fb8658151f1016519f162d4e46eba86a4bd47e2a72e3421", "records": "f905491f4b16b4da9ae44383a76e78a8d6362dd2aabbbeae3bb126b741d08112", "texts": {}}, "word": {"n": 3, "hidden": 0, "labels": {}, "ids": "80316f58fecd261a23b43bb4311e0eb810565f66edc07c1bfd55e2e29d84cecd", "records": "68237172e7df0926d66454ce4660333d950719b030db8fbb2668eaed55da6bb0", "texts": {}}},
+   "added": {}
+  }
+ }
+}

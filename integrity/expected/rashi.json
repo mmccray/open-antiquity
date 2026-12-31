@@ -1,0 +1,48 @@
+{
+ "pack": "rashi",
+ "channel": "rashi",
+ "sources": {},
+ "computed": [],
+ "streams": {
+  "comment": {
+   "n": 32169,
+   "hidden": 0,
+   "labels": {"edition": {"On Your Way": 5742, "On Your Way -- new": 1133, "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934": 7816, "Sefaria Vocalized Edition": 17478}, "license": {"CC0": 17478, "Public Domain": 14691}},
+   "ids": "bf757c46e6687540b3fbdca2c5c19210b6f29cac2eed637adf409ccaffa01f95",
+   "records": "971c4a01fe707d647a89508ca7055235a242b4ef3e927a55222f3152763ca881",
+   "texts": {"heading": "6109ba0dc45ed7e43879bdb6547df4fc5c56e45b62160b3b5bd6c4453ced9610", "hebrew": "482262b73a1cd014c6ae27ed4c5d6766742bd061293c983bb69138fbc055815c"},
+   "groups": {"0": [2016, "ceb448db9b3b2d77"], "1": [1811, "30ce2a5d37afc8ec"], "10": [503, "0c73aa7d6ee292d0"], "11": [2707, "852104d60b1f0e9c"], "12": [1392, "9eaa521352bf211c"], "13": [1773, "6f5fd2e8270a3b91"], "14": [416, "bf3b9d3ee101c3a3"], "15": [98, "7dbcaca033aed840"], "16": [245, "f02396d78178d65d"], "17": [35, "64897def4c692b5a"], "18": [53, "6f318bc0160eddfe"], "19": [180, "2a576e161734bf21"], "2": [2654, "a724c2e53e17c876"], "20": [118, "838712f9c82b37b5"], "21": [143, "2b883a094fe09431"], "22": [81, "1dcd533392026025"], "23": [49, "87a4c2f07149e33e"], "24": [366, "41ea80a3e672585d"], "25": [86, "b8bd692cf6daea3c"], "26": [2521, "b3b37e5dfdaa0418"], "27": [1168, "ec734c78b97cb3cd"], "28": [1511, "33e792a6ff49d94e"], "29": [383, "a5e380a3d0aa748a"], "3": [2580, "d23b29c4e1f0a459"], "30": [83, "b56ab1af121dbba3"], "31": [228, "8bded5b119c82db8"], "32": [558, "07c9edc96459d1f8"], "33": [147, "e90ddff02b9e1bbb"], "34": [764, "9e255abfb98cc09a"], "35": [434, "c47b7e48661c7453"], "36": [451, "fe116eb6c27f326e"], "37": [624, "9a2f6bf15a3245b6"], "38": [693, "4d949bfeb0b916a2"], "4": [2736, "821d0ac1c8701363"], "5": [362, "4892434561954062"], "6": [458, "c36ae7f58496ac8a"], "7": [639, "9bfca33f44dfe1ea"], "8": [473, "c2970a63c466434a"], "9": [630, "230c09d22747c968"]}
+  },
+  "english": {
+   "n": 8436,
+   "hidden": 0,
+   "labels": {"edition": {"Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934": 7797, "Sefaria Community Translation": 639}, "license": {"CC0": 639, "Public Domain": 7797}},
+   "ids": "af13fb28a64d93a49b4f57657557c5a9250f4e0de5375c982a3fe7f622b43989",
+   "records": "0712adfb3f6b51a65d3fdc4c9b2b1683d6b983931efe5b512e5fbe9a600a267d",
+   "texts": {"english": "70be1a2f6c5c5a6c068160c4b213865433257d76ecb5334add057d7a9fa9dde2"},
+   "groups": {"0": [1997, "036afdd92ec57d1f"], "1": [1811, "5877f850380a4a05"], "10": [34, "c2999bbf855812d5"], "11": [253, "871db066fb6516a2"], "12": [6, "8140045325714b14"], "13": [48, "aaa7d7dc8f747abb"], "14": [7, "0bec416053055ef2"], "15": [2, "34969886d33630bf"], "16": [9, "a46bc07faf4e0628"], "18": [23, "a825f93af78df624"], "2": [1329, "a74ad1c88ff05378"], "20": [1, "407b2d921795193a"], "22": [1, "4a5b531f4b0de55b"], "23": [3, "f1a8ff41ea815edb"], "24": [16, "e9868bd6a1e19917"], "25": [3, "d87ec8be130fa4c3"], "26": [42, "0d4a8b6d0ff765f9"], "27": [4, "790f6c9c023362fe"], "28": [2, "b4b85d8c1f7e187a"], "29": [30, "bac92a29d282ce43"], "3": [1292, "9d78fce0911eee56"], "30": [5, "36dd48da360d44ce"], "31": [35, "1e0cdbb75c23b2e2"], "32": [5, "55c582f615442487"], "33": [11, "5aa10ddffc01e144"], "34": [4, "9e6604a7d172f0ea"], "35": [5, "dc62ea335c041aa4"], "38": [1, "3769857d7f92e925"], "4": [1368, "4ddc79226e64fa14"], "5": [35, "9b7f91a76fabbff7"], "6": [38, "076c45d6ea6f7dff"], "7": [11, "73129d549ee862c4"], "8": [3, "d2a6787f31d7b0d3"], "9": [2, "415348b4c4cf4495"]}
+  }
+ },
+ "allowed": {
+  "rashi-community-copied": {
+   "removed": {"english": {"n": 355, "hidden": 0, "labels": {"edition": {"Sefaria Community Translation": 355}, "license": {"CC0": 355}}, "ids": "20394e7cd42b6f48a3beef4c5c5916f12f0b6ff39e4e016b722ca90809dc6f61", "records": "7b4f0b8790dbd6c6cb72e2b30bfe218bec35a6362a06f164efd34d6f07269c2e", "texts": {"english": "62027a24423f3b18b241c5b4f19c2ddf1c0bd3967bc39ff4d49a984fe989bbb0"}}},
+   "added": {}
+  },
+  "rashi-community-not-the-comment": {
+   "removed": {"english": {"n": 54, "hidden": 0, "labels": {"edition": {"Sefaria Community Translation": 54}, "license": {"CC0": 54}}, "ids": "40c62b28c96089097edd0e00149a4f68e35b42dacb90d623f7afdb6e3efe4446", "records": "bf2c3e4cd37fc4326e9801cdbf979bc1f8f442af744e92a19041cfe3e5d932ed", "texts": {"english": "9fe37d35ec002b0cb8986b08e9a4a79f40921a881ed97480db1ab7ff2e0c074c"}}},
+   "added": {}
+  },
+  "rashi-english-in-step": {
+   "removed": {},
+   "added": {"english": {"n": 1, "hidden": 0, "labels": {"edition": {"Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934": 1}, "license": {"Public Domain": 1}}, "ids": "e905e4786dfafc906ed734a66347e09c2e76839b7c2928b5b4be97e6adefa7e8", "records": "0b5573a240c99036af04d8c90200b8aca834f6c8e92f718dd6643085bee15df3", "texts": {"english": "b42615c75e32b424270a13baf709100f35a96a5bbb297735f31e050fe99cbe32"}}}
+  },
+  "rashi-english-out-of-step": {
+   "removed": {"english": {"n": 2, "hidden": 0, "labels": {"edition": {"Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934": 2}, "license": {"Public Domain": 2}}, "ids": "b5a47cc9f2eacc6a21c421b46d3d033800f0fc49fc604cf95dc4f1b4de4f9d21", "records": "6180f0bc325b225def6db7c3a34dc74a95268e657134535ede8b51581d3b0aeb", "texts": {"english": "205abaf41ba9847b1f42c6087b5daabb5264b94bc7a39608cb6afed4e099e18f"}}},
+   "added": {}
+  },
+  "rashi-held-volumes": {
+   "removed": {"comment": {"n": 3989, "hidden": 0, "labels": {"edition": {"Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934": 3989}, "license": {"Public Domain": 3989}}, "ids": "95ae3f64a3631cc9a1985edfd0d3e2f2f2def8ab5abd02c783277708efb50bad", "records": "078149f4a086e5d9e005a28af496761fd4b5039d39180f019201693e052e7be5", "texts": {"heading": "ea8eb386cb1d8052adb96a15e1e69ebfc35c0233c2b7eb2d154e0fe25c9d4c0a", "hebrew": "ef9ac5f3ac58dea0d115e93b6a93783b9ea992afac3292ba645261eee8ac8fec"}}, "english": {"n": 3989, "hidden": 0, "labels": {"edition": {"Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934": 3989}, "license": {"Public Domain": 3989}}, "ids": "8552fa4db6a0b7f548312b1b0284824b3185e3bd328b24b63daf12e58f05c2a7", "records": "92a047cb8f743be2ad9cdb696f9b700d7e4014e2b0f69e84f0942110e014960e", "texts": {"english": "e97b40e2d3e4d4893a79f2c4a2fd5977767af43d0181e618e3b6892698daf7dc"}}},
+   "added": {}
+  }
+ }
+}

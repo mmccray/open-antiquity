@@ -1,0 +1,62 @@
+{
+ "pack": "linked-num",
+ "sha256": "5e1ed8ee6221c9bce11cfee56da16adff92787dba3706a9d1f758473de910b2d",
+ "streams": {
+  "cites": {
+   "n": 301,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 301}, "license": {"CC BY 4.0": 301}, "maker": {"linked pipeline (src/commentaries.py)": 301}, "method": {"automatic": 301}, "source": {"sefaria-ibn-ezra-torah": 301}, "sure": {"matched": 301}},
+   "ids": "21cac206f755fd4458d0033ecfcf4022b13de030f1a3760bd4069ded2b44cdcc",
+   "records": "0afdfa94fd29afe414bebdb10cf9540c76997b7d8fccc65fd72f63bb3cf6e615",
+   "texts": {}
+  },
+  "comments": {
+   "n": 2388,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 2388}, "license": {"CC BY 4.0": 2388}, "maker": {"linked pipeline (src/commentaries.py)": 2388}, "method": {"automatic": 2388}, "source": {"sefaria-ibn-ezra-torah": 2388}, "sure": {"close": 43, "discussed": 6, "exact": 2301, "verse-fallback": 38}},
+   "ids": "8bb03f0a1343e49290c3a70cd5a5690e01b33dd0b9b97a837d6403fce721b14a",
+   "records": "901923ca4e36c37912b503c960750d2f240a401cb2ae1de29e393bef86aede06",
+   "texts": {}
+  },
+  "passage": {
+   "n": 1111,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 1111}},
+   "ids": "a3d9cac553e695d0b895a78b9917c0d990f88291153a7569cc7905cb7df778bd",
+   "records": "3a9afd54c3c2e3b79fe51999dbbe77e522cc24abf67131b2363307d8d8048e91",
+   "texts": {"parent": "71c5535e48a1a301a5d23b5a42fe548df8c5294b52cfee45e8e98cd42896270d", "verse": "6e00f1d0a7301e0266c85c10e38f4abd31a9436320f6a8762df9b08ba624808d", "words": "4d536b06254a10d573ef261d66eed698a0463fa9f011e0565775e2674fd84cf8"}
+  },
+  "place": {
+   "n": 16413,
+   "hidden": 0,
+   "labels": {},
+   "ids": "96f6253a760ec7e3d066a159e0f73bf67ebbedba7133b704c97aef4cffe585bf",
+   "records": "7ecf200f7b9e0628aab419c503ed6d7a02e2d5a95d534cdf1a04be3f8348fc00",
+   "texts": {"place": "34e89dcade67dd28b0c4e750aceed0e306a60bd80743b258444315fe673e4574"}
+  },
+  "source": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"license": {"Public Domain": 1}},
+   "ids": "aed30ac9560277edafef36bd2ef6e272e718ab6439f824caee472fbb813d8a01",
+   "records": "79f9f47c9ff63d33996ac4a5d1f3aedd2d39c8da777412580ad29b29c62edd58",
+   "texts": {"author": "2a24203707fafe2a88b4451adde1a5c8578314f153e3dc2898d7dd5b7857d925", "changes": "0c1cb55a10d6bcc668ed9f941950156edccf239636a6e815e9fbc6c790587c5c", "credit": "bad3362198fd0f96d5c10da5ff742139a31efd5e954b7e2f9c1aef2d73bde853", "license_url": "f148e83ecef9117f2946344d6b9d620abe02f25a24b608a83f543ebfdd873579", "title": "13a77e4bcf3dd6ae11720c1f0bfb6c372ab5b96a80a9d43463dcda02b5554a20", "url": "8874d95d60928f3c624b1a343e1521d39eef8bdb0edbace5a0ec2325d31b32f0", "version": "ec1e503ab9226babc43dfe7447b0eafba5fdc3d54131833b8ec7d29e5b443bbc"}
+  },
+  "text": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 1}, "language": {"he": 1}, "license": {"Public Domain": 1}, "source": {"sefaria-ibn-ezra-torah": 1}},
+   "ids": "2f2ee801ab94d8a56e7e35a7ee47cc96a8c805018a94c34d2d47be3e011fad1e",
+   "records": "8006b795472ef98375baf841af45253244f8861bb9e0cf6e746d67462e9bdbc6",
+   "texts": {"title": "40a3aafa674f7817b69b110902f8ce4d26475645eaf98579e7cf08a0c0429995"}
+  },
+  "word": {
+   "n": 16413,
+   "hidden": 0,
+   "labels": {},
+   "ids": "6d88a5fafce3c3ad89004973a0cb28f23014836755ee1d98da687df29bbe529d",
+   "records": "a8bc99547c3df96b31bea9b0a8289d2f1db22a94eeda4dc8c9b2a63dec16ffbe",
+   "texts": {}
+  }
+ }
+}
