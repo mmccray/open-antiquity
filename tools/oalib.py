@@ -20,6 +20,7 @@ LICENSE_LABELS = {
     "public domain": "Public-Domain",
     "cc0": "CC0-1.0",
     "cc0 1.0": "CC0-1.0",
+    "odbl 1.0": "ODbL-1.0",  # restricted; here so that old releases can be named
 }
 OPEN_LICENSE = re.compile(r"^(Public-Domain|CC0-1\.0|CC-BY(-SA)?-(1\.0|2\.0|2\.5|3\.0|4\.0))$")
 _CC_LABEL = re.compile(r"^cc[ -]by([ -]sa)?[ -](1\.0|2\.0|2\.5|3\.0|4\.0)$", re.I)

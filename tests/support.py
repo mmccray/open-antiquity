@@ -55,3 +55,8 @@ def apply(root, edit):
         else:
             del at[last]
         path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+import check_licenses  # noqa: E402
+
+# The good fixture has an old release under ODbL, as the real repository has. Tied to its file, like the real one.
+check_licenses.LEGACY_RESTRICTED[("tiles-v1", "old.zip", "7d03f693bccb4da6f0a99aa7c56df1215480948ad7a65f4c2ed7f1c91bd9fa56")] = {"ODbL-1.0"}

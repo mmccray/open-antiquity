@@ -4,6 +4,8 @@
   {
    "tag": "demo-v1",
    "published": "2026-01-01",
+   "title": "demo-v1",
+   "description": "A release for tests.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -35,6 +37,8 @@
   {
    "tag": "models-v1",
    "published": "2026-01-02",
+   "title": "models-v1",
+   "description": "A release for tests.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -66,6 +70,8 @@
   {
    "tag": "tiles-v1",
    "published": "2026-01-03",
+   "title": "tiles-v1",
+   "description": "License correction: ODbL 1.0. © Example Mappers.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",

@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_catalog  # noqa: E402
+import check_licenses  # noqa: E402
 import oalib as oa  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,10 +30,10 @@ ALLOWED_PATHS = [re.compile(p) for p in (
     r"(README|ATTRIBUTION|AGENTS|CLAUDE|REVIEW|CONTRIBUTING)\.md",
     r"LICENSES\.txt|manifest\.(json|tsv)|\.gitignore",
     r"channels/[a-z0-9-]+\.json",
-    r"catalog/(catalog|datasets|facts|releases)\.json",
+    r"catalog/(catalog|datasets|facts|licenses|releases)\.json",
     r"catalog/releases/[a-z0-9-]+/(ATTRIBUTION\.md|LICENSES\.txt|manifest\.(json|tsv))",
     r"docs/[A-Za-z0-9_-]+\.md",
-    r"tools/(build_catalog|oalib|open_antiquity|validate_catalog)\.py",
+    r"tools/(build_catalog|check_licenses|oalib|open_antiquity|validate_catalog)\.py",
     r"tools/hexapla/[a-z_]+\.(py|json|tsv)|tools/hexapla/release/(ATTRIBUTION\.md|LICENSES\.txt)",
     r"tools/english/[a-z_-]+\.(py|json|tsv)|tools/english/release/(bsb|kjv)/(ATTRIBUTION\.md|LICENSES\.txt)",
     r"tools/(import_philo|philo_quotes|scripture_refs|tei_flow)\.py",
@@ -73,6 +74,7 @@ def validate(root, packs=None):
         check_channels(root, lock, excluded, report)
         check_readme(root, lock, report)
         check_catalog(root, lock, described, excluded, report)
+        check_record(root, lock, described, report)
         if packs is not None:
             check_packs(Path(packs), lock, report)
     return sorted(set(found))
@@ -271,6 +273,18 @@ def check_readme(root, lock, report):
     for tag in sorted(lock):
         if not re.search(re.escape(oa.RELEASE_PAGE + tag) + r"(?![\w-])", text):
             report("readme-release-missing", "README.md", "does not link to the release " + tag)
+
+
+# ---------------------------------------------------------------- licenses
+
+def check_record(root, lock, described, report):
+    record = load(root / "catalog/licenses.json", root, report)
+    try:
+        catalog = oa.read_json(root / "catalog/catalog.json")
+    except (OSError, ValueError):
+        return  # check_catalog reports it
+    if record is not None:
+        check_licenses.check(root, record, lock, described, catalog, report)
 
 
 # ---------------------------------------------------------------- catalog

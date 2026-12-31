@@ -41,6 +41,7 @@ The top level holds `schema` (now `1`), `repository`, `datasets` and `excluded`.
 | `licenses` | Every license that applies: `Public-Domain`, `CC0-1.0`, `CC-BY-4.0`, `CC-BY-SA-4.0` |
 | `published_license` | The license label exactly as the release's manifest gives it |
 | `license_note` | Present where `licenses` and `published_license` need explaining |
+| `license_status` | `unclear` where the license of a source is in doubt. `license_note` then says what is affected |
 | `attribution` | A short credit. The full one is in the release's `ATTRIBUTION.md` |
 | `links` | How links were made; see below |
 | `sources` | What the data was made from; see below |
@@ -70,7 +71,7 @@ Each source has `id`, `title`, `by`, `license`, `url`, `version` and `credit`. `
 
 ### Excluded releases
 
-`excluded` lists published releases that the catalog does not offer, with the reason. They stay online for older apps. No channel may point at one.
+`excluded` lists published releases that the catalog does not offer, with the reason. They stay online for older apps. No channel may point at one. One whose label was corrected also has `licenses`, `published_license`, `license_note`, `attribution` and `sources`, as a dataset has.
 
 ## How it is built
 
@@ -78,9 +79,10 @@ Each source has `id`, `title`, `by`, `license`, `url`, `version` and `credit`. `
 
 | File | Holds | Comes from |
 |---|---|---|
-| `catalog/releases.json` | Every published file with its size and SHA-256 | GitHub, by `build_catalog.py fetch` |
+| `catalog/releases.json` | Every published file with its size and SHA-256, and each release's title and description | GitHub, by `build_catalog.py fetch` |
 | `catalog/releases/<tag>/` | Each release's manifests, credits and licenses | The same |
 | `catalog/facts.json` | Link counts, sources and coverage recorded in the packs | The packs, by `build_catalog.py facts` |
+| `catalog/licenses.json` | The license each source states, with the page it was read on and the date | Written by hand |
 | `catalog/datasets.json` | Titles, editions, descriptions and other sources | Written by hand |
 | `catalog/catalog.json` | All of it together | `build_catalog.py build` |
 
@@ -106,6 +108,10 @@ The validator uses no network and gives the same answer every time. `--packs FOL
 | `license-unknown` | No license, or one the catalog does not know |
 | `license-restricted` | A license with limits, such as NonCommercial, NoDerivatives or ODbL |
 | `license-share-alike` | Made with a share-alike source, but not share-alike itself. Links and word positions taken from a share-alike text count |
+| `license-unrecorded` | A release, file or source without an entry in `licenses.json` |
+| `license-mismatch` | A manifest, dataset or channel gives another license than the record |
+| `license-uncorrected` | A published label is wrong, and the release description or the catalog does not correct it |
+| `license-unclear` | A source whose license is in doubt, in a new release, or in an old one that does not say so in the catalog, the channel and REVIEW.md |
 | `credit-missing` | No attribution, source, maker, `ATTRIBUTION.md` or `LICENSES.txt` |
 | `source-unpinned` | A source without a version |
 | `link-method-missing` | It is not said how the links were made |
@@ -120,5 +126,13 @@ The validator uses no network and gives the same answer every time. `--packs FOL
 | `readme-release-missing` | README.md does not link to a release |
 | `catalog-stale` | `catalog.json` must be built again |
 | `duplicate-id`, `missing-field`, `missing-file`, `bad-json` | The catalog's own files are wrong |
+
+### The license record
+
+The validator compares every label with `catalog/licenses.json`: `sources` by id, `works` by the address of the 3D model that ours was made from, `originals` by maker, and `releases` by file. `credit` lists words that both the catalog and the release must give.
+
+A published file is never changed, so a wrong label inside one stays. The record then has `embedded_label` with the wrong label, `embedded_in` with the places, and `correction` with what the release description must say.
+
+Two lists in `tools/check_licenses.py` let existing releases through: `LEGACY_RESTRICTED` for `atlas-levant-v1` (ODbL 1.0 and Copernicus DEM), and `LEGACY_UNCLEAR` for `linked-v1` and `linked-v2` (see REVIEW.md, item 1). Each names one published file by its checksum. Nothing new may be added to them.
 
 The two `private-` checks look for known kinds of file and text. They cannot recognize every private thing, so a person must still read what is added. `tools/hexapla/` is allowed because it holds a compiler and its small tables, not compiled data, and `tools/english/` for the same reason. If a new kind of file belongs here, add it to `ALLOWED_PATHS` in `tools/validate_catalog.py` and say why.

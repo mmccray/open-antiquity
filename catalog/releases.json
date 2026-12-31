@@ -2,101 +2,10 @@
  "schema": 1,
  "releases": [
   {
-   "tag": "atlas-levant-v1",
-   "published": "2026-12-29",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 1874,
-     "sha256": "716336627da661c77109dfc34fc107ab79fe9d1a85d00524930257b09c355c6b"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 2055,
-     "sha256": "4cf138a54b34e1bfb4cc1fd4874ac2f087b5c243fc1f2ba718a933cd65cda81e"
-    },
-    {
-     "name": "levant.zip",
-     "size": 25778249,
-     "sha256": "8f4c0952b111034bef49dbbad136dece9e65c2cb92e615861e92d5e14c281e24"
-    },
-    {
-     "name": "manifest.json",
-     "size": 396,
-     "sha256": "4c73e67291e8255a3507b65e274642034b03add201c2f0ddac8bb624892104bd"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 228,
-     "sha256": "556e8bc53687cd84191577c1e0ed87b196f6c357f81222bed6beb1f1cb5ae36b"
-    }
-   ]
-  },
-  {
-   "tag": "field-guide-v1",
-   "published": "2026-12-29",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 4041,
-     "sha256": "99670211eecacd4115446550b76261b4f823b26565f2f96fe48c508bad6af72e"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 1846,
-     "sha256": "0d6a5bbfc222747e3ff5a0d34039f4466e8576850d15f4bfcbecae248fc88516"
-    },
-    {
-     "name": "field-guide.sqlite.xz",
-     "size": 892956,
-     "sha256": "cdefd92aee8a460cdf1cf7a89d69d6dc0b7e0157018a737fdc3991254f249f34"
-    },
-    {
-     "name": "manifest.json",
-     "size": 488,
-     "sha256": "eede07a0a04f074581172dbd16b6b1fee5f0c6e2735c903a63511d46573454ea"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 320,
-     "sha256": "8bb4513fca93ad8a6d7ea080b6d50c7a241c573967a84921801540cf9079ceda"
-    }
-   ]
-  },
-  {
-   "tag": "linked-v1",
-   "published": "2026-12-29",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 7301,
-     "sha256": "8f99c485fbf842fa08b0ce8f7588647dd7d5c2c72111754263d7bc2dfd985660"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 632,
-     "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
-    },
-    {
-     "name": "linked-jon.sqlite.xz",
-     "size": 503448,
-     "sha256": "5769e1992de37f5d8b08538fa2b1d9b416d60394cba9715439b0aaade8f1d659"
-    },
-    {
-     "name": "manifest.json",
-     "size": 792,
-     "sha256": "6045bfb445da94cf6d01be254407ae82ea58626875ca8204439e061bf7ad2d66"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 302,
-     "sha256": "8ac467106ccbb68e6b734bdeff45f6ac503342cbe5179720896638e270c2473f"
-    }
-   ]
-  },
-  {
    "tag": "models-v1",
    "published": "2026-12-29",
+   "title": "3D models v1",
+   "description": "55 3D models in USDZ format: animals, body parts, landscapes, and objects. Download individual models and verify them with manifest.tsv or manifest.json. Each model keeps its own license; see ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -396,8 +305,43 @@
    ]
   },
   {
+   "tag": "atlas-levant-v1",
+   "published": "2026-12-29",
+   "title": "Atlas: Levant detailed relief v1",
+   "description": "Detailed relief tiles for the Levant, 30.80–33.60 N and 33.03–37.79 E, at 61.4 and 30.7 m per pixel. Superseded by [atlas-levant-v2](https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v2); retained for older apps.\n\n**License correction (December 30, 2026): ODbL 1.0.** This map is distributed under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). © OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL).\n\nAll the river courses are OpenStreetMap data (ODbL 1.0): the Yarmuk directly, and the Jordan, Jabbok, Arnon, Kishon, Besor, Zered and Brook of Egypt by way of [OpenBible.info](https://github.com/openbibleinfo/Bible-Geocoding-Data) (its own data is CC BY 4.0). The release files credit those seven to OpenBible.info alone. The heights and water are from Copernicus DEM GLO-30, under the Copernicus DEM licence. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Made with Natural Earth. See ATTRIBUTION.md and LICENSES.txt for full source notices.\n\nThis correction supersedes the earlier CC BY 4.0 label in `manifest.tsv`, `manifest.json`, `ATTRIBUTION.md`, `LICENSES.txt` and the `ATTRIBUTION.md` inside `levant.zip`, which remain unchanged for compatibility with existing apps. The map files are unchanged. Pass this corrected notice on with the map.",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 1874,
+     "sha256": "716336627da661c77109dfc34fc107ab79fe9d1a85d00524930257b09c355c6b"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 2055,
+     "sha256": "4cf138a54b34e1bfb4cc1fd4874ac2f087b5c243fc1f2ba718a933cd65cda81e"
+    },
+    {
+     "name": "levant.zip",
+     "size": 25778249,
+     "sha256": "8f4c0952b111034bef49dbbad136dece9e65c2cb92e615861e92d5e14c281e24"
+    },
+    {
+     "name": "manifest.json",
+     "size": 396,
+     "sha256": "4c73e67291e8255a3507b65e274642034b03add201c2f0ddac8bb624892104bd"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 228,
+     "sha256": "556e8bc53687cd84191577c1e0ed87b196f6c357f81222bed6beb1f1cb5ae36b"
+    }
+   ]
+  },
+  {
    "tag": "new-testament-v1",
    "published": "2026-12-29",
+   "title": "New Testament texts v1",
+   "description": "Greek (SBLGNT) and Hebrew (Salkinson-Ginsburg) New Testament packs for Miqra. See ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -432,8 +376,76 @@
    ]
   },
   {
+   "tag": "related-passages-v1",
+   "published": "2026-12-29",
+   "title": "Related passages and quotations v1",
+   "description": "Links between related and parallel Bible passages for Miqra. CC BY-SA 4.0. See ATTRIBUTION.md and LICENSES.txt.",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 2588,
+     "sha256": "86c4ad32df2563325dc6edbcc567c126f1a272d093a4a7466c80e0d05d87a4c3"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 1330,
+     "sha256": "7a20c5039e07f7697923a47d99e256cc12cd9f4fdc137ba3ffb0ed2e7d1d28a5"
+    },
+    {
+     "name": "manifest.json",
+     "size": 493,
+     "sha256": "cde53944deaac070be7685e6ddc9f70196c683c8954d5e404826e21ce177b731"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 325,
+     "sha256": "519c22582c8d49a6333eb0d1f0cdde79ec1356d4b1a8ce5a48e65c8442d6646a"
+    },
+    {
+     "name": "related-passages.sqlite.xz",
+     "size": 1916520,
+     "sha256": "5d8a6b49395c4afb6c5228bfb3c29d7fc7b7400905a5e84997b6f232fb2d25f8"
+    }
+   ]
+  },
+  {
+   "tag": "who-is-he-v1",
+   "published": "2026-12-29",
+   "title": "Who is he: subjects and referents v1",
+   "description": "Links from verbs and pronouns to the people or things they refer to, for Miqra.\n\n**License correction (December 30, 2026): CC BY-SA 4.0.** This pack as a whole is distributed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). The table `reader` contains word positions counted in [Miqra according to the Masorah](https://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94) (Hebrew Wikisource contributors, edited by Avi Kadish; CC BY-SA 4.0).\n\nCredits: MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc., CC BY 4.0; Open Scriptures Hebrew Bible, CC BY 4.0; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software, CC BY 4.0. Source data retains its original license.\n\nThis correction supersedes the earlier CC BY 4.0 label in `manifest.tsv`, `manifest.json`, `ATTRIBUTION.md`, `LICENSES.txt` and the key `license` of the table `meta` in the database, which remain unchanged for compatibility with existing apps. The data files are unchanged. Pass this corrected notice on with the data.",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 1955,
+     "sha256": "4b8ba8e60719cbea4b0fe5f94989372e28697824df1cf89abde7d856506b0a6a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 1416,
+     "sha256": "c4d5e76615e27efa8a6a29ee9c877aa464299515bc49115a1c3a3c53ee3b086d"
+    },
+    {
+     "name": "manifest.json",
+     "size": 472,
+     "sha256": "dfb02614535faf5b364f018e5406890e6bb074bebfeb555651f8a1f823fb6661"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 304,
+     "sha256": "a48489f89624f180025895d8ea9bd2d5473cdcb67a07a2e0be536982027264b4"
+    },
+    {
+     "name": "who-is-he.sqlite.xz",
+     "size": 2118140,
+     "sha256": "8b32cb748f570e302f84ecfb0cf0136dd7573d0b2517bbc24ce8df99bd8a762e"
+    }
+   ]
+  },
+  {
    "tag": "rashi-v1",
    "published": "2026-12-29",
+   "title": "Rashi on the Hebrew Bible v1",
+   "description": "Rashi's commentary on the Hebrew Bible and links from comments to the words they discuss. Commentary text: public domain and CC0 1.0. Word links: CC BY-SA 4.0. See ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -468,39 +480,43 @@
    ]
   },
   {
-   "tag": "related-passages-v1",
+   "tag": "field-guide-v1",
    "published": "2026-12-29",
+   "title": "Field guide to animals, plants and objects v1",
+   "description": "Field guide articles on animals, plants and objects in the Bible, based on United Bible Societies handbooks. CC BY-SA 4.0. See ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 2588,
-     "sha256": "86c4ad32df2563325dc6edbcc567c126f1a272d093a4a7466c80e0d05d87a4c3"
+     "size": 4041,
+     "sha256": "99670211eecacd4115446550b76261b4f823b26565f2f96fe48c508bad6af72e"
     },
     {
      "name": "LICENSES.txt",
-     "size": 1330,
-     "sha256": "7a20c5039e07f7697923a47d99e256cc12cd9f4fdc137ba3ffb0ed2e7d1d28a5"
+     "size": 1846,
+     "sha256": "0d6a5bbfc222747e3ff5a0d34039f4466e8576850d15f4bfcbecae248fc88516"
+    },
+    {
+     "name": "field-guide.sqlite.xz",
+     "size": 892956,
+     "sha256": "cdefd92aee8a460cdf1cf7a89d69d6dc0b7e0157018a737fdc3991254f249f34"
     },
     {
      "name": "manifest.json",
-     "size": 493,
-     "sha256": "cde53944deaac070be7685e6ddc9f70196c683c8954d5e404826e21ce177b731"
+     "size": 488,
+     "sha256": "eede07a0a04f074581172dbd16b6b1fee5f0c6e2735c903a63511d46573454ea"
     },
     {
      "name": "manifest.tsv",
-     "size": 325,
-     "sha256": "519c22582c8d49a6333eb0d1f0cdde79ec1356d4b1a8ce5a48e65c8442d6646a"
-    },
-    {
-     "name": "related-passages.sqlite.xz",
-     "size": 1916520,
-     "sha256": "5d8a6b49395c4afb6c5228bfb3c29d7fc7b7400905a5e84997b6f232fb2d25f8"
+     "size": 320,
+     "sha256": "8bb4513fca93ad8a6d7ea080b6d50c7a241c573967a84921801540cf9079ceda"
     }
    ]
   },
   {
    "tag": "textual-notes-v1",
    "published": "2026-12-29",
+   "title": "Notes on difficult readings v1",
+   "description": "Alternative readings and confidence ratings from the preliminary and interim report of the UBS Hebrew Old Testament Text Project. CC BY-SA 4.0. See ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -530,200 +546,43 @@
    ]
   },
   {
-   "tag": "who-is-he-v1",
+   "tag": "linked-v1",
    "published": "2026-12-29",
+   "title": "Word studies: linked data v1",
+   "description": "Linked word studies for Jonah: ancient versions, dictionary entries, Hebrew commentaries, translation notes, and grammar. CC BY-SA 4.0; each source keeps its own open license. Some links were generated automatically or by AI and are marked as such. See ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 1955,
-     "sha256": "4b8ba8e60719cbea4b0fe5f94989372e28697824df1cf89abde7d856506b0a6a"
+     "size": 7301,
+     "sha256": "8f99c485fbf842fa08b0ce8f7588647dd7d5c2c72111754263d7bc2dfd985660"
     },
     {
      "name": "LICENSES.txt",
-     "size": 1416,
-     "sha256": "c4d5e76615e27efa8a6a29ee9c877aa464299515bc49115a1c3a3c53ee3b086d"
+     "size": 632,
+     "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
+    },
+    {
+     "name": "linked-jon.sqlite.xz",
+     "size": 503448,
+     "sha256": "5769e1992de37f5d8b08538fa2b1d9b416d60394cba9715439b0aaade8f1d659"
     },
     {
      "name": "manifest.json",
-     "size": 472,
-     "sha256": "dfb02614535faf5b364f018e5406890e6bb074bebfeb555651f8a1f823fb6661"
+     "size": 792,
+     "sha256": "6045bfb445da94cf6d01be254407ae82ea58626875ca8204439e061bf7ad2d66"
     },
     {
      "name": "manifest.tsv",
-     "size": 304,
-     "sha256": "a48489f89624f180025895d8ea9bd2d5473cdcb67a07a2e0be536982027264b4"
-    },
-    {
-     "name": "who-is-he.sqlite.xz",
-     "size": 2118140,
-     "sha256": "8b32cb748f570e302f84ecfb0cf0136dd7573d0b2517bbc24ce8df99bd8a762e"
-    }
-   ]
-  },
-  {
-   "tag": "linked-greek-v1",
-   "published": "2026-12-30",
-   "assets": [
-    {
-     "name": "ATTRIBUTION.md",
-     "size": 4825,
-     "sha256": "94597730d005e7cc6543a894cb928a5d19f483f55a3489c00e52e5d0d122b64a"
-    },
-    {
-     "name": "LICENSES.txt",
-     "size": 547,
-     "sha256": "019cb95756a8d9bab817c95a210cba4d43f47cf305ddef3e91491170eaf8e0ab"
-    },
-    {
-     "name": "linked-1co.sqlite.xz",
-     "size": 864808,
-     "sha256": "7c68c4d0280a2940d1baf93960e437d38d1e9831e6e46979ae076daa4fd59acd"
-    },
-    {
-     "name": "linked-1jn.sqlite.xz",
-     "size": 364492,
-     "sha256": "400b0e69d38ef40b4e34574533ff2b35784a833bcd329736cc619827b6cda45e"
-    },
-    {
-     "name": "linked-1pe.sqlite.xz",
-     "size": 373784,
-     "sha256": "55ae44c0e73e0e8abc68b91edc9a75f154739bba67104c6548704821513f0dbf"
-    },
-    {
-     "name": "linked-1th.sqlite.xz",
-     "size": 375436,
-     "sha256": "5e35665a59c9d60b68f9f03977c637a6f53199fd3b33e22dc2fecd1b26763436"
-    },
-    {
-     "name": "linked-1ti.sqlite.xz",
-     "size": 403628,
-     "sha256": "033bb79344d44bdef5f21ea843d15631ba3b14ccc6b318c98bed826d08a296db"
-    },
-    {
-     "name": "linked-2co.sqlite.xz",
-     "size": 627452,
-     "sha256": "a6aa0475469d3c4661198841cdb544c0d0eb6243d53d5051e4869322a3f244ab"
-    },
-    {
-     "name": "linked-2jn.sqlite.xz",
-     "size": 190908,
-     "sha256": "a5b28adf3659ed03a22d264c306bc4a25d318e7394bf207ec4ccdb494abb29e6"
-    },
-    {
-     "name": "linked-2pe.sqlite.xz",
-     "size": 342908,
-     "sha256": "234325f67b16deeaed35c0f80b19ebe06b5baa76695aec542c677864bb75a36d"
-    },
-    {
-     "name": "linked-2th.sqlite.xz",
-     "size": 270696,
-     "sha256": "088adc299c772cf004a1db6bacc08ab3cf162c8a6f0bf1011c06f54c2fa9ef94"
-    },
-    {
-     "name": "linked-2ti.sqlite.xz",
-     "size": 357760,
-     "sha256": "1d1ed2cbc54da4ccdc254047179cb3a7e9ce38c1a176e776b2f5f32c0a1f91ec"
-    },
-    {
-     "name": "linked-3jn.sqlite.xz",
-     "size": 182164,
-     "sha256": "207f4863838b22d955162782c864c05cbab3ab0d4d2198c22844ed286011fb33"
-    },
-    {
-     "name": "linked-act.sqlite.xz",
-     "size": 1145612,
-     "sha256": "bc554bde1a8a198eae7424d78d7dfe176e2555e80dcbe6eb522a55836b8226a6"
-    },
-    {
-     "name": "linked-col.sqlite.xz",
-     "size": 398852,
-     "sha256": "8504cfd5118a5e916d1c36074e1b9757e5958a5ceb3201fb5ad1a92a4e5c69dc"
-    },
-    {
-     "name": "linked-eph.sqlite.xz",
-     "size": 362228,
-     "sha256": "348e848617aa39e098701db1475e7db2ecd97b5a3ef0d645507d0f8d5f11f228"
-    },
-    {
-     "name": "linked-gal.sqlite.xz",
-     "size": 439340,
-     "sha256": "c9786143c35e8a1948d1681c08d35bf00148bbb220f644e56e3c1dc877c1bcf4"
-    },
-    {
-     "name": "linked-heb.sqlite.xz",
-     "size": 718684,
-     "sha256": "061be4987951383b0130867864dce3a2caf873ab72dba2624d9c64439a29f3f8"
-    },
-    {
-     "name": "linked-jas.sqlite.xz",
-     "size": 402064,
-     "sha256": "1a799423f80a948d34f5cde645ed45607c739cc9d1a5dacda10e96860e7ae8a7"
-    },
-    {
-     "name": "linked-jhn.sqlite.xz",
-     "size": 932224,
-     "sha256": "004326e361e60e45066fd6286714ac6106563457f658ec1475816f221912a494"
-    },
-    {
-     "name": "linked-jud.sqlite.xz",
-     "size": 239788,
-     "sha256": "f0339f687457a76a56f94adfa444069ee911de525f2290c7a76cb69960a76615"
-    },
-    {
-     "name": "linked-luk.sqlite.xz",
-     "size": 1296532,
-     "sha256": "7539aa0c446630401435c279019fe4fa8a6cde162e5d2efe93cef7fcc6859526"
-    },
-    {
-     "name": "linked-mat.sqlite.xz",
-     "size": 1342128,
-     "sha256": "1d9185169bf372bfed909aa57b8d470731b387157a8929f7fd5d6bd702ec2f4f"
-    },
-    {
-     "name": "linked-mrk.sqlite.xz",
-     "size": 989284,
-     "sha256": "5425f091d7016a0f0493069e2b6d16bdf7417a2a42f6ed76f9f4a4f7d7bc1c44"
-    },
-    {
-     "name": "linked-phm.sqlite.xz",
-     "size": 199964,
-     "sha256": "638b243dd2077642ec9fceff9ff01d4ac71b738d894f7920534dcc214a1c6806"
-    },
-    {
-     "name": "linked-php.sqlite.xz",
-     "size": 350184,
-     "sha256": "aaf1f8f792f4a31ce335317d2cd4da442f7910be953d5187dba5aa87b7f62269"
-    },
-    {
-     "name": "linked-rev.sqlite.xz",
-     "size": 684120,
-     "sha256": "cd82867974ede4b8487c3f85c81b0a9c91acbb4c8513bc1db15cb14fcabb70b2"
-    },
-    {
-     "name": "linked-rom.sqlite.xz",
-     "size": 764276,
-     "sha256": "4c9d0ea4398bf099d951c0d9dfc82de0cf4da95b4b509a38ba281cbe6e1418f3"
-    },
-    {
-     "name": "linked-tit.sqlite.xz",
-     "size": 243652,
-     "sha256": "46e403990e234f89a17c27f2d5411141550a19322643e81040dbe9d5201ecf59"
-    },
-    {
-     "name": "manifest.json",
-     "size": 12029,
-     "sha256": "cfb299479e85d85d3c1b55e10d4d9b995136117bba5eed3d4513e4bb6dff164d"
-    },
-    {
-     "name": "manifest.tsv",
-     "size": 6495,
-     "sha256": "1e6cc4f9b6e6aef757e4f8177aff0625793d31b3393000cc10807571fa7936f5"
+     "size": 302,
+     "sha256": "8ac467106ccbb68e6b734bdeff45f6ac503342cbe5179720896638e270c2473f"
     }
    ]
   },
   {
    "tag": "linked-v2",
    "published": "2026-12-30",
+   "title": "Word studies: linked data v2",
+   "description": "Linked word studies for all 39 books of the Hebrew Bible, with the layers available for each book: ancient versions, dictionary entries, Hebrew commentaries, translation notes, and grammar. CC BY-SA 4.0; each source keeps its own open license. Some links were generated automatically or by AI and are marked as such. See ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -945,6 +804,8 @@
   {
    "tag": "models-v2",
    "published": "2026-12-30",
+   "title": "3D models v2",
+   "description": "281 3D models in USDZ format: animals, body parts, landscapes, buildings, and objects. Download individual models and verify them with manifest.tsv or manifest.json. Models are licensed CC BY 4.0 or CC0 1.0; see ATTRIBUTION.md and LICENSES.txt.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -2374,8 +2235,173 @@
    ]
   },
   {
+   "tag": "linked-greek-v1",
+   "published": "2026-12-30",
+   "title": "Word studies: Greek New Testament v1",
+   "description": "Word studies for all 27 books of the Greek New Testament. Licensed CC BY-SA 4.0 as a whole; individual sources and their licenses are listed in ATTRIBUTION.md and LICENSES.txt.",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 4825,
+     "sha256": "94597730d005e7cc6543a894cb928a5d19f483f55a3489c00e52e5d0d122b64a"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 547,
+     "sha256": "019cb95756a8d9bab817c95a210cba4d43f47cf305ddef3e91491170eaf8e0ab"
+    },
+    {
+     "name": "linked-1co.sqlite.xz",
+     "size": 864808,
+     "sha256": "7c68c4d0280a2940d1baf93960e437d38d1e9831e6e46979ae076daa4fd59acd"
+    },
+    {
+     "name": "linked-1jn.sqlite.xz",
+     "size": 364492,
+     "sha256": "400b0e69d38ef40b4e34574533ff2b35784a833bcd329736cc619827b6cda45e"
+    },
+    {
+     "name": "linked-1pe.sqlite.xz",
+     "size": 373784,
+     "sha256": "55ae44c0e73e0e8abc68b91edc9a75f154739bba67104c6548704821513f0dbf"
+    },
+    {
+     "name": "linked-1th.sqlite.xz",
+     "size": 375436,
+     "sha256": "5e35665a59c9d60b68f9f03977c637a6f53199fd3b33e22dc2fecd1b26763436"
+    },
+    {
+     "name": "linked-1ti.sqlite.xz",
+     "size": 403628,
+     "sha256": "033bb79344d44bdef5f21ea843d15631ba3b14ccc6b318c98bed826d08a296db"
+    },
+    {
+     "name": "linked-2co.sqlite.xz",
+     "size": 627452,
+     "sha256": "a6aa0475469d3c4661198841cdb544c0d0eb6243d53d5051e4869322a3f244ab"
+    },
+    {
+     "name": "linked-2jn.sqlite.xz",
+     "size": 190908,
+     "sha256": "a5b28adf3659ed03a22d264c306bc4a25d318e7394bf207ec4ccdb494abb29e6"
+    },
+    {
+     "name": "linked-2pe.sqlite.xz",
+     "size": 342908,
+     "sha256": "234325f67b16deeaed35c0f80b19ebe06b5baa76695aec542c677864bb75a36d"
+    },
+    {
+     "name": "linked-2th.sqlite.xz",
+     "size": 270696,
+     "sha256": "088adc299c772cf004a1db6bacc08ab3cf162c8a6f0bf1011c06f54c2fa9ef94"
+    },
+    {
+     "name": "linked-2ti.sqlite.xz",
+     "size": 357760,
+     "sha256": "1d1ed2cbc54da4ccdc254047179cb3a7e9ce38c1a176e776b2f5f32c0a1f91ec"
+    },
+    {
+     "name": "linked-3jn.sqlite.xz",
+     "size": 182164,
+     "sha256": "207f4863838b22d955162782c864c05cbab3ab0d4d2198c22844ed286011fb33"
+    },
+    {
+     "name": "linked-act.sqlite.xz",
+     "size": 1145612,
+     "sha256": "bc554bde1a8a198eae7424d78d7dfe176e2555e80dcbe6eb522a55836b8226a6"
+    },
+    {
+     "name": "linked-col.sqlite.xz",
+     "size": 398852,
+     "sha256": "8504cfd5118a5e916d1c36074e1b9757e5958a5ceb3201fb5ad1a92a4e5c69dc"
+    },
+    {
+     "name": "linked-eph.sqlite.xz",
+     "size": 362228,
+     "sha256": "348e848617aa39e098701db1475e7db2ecd97b5a3ef0d645507d0f8d5f11f228"
+    },
+    {
+     "name": "linked-gal.sqlite.xz",
+     "size": 439340,
+     "sha256": "c9786143c35e8a1948d1681c08d35bf00148bbb220f644e56e3c1dc877c1bcf4"
+    },
+    {
+     "name": "linked-heb.sqlite.xz",
+     "size": 718684,
+     "sha256": "061be4987951383b0130867864dce3a2caf873ab72dba2624d9c64439a29f3f8"
+    },
+    {
+     "name": "linked-jas.sqlite.xz",
+     "size": 402064,
+     "sha256": "1a799423f80a948d34f5cde645ed45607c739cc9d1a5dacda10e96860e7ae8a7"
+    },
+    {
+     "name": "linked-jhn.sqlite.xz",
+     "size": 932224,
+     "sha256": "004326e361e60e45066fd6286714ac6106563457f658ec1475816f221912a494"
+    },
+    {
+     "name": "linked-jud.sqlite.xz",
+     "size": 239788,
+     "sha256": "f0339f687457a76a56f94adfa444069ee911de525f2290c7a76cb69960a76615"
+    },
+    {
+     "name": "linked-luk.sqlite.xz",
+     "size": 1296532,
+     "sha256": "7539aa0c446630401435c279019fe4fa8a6cde162e5d2efe93cef7fcc6859526"
+    },
+    {
+     "name": "linked-mat.sqlite.xz",
+     "size": 1342128,
+     "sha256": "1d9185169bf372bfed909aa57b8d470731b387157a8929f7fd5d6bd702ec2f4f"
+    },
+    {
+     "name": "linked-mrk.sqlite.xz",
+     "size": 989284,
+     "sha256": "5425f091d7016a0f0493069e2b6d16bdf7417a2a42f6ed76f9f4a4f7d7bc1c44"
+    },
+    {
+     "name": "linked-phm.sqlite.xz",
+     "size": 199964,
+     "sha256": "638b243dd2077642ec9fceff9ff01d4ac71b738d894f7920534dcc214a1c6806"
+    },
+    {
+     "name": "linked-php.sqlite.xz",
+     "size": 350184,
+     "sha256": "aaf1f8f792f4a31ce335317d2cd4da442f7910be953d5187dba5aa87b7f62269"
+    },
+    {
+     "name": "linked-rev.sqlite.xz",
+     "size": 684120,
+     "sha256": "cd82867974ede4b8487c3f85c81b0a9c91acbb4c8513bc1db15cb14fcabb70b2"
+    },
+    {
+     "name": "linked-rom.sqlite.xz",
+     "size": 764276,
+     "sha256": "4c9d0ea4398bf099d951c0d9dfc82de0cf4da95b4b509a38ba281cbe6e1418f3"
+    },
+    {
+     "name": "linked-tit.sqlite.xz",
+     "size": 243652,
+     "sha256": "46e403990e234f89a17c27f2d5411141550a19322643e81040dbe9d5201ecf59"
+    },
+    {
+     "name": "manifest.json",
+     "size": 12029,
+     "sha256": "cfb299479e85d85d3c1b55e10d4d9b995136117bba5eed3d4513e4bb6dff164d"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 6495,
+     "sha256": "1e6cc4f9b6e6aef757e4f8177aff0625793d31b3393000cc10807571fa7936f5"
+    }
+   ]
+  },
+  {
    "tag": "atlas-levant-v2",
    "published": "2026-12-31",
+   "title": "Atlas: Levant detailed relief v2",
+   "description": "# Atlas Packs Attribution\n\nRelief tiles of the lands of the Bible, without names or marks, for Miqra's atlas.\nBaked by Miqra's `scripts/bake_land.py`. The tiles as published here are under\nCC BY 4.0. All they are made from is in the public domain; none of the sources'\nmakers endorses this project or the changes made.\n\n## Levant (`levant.zip`)\n\n30.80 to 33.60 N, 33.03 to 37.79 E, at 61.4 and 30.7 metres to a pixel.\n\n| Source | Licence | Changes |\n|---|---|---|\n| [NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS](https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003) | [Public domain](https://data.usgs.gov/datacatalog/data/USGS:EROS5e83a3ee1af480c5) | Smoothed lightly, shaded and coloured by height |\n| [Natural Earth 1:10m, version 5.1.2](https://www.naturalearthdata.com/) | [Public domain](https://www.naturalearthdata.com/about/terms-of-use/) | Shores smoothed; rivers cut to the stretch that bears the name, smoothed and drawn as tapering lines |\n\nThe heights are SRTM's: 17 tiles, N30 to N33 by E033 to E037. NASA filled the few gaps in\nthe radar's own heights (about 0.1% here) from other elevation models before it published\nversion 3. The sea, the lakes and the rivers (Jordan, Yarmuk, Jabbok, Arnon) are Natural\nEarth's. The Kishon, the Besor, the Zered and the Brook of Egypt are not in Natural Earth,\nand are not drawn.\n\n`build.json` in the ZIP lists every file the tiles were made from, with its address and\nSHA-256.\n\nMade with Natural Earth.\n",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -2405,39 +2431,43 @@
    ]
   },
   {
-   "tag": "bsb-v1",
+   "tag": "parallels-v1",
    "published": "2026-12-31",
+   "title": "Parallel passages of the Hebrew Bible",
+   "description": "Passages that stand twice in the Hebrew Bible, joined word by word, with their differences. CC BY-SA 4.0; see ATTRIBUTION.md. A program and an AI made the links; no person has checked them.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 2191,
-     "sha256": "95beed3c5f929c1929aef900dd7d653bfd03cb614d9a5d4b41b25447e651b97a"
+     "size": 4978,
+     "sha256": "8ec1450b5ae37c6de9579469377d0a97a8ca3e37b373b8901370620d17db5f0a"
     },
     {
      "name": "LICENSES.txt",
-     "size": 1592,
-     "sha256": "388119444308cce9149dd40bd96af80e9e971dc6c786316827a17a82dc911518"
-    },
-    {
-     "name": "bsb.sqlite.xz",
-     "size": 11278140,
-     "sha256": "f28e13fa4715802f916f64623181e25bc513f9044e3856844716e16ff8f40629"
+     "size": 523,
+     "sha256": "55ae713b0cd1edca9ea6a13b1649686ec287bb4f95dfd1a2a78e229beb097135"
     },
     {
      "name": "manifest.json",
-     "size": 466,
-     "sha256": "6c81af5e89b736ad01708d2e58e65edd7afd90f75dd6a12175de87aec7c37c65"
+     "size": 815,
+     "sha256": "29c0034cf4add45005c2735e145f45b22e1176e2d60608560e78f321c7569ee6"
     },
     {
      "name": "manifest.tsv",
-     "size": 298,
-     "sha256": "4c8c9b4aaa643361f7c26e4dd0fbf7b6b971b4f70fe8f66bb670bafede799966"
+     "size": 335,
+     "sha256": "8707cafd6989690d3aa27ead3fb227b80c8243e4b60af78a96d1d021eca793b5"
+    },
+    {
+     "name": "parallel-passages.sqlite.xz",
+     "size": 2913148,
+     "sha256": "be5ea95d35342d12e101840c3a346fb3a3b3bbbc9cd4c58cd2b04bfebbe8ef1a"
     }
    ]
   },
   {
    "tag": "hexapla-v1",
    "published": "2026-12-31",
+   "title": "Field's Hexapla",
+   "description": "What survives of the Greek translations of Aquila, Symmachus, Theodotion and others, from Frederick Field's edition of 1875. CC BY 4.0; see ATTRIBUTION.md. The transcription is not fully proofread.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -2467,39 +2497,43 @@
    ]
   },
   {
-   "tag": "kjv-v1",
+   "tag": "philo-v1",
    "published": "2026-12-31",
+   "title": "Philo of Alexandria: Greek works",
+   "description": "Philo's 31 Greek works from First1KGreek, with the Bible verses they cite. CC BY-SA 4.0; see ATTRIBUTION.md.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 2266,
-     "sha256": "1136488b9482349d788f1f0c7a1ea847fea59d4779f055121eb8fe17bd33664c"
+     "size": 15335,
+     "sha256": "5efbfbc773afd9b9b5437a701bf0a792b4f7d068695e2a78d1f556df69c8ce7f"
     },
     {
      "name": "LICENSES.txt",
-     "size": 1475,
-     "sha256": "5da12cee8f5d6e257fda05e0182da64851e398605911b12faae870c3406d1a56"
-    },
-    {
-     "name": "kjv.sqlite.xz",
-     "size": 2380776,
-     "sha256": "160b933df56318bee7f4a5257857c1cb8e0ba5d6bdbc1e04ee6ff6273b48676f"
+     "size": 469,
+     "sha256": "44d540edf1a7954904bbc9052c816532d7c308dc8e667f0fde6f36bdf56599b0"
     },
     {
      "name": "manifest.json",
-     "size": 462,
-     "sha256": "27c0b5e5094d9420d656359675eda2a11dba981a64ae081ad7be63af4d7f4e1e"
+     "size": 461,
+     "sha256": "f4f0eb83f908d5baf71db974f0074a6a532e77cd646db3414b187ed4eb9e2991"
     },
     {
      "name": "manifest.tsv",
-     "size": 294,
-     "sha256": "c499b094aef7b33bfeab6b8cfcdb2040b95f6350a5d4bfef4907b3413469fa88"
+     "size": 293,
+     "sha256": "bcfc1464960dd9d464de69a6c1c7e37f66eb81f3154b1e936520c229168bb01c"
+    },
+    {
+     "name": "philo.sqlite.xz",
+     "size": 1171148,
+     "sha256": "4d53fa2e7ac6525bf96b85855dfe29741c456d8f21deb274e7b1f1d21be51b85"
     }
    ]
   },
   {
    "tag": "models-v3",
    "published": "2026-12-31",
+   "title": "3D models v3",
+   "description": "270 3D models in USDZ format, each approved by a person. Licensed CC BY 4.0 or CC0 1.0; see ATTRIBUTION.md and LICENSES.txt. It replaces models-v1 and models-v2, some of whose models were rejected.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
@@ -3874,64 +3908,68 @@
    ]
   },
   {
-   "tag": "parallels-v1",
+   "tag": "bsb-v1",
    "published": "2026-12-31",
+   "title": "Berean Standard Bible",
+   "description": "The Berean Standard Bible, Old and New Testaments, with the Hebrew, Aramaic or Greek word behind each piece of the English. The text and the translation tables are in the public domain. The places of its verses and words in Hebrew and Greek verse numbers are CC BY-SA 4.0; a program found them and no person has checked them. See ATTRIBUTION.md.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 4978,
-     "sha256": "8ec1450b5ae37c6de9579469377d0a97a8ca3e37b373b8901370620d17db5f0a"
+     "size": 2191,
+     "sha256": "95beed3c5f929c1929aef900dd7d653bfd03cb614d9a5d4b41b25447e651b97a"
     },
     {
      "name": "LICENSES.txt",
-     "size": 523,
-     "sha256": "55ae713b0cd1edca9ea6a13b1649686ec287bb4f95dfd1a2a78e229beb097135"
+     "size": 1592,
+     "sha256": "388119444308cce9149dd40bd96af80e9e971dc6c786316827a17a82dc911518"
+    },
+    {
+     "name": "bsb.sqlite.xz",
+     "size": 11278140,
+     "sha256": "f28e13fa4715802f916f64623181e25bc513f9044e3856844716e16ff8f40629"
     },
     {
      "name": "manifest.json",
-     "size": 815,
-     "sha256": "29c0034cf4add45005c2735e145f45b22e1176e2d60608560e78f321c7569ee6"
+     "size": 466,
+     "sha256": "6c81af5e89b736ad01708d2e58e65edd7afd90f75dd6a12175de87aec7c37c65"
     },
     {
      "name": "manifest.tsv",
-     "size": 335,
-     "sha256": "8707cafd6989690d3aa27ead3fb227b80c8243e4b60af78a96d1d021eca793b5"
-    },
-    {
-     "name": "parallel-passages.sqlite.xz",
-     "size": 2913148,
-     "sha256": "be5ea95d35342d12e101840c3a346fb3a3b3bbbc9cd4c58cd2b04bfebbe8ef1a"
+     "size": 298,
+     "sha256": "4c8c9b4aaa643361f7c26e4dd0fbf7b6b971b4f70fe8f66bb670bafede799966"
     }
    ]
   },
   {
-   "tag": "philo-v1",
+   "tag": "kjv-v1",
    "published": "2026-12-31",
+   "title": "King James Version",
+   "description": "The King James Version, Old and New Testaments, in the standardized text of 1769, from eBible.org. The text is in the public domain; in the United Kingdom, printing it needs permission from the Crown. The places of its verses in Hebrew and Greek verse numbers are CC BY-SA 4.0; a program and an AI found them and no person has checked them. See ATTRIBUTION.md.",
    "assets": [
     {
      "name": "ATTRIBUTION.md",
-     "size": 15335,
-     "sha256": "5efbfbc773afd9b9b5437a701bf0a792b4f7d068695e2a78d1f556df69c8ce7f"
+     "size": 2266,
+     "sha256": "1136488b9482349d788f1f0c7a1ea847fea59d4779f055121eb8fe17bd33664c"
     },
     {
      "name": "LICENSES.txt",
-     "size": 469,
-     "sha256": "44d540edf1a7954904bbc9052c816532d7c308dc8e667f0fde6f36bdf56599b0"
+     "size": 1475,
+     "sha256": "5da12cee8f5d6e257fda05e0182da64851e398605911b12faae870c3406d1a56"
+    },
+    {
+     "name": "kjv.sqlite.xz",
+     "size": 2380776,
+     "sha256": "160b933df56318bee7f4a5257857c1cb8e0ba5d6bdbc1e04ee6ff6273b48676f"
     },
     {
      "name": "manifest.json",
-     "size": 461,
-     "sha256": "f4f0eb83f908d5baf71db974f0074a6a532e77cd646db3414b187ed4eb9e2991"
+     "size": 462,
+     "sha256": "27c0b5e5094d9420d656359675eda2a11dba981a64ae081ad7be63af4d7f4e1e"
     },
     {
      "name": "manifest.tsv",
-     "size": 293,
-     "sha256": "bcfc1464960dd9d464de69a6c1c7e37f66eb81f3154b1e936520c229168bb01c"
-    },
-    {
-     "name": "philo.sqlite.xz",
-     "size": 1171148,
-     "sha256": "4d53fa2e7ac6525bf96b85855dfe29741c456d8f21deb274e7b1f1d21be51b85"
+     "size": 294,
+     "sha256": "c499b094aef7b33bfeab6b8cfcdb2040b95f6350a5d4bfef4907b3413469fa88"
     }
    ]
   },

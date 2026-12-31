@@ -5,5 +5,8 @@
   "base_url": "https://github.com/mmccray/open-antiquity/releases/download/models-v1",
   "manifest": "manifest.tsv",
   "manifest_size": 233,
-  "manifest_sha256": "8e9b34b5781d21cbaa3928bd832ff749a71460351081eea8e126bfc4f3cad55c"
+  "manifest_sha256": "8e9b34b5781d21cbaa3928bd832ff749a71460351081eea8e126bfc4f3cad55c",
+  "licenses": [
+    "CC-BY-4.0"
+  ]
 }

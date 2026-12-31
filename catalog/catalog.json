@@ -9075,7 +9075,7 @@
      "title": "Hebrew New Testament as an Alignment Source",
      "by": "bcv-commons",
      "license": "CC-BY-4.0",
-     "url": "https://github.com/bcv-commons/hebrew-nt-source",
+     "url": "https://huggingface.co/datasets/bcv-commons/hebrew-nt-source",
      "version": "v0.7",
      "credit": "Hebrew New Testament as an Alignment Source v0.7, bcv-commons, CC BY 4.0",
      "role": "Strong's numbers"
@@ -9270,7 +9270,7 @@
     "CC-BY-SA-4.0"
    ],
    "published_license": "CC BY 4.0",
-   "attribution": "MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; Open Scriptures Hebrew Bible; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; word positions from Miqra according to the Masorah; Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0.",
+   "attribution": "MACULA Hebrew and MACULA Greek Linguistic Datasets © 2022-2024 Biblica, Inc.; Open Scriptures Hebrew Bible; SBL Greek New Testament © 2010 Society of Biblical Literature and Logos Bible Software; word positions from Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0.",
    "links": {
     "made_by": [
      "published"
@@ -9364,7 +9364,7 @@
      "sha256": "c4d5e76615e27efa8a6a29ee9c877aa464299515bc49115a1c3a3c53ee3b086d"
     }
    ],
-   "license_note": "Corrected on December 30, 2026: the pack as a whole is distributed under CC BY-SA 4.0, as stated on the release page. The table \"reader\" gives word positions counted in Miqra according to the Masorah (Hebrew Wikisource, CC BY-SA 4.0). The original manifest label is retained unchanged for compatibility with existing apps. Source data keeps its original licenses."
+   "license_note": "Corrected on December 30, 2026: the pack as a whole is distributed under CC BY-SA 4.0, as stated on the release page. The table \"reader\" gives word positions counted in Miqra according to the Masorah (Hebrew Wikisource, CC BY-SA 4.0). The published manifest.tsv, manifest.json, ATTRIBUTION.md and LICENSES.txt, and the key \"license\" in the table \"meta\" of the database, still say CC BY 4.0. They are kept unchanged for existing apps. Source data keeps its original licenses."
   },
   {
    "id": "rashi-v1",
@@ -10538,7 +10538,9 @@
      "size": 632,
      "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
     }
-   ]
+   ],
+   "license_note": "The pack is labelled CC BY-SA 4.0, but the license of its Septuagint layer (lxx-morph) is unclear: the Greek text of Jonah and its links to the Hebrew. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for that layer until this is settled. See REVIEW.md, item 1.",
+   "license_status": "unclear"
   },
   {
    "id": "linked-hebrew-v2",
@@ -11916,7 +11918,9 @@
      "size": 632,
      "sha256": "9828cc543c298c897a9740dc6c2faca5e3ca3ae5c521fa6f10e3b8c5fdcd6355"
     }
-   ]
+   ],
+   "license_note": "The pack is labelled CC BY-SA 4.0, but the license of its Septuagint layer (lxx-morph) is unclear: the Greek text and its links to the Hebrew in the 12 files of the Minor Prophets, linked-hos to linked-mal. The other 27 files do not have it. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for that layer until this is settled. See REVIEW.md, item 1.",
+   "license_status": "unclear"
   },
   {
    "id": "linked-greek-v1",
@@ -13803,6 +13807,54 @@
    "problem_licenses": [
     "ODbL 1.0",
     "Copernicus DEM licence"
+   ],
+   "licenses": [
+    "ODbL-1.0"
+   ],
+   "published_license": "CC BY 4.0",
+   "license_note": "Corrected: the published manifest.tsv, manifest.json, ATTRIBUTION.md and LICENSES.txt, and the ATTRIBUTION.md inside levant.zip, say CC BY 4.0. The tiles are under ODbL 1.0, as the release page says, because every river drawn on them is OpenStreetMap geometry. The files are kept unchanged for existing apps. Each source keeps its own license.",
+   "attribution": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL). River courses by way of OpenBible.info. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Made with Natural Earth.",
+   "sources": [
+    {
+     "id": "openstreetmap",
+     "title": "OpenStreetMap: the courses of the Jordan, Yarmuk, Jabbok, Arnon, Kishon, Besor, Zered and Brook of Egypt",
+     "by": "OpenStreetMap contributors",
+     "license": "ODbL-1.0",
+     "url": "https://www.openstreetmap.org/copyright",
+     "version": "Jordan: relation/2246907 version 50; Jabbok: relation/10323868 version 2; Arnon: way/236954626 version 12; Kishon: relation/9214713 version 2; Besor: relation/7958028 version 8; Zered: relation/10336535 version 1; Brook of Egypt: way/578581401 version 11; Yarmuk: by Overpass, version not recorded",
+     "credit": "© OpenStreetMap contributors",
+     "changes": "Joined, cut, smoothed and drawn as tapering lines"
+    },
+    {
+     "id": "openbible-geocoding",
+     "title": "Bible Geocoding Data",
+     "by": "OpenBible.info",
+     "license": "CC-BY-4.0",
+     "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
+     "version": "commit 7eb18a5",
+     "credit": "OpenBible.info, CC BY 4.0",
+     "changes": "Used to find the river lines. The lines themselves are OpenStreetMap geometry (ODbL 1.0)"
+    },
+    {
+     "id": "copernicus-dem",
+     "title": "Copernicus DEM GLO-30",
+     "by": "DLR and Airbus Defence and Space, for the European Union and ESA",
+     "license": "LicenseRef-Copernicus-DEM",
+     "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+     "version": "not recorded in the release",
+     "credit": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+     "changes": "Shaded and coloured by height; the Dead Sea's southern basin filled; modern reservoirs left out"
+    },
+    {
+     "id": "natural-earth",
+     "title": "Natural Earth",
+     "by": "Natural Earth",
+     "license": "Public-Domain",
+     "url": "https://www.naturalearthdata.com/",
+     "version": "not recorded in the release",
+     "credit": "Made with Natural Earth",
+     "changes": "Compared with, not drawn"
+    }
    ],
    "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/atlas-levant-v1",
    "published": "2026-12-29"

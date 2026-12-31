@@ -1,0 +1,904 @@
+{
+ "schema": 1,
+ "note": "The license each source states, read by hand. The validator compares every other label with it. See docs/CATALOG.md.",
+ "sources": {
+  "FAUNA_1.1_en.xml": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "FLORA_1.1_en.xml": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "REALIA_1.1_en.xml": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "TAHOT-Gen-Deu.txt": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "STEPBible"
+   ],
+   "evidence": "https://github.com/STEPBible/STEPBible-Data/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "TAHOT-Isa-Mal.txt": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "STEPBible"
+   ],
+   "evidence": "https://github.com/STEPBible/STEPBible-Data/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "TAHOT-Job-Sng.txt": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "STEPBible"
+   ],
+   "evidence": "https://github.com/STEPBible/STEPBible-Data/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "TAHOT-Jos-Est.txt": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "STEPBible"
+   ],
+   "evidence": "https://github.com/STEPBible/STEPBible-Data/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "UBSGreekNTDic-v1.1-en.JSON": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "UBSHebrewDic-v0.9.4-en.JSON": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "abbott-smith": {
+   "license": "Public-Domain",
+   "credit": [
+    "Abbott-Smith"
+   ],
+   "evidence": "https://github.com/translatable-exegetical-tools/Abbott-Smith/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "ane-visual-dictionary": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "ANE Visual Dictionary"
+   ],
+   "evidence": "https://github.com/mmccray/open-antiquity/blob/main/REVIEW.md",
+   "checked": "2026-12-31",
+   "note": "CC BY 4.0 for the models this project builds, approved by Mason McCray and recorded for each model in the dictionary's own ATTRIBUTION.md"
+  },
+  "bdb-1906": {
+   "license": "CC0-1.0",
+   "credit": [
+    "BibleAquifer"
+   ],
+   "evidence": "https://github.com/BibleAquifer/BDBHebrewLexicon/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "berean": {
+   "license": "Public-Domain",
+   "credit": [
+    "Berean"
+   ],
+   "evidence": "https://berean.bible/licensing.htm",
+   "checked": "2026-12-31"
+  },
+  "bsb.txt": {
+   "license": "Public-Domain",
+   "credit": [
+    "Berean Standard Bible"
+   ],
+   "evidence": "https://berean.bible/licensing.htm",
+   "checked": "2026-12-31"
+  },
+  "bsb_tables.tsv": {
+   "license": "Public-Domain",
+   "credit": [
+    "Berean Standard Bible"
+   ],
+   "evidence": "https://berean.bible/licensing.htm",
+   "checked": "2026-12-31"
+  },
+  "bsb_usfm.zip": {
+   "license": "Public-Domain",
+   "credit": [
+    "Berean Standard Bible"
+   ],
+   "evidence": "https://berean.bible/licensing.htm",
+   "checked": "2026-12-31"
+  },
+  "cherith": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Cherith"
+   ],
+   "evidence": "https://github.com/Clear-Bible/macula-greek/blob/main/LICENSE.md",
+   "checked": "2026-12-31"
+  },
+  "copernicus-dem": {
+   "license": "LicenseRef-Copernicus-DEM",
+   "credit": [
+    "Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+   ],
+   "evidence": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "checked": "2026-12-31"
+  },
+  "ebible-hebsg": {
+   "license": "Public-Domain",
+   "credit": [
+    "eBible.org"
+   ],
+   "evidence": "https://ebible.org/details.php?id=hebsg",
+   "checked": "2026-12-31"
+  },
+  "eng-kjv2006_usfm.zip": {
+   "license": "Public-Domain",
+   "credit": [
+    "eBible.org"
+   ],
+   "evidence": "https://ebible.org/details.php?id=eng-kjv2006",
+   "checked": "2026-12-31"
+  },
+  "eng-kjv2006_vpl.zip": {
+   "license": "Public-Domain",
+   "credit": [
+    "eBible.org"
+   ],
+   "evidence": "https://ebible.org/details.php?id=eng-kjv2006",
+   "checked": "2026-12-31"
+  },
+  "field": {
+   "license": "Public-Domain",
+   "credit": [
+    "Field"
+   ],
+   "evidence": "https://github.com/mitkin89/field-hexapla/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "field-hexapla": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Itkin"
+   ],
+   "evidence": "https://github.com/mitkin89/field-hexapla/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "first1kgreek": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "First1KGreek"
+   ],
+   "evidence": "https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/license.md",
+   "checked": "2026-12-31"
+  },
+  "hebrew-nt-source": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "bcv-commons"
+   ],
+   "evidence": "https://huggingface.co/datasets/bcv-commons/hebrew-nt-source",
+   "checked": "2026-12-31"
+  },
+  "hottp": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "linked": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Open Antiquity linked dataset"
+   ],
+   "evidence": "https://github.com/mmccray/open-antiquity/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "lxx-morph": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Seth Kushniryk",
+    "CC BY 4.0"
+   ],
+   "evidence": "https://github.com/OpenScriptorium/lxx-morph/blob/main/LICENSE-DATA",
+   "checked": "2026-12-31",
+   "status": "unclear",
+   "note": "CC BY 4.0 by its own statement, but the digital edition its Greek comes from appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. See REVIEW.md, item 1."
+  },
+  "macula": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "MACULA Hebrew",
+    "Biblica"
+   ],
+   "evidence": "https://github.com/Clear-Bible/macula-hebrew/blob/main/LICENSE.md",
+   "checked": "2026-12-31"
+  },
+  "macula-greek": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "MACULA Greek",
+    "Biblica"
+   ],
+   "evidence": "https://github.com/Clear-Bible/macula-greek/blob/main/LICENSE.md",
+   "checked": "2026-12-31"
+  },
+  "macula-hebrew": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "MACULA Hebrew",
+    "Biblica"
+   ],
+   "evidence": "https://github.com/Clear-Bible/macula-hebrew/blob/main/LICENSE.md",
+   "checked": "2026-12-31"
+  },
+  "mam": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "Miqra according to the Masorah"
+   ],
+   "evidence": "https://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+   "checked": "2026-12-31"
+  },
+  "miqra": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "Miqra according to the Masorah"
+   ],
+   "evidence": "https://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+   "checked": "2026-12-31"
+  },
+  "miqra-parallels": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Miqra Linked Data"
+   ],
+   "evidence": "https://github.com/mmccray/open-antiquity/releases/tag/parallels-v1",
+   "checked": "2026-12-31"
+  },
+  "models-v1.tsv": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Open Antiquity"
+   ],
+   "evidence": "https://github.com/mmccray/open-antiquity/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "natural-earth": {
+   "license": "Public-Domain",
+   "credit": [
+    "Natural Earth"
+   ],
+   "evidence": "https://www.naturalearthdata.com/about/terms-of-use/",
+   "checked": "2026-12-31"
+  },
+  "openbible-geocoding": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "OpenBible.info"
+   ],
+   "evidence": "https://github.com/openbibleinfo/Bible-Geocoding-Data/blob/main/readme.md",
+   "checked": "2026-12-31",
+   "note": "Its readme puts the OpenStreetMap geometry it passes on under ODbL 1.0. All seven river lines used were such geometry."
+  },
+  "openstreetmap": {
+   "license": "ODbL-1.0",
+   "credit": [
+    "© OpenStreetMap contributors",
+    "https://www.openstreetmap.org/copyright"
+   ],
+   "evidence": "https://www.openstreetmap.org/copyright",
+   "checked": "2026-12-31"
+  },
+  "oshb": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Open Scriptures Hebrew Bible"
+   ],
+   "evidence": "https://github.com/openscriptures/morphhb/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "oshl": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Open Scriptures"
+   ],
+   "evidence": "https://github.com/openscriptures/HebrewLexicon/blob/master/readme.md",
+   "checked": "2026-12-31"
+  },
+  "rashi-edition-1": {
+   "license": "Public-Domain",
+   "credit": [
+    "Rosenbaum",
+    "Silbermann"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Rashi_on_Genesis",
+   "checked": "2026-12-31"
+  },
+  "rashi-edition-2": {
+   "license": "CC0-1.0",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Rashi_on_Isaiah",
+   "checked": "2026-12-31"
+  },
+  "rashi-edition-3": {
+   "license": "Public-Domain",
+   "credit": [
+    "On Your Way"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Rashi_on_Genesis",
+   "checked": "2026-12-31"
+  },
+  "rashi-edition-4": {
+   "license": "Public-Domain",
+   "credit": [
+    "On Your Way"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Rashi_on_Genesis",
+   "checked": "2026-12-31"
+  },
+  "rashi-edition-5": {
+   "license": "CC0-1.0",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Rashi_on_Genesis",
+   "checked": "2026-12-31"
+  },
+  "related-1": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "related-2": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "OpenBible.info"
+   ],
+   "evidence": "https://www.openbible.info/labs/cross-references/",
+   "checked": "2026-12-31"
+  },
+  "sblgnt": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "Society of Biblical Literature"
+   ],
+   "evidence": "https://github.com/Faithlife/SBLGNT/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Jonah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-daniel": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Daniel",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-ecclesiastes": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Ecclesiastes",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-esther": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Esther",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-isaiah": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Isaiah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-lamentations": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Lamentations",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-psalms-gedolot": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Psalms",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-second-esther": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Second_Version_of_Ibn_Ezra_on_Esther",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-short-exodus": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_HaKatzar_on_Exodus",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-short-exodus-prague": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_HaKatzar_on_Exodus",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-song": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Song_of_Songs",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-torah": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Genesis",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-zechariah": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Zechariah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-ibn-ezra-zechariah-5": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Ibn_Ezra_on_Zechariah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-metzudat-david": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Metzudat_David_on_Jonah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-metzudat-zion": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Metzudat_Zion_on_Jonah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-radak": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Radak_on_Jonah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-radak-genesis": {
+   "license": "CC0-1.0",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Radak_on_Genesis",
+   "checked": "2026-12-31"
+  },
+  "sefaria-radak-psalms-1-41": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Radak_on_Psalms",
+   "checked": "2026-12-31"
+  },
+  "sefaria-radak-psalms-42-150": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Radak_on_Psalms",
+   "checked": "2026-12-31"
+  },
+  "sefaria-targum-jonathan": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Targum_Jonathan_on_Jonah",
+   "checked": "2026-12-31"
+  },
+  "srtm": {
+   "license": "Public-Domain",
+   "credit": [
+    "NASA"
+   ],
+   "evidence": "https://data.usgs.gov/datacatalog/data/USGS:EROS5e83a3ee1af480c5",
+   "checked": "2026-12-30",
+   "note": "The page needs a browser; read in the license audit of December 30, 2026."
+  },
+  "stepbible": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "STEPBible"
+   ],
+   "evidence": "https://github.com/STEPBible/STEPBible-Data/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "textual-notes": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "ubs-greek": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "United Bible Societies"
+   ],
+   "evidence": "https://github.com/ubsicap/ubs-open-license/blob/main/README.md",
+   "checked": "2026-12-31"
+  },
+  "uw-academy": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "unfoldingWord"
+   ],
+   "evidence": "https://git.door43.org/unfoldingWord/en_ta/src/branch/master/LICENSE.md",
+   "checked": "2026-12-31"
+  },
+  "uw-grammar": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "unfoldingWord"
+   ],
+   "evidence": "https://git.door43.org/unfoldingWord/en_uhg/src/branch/master/LICENSE.md",
+   "checked": "2026-12-31"
+  },
+  "uw-notes": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "unfoldingWord"
+   ],
+   "evidence": "https://git.door43.org/unfoldingWord/en_tn/src/branch/master/LICENSE.md",
+   "checked": "2026-12-31"
+  },
+  "versification": {
+   "license": "CC-BY-4.0",
+   "credit": [
+    "STEPBible"
+   ],
+   "evidence": "https://github.com/STEPBible/STEPBible-Data/blob/master/README.md",
+   "checked": "2026-12-31"
+  },
+  "vulgate-clementine": {
+   "license": "Public-Domain",
+   "credit": [
+    "eBible.org"
+   ],
+   "evidence": "https://ebible.org/details.php?id=latVUC",
+   "checked": "2026-12-31"
+  }
+ },
+ "works": {
+  "https://sketchfab.com/3d-models/bull-d0f2ff31252a4c9cb084b1ac3a2e4d8b": {
+   "by": "stealth86",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/calffbx-7376659c08a24ffebf7d92523d6d499d": {
+   "by": "shikimika",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98": {
+   "by": "omarme37",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/cow-f3caeee78b4d42978493d92209e56943": {
+   "by": "Asheraf",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/dog-a89b49b3d9c647a8805d8d5287f47f48": {
+   "by": "Tim0",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9": {
+   "by": "triaz686",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/femur-ebeaa853101a46529556ac7782d23296": {
+   "by": "sebaualde",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59": {
+   "by": "GerardoA400",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/griffon-vulture-gyps-fulvus-2af94d00d668444b82ef2289c9d45dc6": {
+   "by": "CeDRI",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/horse-e9f1f7d5684c4e8881eb24a1d57e71b3": {
+   "by": "SleepyPineapple",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/human-heart-realistic-anatomical-model-adb2c91ec8194b24b7ba431aa573a906": {
+   "by": "tinkerlane_studio",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/lion-66be3258e2d64f32af2b73b2ecd47637": {
+   "by": "kenchoo",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/low-poly-crow-2e24c954890d4616adc990ba2fdf6c62": {
+   "by": "clintonabbott.art",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/low-poly-fat-tailed-sheep-3d-model-26ffe611e5da46c1a353947058d4a8ca": {
+   "by": "rt699448",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/nubian-ibex-4336a7f309cd40f3afbd9a8eff54ca4e": {
+   "by": "yoshi2024-2025",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/pigeon-1-640af0b61ea9454da08d4b75cb6bb6ae": {
+   "by": "nmcbc",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1": {
+   "by": "WildMesh_3D",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/realistic-green-frog-3d-model-cf509cdd94194a779898282f896915b6": {
+   "by": "hafil.favas",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/realistic-stag-deer-animal-3d-model-free-f27d14c45f2848059377cb9d7d35334f": {
+   "by": "rt699448",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/red-fox-3513a82e241f4033acc86b54c2e64bdf": {
+   "by": "raven-woods",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/sheep-bec205d3ee1040b785deddd638be03bf": {
+   "by": "victorberdugo1",
+   "license": "CC-BY-4.0"
+  },
+  "https://sketchfab.com/3d-models/wild-sheep-animal-3d-model-free-efc98c8e1854434aaaedcded212ce7f2": {
+   "by": "rt699448",
+   "license": "CC-BY-4.0"
+  },
+  "https://static.makehumancommunity.org/mpfb.html": {
+   "by": "MakeHuman Community",
+   "license": "CC0-1.0"
+  }
+ },
+ "originals": {
+  "ANE Visual Dictionary": "CC-BY-4.0"
+ },
+ "releases": {
+  "atlas-levant-v1": {
+   "files": {
+    "*": [
+     "ODbL-1.0"
+    ]
+   },
+   "embedded_label": "CC BY 4.0",
+   "embedded_in": [
+    "manifest.tsv",
+    "manifest.json",
+    "ATTRIBUTION.md",
+    "LICENSES.txt",
+    "levant.zip: ATTRIBUTION.md"
+   ],
+   "correction": [
+    "License correction",
+    "ODbL 1.0",
+    "© OpenStreetMap contributors",
+    "https://www.openstreetmap.org/copyright",
+    "Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL)",
+    "levant.zip"
+   ],
+   "sources": [
+    "openstreetmap",
+    "openbible-geocoding",
+    "copernicus-dem",
+    "natural-earth"
+   ]
+  },
+  "atlas-levant-v2": {
+   "files": {
+    "*": [
+     "CC-BY-4.0"
+    ]
+   }
+  },
+  "bsb-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0",
+     "Public-Domain"
+    ]
+   }
+  },
+  "kjv-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0",
+     "Public-Domain"
+    ]
+   }
+  },
+  "field-guide-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "hexapla-v1": {
+   "files": {
+    "*": [
+     "CC-BY-4.0"
+    ]
+   }
+  },
+  "linked-greek-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "linked-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "linked-v2": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "models-v1": {},
+  "models-v2": {},
+  "models-v3": {},
+  "new-testament-v1": {
+   "files": {
+    "nt-sblgnt.sqlite.xz": [
+     "CC-BY-4.0"
+    ],
+    "nt-salkinson.sqlite.xz": [
+     "CC-BY-4.0",
+     "Public-Domain"
+    ]
+   }
+  },
+  "parallels-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "philo-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "rashi-v1": {
+   "files": {
+    "rashi.sqlite.xz": [
+     "CC0-1.0",
+     "Public-Domain"
+    ],
+    "rashi-words.sqlite.xz": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "related-passages-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "textual-notes-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "who-is-he-v1": {
+   "files": {
+    "*": [
+     "CC-BY-SA-4.0"
+    ]
+   },
+   "embedded_label": "CC BY 4.0",
+   "embedded_in": [
+    "manifest.tsv",
+    "manifest.json",
+    "ATTRIBUTION.md",
+    "LICENSES.txt",
+    "who-is-he.sqlite.xz: table meta, key license"
+   ],
+   "correction": [
+    "License correction",
+    "CC BY-SA 4.0",
+    "Miqra according to the Masorah",
+    "table `meta`"
+   ],
+   "sources": [
+    "mam"
+   ]
+  }
+ }
+}
