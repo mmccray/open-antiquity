@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "channel": "peshitta",
+  "release": 1,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/peshitta-v1",
+  "manifest": "manifest.tsv",
+  "manifest_size": 592,
+  "manifest_sha256": "d6750a072799d3c01ebc957e30e5e16bf75df056e778242bcbc8c08a2b6ba904",
+  "licenses": [
+    "CC-BY-4.0",
+    "Public-Domain"
+  ]
+}

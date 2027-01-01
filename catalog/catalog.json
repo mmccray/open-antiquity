@@ -13955,6 +13955,106 @@
    ],
    "license_note": "The pack is labelled CC BY 4.0, but the license of its Septuagint source (lxx-morph) is unclear. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for this pack until this is settled. See REVIEW.md, item 1.",
    "license_status": "unclear"
+  },
+  {
+   "id": "peshitta-v1",
+   "title": "Syriac New Testament (Peshitta)",
+   "category": "text",
+   "description": "The Syriac New Testament (Peshitta): 22 canonical books in peshitta-nt.jsonl.gz and the five appendix books (2 Peter, 2–3 John, Jude, Revelation) in peshitta-appendix.jsonl.gz, with Hebrew-script transliteration, Mosul 1891 vowels (off by default), and automatic lemma glosses.",
+   "release": "peshitta-v1",
+   "version": 1,
+   "published": "2027-01-01",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/peshitta-v1",
+   "channel": "peshitta",
+   "superseded_by": null,
+   "edition": "British and Foreign Bible Society (Gospels 1905, whole 1920), pulled from CrossWire Peshitta 2.0",
+   "languages": [
+    "syc"
+   ],
+   "coverage": {
+    "books": 27,
+    "verses": 7958,
+    "summary": "7,440 verses (101,548 words) in the 22 canonical books of the Peshitta, and 518 verses (8,179 words) in the 5 appendix books"
+   },
+   "licenses": [
+    "Public-Domain",
+    "CC-BY-4.0"
+   ],
+   "published_license": "Public domain; CC BY 4.0",
+   "attribution": "Text: British and Foreign Bible Society (1905–1920), pulled from CrossWire module Peshitta 2.0 (2020; courtesy of John Richards) under CrossWire's Public Domain label. Lexicons and Mosul 1891 vowels: Open Library (Future Church), CC0 1.0. Word and verse data: Open Antiquity, CC BY 4.0.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Programs and an AI (Claude) made the lemmas and automatic glosses. No person has checked them."
+   },
+   "sources": [
+    {
+     "id": "crosswire-peshitta",
+     "title": "Syriac New Testament (Peshitta), British and Foreign Bible Society (1905–1920), module Peshitta 2.0",
+     "by": "CrossWire Bible Society (courtesy of John Richards)",
+     "license": "Public-Domain",
+     "url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta",
+     "version": "2.0 (2020-02-08)",
+     "credit": "CrossWire Bible Society, module Peshitta 2.0 (courtesy of John Richards), Public Domain"
+    },
+    {
+     "id": "open-library-syriac",
+     "title": "Jennings (1926), Payne Smith (1903), and Mosul 1891 Syriac New Testament",
+     "by": "Open Library (Future Church)",
+     "license": "CC0-1.0",
+     "url": "https://github.com/future-church-company/open-library",
+     "version": "commit fbf649860e1bd2da011623bca6a8abbbe9b0ba95",
+     "credit": "Open Library (Future Church), CC0 1.0"
+    }
+   ],
+   "notes": [],
+   "total_size": 1819635,
+   "files": [
+    {
+     "name": "peshitta-nt.jsonl.gz",
+     "title": "Syriac New Testament (Peshitta)",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/peshitta-v1/peshitta-nt.jsonl.gz",
+     "size": 1666079,
+     "sha256": "74474c57b4371eac80bf29c9ca901cb17bb797191c5b7ddd3b0d1949c96b47f5",
+     "licenses": [
+      "Public-Domain",
+      "CC-BY-4.0"
+     ],
+     "unpacked_size": 9721622,
+     "unpacked_sha256": "705f59b4ac30092ebf9e3eea179ae6646508d7949d47f7053ee4bbea43ef27b6"
+    },
+    {
+     "name": "peshitta-appendix.jsonl.gz",
+     "title": "Syriac New Testament: appendix",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/peshitta-v1/peshitta-appendix.jsonl.gz",
+     "size": 153556,
+     "sha256": "1d8153aeaa3b94110f8da48442871a53c16747e45ab0b260e452e8e516cfb618",
+     "licenses": [
+      "Public-Domain",
+      "CC-BY-4.0"
+     ],
+     "unpacked_size": 874151,
+     "unpacked_sha256": "62f9b47ff627a1456248ab5bf99203d2e592d6f8824e2e17c7d77515a990ecc9"
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/peshitta-v1/ATTRIBUTION.md",
+     "size": 1549,
+     "sha256": "ae9ecff4b05a397bd52ad1efb6980610e8d709e8c78a7d0c190279b7246b1520"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/peshitta-v1/LICENSES.txt",
+     "size": 735,
+     "sha256": "d0952fc7c23116687a067aa1c1f318b641bc8dfb6faab7a3f45120eb998bb10a"
+    }
+   ],
+   "license_note": "The Syriac text was pulled from CrossWire under CrossWire's Public Domain label (see REVIEW.md, item 19). Lexicons and Mosul 1891 vowels from Open Library are CC0 1.0. Word/verse mapping, transliteration, and automatic glosses are CC BY 4.0."
   }
  ],
  "excluded": [

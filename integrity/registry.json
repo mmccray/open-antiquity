@@ -126,7 +126,7 @@
       ]
     },
     "peshitta": {
-      "manifest": "catalog/releases/peshitta-v1/manifest.tsv",
+      "pointer": "channels/peshitta.json",
       "reader": "peshitta",
       "sources": [
         "tools/peshitta/sources.json"

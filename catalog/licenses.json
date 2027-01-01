@@ -2,6 +2,22 @@
  "schema": 1,
  "note": "The license each source states, read by hand. The validator compares every other label with it. See docs/CATALOG.md.",
  "sources": {
+  "crosswire-peshitta": {
+   "license": "Public-Domain",
+   "credit": [
+    "CrossWire"
+   ],
+   "evidence": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta",
+   "checked": "2027-01-01"
+  },
+  "open-library-syriac": {
+   "license": "CC0-1.0",
+   "credit": [
+    "Open Library"
+   ],
+   "evidence": "https://github.com/future-church-company/open-library/tree/fbf649860e1bd2da011623bca6a8abbbe9b0ba95",
+   "checked": "2027-01-01"
+  },
   "FAUNA_1.1_en.xml": {
    "license": "CC-BY-SA-4.0",
    "credit": [
@@ -947,6 +963,14 @@
    "files": {
     "hebrew-dictionary-septuagint.sqlite.xz": [
      "CC-BY-4.0"
+    ]
+   }
+  },
+  "peshitta-v1": {
+   "files": {
+    "*": [
+     "CC-BY-4.0",
+     "Public-Domain"
     ]
    }
   }
