@@ -980,6 +980,89 @@
     "Verses keep the numbers the translation prints; the table map gives the Hebrew and Greek ones.",
     "The Strong's numbers of the electronic edition are left out."
    ]
+  },
+  {
+   "id": "hebrew-dictionary-v1",
+   "title": "Hebrew dictionary from Metzudat Zion",
+   "category": "dictionary",
+   "release": "hebrew-dictionary-v1",
+   "packs": [
+    "hebrew-dictionary"
+   ],
+   "description": "Hebrew words of the Prophets and Writings explained in Hebrew by Metzudat Zion, in his own words; 871 simplified definitions written by AI and labelled as such; and the usual words of the Targums and the Vulgate for each entry, with counts.",
+   "edition": "Metzudat Zion, edition On Your Way, from Sefaria",
+   "languages": [
+    "he",
+    "arc",
+    "la"
+   ],
+   "coverage": {
+    "summary": "8,712 senses of 5,451 entries, from Metzudat Zion's comments on 31 books"
+   },
+   "license_note": "Metzudat Zion, the Targums here and the Vulgate are in the public domain. Links, counts and simplified definitions are CC BY 4.0.",
+   "attribution": "Metzudat Zion, by David and Yechiel Hillel Altschuler, from Sefaria.org. Targum to Chronicles pulled from Sefaria.org, which labels it Public Domain and names Hebrew Wikisource as its source. MACULA Hebrew, Biblica, Inc.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Programs and an AI made the links and definitions; AIs reviewed them. No person has."
+   }
+  },
+  {
+   "id": "hebrew-dictionary-onkelos-v1",
+   "title": "Hebrew dictionary: renderings of Targum Onkelos",
+   "category": "dictionary",
+   "release": "hebrew-dictionary-v1",
+   "packs": [
+    "hebrew-dictionary-onkelos"
+   ],
+   "description": "The usual words of Targum Onkelos for each entry of the Hebrew dictionary, with counts.",
+   "edition": "Targum Onkelos, vocalized according to the Yemenite Taj, from Sefaria",
+   "languages": [
+    "he",
+    "arc"
+   ],
+   "coverage": {
+    "summary": "2,370 renderings, from the Torah"
+   },
+   "attribution": "Targum Onkelos, text from Hebrew Wikisource, from Sefaria.org, CC BY-SA 4.0.",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "Programs made the rendering counts. No person has reviewed them."
+   }
+  },
+  {
+   "id": "hebrew-dictionary-septuagint-v1",
+   "title": "Hebrew dictionary: renderings of the Septuagint",
+   "category": "dictionary",
+   "release": "hebrew-dictionary-septuagint-v1",
+   "packs": [
+    "hebrew-dictionary-septuagint"
+   ],
+   "description": "The usual Greek words of the Septuagint for each entry of the Hebrew dictionary, with counts.",
+   "edition": "Rahlfs Septuagint (1935), via lxx-morph",
+   "languages": [
+    "he",
+    "grc"
+   ],
+   "coverage": {
+    "summary": "1,494 renderings, from the Minor Prophets"
+   },
+   "attribution": "lxx-morph, Seth Kushniryk, CC BY 4.0 (license unclear; see REVIEW.md, item 1). MACULA Hebrew, Biblica, Inc.",
+   "license_status": "unclear",
+   "license_note": "The pack is labelled CC BY 4.0, but the license of its Septuagint source (lxx-morph) is unclear. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for this pack until this is settled. See REVIEW.md, item 1.",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "Programs made the rendering counts. No person has reviewed them."
+   }
   }
  ],
  "excluded": [

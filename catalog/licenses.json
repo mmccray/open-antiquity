@@ -524,6 +524,14 @@
    "evidence": "https://www.sefaria.org/api/texts/versions/Metzudat_Zion_on_Jonah",
    "checked": "2026-12-31"
   },
+  "sefaria-onkelos": {
+   "license": "CC-BY-SA-4.0",
+   "credit": [
+    "Onkelos"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Onkelos_Genesis",
+   "checked": "2026-12-31"
+  },
   "sefaria-radak": {
    "license": "Public-Domain",
    "credit": [
@@ -556,12 +564,29 @@
    "evidence": "https://www.sefaria.org/api/texts/versions/Radak_on_Psalms",
    "checked": "2026-12-31"
   },
+  "sefaria-targum-chronicles": {
+   "license": "Public-Domain",
+   "credit": [
+    "Pulled from Sefaria.org",
+    "Hebrew Wikisource"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Targum_of_I_Chronicles",
+   "checked": "2026-12-31"
+  },
   "sefaria-targum-jonathan": {
    "license": "Public-Domain",
    "credit": [
     "Sefaria"
    ],
    "evidence": "https://www.sefaria.org/api/texts/versions/Targum_Jonathan_on_Jonah",
+   "checked": "2026-12-31"
+  },
+  "sefaria-targum-writings": {
+   "license": "Public-Domain",
+   "credit": [
+    "Sefaria"
+   ],
+   "evidence": "https://www.sefaria.org/api/texts/versions/Aramaic_Targum_to_Psalms",
    "checked": "2026-12-31"
   },
   "srtm": {
@@ -903,6 +928,24 @@
   "hexapla-v2": {
    "files": {
     "*": [
+     "CC-BY-4.0"
+    ]
+   }
+  },
+  "hebrew-dictionary-v1": {
+   "files": {
+    "hebrew-dictionary.sqlite.xz": [
+     "CC-BY-4.0",
+     "Public-Domain"
+    ],
+    "hebrew-dictionary-onkelos.sqlite.xz": [
+     "CC-BY-SA-4.0"
+    ]
+   }
+  },
+  "hebrew-dictionary-septuagint-v1": {
+   "files": {
+    "hebrew-dictionary-septuagint.sqlite.xz": [
      "CC-BY-4.0"
     ]
    }

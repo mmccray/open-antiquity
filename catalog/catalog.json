@@ -13598,6 +13598,363 @@
     }
    ],
    "license_note": "The Bible text is in the public domain and may be taken out and used for anything. The verse and word places in the Hebrew and Greek texts are CC BY-SA 4.0. In the United Kingdom, printing the King James Version or importing printed copies needs permission under letters patent of the Crown."
+  },
+  {
+   "id": "hebrew-dictionary-v1",
+   "title": "Hebrew dictionary from Metzudat Zion",
+   "category": "dictionary",
+   "description": "Hebrew words of the Prophets and Writings explained in Hebrew by Metzudat Zion, in his own words; 871 simplified definitions written by AI and labelled as such; and the usual words of the Targums and the Vulgate for each entry, with counts.",
+   "release": "hebrew-dictionary-v1",
+   "version": 1,
+   "published": "2027-01-01",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/hebrew-dictionary-v1",
+   "channel": null,
+   "superseded_by": null,
+   "edition": "Metzudat Zion, edition On Your Way, from Sefaria",
+   "languages": [
+    "he",
+    "arc",
+    "la"
+   ],
+   "coverage": {
+    "summary": "8,712 senses of 5,451 entries, from Metzudat Zion's comments on 31 books"
+   },
+   "licenses": [
+    "Public-Domain",
+    "CC-BY-4.0"
+   ],
+   "published_license": "Public domain; CC BY 4.0",
+   "attribution": "Metzudat Zion, by David and Yechiel Hillel Altschuler, from Sefaria.org. Targum to Chronicles pulled from Sefaria.org, which labels it Public Domain and names Hebrew Wikisource as its source. MACULA Hebrew, Biblica, Inc.",
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Programs and an AI made the links and definitions; AIs reviewed them. No person has.",
+    "counts": {
+     "automatic": 50270,
+     "ai": 1390
+    }
+   },
+   "sources": [
+    {
+     "id": "linked",
+     "title": "Links, tags and readings made for this dataset",
+     "by": "Open Antiquity linked dataset",
+     "license": "CC-BY-4.0",
+     "published_license": "CC BY 4.0",
+     "url": "https://github.com/mmccray/open-antiquity",
+     "version": "pilot",
+     "credit": "Open Antiquity linked dataset, CC BY 4.0.",
+     "changes": "Original."
+    },
+    {
+     "id": "macula",
+     "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "published_license": "CC BY 4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew",
+     "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
+     "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
+    },
+    {
+     "id": "sefaria-metzudat-zion",
+     "title": "Metzudat Zion (On Your Way, Sefaria)",
+     "by": "David and Yechiel Hillel Altschuler",
+     "license": "Public-Domain",
+     "published_license": "Public Domain",
+     "url": "https://www.sefaria.org/Metzudat_Zion",
+     "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
+     "credit": "Metzudat Zion, On Your Way, from Sefaria.org.",
+     "changes": "None to the text; split into comments or words."
+    },
+    {
+     "id": "sefaria-targum-chronicles",
+     "title": "Targum to Chronicles (Wikisource Aramaic Targum to Chronicles, Sefaria)",
+     "by": "Unknown; text from Hebrew Wikisource",
+     "license": "Public-Domain",
+     "published_license": "Public Domain",
+     "url": "https://www.sefaria.org/Targum_of_{book}",
+     "version": "Wikisource Aramaic Targum to Chronicles; saved response, sha256 in raw/SHA256SUMS",
+     "credit": "Pulled from Sefaria.org, which labels this edition Public Domain. Sefaria names Hebrew Wikisource as its source.",
+     "changes": "None to the text; split into comments or words."
+    },
+    {
+     "id": "sefaria-targum-jonathan",
+     "title": "Targum Jonathan (Mikraot Gedolot, Sefaria)",
+     "by": "Targum Jonathan ben Uzziel (traditional)",
+     "license": "Public-Domain",
+     "published_license": "Public Domain",
+     "url": "https://www.sefaria.org/Targum_Jonathan",
+     "version": "Mikraot Gedolot; saved response, sha256 in raw/SHA256SUMS",
+     "credit": "Targum Jonathan, Mikraot Gedolot, from Sefaria.org.",
+     "changes": "None to the text; split into comments or words."
+    },
+    {
+     "id": "sefaria-targum-writings",
+     "title": "Targum to the Writings (Mikraot Gedolot, Sefaria)",
+     "by": "Unknown",
+     "license": "Public-Domain",
+     "published_license": "Public Domain",
+     "url": "https://www.sefaria.org/Aramaic_Targum_to_{book}",
+     "version": "Mikraot Gedolot; saved response, sha256 in raw/SHA256SUMS",
+     "credit": "Targum to the Writings, Mikraot Gedolot, from Sefaria.org.",
+     "changes": "None to the text; split into comments or words."
+    },
+    {
+     "id": "vulgate-clementine",
+     "title": "Clementine Vulgate (1598)",
+     "by": "Jerome; Sixto-Clementine edition",
+     "license": "Public-Domain",
+     "published_license": "Public Domain",
+     "url": "https://ebible.org/find/details.php?id=latVUC",
+     "version": "eBible.org latVUC, file sha256 in raw/SHA256SUMS",
+     "credit": "Clementine Vulgate, eBible.org latVUC, public domain.",
+     "changes": "None."
+    }
+   ],
+   "notes": [],
+   "total_size": 2644624,
+   "files": [
+    {
+     "name": "hebrew-dictionary.sqlite.xz",
+     "title": "Hebrew dictionary from Metzudat Zion",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-v1/hebrew-dictionary.sqlite.xz",
+     "size": 2644624,
+     "sha256": "ec2069b62ed84381b3f149f1df4acfdd2366e65ef961692ac7af88e1de41bd24",
+     "licenses": [
+      "Public-Domain",
+      "CC-BY-4.0"
+     ],
+     "unpacked_size": 17137664,
+     "unpacked_sha256": "ab27291cc08134e9420a6ff55ad1f529867555f3fada3478dcea4d936b829539",
+     "sources": [
+      "linked",
+      "macula",
+      "sefaria-metzudat-zion",
+      "sefaria-targum-chronicles",
+      "sefaria-targum-jonathan",
+      "sefaria-targum-writings",
+      "vulgate-clementine"
+     ],
+     "links": {
+      "automatic": 50270,
+      "ai": 1390
+     }
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-v1/ATTRIBUTION.md",
+     "size": 2552,
+     "sha256": "571a923161929f2222e7bfb8257d80f2e5e11bf9a538fe6f03e8480df9769959"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-v1/LICENSES.txt",
+     "size": 887,
+     "sha256": "68acbf1096ecc525152ed439e5a451a76f78eb5e3da41fbc881952dacf19d732"
+    }
+   ],
+   "license_note": "Metzudat Zion, the Targums here and the Vulgate are in the public domain. Links, counts and simplified definitions are CC BY 4.0."
+  },
+  {
+   "id": "hebrew-dictionary-onkelos-v1",
+   "title": "Hebrew dictionary: renderings of Targum Onkelos",
+   "category": "dictionary",
+   "description": "The usual words of Targum Onkelos for each entry of the Hebrew dictionary, with counts.",
+   "release": "hebrew-dictionary-v1",
+   "version": 1,
+   "published": "2027-01-01",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/hebrew-dictionary-v1",
+   "channel": null,
+   "superseded_by": null,
+   "edition": "Targum Onkelos, vocalized according to the Yemenite Taj, from Sefaria",
+   "languages": [
+    "he",
+    "arc"
+   ],
+   "coverage": {
+    "summary": "2,370 renderings, from the Torah"
+   },
+   "licenses": [
+    "CC-BY-SA-4.0"
+   ],
+   "published_license": "CC BY-SA 4.0",
+   "attribution": "Targum Onkelos, text from Hebrew Wikisource, from Sefaria.org, CC BY-SA 4.0.",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "Programs made the rendering counts. No person has reviewed them.",
+    "counts": {
+     "automatic": 2370
+    }
+   },
+   "sources": [
+    {
+     "id": "macula",
+     "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "published_license": "CC BY 4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew",
+     "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
+     "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
+    },
+    {
+     "id": "sefaria-onkelos",
+     "title": "Targum Onkelos (Targum Onkelos, vocalized according to the Yemenite Taj, Sefaria)",
+     "by": "Onkelos (traditional); vocalized text from Hebrew Wikisource",
+     "license": "CC-BY-SA-4.0",
+     "published_license": "CC BY-SA 4.0",
+     "url": "https://www.sefaria.org/Onkelos_{book}",
+     "version": "Targum Onkelos, vocalized according to the Yemenite Taj; saved response, sha256 in raw/SHA256SUMS",
+     "credit": "Targum Onkelos, Targum Onkelos, vocalized according to the Yemenite Taj, from Sefaria.org.",
+     "changes": "None to the text; split into comments or words."
+    }
+   ],
+   "notes": [],
+   "total_size": 179920,
+   "files": [
+    {
+     "name": "hebrew-dictionary-onkelos.sqlite.xz",
+     "title": "Hebrew dictionary: renderings of Targum Onkelos",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-v1/hebrew-dictionary-onkelos.sqlite.xz",
+     "size": 179920,
+     "sha256": "c7472db4b5850c774baea9b36a2b7a074da90ac585cc1113ab0c37029467f92b",
+     "licenses": [
+      "CC-BY-SA-4.0"
+     ],
+     "unpacked_size": 1150976,
+     "unpacked_sha256": "2be62d1c382401001c864f7d7f56c9e3dcb584dafbbdaa8325a1b00b4e8fca47",
+     "sources": [
+      "macula",
+      "sefaria-onkelos"
+     ],
+     "links": {
+      "automatic": 2370
+     }
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-v1/ATTRIBUTION.md",
+     "size": 2552,
+     "sha256": "571a923161929f2222e7bfb8257d80f2e5e11bf9a538fe6f03e8480df9769959"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-v1/LICENSES.txt",
+     "size": 887,
+     "sha256": "68acbf1096ecc525152ed439e5a451a76f78eb5e3da41fbc881952dacf19d732"
+    }
+   ]
+  },
+  {
+   "id": "hebrew-dictionary-septuagint-v1",
+   "title": "Hebrew dictionary: renderings of the Septuagint",
+   "category": "dictionary",
+   "description": "The usual Greek words of the Septuagint for each entry of the Hebrew dictionary, with counts.",
+   "release": "hebrew-dictionary-septuagint-v1",
+   "version": 1,
+   "published": "2027-01-01",
+   "release_url": "https://github.com/mmccray/open-antiquity/releases/tag/hebrew-dictionary-septuagint-v1",
+   "channel": null,
+   "superseded_by": null,
+   "edition": "Rahlfs Septuagint (1935), via lxx-morph",
+   "languages": [
+    "he",
+    "grc"
+   ],
+   "coverage": {
+    "summary": "1,494 renderings, from the Minor Prophets"
+   },
+   "licenses": [
+    "CC-BY-4.0"
+   ],
+   "published_license": "CC BY 4.0",
+   "attribution": "lxx-morph, Seth Kushniryk, CC BY 4.0 (license unclear; see REVIEW.md, item 1). MACULA Hebrew, Biblica, Inc.",
+   "links": {
+    "made_by": [
+     "automatic"
+    ],
+    "reviewed": false,
+    "note": "Programs made the rendering counts. No person has reviewed them.",
+    "counts": {
+     "automatic": 1494
+    }
+   },
+   "sources": [
+    {
+     "id": "lxx-morph",
+     "title": "lxx-morph: Rahlfs Septuagint (1935) with lemmas, parsing and links to the Hebrew",
+     "by": "Seth Kushniryk (Open Scriptorium)",
+     "license": "CC-BY-4.0",
+     "published_license": "CC BY 4.0",
+     "url": "https://github.com/OpenScriptorium/lxx-morph",
+     "version": "c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2",
+     "credit": "LXX morphology and MT-LXX links by Seth Kushniryk, CC BY 4.0, derived from the Rahlfs Septuagint (public domain; Eliran Wong digital edition).",
+     "changes": "Word links renumbered to MACULA word ids."
+    },
+    {
+     "id": "macula",
+     "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+     "by": "Clear Bible / Biblica, Inc.",
+     "license": "CC-BY-4.0",
+     "published_license": "CC BY 4.0",
+     "url": "https://github.com/Clear-Bible/macula-hebrew",
+     "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
+     "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
+    }
+   ],
+   "notes": [],
+   "total_size": 87600,
+   "files": [
+    {
+     "name": "hebrew-dictionary-septuagint.sqlite.xz",
+     "title": "Hebrew dictionary: renderings of the Septuagint",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-septuagint-v1/hebrew-dictionary-septuagint.sqlite.xz",
+     "size": 87600,
+     "sha256": "89fc4ee9027b1a8ecec36a37538ba70237e843d41451cf76f4d21db00f2091d3",
+     "licenses": [
+      "CC-BY-4.0"
+     ],
+     "unpacked_size": 565248,
+     "unpacked_sha256": "04230714163cb483bf487e4a382c8ed4f58b49567956757da99b85587c472281",
+     "sources": [
+      "lxx-morph",
+      "macula"
+     ],
+     "links": {
+      "automatic": 1494
+     }
+    }
+   ],
+   "notices": [
+    {
+     "name": "ATTRIBUTION.md",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-septuagint-v1/ATTRIBUTION.md",
+     "size": 1131,
+     "sha256": "8d9cdb203d53a98e9d6025655e54ef280e05b4961de25e78c78249b95f342351"
+    },
+    {
+     "name": "LICENSES.txt",
+     "url": "https://github.com/mmccray/open-antiquity/releases/download/hebrew-dictionary-septuagint-v1/LICENSES.txt",
+     "size": 556,
+     "sha256": "fecfc271dd0be991394ee44e3a749a21e6d87f686429362ac19e1d480b0940e4"
+    }
+   ],
+   "license_note": "The pack is labelled CC BY 4.0, but the license of its Septuagint source (lxx-morph) is unclear. lxx-morph states CC BY 4.0; the digital edition it names appears to be under CC BY-NC-SA 4.0 and a CCAT user declaration. Do not rely on the open license for this pack until this is settled. See REVIEW.md, item 1.",
+   "license_status": "unclear"
   }
  ],
  "excluded": [

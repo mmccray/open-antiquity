@@ -4005,6 +4005,77 @@
      "sha256": "f448727c85c6e922fb5a3b5236a720d3969155bde727e0cbdc119ee8f316e9d3"
     }
    ]
+  },
+  {
+   "tag": "hebrew-dictionary-v1",
+   "published": "2027-01-01",
+   "title": "Hebrew dictionary from Metzudat Zion",
+   "description": "Hebrew words of the Prophets and Writings explained in Hebrew by Metzudat Zion, in his own words (public domain, from Sefaria.org); 871 simplified definitions written by AI and labelled as such (CC BY 4.0); and the usual words of the Targums (public domain; Targum Onkelos CC BY-SA 4.0) and the Vulgate (public domain) for each entry, with counts (CC BY 4.0). Targum to Chronicles pulled from Sefaria.org, which labels it Public Domain and names Hebrew Wikisource as its source. MACULA Hebrew, Biblica, Inc. (CC BY 4.0).",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 2552,
+     "sha256": "571a923161929f2222e7bfb8257d80f2e5e11bf9a538fe6f03e8480df9769959"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 887,
+     "sha256": "68acbf1096ecc525152ed439e5a451a76f78eb5e3da41fbc881952dacf19d732"
+    },
+    {
+     "name": "hebrew-dictionary-onkelos.sqlite.xz",
+     "size": 179920,
+     "sha256": "c7472db4b5850c774baea9b36a2b7a074da90ac585cc1113ab0c37029467f92b"
+    },
+    {
+     "name": "hebrew-dictionary.sqlite.xz",
+     "size": 2644624,
+     "sha256": "ec2069b62ed84381b3f149f1df4acfdd2366e65ef961692ac7af88e1de41bd24"
+    },
+    {
+     "name": "manifest.json",
+     "size": 997,
+     "sha256": "c91866f913a05eab55b49da9c7d61313f9433c17924bd8c392194f7b703eb4a7"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 650,
+     "sha256": "fd30bdcf2dc396a95aa73589401bf87297af8648b7faed36a48b51f05815939d"
+    }
+   ]
+  },
+  {
+   "tag": "hebrew-dictionary-septuagint-v1",
+   "published": "2027-01-01",
+   "title": "Hebrew dictionary: renderings of the Septuagint",
+   "description": "The usual Greek words of the Septuagint for entries of the Hebrew dictionary (1,494 renderings from the Minor Prophets), with counts. Source: lxx-morph by Seth Kushniryk (maker's label CC BY 4.0) and MACULA Hebrew (Biblica, Inc., CC BY 4.0). The upstream license of lxx-morph is not cleared (see https://github.com/OpenScriptorium/lxx-morph/issues/1); do not take the label of this pack as clearing it. Published under Mason's standing lxx-morph exception.",
+   "assets": [
+    {
+     "name": "ATTRIBUTION.md",
+     "size": 1131,
+     "sha256": "8d9cdb203d53a98e9d6025655e54ef280e05b4961de25e78c78249b95f342351"
+    },
+    {
+     "name": "LICENSES.txt",
+     "size": 556,
+     "sha256": "fecfc271dd0be991394ee44e3a749a21e6d87f686429362ac19e1d480b0940e4"
+    },
+    {
+     "name": "hebrew-dictionary-septuagint.sqlite.xz",
+     "size": 87600,
+     "sha256": "89fc4ee9027b1a8ecec36a37538ba70237e843d41451cf76f4d21db00f2091d3"
+    },
+    {
+     "name": "manifest.json",
+     "size": 539,
+     "sha256": "dbead53f7e521e5d0b258bae1de49aa3c92706faa2a3bb44852d1e752eeab1ad"
+    },
+    {
+     "name": "manifest.tsv",
+     "size": 371,
+     "sha256": "4c88ee3caad9651b5177776b35b58649ccb1717465f313dd6df27591d96052d6"
+    }
+   ]
   }
  ]
 }

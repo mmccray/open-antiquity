@@ -14,6 +14,7 @@ The license of the Septuagint layer in the public releases `linked-v1` and `link
 | `channels/linked.json` | A live channel. It points at `linked-v2` |
 | Release `linked-v2` (`linked-hebrew-v2`) | 12 of the 39 files: `linked-hos`, `linked-jol`, `linked-amo`, `linked-oba`, `linked-jon`, `linked-mic`, `linked-nam`, `linked-hab`, `linked-zep`, `linked-hag`, `linked-zec` and `linked-mal` (`.sqlite.xz`). Each holds the Greek verses (table `version`, text `lxx`; 1,050 in all) and their links to the Hebrew words (table `renders`). The other 27 files have no Greek |
 | Release `linked-v1` (`linked-hebrew-v1`) | `linked-jon.sqlite.xz`: 48 Greek verses and their links. No channel points at it |
+| Release `hebrew-dictionary-septuagint-v1` | `hebrew-dictionary-septuagint.sqlite.xz`: 1,494 Septuagint renderings for the Hebrew dictionary, published under Mason's standing `lxx-morph` exception (Jan 1, 2027). No channel points at it |
 
 **The conflict** (read on December 31, 2026):
 

@@ -19,6 +19,8 @@ LEGACY_RESTRICTED = {
 LEGACY_UNCLEAR = {
     ("linked-v1", "manifest.tsv", "8ac467106ccbb68e6b734bdeff45f6ac503342cbe5179720896638e270c2473f"),
     ("linked-v2", "manifest.tsv", "72934fe83328a5f289148dfdddd6497652f1d46a481c4e80d9938c227f189f14"),
+    # Reviewed lxx-morph release under Mason's standing exception (Jan 1, 2027); license remains unclear and is noted in REVIEW.md.
+    ("hebrew-dictionary-septuagint-v1", "manifest.tsv", "4c88ee3caad9651b5177776b35b58649ccb1717465f313dd6df27591d96052d6"),
 }
 
 

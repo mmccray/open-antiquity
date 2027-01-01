@@ -5,6 +5,219 @@
    "levant.zip": {}
   }
  },
+ "atlas-levant-v2": {
+  "sources": [
+   {
+    "id": "natural-earth",
+    "title": "Natural Earth 1:10m, version 5.1.2",
+    "by": "Natural Earth 1:10m, version 5.1.2",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://www.naturalearthdata.com/",
+    "version": "the 4 files pinned here",
+    "credit": "Natural Earth 1:10m, version 5.1.2",
+    "changes": "Shores smoothed; rivers cut to the stretch that bears the name, smoothed and drawn as tapering lines",
+    "pins": [
+     {
+      "name": "natural-earth/ne_10m_land.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_land.geojson",
+      "sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416"
+     },
+     {
+      "name": "natural-earth/ne_10m_lakes.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_lakes.geojson",
+      "sha256": "2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9"
+     },
+     {
+      "name": "natural-earth/ne_10m_rivers_lake_centerlines.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_rivers_lake_centerlines.geojson",
+      "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
+     },
+     {
+      "name": "natural-earth/ne_10m_rivers_europe.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_rivers_europe.geojson",
+      "sha256": "90712202ac46985812e90840df9acd5101599a9c649868d5bc55ee96c2fedd4c"
+     }
+    ]
+   },
+   {
+    "id": "srtm",
+    "title": "NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS",
+    "by": "NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003",
+    "version": "the 17 files pinned here",
+    "credit": "NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS",
+    "changes": "Smoothed lightly, shaded and coloured by height",
+    "pins": [
+     {
+      "name": "srtm/N30E033.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E033.SRTMGL1.hgt.zip",
+      "sha256": "06d03e097f0d0c0b887c66c3755148a72b3a8ff7d4db44b9c2aa82e282fc9014"
+     },
+     {
+      "name": "srtm/N30E034.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E034.SRTMGL1.hgt.zip",
+      "sha256": "e36979abac01cd116260fa20444c38c886f5234ed1795cf49d55c19be6eafb15"
+     },
+     {
+      "name": "srtm/N30E035.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E035.SRTMGL1.hgt.zip",
+      "sha256": "62de0c09110e683b47309b2df7166f463224c296cc8ba267cf52fc4787fa7668"
+     },
+     {
+      "name": "srtm/N30E036.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E036.SRTMGL1.hgt.zip",
+      "sha256": "538042a6504c7797c1223bbc345728a983f1ecc384bda5ec2ebecc8dbbb0edc7"
+     },
+     {
+      "name": "srtm/N30E037.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E037.SRTMGL1.hgt.zip",
+      "sha256": "8aa786ae2a8558c88e15025176b94af7d0867683d789eea5cd1f54d4a91e3678"
+     },
+     {
+      "name": "srtm/N31E033.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E033.SRTMGL1.hgt.zip",
+      "sha256": "af192978153d7196631135e7ed9a0a2fb97de2ee068b60f68c5c02b381e61952"
+     },
+     {
+      "name": "srtm/N31E034.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E034.SRTMGL1.hgt.zip",
+      "sha256": "c75a39d4b57827103b173a9beb974acbc94f87ff426220e0662bc3297fc06fee"
+     },
+     {
+      "name": "srtm/N31E035.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E035.SRTMGL1.hgt.zip",
+      "sha256": "df3e433c37bd7cd5f7288e4bcdcd707d780345b2953679d11ce10664ca8900f8"
+     },
+     {
+      "name": "srtm/N31E036.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E036.SRTMGL1.hgt.zip",
+      "sha256": "25f97172b23ae9948491907ad06be94ecfad52f7874bc8d0a31c39440aef9d46"
+     },
+     {
+      "name": "srtm/N31E037.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E037.SRTMGL1.hgt.zip",
+      "sha256": "c9d16d2aeae61cf5265eef27f2556ae123b796f2a9f50c1d1c42a4305f4e59a9"
+     },
+     {
+      "name": "srtm/N32E034.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E034.SRTMGL1.hgt.zip",
+      "sha256": "206f3a8f10bf7affa50b785d06240336815fecf41c9832830439aaf05ca27e30"
+     },
+     {
+      "name": "srtm/N32E035.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E035.SRTMGL1.hgt.zip",
+      "sha256": "26283a8b01ad554dcadbb74743568d17630b582068877eed9569eb2c4c1312ba"
+     },
+     {
+      "name": "srtm/N32E036.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E036.SRTMGL1.hgt.zip",
+      "sha256": "041ca95c6a3ff4a69c9906801f24e77525fbe8006ec503b8c4079e4379717071"
+     },
+     {
+      "name": "srtm/N32E037.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E037.SRTMGL1.hgt.zip",
+      "sha256": "b6f509405eb7d41768f1c9a8e3ddbaa4ae14aa931e46d982712d3502d65446fd"
+     },
+     {
+      "name": "srtm/N33E035.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N33E035.SRTMGL1.hgt.zip",
+      "sha256": "8c587d5659199a3f7e00d2016642cb2b6ed1134694a9ccc4c25d529a2b8b878b"
+     },
+     {
+      "name": "srtm/N33E036.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N33E036.SRTMGL1.hgt.zip",
+      "sha256": "3ceb11abc84b46ee485413201e46f9cc6825b9a6b1532cfbc4f8469c5af73b50"
+     },
+     {
+      "name": "srtm/N33E037.SRTMGL1.hgt.zip",
+      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N33E037.SRTMGL1.hgt.zip",
+      "sha256": "39eab4b1fecf40cbee8e14f4ad8475e1b9ce9f534d144179f1864ccfa0d73849"
+     }
+    ]
+   }
+  ],
+  "files": {
+   "levant.zip": {
+    "sources": [
+     "natural-earth",
+     "srtm"
+    ]
+   }
+  }
+ },
+ "bsb-v1": {
+  "sources": [
+   {
+    "id": "bsb.txt",
+    "title": "Berean Standard Bible, plain text",
+    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://bereanbible.com/bsb.txt",
+    "version": "retrieved 2026-12-31",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "pins": [
+     {
+      "name": "bsb.txt",
+      "url": "https://bereanbible.com/bsb.txt",
+      "sha256": "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96"
+     }
+    ]
+   },
+   {
+    "id": "bsb_tables.tsv",
+    "title": "BSB Translation Tables",
+    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://bereanbible.com/bsb_tables.tsv",
+    "version": "retrieved 2026-12-31",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "pins": [
+     {
+      "name": "bsb_tables.tsv",
+      "url": "https://bereanbible.com/bsb_tables.tsv",
+      "sha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60"
+     }
+    ]
+   },
+   {
+    "id": "bsb_usfm.zip",
+    "title": "Berean Standard Bible, USFM",
+    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "license": "Public-Domain",
+    "published_license": "Public domain",
+    "url": "https://bereanbible.com/bsb_usfm.zip",
+    "version": "retrieved 2026-12-31",
+    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
+    "pins": [
+     {
+      "name": "bsb_usfm.zip",
+      "url": "https://bereanbible.com/bsb_usfm.zip",
+      "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+     }
+    ]
+   }
+  ],
+  "files": {
+   "bsb.sqlite.xz": {
+    "books": 66,
+    "verses": 31102,
+    "links": {
+     "published": 386063,
+     "automatic": 475310
+    },
+    "sources": [
+     "bsb.txt",
+     "bsb_tables.tsv",
+     "bsb_usfm.zip"
+    ]
+   }
+  }
+ },
  "field-guide-v1": {
   "sources": [
    {
@@ -199,30 +412,8 @@
    }
   }
  },
- "linked-v1": {
+ "hebrew-dictionary-septuagint-v1": {
   "sources": [
-   {
-    "id": "bdb-1906",
-    "title": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament (1906), full text",
-    "by": "F. Brown, S. R. Driver, C. A. Briggs; digitised by BibleAquifer; corrected by Lamp Bible",
-    "license": "CC0-1.0",
-    "published_license": "CC0 1.0",
-    "url": "https://github.com/BibleAquifer/BDBHebrewLexicon",
-    "version": "BibleAquifer v2026-11-20; corrections mattsbennett/lamp-bdb-lexicon@db9f5704af5446373c8fe386551ed882a6312b61",
-    "credit": "Brown-Driver-Briggs (1906, public domain), BibleAquifer digital edition (CC0 1.0), with corrections by Lamp Bible (CC0 1.0). No credit is asked for.",
-    "changes": "Lamp's corrections applied; articles cut into paragraphs by entry, verb stem and numbered meaning; only paragraphs that cite a book here are kept."
-   },
-   {
-    "id": "linked",
-    "title": "Links, tags and readings made for this dataset",
-    "by": "Open Antiquity linked dataset",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/mmccray/open-antiquity",
-    "version": "pilot",
-    "credit": "Open Antiquity linked dataset, CC BY 4.0.",
-    "changes": "Original."
-   },
    {
     "id": "lxx-morph",
     "title": "lxx-morph: Rahlfs Septuagint (1935) with lemmas, parsing and links to the Hebrew",
@@ -244,39 +435,43 @@
     "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
     "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
     "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
-   },
+   }
+  ],
+  "files": {
+   "hebrew-dictionary-septuagint.sqlite.xz": {
+    "links": {
+     "automatic": 1494
+    },
+    "sources": [
+     "lxx-morph",
+     "macula"
+    ]
+   }
+  }
+ },
+ "hebrew-dictionary-v1": {
+  "sources": [
    {
-    "id": "oshl",
-    "title": "Open Scriptures Hebrew Lexicon: Brown-Driver-Briggs and Lexical Index",
-    "by": "F. Brown, S. R. Driver, C. A. Briggs (1906, public domain); markup by Open Scriptures",
+    "id": "linked",
+    "title": "Links, tags and readings made for this dataset",
+    "by": "Open Antiquity linked dataset",
     "license": "CC-BY-4.0",
     "published_license": "CC BY 4.0",
-    "url": "https://github.com/openscriptures/HebrewLexicon",
-    "version": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
-    "credit": "Open Scriptures Hebrew Bible Project, HebrewLexicon, CC BY 4.0. The text of Brown, Driver and Briggs is public domain.",
-    "changes": "Markup removed; entries split by verb stem and numbered sense."
+    "url": "https://github.com/mmccray/open-antiquity",
+    "version": "pilot",
+    "credit": "Open Antiquity linked dataset, CC BY 4.0.",
+    "changes": "Original."
    },
    {
-    "id": "sefaria-ibn-ezra",
-    "title": "Ibn Ezra (Ibn Ezra on … -- Daat, Sefaria)",
-    "by": "Abraham ibn Ezra",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Ibn_Ezra",
-    "version": "Ibn Ezra on … -- Daat; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Ibn Ezra, Ibn Ezra on … -- Daat, from Sefaria.org.",
-    "changes": "None to the text; split into comments or words."
-   },
-   {
-    "id": "sefaria-metzudat-david",
-    "title": "Metzudat David (On Your Way, Sefaria)",
-    "by": "David and Yechiel Hillel Altschuler",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Metzudat_David",
-    "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Metzudat David, On Your Way, from Sefaria.org.",
-    "changes": "None to the text; split into comments or words."
+    "id": "macula",
+    "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+    "by": "Clear Bible / Biblica, Inc.",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/Clear-Bible/macula-hebrew",
+    "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+    "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
+    "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
    },
    {
     "id": "sefaria-metzudat-zion",
@@ -290,14 +485,25 @@
     "changes": "None to the text; split into comments or words."
    },
    {
-    "id": "sefaria-radak",
-    "title": "Radak (Radak on Nach, Sefaria)",
-    "by": "David Kimhi",
+    "id": "sefaria-onkelos",
+    "title": "Targum Onkelos (Targum Onkelos, vocalized according to the Yemenite Taj, Sefaria)",
+    "by": "Onkelos (traditional); vocalized text from Hebrew Wikisource",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://www.sefaria.org/Onkelos_{book}",
+    "version": "Targum Onkelos, vocalized according to the Yemenite Taj; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Targum Onkelos, Targum Onkelos, vocalized according to the Yemenite Taj, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-targum-chronicles",
+    "title": "Targum to Chronicles (Wikisource Aramaic Targum to Chronicles, Sefaria)",
+    "by": "Unknown; text from Hebrew Wikisource",
     "license": "Public-Domain",
     "published_license": "Public Domain",
-    "url": "https://www.sefaria.org/Radak",
-    "version": "Radak on Nach; saved response, sha256 in raw/SHA256SUMS",
-    "credit": "Radak, Radak on Nach, from Sefaria.org.",
+    "url": "https://www.sefaria.org/Targum_of_{book}",
+    "version": "Wikisource Aramaic Targum to Chronicles; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Pulled from Sefaria.org, which labels this edition Public Domain. Sefaria names Hebrew Wikisource as its source.",
     "changes": "None to the text; split into comments or words."
    },
    {
@@ -312,48 +518,15 @@
     "changes": "None to the text; split into comments or words."
    },
    {
-    "id": "uw-academy",
-    "title": "unfoldingWord Translation Academy (articles the notes point to)",
-    "by": "unfoldingWord",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://git.door43.org/unfoldingWord/en_ta",
-    "version": "27e4678afc5b46563ab1d728699e3f6cda69892b",
-    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uta. CC BY-SA 4.0.",
-    "changes": "Markdown turned into plain text."
-   },
-   {
-    "id": "uw-grammar",
-    "title": "unfoldingWord Hebrew Grammar",
-    "by": "unfoldingWord",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://git.door43.org/unfoldingWord/en_uhg",
-    "version": "ddad74ff2632140569c8ab49cf2950bd4cccf768",
-    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uhg. CC BY-SA 4.0.",
-    "changes": "reStructuredText turned into plain text and split at its headings."
-   },
-   {
-    "id": "uw-notes",
-    "title": "unfoldingWord Translation Notes",
-    "by": "unfoldingWord",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://git.door43.org/unfoldingWord/en_tn",
-    "version": "2922a5eea9bcd0473b03ee8bb1ced39dfc1d4452",
-    "credit": "The original work by unfoldingWord is available from unfoldingword.org/utn. CC BY-SA 4.0.",
-    "changes": "English verse numbers turned into Hebrew ones; notes tied to word ids."
-   },
-   {
-    "id": "versification",
-    "title": "English to Hebrew verse numbers from STEPBible TAHOT, by way of Miqra",
-    "by": "Tyndale House Cambridge",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://github.com/STEPBible/STEPBible-Data",
-    "version": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c (Miqra 0.10.1 data/lex/versification.tsv)",
-    "credit": "Data from STEPBible.org, Tyndale House Cambridge, CC BY 4.0.",
-    "changes": "None."
+    "id": "sefaria-targum-writings",
+    "title": "Targum to the Writings (Mikraot Gedolot, Sefaria)",
+    "by": "Unknown",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Aramaic_Targum_to_{book}",
+    "version": "Mikraot Gedolot; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Targum to the Writings, Mikraot Gedolot, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
    },
    {
     "id": "vulgate-clementine",
@@ -368,518 +541,93 @@
    }
   ],
   "files": {
-   "linked-jon.sqlite.xz": {
-    "books": 1,
-    "verses": 48,
+   "hebrew-dictionary-onkelos.sqlite.xz": {
     "links": {
-     "automatic": 4221,
-     "ai": 2388
+     "automatic": 2370
     },
     "sources": [
-     "bdb-1906",
-     "linked",
-     "lxx-morph",
      "macula",
-     "oshl",
-     "sefaria-ibn-ezra",
-     "sefaria-metzudat-david",
+     "sefaria-onkelos"
+    ]
+   },
+   "hebrew-dictionary.sqlite.xz": {
+    "links": {
+     "automatic": 50270,
+     "ai": 1390
+    },
+    "sources": [
+     "linked",
+     "macula",
      "sefaria-metzudat-zion",
-     "sefaria-radak",
+     "sefaria-targum-chronicles",
      "sefaria-targum-jonathan",
-     "uw-academy",
-     "uw-grammar",
-     "uw-notes",
-     "versification",
+     "sefaria-targum-writings",
      "vulgate-clementine"
     ]
    }
   }
  },
- "new-testament-v1": {
+ "hexapla-v1": {
   "sources": [],
   "files": {
-   "nt-salkinson.sqlite.xz": {
-    "books": 27,
-    "verses": 7957,
-    "links": {
-     "automatic": 85757
-    }
-   },
-   "nt-sblgnt.sqlite.xz": {
-    "books": 27,
-    "verses": 7939
-   }
+   "hexapla.sqlite.xz": {}
   }
  },
- "rashi-v1": {
+ "hexapla-v2": {
+  "sources": [],
+  "files": {
+   "hexapla.sqlite.xz": {}
+  }
+ },
+ "kjv-v1": {
   "sources": [
    {
-    "id": "rashi-edition-1",
-    "title": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
-    "by": "Sefaria",
+    "id": "eng-kjv2006_usfm.zip",
+    "title": "King James (Authorized) Version, USFM",
+    "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
     "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
-    "version": "the 4 files pinned here",
-    "credit": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934, from Sefaria.org",
+    "published_license": "Public domain",
+    "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+    "version": "retrieved 2026-12-31",
+    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
     "pins": [
      {
-      "name": "Genesis (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Genesis%2FHebrew%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096779037184",
-      "sha256": "cbc16a6a2593dc06289853feff799a27aa4c8a4efdf99c279cbf7c4faed5fd02"
-     },
-     {
-      "name": "Exodus (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Exodus%2FHebrew%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096778988034",
-      "sha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
-     },
-     {
-      "name": "Genesis (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Genesis%2FEnglish%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096778928594",
-      "sha256": "7fc7ff3001d511cb6f784d761732428eae480e9edb848cceb686a31025b82583"
-     },
-     {
-      "name": "Exodus (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Exodus%2FEnglish%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096778860692",
-      "sha256": "dd47c29c785eecbfa372ed10d871e069335e9fe944255c07ce03f89d98cab1bb"
+      "name": "eng-kjv2006_usfm.zip",
+      "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+      "sha256": "66d1480f2ce891547d0006cde812eafca759876d74d928b161770475a1e2e56e"
      }
     ]
    },
    {
-    "id": "rashi-edition-2",
-    "title": "Sefaria Vocalized Edition",
-    "by": "Sefaria",
-    "license": "CC0-1.0",
-    "published_license": "CC0",
-    "url": "https://www.sefaria.org/",
-    "version": "the 26 files pinned here",
-    "credit": "Sefaria Vocalized Edition, from Sefaria.org",
-    "pins": [
-     {
-      "name": "Judges (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Judges%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778758411",
-      "sha256": "ea1a78cc0fd2469ee635ac797efa4bd43c612e7766fad981617cbd32cdd28589"
-     },
-     {
-      "name": "1 Samuel (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Samuel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778198057",
-      "sha256": "f95daa650a7e025c12426d2585d861152148da7a2f40e11e01fe5bf70aae5634"
-     },
-     {
-      "name": "2 Samuel (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Samuel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778290250",
-      "sha256": "b509a5f6cfbb6d0f39c5a6c51d5b603a5ce9e78a8ea446926172d1a98122bd54"
-     },
-     {
-      "name": "Isaiah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Isaiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778474664",
-      "sha256": "3009cc87c30c5f6c6444159bbdf970cfdb67ddafb1a971588d72f26c09c4fbcc"
-     },
-     {
-      "name": "Jeremiah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jeremiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778484538",
-      "sha256": "26faec8fa93eaaf3f42c1b9ba8463c58fc5e1df9622c7ceedf6e26f4b6c5cf6b"
-     },
-     {
-      "name": "Ezekiel (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Ezekiel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778021900",
-      "sha256": "a35100881d4b9a88d503f44385c33a3d479effc4cd91d0d108a2a889adc010de"
-     },
-     {
-      "name": "Hosea (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Hosea%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778122554",
-      "sha256": "738e80b7c54dbc308206406e3887962502f2de8fc89585c3d9dbbda17a045a4e"
-     },
-     {
-      "name": "Joel (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778518920",
-      "sha256": "bbb5dc2d15d0ef43bf47f92adf6cd10cd08d945fc716c6af4a2fb8f09b79e9f4"
-     },
-     {
-      "name": "Amos (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Amos%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096777890363",
-      "sha256": "59b45385983ff4823344ed34ef193a39b10c4cbc6228b0dca6933db2bd24eae5"
-     },
-     {
-      "name": "Obadiah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Obadiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778650173",
-      "sha256": "e55cafd230dda8cad60e94a30d2a37eb3d98a30f8ba4335f149863becff299ca"
-     },
-     {
-      "name": "Jonah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jonah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778555647",
-      "sha256": "5e9f7f8018a8fe8f7807e54dd9ead240134b599dfd5034388af458975bb76c77"
-     },
-     {
-      "name": "Micah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Micah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778612181",
-      "sha256": "3edf6a168032f3d85318eabb270f835660fd9a89de7a35c3aa6093947ed6593e"
-     },
-     {
-      "name": "Nahum (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Nahum%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778672813",
-      "sha256": "9be7b09a2cd0d4bd9df1f6b5c253e4cc0e599304806ef58135c4237e9823ef64"
-     },
-     {
-      "name": "Habakkuk (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Habakkuk%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778216505",
-      "sha256": "2f8d58f25439ea01433b1e52781916624dab4da5aa31869d96256634c27c3f88"
-     },
-     {
-      "name": "Zephaniah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zephaniah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778725117",
-      "sha256": "69cea62f23816eeb4f8d9585015580f8ac9f470b4579d3c16466e900ca3e254f"
-     },
-     {
-      "name": "Haggai (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Haggai%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778041526",
-      "sha256": "ade136c35894530da8ab91b81c756e1749e97a9c1d4781c0de42136643f55fe7"
-     },
-     {
-      "name": "Zechariah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zechariah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778702929",
-      "sha256": "483484230ed4e3bb9950fff5eab8a880f807ea0a81b7ad0b2bc042c30d219710"
-     },
-     {
-      "name": "Malachi (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Malachi%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778727012",
-      "sha256": "d0c51c266d6bcf3368e49823d1f4c56b04d3bf7590e3e8f7b1ac9ebeb1e3413d"
-     },
-     {
-      "name": "Psalms (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Psalms%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779374186",
-      "sha256": "b0072b17dbee536d282e6d04cd36587caaf0646dac1945685abb30da1c5434e4"
-     },
-     {
-      "name": "Proverbs (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Proverbs%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779350726",
-      "sha256": "0851bc3396f72f253812373b6c9be65491e1f3cb744e9e57048b45f51ba0ef2b"
-     },
-     {
-      "name": "Job (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Job%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779335791",
-      "sha256": "d346b252e908154df0fd94c8d29c8502769ca4b31f3810e9eda79405d4af7c60"
-     },
-     {
-      "name": "Daniel (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Daniel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779022551",
-      "sha256": "d3620dfd8df6ad69db8df6132528aaf529cefd31bcb7341772c3e4c141129be9"
-     },
-     {
-      "name": "Ezra (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ezra%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779053713",
-      "sha256": "0db095d4fcee08a7025a647bd7cf60f5dfe86119b65eb01f027a558c8d536e51"
-     },
-     {
-      "name": "Nehemiah (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Nehemiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779304203",
-      "sha256": "7d0c0f6065f9ff21347a44f1af92a171e8054df78bdd8ab5e015d67ec0fb3047"
-     },
-     {
-      "name": "1 Chronicles (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20I%20Chronicles%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779158048",
-      "sha256": "3dd3813dffed089fc1410e87979f606e37dce182f240bb7fe8c1b5c032c62e8c"
-     },
-     {
-      "name": "2 Chronicles (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20II%20Chronicles%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779201970",
-      "sha256": "37bcf6fcf42fddbdb59bfb1a0a24d70b16c33e36e191f9bc1e4e995a83ea3743"
-     }
-    ]
-   },
-   {
-    "id": "rashi-edition-3",
-    "title": "On Your Way",
-    "by": "Sefaria",
+    "id": "eng-kjv2006_vpl.zip",
+    "title": "King James (Authorized) Version, one verse a line",
+    "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
     "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "http://mobile.tora.ws/",
-    "version": "the 9 files pinned here",
-    "credit": "On Your Way, from Sefaria.org",
+    "published_license": "Public domain",
+    "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+    "version": "retrieved 2026-12-31",
+    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
     "pins": [
      {
-      "name": "Leviticus (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Leviticus%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096778991170",
-      "sha256": "cf55e7dea99277444fff0051e450986a0bddfe2f19d472f835ca50a3b25d9647"
-     },
-     {
-      "name": "Numbers (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Numbers%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779134918",
-      "sha256": "89bbbe54350a0c16af0eaecd306fa646790f256f8686812d7b33735dbf381698"
-     },
-     {
-      "name": "Deuteronomy (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Deuteronomy%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096778764957",
-      "sha256": "fe8771a96b08221befe2db9262db2ab0bd7fc32a0dc9b0817cccfb95959d8035"
-     },
-     {
-      "name": "Joshua (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joshua%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096778764866",
-      "sha256": "e7f1a5c7d5657cb5f43f78c1efe96cae8d287a26152c1c8066093aac17def4b7"
-     },
-     {
-      "name": "Song of Songs (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Song%20of%20Songs%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779375179",
-      "sha256": "190d0f287d26c6afe9167fff3aef1ced6cfc23ab16ac626603c17d3053d03b6a"
-     },
-     {
-      "name": "Ruth (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ruth%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779389904",
-      "sha256": "56d3df912e6f824f70f909d86386fc38911ef6820e831386383cbe2b4df45251"
-     },
-     {
-      "name": "Lamentations (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Lamentations%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779460963",
-      "sha256": "25cb4755d5ab7677b7fb87d563c833e806e91c4676d95e8e00813b2e6cfda3be"
-     },
-     {
-      "name": "Ecclesiastes (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ecclesiastes%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779051893",
-      "sha256": "6da2b37fdd2bdb8e283d2762989b04b0a3f81849b8adec2caf507e6d4d71e5c0"
-     },
-     {
-      "name": "Esther (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Esther%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779065384",
-      "sha256": "dc887e728272a588560924399b1da72470da284ea2231d7005d425f4633dd21b"
-     }
-    ]
-   },
-   {
-    "id": "rashi-edition-4",
-    "title": "On Your Way -- new",
-    "by": "Sefaria",
-    "license": "Public-Domain",
-    "published_license": "Public Domain",
-    "url": "http://mobile.tora.ws/",
-    "version": "the 2 files pinned here",
-    "credit": "On Your Way -- new, from Sefaria.org",
-    "pins": [
-     {
-      "name": "1 Kings (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Kings%2FHebrew%2FOn%20Your%20Way%20--%20new.json?alt=media&generation=1796096778148052",
-      "sha256": "d825747e12fdbf998ede68b7b97da654f5e866be228736bb02b91c1c4b248842"
-     },
-     {
-      "name": "2 Kings (hebrew)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Kings%2FHebrew%2FOn%20Your%20Way%20--%20new.json?alt=media&generation=1796096778186444",
-      "sha256": "7bd06168de8ec26015d039267f073313761d4e59cdcfbbc315e80d3d256439fd"
-     }
-    ]
-   },
-   {
-    "id": "rashi-edition-5",
-    "title": "Sefaria Community Translation",
-    "by": "Sefaria",
-    "license": "CC0-1.0",
-    "published_license": "CC0",
-    "url": "https://www.sefaria.org",
-    "version": "the 26 files pinned here",
-    "credit": "Sefaria Community Translation, from Sefaria.org",
-    "pins": [
-     {
-      "name": "Joshua (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joshua%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778770195",
-      "sha256": "b19f88f520afd27602257b6dabfd3ed39425ca825f735323505f7040e76b9297"
-     },
-     {
-      "name": "Judges (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Judges%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778564792",
-      "sha256": "c41e1b6d752a0d23a46c9b7c6736f26b0ce715ef24418e4a6f31ec24b6582ef4"
-     },
-     {
-      "name": "1 Samuel (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Samuel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778150243",
-      "sha256": "8fcc65904ff18e4baf60a12fbc7a9c987279ccc0a2d305a3b60f4d6d46034756"
-     },
-     {
-      "name": "2 Samuel (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Samuel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778199682",
-      "sha256": "1bb062892ed0f0176ff36ed8f0f9e3448923c02a9d876e242c48d3a7b24364ee"
-     },
-     {
-      "name": "1 Kings (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Kings%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778139745",
-      "sha256": "32884a32e2d9b23a9eca04a30e058bc92b9e402f26b6a80f9856655c0b1a2fac"
-     },
-     {
-      "name": "2 Kings (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Kings%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778174115",
-      "sha256": "4c4c025ad848706c73df19c94c0e4be95e153bfccdf3f247290e7528d3c8a2e0"
-     },
-     {
-      "name": "Isaiah (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Isaiah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778244968",
-      "sha256": "ea3926ec0e214272d861488b1fd4137ab37d9ad7f1aa2366da9bf48beeed50c8"
-     },
-     {
-      "name": "Jeremiah (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jeremiah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778401101",
-      "sha256": "252ffeff9e7823860e8b149da6a2af1ac5854ea4c5e54b20e0b245483c43ef3f"
-     },
-     {
-      "name": "Ezekiel (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Ezekiel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096777962887",
-      "sha256": "884c458e1b368c86ed8230321a5feabed8b7588e4006b92c3814a215b85c162c"
-     },
-     {
-      "name": "Hosea (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Hosea%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778134876",
-      "sha256": "134190aa924f27e5723e4340d5fda6d9d4ee3f265b5f342f37a0be5299a551bc"
-     },
-     {
-      "name": "Joel (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778451292",
-      "sha256": "8e1821198e80f69ffc450a4169158761c84fd5548df896c0aea7f844f7575914"
-     },
-     {
-      "name": "Amos (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Amos%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096777849406",
-      "sha256": "a4ff49f6e32683926cac5e232df6befea44cb04c932c2eafb71274364ff8fa80"
-     },
-     {
-      "name": "Jonah (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jonah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778518717",
-      "sha256": "768a3812e11127d54fb981aab94e99149cc9ff640117917a33940294025e0559"
-     },
-     {
-      "name": "Nahum (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Nahum%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778608324",
-      "sha256": "9c97674021040d433d4cf8d9339ad3c185a84e5256d985d6c0f86ccbc94b826a"
-     },
-     {
-      "name": "Zephaniah (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zephaniah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778656746",
-      "sha256": "5d39bdd00da1357cd03da46d392483582079d0db39b14c5b745b9bdc9a4a5422"
-     },
-     {
-      "name": "Zechariah (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zechariah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778672958",
-      "sha256": "727529ae374273a449ed6c276a69e9ae2a9bb0f91645ef40974b4d669706733b"
-     },
-     {
-      "name": "Malachi (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Malachi%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778587553",
-      "sha256": "b37188098865ed6697bb730406f7014581b1ba91fa6888326e016c04ec36e268"
-     },
-     {
-      "name": "Psalms (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Psalms%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779324356",
-      "sha256": "27915467d9efdbaf154cdada201cae2e7f9b66257e9d34893a306eed4eea2e5d"
-     },
-     {
-      "name": "Proverbs (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Proverbs%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779334279",
-      "sha256": "0794b1079f6e978b733b5b1b9a0a508fec17b34e1fb01bfaaf14209e8ca2f1b1"
-     },
-     {
-      "name": "Song of Songs (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Song%20of%20Songs%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779371343",
-      "sha256": "31c33556ffbf1c50dc1da0ff99685c6ad14b645d338c059a99574d9f88f1139c"
-     },
-     {
-      "name": "Ruth (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ruth%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779401644",
-      "sha256": "d2ad8d4578b952a5229ee14822ea1f665158bca46ee021451851f8b938d017a8"
-     },
-     {
-      "name": "Lamentations (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Lamentations%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779272530",
-      "sha256": "c64a207daf27535cba7568a405f11a005c795c93f28f9270396f76900e3f1842"
-     },
-     {
-      "name": "Ecclesiastes (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ecclesiastes%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779023242",
-      "sha256": "88b6b016a3b8e29c96dcf722f0892aea9e29a821806f96bc8c1a68650d50e7a2"
-     },
-     {
-      "name": "Esther (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Esther%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779082657",
-      "sha256": "133590d171e6200d67e3f02ea5bef485db057c348199febe6930081d9292b775"
-     },
-     {
-      "name": "Daniel (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Daniel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779085854",
-      "sha256": "2b9865210abbbbc2c3ba9b9a755bdfbde176e04f8682234349a7923fda9c7122"
-     },
-     {
-      "name": "Ezra (english)",
-      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ezra%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779050361",
-      "sha256": "9dc3179ed55d60dd36c742a07d3c8cc4de77d45594ba3856e87e7affbfad0442"
+      "name": "eng-kjv2006_vpl.zip",
+      "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+      "sha256": "888b477b2945dacfd531d87a03bb32ece14b3992e133513e9033c47db904dcd3"
      }
     ]
    }
   ],
   "files": {
-   "rashi-words.sqlite.xz": {
+   "kjv.sqlite.xz": {
+    "books": 66,
+    "verses": 31102,
     "links": {
-     "automatic": 25138
-    }
-   },
-   "rashi.sqlite.xz": {
-    "sources": [
-     "rashi-edition-1",
-     "rashi-edition-2",
-     "rashi-edition-3",
-     "rashi-edition-4",
-     "rashi-edition-5"
-    ]
-   }
-  }
- },
- "related-passages-v1": {
-  "sources": [
-   {
-    "id": "related-1",
-    "title": "Paratext Parallel Passages Database",
-    "by": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
-    "license": "CC-BY-SA-4.0",
-    "published_license": "CC BY-SA 4.0",
-    "url": "https://github.com/ubsicap/ubs-open-license/tree/main/parallel%20passages",
-    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7, sha256 d43e7554556c1a1c5e2464e6b5ad8a4ab9118ada11060bf6b200abf3d0d0a394",
-    "credit": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
-    "changes": "Marks on single words left out; groups turned into links between verses, called a quotation where they join the two Testaments and a parallel elsewhere; the Ten Commandments renumbered; links that lead only to verses absent from the SBLGNT moved last"
-   },
-   {
-    "id": "related-2",
-    "title": "Bible Cross References",
-    "by": "Cross-references from OpenBible.info, CC BY 4.0",
-    "license": "CC-BY-4.0",
-    "published_license": "CC BY 4.0",
-    "url": "https://www.openbible.info/labs/cross-references/",
-    "version": "file dated 2026-12-28, sha256 3885875828b7211fe31c3f7a08fe310a4b866e21a1a534c492b37c4882e72358",
-    "credit": "Cross-references from OpenBible.info, CC BY 4.0",
-    "changes": "Links with negative votes left out; English verse numbers turned into Hebrew and Greek ones; links from or to Philippians 1:16 or 1:17 given to both verses, whose order differs between Bibles; links that then fell together joined, keeping the higher vote; ranges over two books split; links that lead only to verses absent from the SBLGNT moved last"
-   }
-  ],
-  "files": {
-   "related-passages.sqlite.xz": {
-    "links": {
-     "published": 356982
+     "automatic": 31100,
+     "ai": 115
     },
     "sources": [
-     "related-1",
-     "related-2"
+     "eng-kjv2006_usfm.zip",
+     "eng-kjv2006_vpl.zip"
     ]
-   }
-  }
- },
- "textual-notes-v1": {
-  "sources": [],
-  "files": {
-   "textual-notes.sqlite.xz": {
-    "links": {
-     "published": 4577
-    }
-   }
-  }
- },
- "who-is-he-v1": {
-  "sources": [],
-  "files": {
-   "who-is-he.sqlite.xz": {
-    "links": {
-     "published": 125666
-    }
    }
   }
  },
@@ -1356,6 +1104,202 @@
      "uw-academy",
      "uw-grammar",
      "uw-notes"
+    ]
+   }
+  }
+ },
+ "linked-v1": {
+  "sources": [
+   {
+    "id": "bdb-1906",
+    "title": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament (1906), full text",
+    "by": "F. Brown, S. R. Driver, C. A. Briggs; digitised by BibleAquifer; corrected by Lamp Bible",
+    "license": "CC0-1.0",
+    "published_license": "CC0 1.0",
+    "url": "https://github.com/BibleAquifer/BDBHebrewLexicon",
+    "version": "BibleAquifer v2026-11-20; corrections mattsbennett/lamp-bdb-lexicon@db9f5704af5446373c8fe386551ed882a6312b61",
+    "credit": "Brown-Driver-Briggs (1906, public domain), BibleAquifer digital edition (CC0 1.0), with corrections by Lamp Bible (CC0 1.0). No credit is asked for.",
+    "changes": "Lamp's corrections applied; articles cut into paragraphs by entry, verb stem and numbered meaning; only paragraphs that cite a book here are kept."
+   },
+   {
+    "id": "linked",
+    "title": "Links, tags and readings made for this dataset",
+    "by": "Open Antiquity linked dataset",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/mmccray/open-antiquity",
+    "version": "pilot",
+    "credit": "Open Antiquity linked dataset, CC BY 4.0.",
+    "changes": "Original."
+   },
+   {
+    "id": "lxx-morph",
+    "title": "lxx-morph: Rahlfs Septuagint (1935) with lemmas, parsing and links to the Hebrew",
+    "by": "Seth Kushniryk (Open Scriptorium)",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/OpenScriptorium/lxx-morph",
+    "version": "c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2",
+    "credit": "LXX morphology and MT-LXX links by Seth Kushniryk, CC BY 4.0, derived from the Rahlfs Septuagint (public domain; Eliran Wong digital edition).",
+    "changes": "Word links renumbered to MACULA word ids."
+   },
+   {
+    "id": "macula",
+    "title": "MACULA Hebrew Linguistic Datasets (Westminster Leningrad Codex text)",
+    "by": "Clear Bible / Biblica, Inc.",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/Clear-Bible/macula-hebrew",
+    "version": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+    "credit": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/. © 2022-2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Open Scriptures Hebrew Bible morphology (CC BY 4.0), Groves Center syntax (CC BY 4.0) and Cherith Glosses © 2022 Cherith Analytics (CC BY 4.0).",
+    "changes": "Only the columns named in src/fetch.py are kept. The greek, greekstrong, sdbh, lexdomain, contextualdomain, coredomain, sensenumber, frame, subjref and participantref columns are never read."
+   },
+   {
+    "id": "oshl",
+    "title": "Open Scriptures Hebrew Lexicon: Brown-Driver-Briggs and Lexical Index",
+    "by": "F. Brown, S. R. Driver, C. A. Briggs (1906, public domain); markup by Open Scriptures",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/openscriptures/HebrewLexicon",
+    "version": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
+    "credit": "Open Scriptures Hebrew Bible Project, HebrewLexicon, CC BY 4.0. The text of Brown, Driver and Briggs is public domain.",
+    "changes": "Markup removed; entries split by verb stem and numbered sense."
+   },
+   {
+    "id": "sefaria-ibn-ezra",
+    "title": "Ibn Ezra (Ibn Ezra on … -- Daat, Sefaria)",
+    "by": "Abraham ibn Ezra",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Ibn_Ezra",
+    "version": "Ibn Ezra on … -- Daat; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Ibn Ezra, Ibn Ezra on … -- Daat, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-metzudat-david",
+    "title": "Metzudat David (On Your Way, Sefaria)",
+    "by": "David and Yechiel Hillel Altschuler",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Metzudat_David",
+    "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Metzudat David, On Your Way, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-metzudat-zion",
+    "title": "Metzudat Zion (On Your Way, Sefaria)",
+    "by": "David and Yechiel Hillel Altschuler",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Metzudat_Zion",
+    "version": "On Your Way; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Metzudat Zion, On Your Way, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-radak",
+    "title": "Radak (Radak on Nach, Sefaria)",
+    "by": "David Kimhi",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Radak",
+    "version": "Radak on Nach; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Radak, Radak on Nach, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "sefaria-targum-jonathan",
+    "title": "Targum Jonathan (Mikraot Gedolot, Sefaria)",
+    "by": "Targum Jonathan ben Uzziel (traditional)",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.sefaria.org/Targum_Jonathan",
+    "version": "Mikraot Gedolot; saved response, sha256 in raw/SHA256SUMS",
+    "credit": "Targum Jonathan, Mikraot Gedolot, from Sefaria.org.",
+    "changes": "None to the text; split into comments or words."
+   },
+   {
+    "id": "uw-academy",
+    "title": "unfoldingWord Translation Academy (articles the notes point to)",
+    "by": "unfoldingWord",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://git.door43.org/unfoldingWord/en_ta",
+    "version": "27e4678afc5b46563ab1d728699e3f6cda69892b",
+    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uta. CC BY-SA 4.0.",
+    "changes": "Markdown turned into plain text."
+   },
+   {
+    "id": "uw-grammar",
+    "title": "unfoldingWord Hebrew Grammar",
+    "by": "unfoldingWord",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://git.door43.org/unfoldingWord/en_uhg",
+    "version": "ddad74ff2632140569c8ab49cf2950bd4cccf768",
+    "credit": "The original work by unfoldingWord is available from unfoldingword.org/uhg. CC BY-SA 4.0.",
+    "changes": "reStructuredText turned into plain text and split at its headings."
+   },
+   {
+    "id": "uw-notes",
+    "title": "unfoldingWord Translation Notes",
+    "by": "unfoldingWord",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://git.door43.org/unfoldingWord/en_tn",
+    "version": "2922a5eea9bcd0473b03ee8bb1ced39dfc1d4452",
+    "credit": "The original work by unfoldingWord is available from unfoldingword.org/utn. CC BY-SA 4.0.",
+    "changes": "English verse numbers turned into Hebrew ones; notes tied to word ids."
+   },
+   {
+    "id": "versification",
+    "title": "English to Hebrew verse numbers from STEPBible TAHOT, by way of Miqra",
+    "by": "Tyndale House Cambridge",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://github.com/STEPBible/STEPBible-Data",
+    "version": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c (Miqra 0.10.1 data/lex/versification.tsv)",
+    "credit": "Data from STEPBible.org, Tyndale House Cambridge, CC BY 4.0.",
+    "changes": "None."
+   },
+   {
+    "id": "vulgate-clementine",
+    "title": "Clementine Vulgate (1598)",
+    "by": "Jerome; Sixto-Clementine edition",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://ebible.org/find/details.php?id=latVUC",
+    "version": "eBible.org latVUC, file sha256 in raw/SHA256SUMS",
+    "credit": "Clementine Vulgate, eBible.org latVUC, public domain.",
+    "changes": "None."
+   }
+  ],
+  "files": {
+   "linked-jon.sqlite.xz": {
+    "books": 1,
+    "verses": 48,
+    "links": {
+     "automatic": 4221,
+     "ai": 2388
+    },
+    "sources": [
+     "bdb-1906",
+     "linked",
+     "lxx-morph",
+     "macula",
+     "oshl",
+     "sefaria-ibn-ezra",
+     "sefaria-metzudat-david",
+     "sefaria-metzudat-zion",
+     "sefaria-radak",
+     "sefaria-targum-jonathan",
+     "uw-academy",
+     "uw-grammar",
+     "uw-notes",
+     "versification",
+     "vulgate-clementine"
     ]
    }
   }
@@ -2279,274 +2223,19 @@
    }
   }
  },
- "atlas-levant-v2": {
-  "sources": [
-   {
-    "id": "natural-earth",
-    "title": "Natural Earth 1:10m, version 5.1.2",
-    "by": "Natural Earth 1:10m, version 5.1.2",
-    "license": "Public-Domain",
-    "published_license": "Public domain",
-    "url": "https://www.naturalearthdata.com/",
-    "version": "the 4 files pinned here",
-    "credit": "Natural Earth 1:10m, version 5.1.2",
-    "changes": "Shores smoothed; rivers cut to the stretch that bears the name, smoothed and drawn as tapering lines",
-    "pins": [
-     {
-      "name": "natural-earth/ne_10m_land.geojson",
-      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_land.geojson",
-      "sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416"
-     },
-     {
-      "name": "natural-earth/ne_10m_lakes.geojson",
-      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_lakes.geojson",
-      "sha256": "2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9"
-     },
-     {
-      "name": "natural-earth/ne_10m_rivers_lake_centerlines.geojson",
-      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_rivers_lake_centerlines.geojson",
-      "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
-     },
-     {
-      "name": "natural-earth/ne_10m_rivers_europe.geojson",
-      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_10m_rivers_europe.geojson",
-      "sha256": "90712202ac46985812e90840df9acd5101599a9c649868d5bc55ee96c2fedd4c"
-     }
-    ]
-   },
-   {
-    "id": "srtm",
-    "title": "NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS",
-    "by": "NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS",
-    "license": "Public-Domain",
-    "published_license": "Public domain",
-    "url": "https://doi.org/10.5067/MEASURES/SRTM/SRTMGL1.003",
-    "version": "the 17 files pinned here",
-    "credit": "NASA Shuttle Radar Topography Mission Global 1 arc second V003 (SRTMGL1), NASA/USGS",
-    "changes": "Smoothed lightly, shaded and coloured by height",
-    "pins": [
-     {
-      "name": "srtm/N30E033.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E033.SRTMGL1.hgt.zip",
-      "sha256": "06d03e097f0d0c0b887c66c3755148a72b3a8ff7d4db44b9c2aa82e282fc9014"
-     },
-     {
-      "name": "srtm/N30E034.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E034.SRTMGL1.hgt.zip",
-      "sha256": "e36979abac01cd116260fa20444c38c886f5234ed1795cf49d55c19be6eafb15"
-     },
-     {
-      "name": "srtm/N30E035.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E035.SRTMGL1.hgt.zip",
-      "sha256": "62de0c09110e683b47309b2df7166f463224c296cc8ba267cf52fc4787fa7668"
-     },
-     {
-      "name": "srtm/N30E036.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E036.SRTMGL1.hgt.zip",
-      "sha256": "538042a6504c7797c1223bbc345728a983f1ecc384bda5ec2ebecc8dbbb0edc7"
-     },
-     {
-      "name": "srtm/N30E037.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N30E037.SRTMGL1.hgt.zip",
-      "sha256": "8aa786ae2a8558c88e15025176b94af7d0867683d789eea5cd1f54d4a91e3678"
-     },
-     {
-      "name": "srtm/N31E033.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E033.SRTMGL1.hgt.zip",
-      "sha256": "af192978153d7196631135e7ed9a0a2fb97de2ee068b60f68c5c02b381e61952"
-     },
-     {
-      "name": "srtm/N31E034.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E034.SRTMGL1.hgt.zip",
-      "sha256": "c75a39d4b57827103b173a9beb974acbc94f87ff426220e0662bc3297fc06fee"
-     },
-     {
-      "name": "srtm/N31E035.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E035.SRTMGL1.hgt.zip",
-      "sha256": "df3e433c37bd7cd5f7288e4bcdcd707d780345b2953679d11ce10664ca8900f8"
-     },
-     {
-      "name": "srtm/N31E036.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E036.SRTMGL1.hgt.zip",
-      "sha256": "25f97172b23ae9948491907ad06be94ecfad52f7874bc8d0a31c39440aef9d46"
-     },
-     {
-      "name": "srtm/N31E037.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N31E037.SRTMGL1.hgt.zip",
-      "sha256": "c9d16d2aeae61cf5265eef27f2556ae123b796f2a9f50c1d1c42a4305f4e59a9"
-     },
-     {
-      "name": "srtm/N32E034.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E034.SRTMGL1.hgt.zip",
-      "sha256": "206f3a8f10bf7affa50b785d06240336815fecf41c9832830439aaf05ca27e30"
-     },
-     {
-      "name": "srtm/N32E035.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E035.SRTMGL1.hgt.zip",
-      "sha256": "26283a8b01ad554dcadbb74743568d17630b582068877eed9569eb2c4c1312ba"
-     },
-     {
-      "name": "srtm/N32E036.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E036.SRTMGL1.hgt.zip",
-      "sha256": "041ca95c6a3ff4a69c9906801f24e77525fbe8006ec503b8c4079e4379717071"
-     },
-     {
-      "name": "srtm/N32E037.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N32E037.SRTMGL1.hgt.zip",
-      "sha256": "b6f509405eb7d41768f1c9a8e3ddbaa4ae14aa931e46d982712d3502d65446fd"
-     },
-     {
-      "name": "srtm/N33E035.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N33E035.SRTMGL1.hgt.zip",
-      "sha256": "8c587d5659199a3f7e00d2016642cb2b6ed1134694a9ccc4c25d529a2b8b878b"
-     },
-     {
-      "name": "srtm/N33E036.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N33E036.SRTMGL1.hgt.zip",
-      "sha256": "3ceb11abc84b46ee485413201e46f9cc6825b9a6b1532cfbc4f8469c5af73b50"
-     },
-     {
-      "name": "srtm/N33E037.SRTMGL1.hgt.zip",
-      "url": "https://step.esa.int/auxdata/dem/SRTMGL1/N33E037.SRTMGL1.hgt.zip",
-      "sha256": "39eab4b1fecf40cbee8e14f4ad8475e1b9ce9f534d144179f1864ccfa0d73849"
-     }
-    ]
-   }
-  ],
-  "files": {
-   "levant.zip": {
-    "sources": [
-     "natural-earth",
-     "srtm"
-    ]
-   }
-  }
- },
- "bsb-v1": {
-  "sources": [
-   {
-    "id": "bsb.txt",
-    "title": "Berean Standard Bible, plain text",
-    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
-    "license": "Public-Domain",
-    "published_license": "Public domain",
-    "url": "https://bereanbible.com/bsb.txt",
-    "version": "retrieved 2026-12-31",
-    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
-    "pins": [
-     {
-      "name": "bsb.txt",
-      "url": "https://bereanbible.com/bsb.txt",
-      "sha256": "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96"
-     }
-    ]
-   },
-   {
-    "id": "bsb_tables.tsv",
-    "title": "BSB Translation Tables",
-    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
-    "license": "Public-Domain",
-    "published_license": "Public domain",
-    "url": "https://bereanbible.com/bsb_tables.tsv",
-    "version": "retrieved 2026-12-31",
-    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
-    "pins": [
-     {
-      "name": "bsb_tables.tsv",
-      "url": "https://bereanbible.com/bsb_tables.tsv",
-      "sha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60"
-     }
-    ]
-   },
-   {
-    "id": "bsb_usfm.zip",
-    "title": "Berean Standard Bible, USFM",
-    "by": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
-    "license": "Public-Domain",
-    "published_license": "Public domain",
-    "url": "https://bereanbible.com/bsb_usfm.zip",
-    "version": "retrieved 2026-12-31",
-    "credit": "The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer, OpenBible.com, and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain.",
-    "pins": [
-     {
-      "name": "bsb_usfm.zip",
-      "url": "https://bereanbible.com/bsb_usfm.zip",
-      "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
-     }
-    ]
-   }
-  ],
-  "files": {
-   "bsb.sqlite.xz": {
-    "books": 66,
-    "verses": 31102,
-    "links": {
-     "published": 386063,
-     "automatic": 475310
-    },
-    "sources": [
-     "bsb.txt",
-     "bsb_tables.tsv",
-     "bsb_usfm.zip"
-    ]
-   }
-  }
- },
- "hexapla-v1": {
+ "new-testament-v1": {
   "sources": [],
   "files": {
-   "hexapla.sqlite.xz": {}
-  }
- },
- "kjv-v1": {
-  "sources": [
-   {
-    "id": "eng-kjv2006_usfm.zip",
-    "title": "King James (Authorized) Version, USFM",
-    "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
-    "license": "Public-Domain",
-    "published_license": "Public domain",
-    "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
-    "version": "retrieved 2026-12-31",
-    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
-    "pins": [
-     {
-      "name": "eng-kjv2006_usfm.zip",
-      "url": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
-      "sha256": "66d1480f2ce891547d0006cde812eafca759876d74d928b161770475a1e2e56e"
-     }
-    ]
-   },
-   {
-    "id": "eng-kjv2006_vpl.zip",
-    "title": "King James (Authorized) Version, one verse a line",
-    "by": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
-    "license": "Public-Domain",
-    "published_license": "Public domain",
-    "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
-    "version": "retrieved 2026-12-31",
-    "credit": "King James Version, standardized text of 1769, from eBible.org, courtesy of the Crosswire Bible Society and eBible.org. Public domain.",
-    "pins": [
-     {
-      "name": "eng-kjv2006_vpl.zip",
-      "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
-      "sha256": "888b477b2945dacfd531d87a03bb32ece14b3992e133513e9033c47db904dcd3"
-     }
-    ]
-   }
-  ],
-  "files": {
-   "kjv.sqlite.xz": {
-    "books": 66,
-    "verses": 31102,
+   "nt-salkinson.sqlite.xz": {
+    "books": 27,
+    "verses": 7957,
     "links": {
-     "automatic": 31100,
-     "ai": 115
-    },
-    "sources": [
-     "eng-kjv2006_usfm.zip",
-     "eng-kjv2006_vpl.zip"
-    ]
+     "automatic": 85757
+    }
+   },
+   "nt-sblgnt.sqlite.xz": {
+    "books": 27,
+    "verses": 7939
    }
   }
  },
@@ -2572,10 +2261,476 @@
    }
   }
  },
- "hexapla-v2": {
+ "rashi-v1": {
+  "sources": [
+   {
+    "id": "rashi-edition-1",
+    "title": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+    "by": "Sefaria",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
+    "version": "the 4 files pinned here",
+    "credit": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934, from Sefaria.org",
+    "pins": [
+     {
+      "name": "Genesis (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Genesis%2FHebrew%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096779037184",
+      "sha256": "cbc16a6a2593dc06289853feff799a27aa4c8a4efdf99c279cbf7c4faed5fd02"
+     },
+     {
+      "name": "Exodus (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Exodus%2FHebrew%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096778988034",
+      "sha256": "87eb80777f73e10157b5d7adcf92cf3b76eb9d8914a3864bf2e77bfed46cbfb2"
+     },
+     {
+      "name": "Genesis (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Genesis%2FEnglish%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096778928594",
+      "sha256": "7fc7ff3001d511cb6f784d761732428eae480e9edb848cceb686a31025b82583"
+     },
+     {
+      "name": "Exodus (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Exodus%2FEnglish%2FPentateuch%20with%20Rashi%27s%20commentary%20by%20M.%20Rosenbaum%20and%20A.M.%20Silbermann%2C%201929-1934.json?alt=media&generation=1796096778860692",
+      "sha256": "dd47c29c785eecbfa372ed10d871e069335e9fe944255c07ce03f89d98cab1bb"
+     }
+    ]
+   },
+   {
+    "id": "rashi-edition-2",
+    "title": "Sefaria Vocalized Edition",
+    "by": "Sefaria",
+    "license": "CC0-1.0",
+    "published_license": "CC0",
+    "url": "https://www.sefaria.org/",
+    "version": "the 26 files pinned here",
+    "credit": "Sefaria Vocalized Edition, from Sefaria.org",
+    "pins": [
+     {
+      "name": "Judges (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Judges%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778758411",
+      "sha256": "ea1a78cc0fd2469ee635ac797efa4bd43c612e7766fad981617cbd32cdd28589"
+     },
+     {
+      "name": "1 Samuel (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Samuel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778198057",
+      "sha256": "f95daa650a7e025c12426d2585d861152148da7a2f40e11e01fe5bf70aae5634"
+     },
+     {
+      "name": "2 Samuel (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Samuel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778290250",
+      "sha256": "b509a5f6cfbb6d0f39c5a6c51d5b603a5ce9e78a8ea446926172d1a98122bd54"
+     },
+     {
+      "name": "Isaiah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Isaiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778474664",
+      "sha256": "3009cc87c30c5f6c6444159bbdf970cfdb67ddafb1a971588d72f26c09c4fbcc"
+     },
+     {
+      "name": "Jeremiah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jeremiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778484538",
+      "sha256": "26faec8fa93eaaf3f42c1b9ba8463c58fc5e1df9622c7ceedf6e26f4b6c5cf6b"
+     },
+     {
+      "name": "Ezekiel (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Ezekiel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778021900",
+      "sha256": "a35100881d4b9a88d503f44385c33a3d479effc4cd91d0d108a2a889adc010de"
+     },
+     {
+      "name": "Hosea (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Hosea%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778122554",
+      "sha256": "738e80b7c54dbc308206406e3887962502f2de8fc89585c3d9dbbda17a045a4e"
+     },
+     {
+      "name": "Joel (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778518920",
+      "sha256": "bbb5dc2d15d0ef43bf47f92adf6cd10cd08d945fc716c6af4a2fb8f09b79e9f4"
+     },
+     {
+      "name": "Amos (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Amos%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096777890363",
+      "sha256": "59b45385983ff4823344ed34ef193a39b10c4cbc6228b0dca6933db2bd24eae5"
+     },
+     {
+      "name": "Obadiah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Obadiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778650173",
+      "sha256": "e55cafd230dda8cad60e94a30d2a37eb3d98a30f8ba4335f149863becff299ca"
+     },
+     {
+      "name": "Jonah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jonah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778555647",
+      "sha256": "5e9f7f8018a8fe8f7807e54dd9ead240134b599dfd5034388af458975bb76c77"
+     },
+     {
+      "name": "Micah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Micah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778612181",
+      "sha256": "3edf6a168032f3d85318eabb270f835660fd9a89de7a35c3aa6093947ed6593e"
+     },
+     {
+      "name": "Nahum (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Nahum%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778672813",
+      "sha256": "9be7b09a2cd0d4bd9df1f6b5c253e4cc0e599304806ef58135c4237e9823ef64"
+     },
+     {
+      "name": "Habakkuk (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Habakkuk%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778216505",
+      "sha256": "2f8d58f25439ea01433b1e52781916624dab4da5aa31869d96256634c27c3f88"
+     },
+     {
+      "name": "Zephaniah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zephaniah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778725117",
+      "sha256": "69cea62f23816eeb4f8d9585015580f8ac9f470b4579d3c16466e900ca3e254f"
+     },
+     {
+      "name": "Haggai (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Haggai%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778041526",
+      "sha256": "ade136c35894530da8ab91b81c756e1749e97a9c1d4781c0de42136643f55fe7"
+     },
+     {
+      "name": "Zechariah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zechariah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778702929",
+      "sha256": "483484230ed4e3bb9950fff5eab8a880f807ea0a81b7ad0b2bc042c30d219710"
+     },
+     {
+      "name": "Malachi (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Malachi%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096778727012",
+      "sha256": "d0c51c266d6bcf3368e49823d1f4c56b04d3bf7590e3e8f7b1ac9ebeb1e3413d"
+     },
+     {
+      "name": "Psalms (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Psalms%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779374186",
+      "sha256": "b0072b17dbee536d282e6d04cd36587caaf0646dac1945685abb30da1c5434e4"
+     },
+     {
+      "name": "Proverbs (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Proverbs%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779350726",
+      "sha256": "0851bc3396f72f253812373b6c9be65491e1f3cb744e9e57048b45f51ba0ef2b"
+     },
+     {
+      "name": "Job (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Job%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779335791",
+      "sha256": "d346b252e908154df0fd94c8d29c8502769ca4b31f3810e9eda79405d4af7c60"
+     },
+     {
+      "name": "Daniel (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Daniel%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779022551",
+      "sha256": "d3620dfd8df6ad69db8df6132528aaf529cefd31bcb7341772c3e4c141129be9"
+     },
+     {
+      "name": "Ezra (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ezra%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779053713",
+      "sha256": "0db095d4fcee08a7025a647bd7cf60f5dfe86119b65eb01f027a558c8d536e51"
+     },
+     {
+      "name": "Nehemiah (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Nehemiah%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779304203",
+      "sha256": "7d0c0f6065f9ff21347a44f1af92a171e8054df78bdd8ab5e015d67ec0fb3047"
+     },
+     {
+      "name": "1 Chronicles (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20I%20Chronicles%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779158048",
+      "sha256": "3dd3813dffed089fc1410e87979f606e37dce182f240bb7fe8c1b5c032c62e8c"
+     },
+     {
+      "name": "2 Chronicles (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20II%20Chronicles%2FHebrew%2FSefaria%20Vocalized%20Edition.json?alt=media&generation=1796096779201970",
+      "sha256": "37bcf6fcf42fddbdb59bfb1a0a24d70b16c33e36e191f9bc1e4e995a83ea3743"
+     }
+    ]
+   },
+   {
+    "id": "rashi-edition-3",
+    "title": "On Your Way",
+    "by": "Sefaria",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "http://mobile.tora.ws/",
+    "version": "the 9 files pinned here",
+    "credit": "On Your Way, from Sefaria.org",
+    "pins": [
+     {
+      "name": "Leviticus (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Leviticus%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096778991170",
+      "sha256": "cf55e7dea99277444fff0051e450986a0bddfe2f19d472f835ca50a3b25d9647"
+     },
+     {
+      "name": "Numbers (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Numbers%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779134918",
+      "sha256": "89bbbe54350a0c16af0eaecd306fa646790f256f8686812d7b33735dbf381698"
+     },
+     {
+      "name": "Deuteronomy (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FTorah%2FRashi%20on%20Deuteronomy%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096778764957",
+      "sha256": "fe8771a96b08221befe2db9262db2ab0bd7fc32a0dc9b0817cccfb95959d8035"
+     },
+     {
+      "name": "Joshua (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joshua%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096778764866",
+      "sha256": "e7f1a5c7d5657cb5f43f78c1efe96cae8d287a26152c1c8066093aac17def4b7"
+     },
+     {
+      "name": "Song of Songs (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Song%20of%20Songs%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779375179",
+      "sha256": "190d0f287d26c6afe9167fff3aef1ced6cfc23ab16ac626603c17d3053d03b6a"
+     },
+     {
+      "name": "Ruth (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ruth%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779389904",
+      "sha256": "56d3df912e6f824f70f909d86386fc38911ef6820e831386383cbe2b4df45251"
+     },
+     {
+      "name": "Lamentations (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Lamentations%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779460963",
+      "sha256": "25cb4755d5ab7677b7fb87d563c833e806e91c4676d95e8e00813b2e6cfda3be"
+     },
+     {
+      "name": "Ecclesiastes (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ecclesiastes%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779051893",
+      "sha256": "6da2b37fdd2bdb8e283d2762989b04b0a3f81849b8adec2caf507e6d4d71e5c0"
+     },
+     {
+      "name": "Esther (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Esther%2FHebrew%2FOn%20Your%20Way.json?alt=media&generation=1796096779065384",
+      "sha256": "dc887e728272a588560924399b1da72470da284ea2231d7005d425f4633dd21b"
+     }
+    ]
+   },
+   {
+    "id": "rashi-edition-4",
+    "title": "On Your Way -- new",
+    "by": "Sefaria",
+    "license": "Public-Domain",
+    "published_license": "Public Domain",
+    "url": "http://mobile.tora.ws/",
+    "version": "the 2 files pinned here",
+    "credit": "On Your Way -- new, from Sefaria.org",
+    "pins": [
+     {
+      "name": "1 Kings (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Kings%2FHebrew%2FOn%20Your%20Way%20--%20new.json?alt=media&generation=1796096778148052",
+      "sha256": "d825747e12fdbf998ede68b7b97da654f5e866be228736bb02b91c1c4b248842"
+     },
+     {
+      "name": "2 Kings (hebrew)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Kings%2FHebrew%2FOn%20Your%20Way%20--%20new.json?alt=media&generation=1796096778186444",
+      "sha256": "7bd06168de8ec26015d039267f073313761d4e59cdcfbbc315e80d3d256439fd"
+     }
+    ]
+   },
+   {
+    "id": "rashi-edition-5",
+    "title": "Sefaria Community Translation",
+    "by": "Sefaria",
+    "license": "CC0-1.0",
+    "published_license": "CC0",
+    "url": "https://www.sefaria.org",
+    "version": "the 26 files pinned here",
+    "credit": "Sefaria Community Translation, from Sefaria.org",
+    "pins": [
+     {
+      "name": "Joshua (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joshua%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778770195",
+      "sha256": "b19f88f520afd27602257b6dabfd3ed39425ca825f735323505f7040e76b9297"
+     },
+     {
+      "name": "Judges (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Judges%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778564792",
+      "sha256": "c41e1b6d752a0d23a46c9b7c6736f26b0ce715ef24418e4a6f31ec24b6582ef4"
+     },
+     {
+      "name": "1 Samuel (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Samuel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778150243",
+      "sha256": "8fcc65904ff18e4baf60a12fbc7a9c987279ccc0a2d305a3b60f4d6d46034756"
+     },
+     {
+      "name": "2 Samuel (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Samuel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778199682",
+      "sha256": "1bb062892ed0f0176ff36ed8f0f9e3448923c02a9d876e242c48d3a7b24364ee"
+     },
+     {
+      "name": "1 Kings (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20I%20Kings%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778139745",
+      "sha256": "32884a32e2d9b23a9eca04a30e058bc92b9e402f26b6a80f9856655c0b1a2fac"
+     },
+     {
+      "name": "2 Kings (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20II%20Kings%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778174115",
+      "sha256": "4c4c025ad848706c73df19c94c0e4be95e153bfccdf3f247290e7528d3c8a2e0"
+     },
+     {
+      "name": "Isaiah (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Isaiah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778244968",
+      "sha256": "ea3926ec0e214272d861488b1fd4137ab37d9ad7f1aa2366da9bf48beeed50c8"
+     },
+     {
+      "name": "Jeremiah (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jeremiah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778401101",
+      "sha256": "252ffeff9e7823860e8b149da6a2af1ac5854ea4c5e54b20e0b245483c43ef3f"
+     },
+     {
+      "name": "Ezekiel (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Ezekiel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096777962887",
+      "sha256": "884c458e1b368c86ed8230321a5feabed8b7588e4006b92c3814a215b85c162c"
+     },
+     {
+      "name": "Hosea (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Hosea%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778134876",
+      "sha256": "134190aa924f27e5723e4340d5fda6d9d4ee3f265b5f342f37a0be5299a551bc"
+     },
+     {
+      "name": "Joel (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Joel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778451292",
+      "sha256": "8e1821198e80f69ffc450a4169158761c84fd5548df896c0aea7f844f7575914"
+     },
+     {
+      "name": "Amos (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Amos%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096777849406",
+      "sha256": "a4ff49f6e32683926cac5e232df6befea44cb04c932c2eafb71274364ff8fa80"
+     },
+     {
+      "name": "Jonah (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Jonah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778518717",
+      "sha256": "768a3812e11127d54fb981aab94e99149cc9ff640117917a33940294025e0559"
+     },
+     {
+      "name": "Nahum (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Nahum%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778608324",
+      "sha256": "9c97674021040d433d4cf8d9339ad3c185a84e5256d985d6c0f86ccbc94b826a"
+     },
+     {
+      "name": "Zephaniah (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zephaniah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778656746",
+      "sha256": "5d39bdd00da1357cd03da46d392483582079d0db39b14c5b745b9bdc9a4a5422"
+     },
+     {
+      "name": "Zechariah (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Zechariah%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778672958",
+      "sha256": "727529ae374273a449ed6c276a69e9ae2a9bb0f91645ef40974b4d669706733b"
+     },
+     {
+      "name": "Malachi (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FProphets%2FRashi%20on%20Malachi%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096778587553",
+      "sha256": "b37188098865ed6697bb730406f7014581b1ba91fa6888326e016c04ec36e268"
+     },
+     {
+      "name": "Psalms (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Psalms%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779324356",
+      "sha256": "27915467d9efdbaf154cdada201cae2e7f9b66257e9d34893a306eed4eea2e5d"
+     },
+     {
+      "name": "Proverbs (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Proverbs%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779334279",
+      "sha256": "0794b1079f6e978b733b5b1b9a0a508fec17b34e1fb01bfaaf14209e8ca2f1b1"
+     },
+     {
+      "name": "Song of Songs (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Song%20of%20Songs%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779371343",
+      "sha256": "31c33556ffbf1c50dc1da0ff99685c6ad14b645d338c059a99574d9f88f1139c"
+     },
+     {
+      "name": "Ruth (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ruth%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779401644",
+      "sha256": "d2ad8d4578b952a5229ee14822ea1f665158bca46ee021451851f8b938d017a8"
+     },
+     {
+      "name": "Lamentations (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Lamentations%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779272530",
+      "sha256": "c64a207daf27535cba7568a405f11a005c795c93f28f9270396f76900e3f1842"
+     },
+     {
+      "name": "Ecclesiastes (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ecclesiastes%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779023242",
+      "sha256": "88b6b016a3b8e29c96dcf722f0892aea9e29a821806f96bc8c1a68650d50e7a2"
+     },
+     {
+      "name": "Esther (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Esther%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779082657",
+      "sha256": "133590d171e6200d67e3f02ea5bef485db057c348199febe6930081d9292b775"
+     },
+     {
+      "name": "Daniel (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Daniel%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779085854",
+      "sha256": "2b9865210abbbbc2c3ba9b9a755bdfbde176e04f8682234349a7923fda9c7122"
+     },
+     {
+      "name": "Ezra (english)",
+      "url": "https://storage.googleapis.com/download/storage/v1/b/sefaria-export/o/json%2FTanakh%2FRishonim%20on%20Tanakh%2FRashi%2FWritings%2FRashi%20on%20Ezra%2FEnglish%2FSefaria%20Community%20Translation.json?alt=media&generation=1796096779050361",
+      "sha256": "9dc3179ed55d60dd36c742a07d3c8cc4de77d45594ba3856e87e7affbfad0442"
+     }
+    ]
+   }
+  ],
+  "files": {
+   "rashi-words.sqlite.xz": {
+    "links": {
+     "automatic": 25138
+    }
+   },
+   "rashi.sqlite.xz": {
+    "sources": [
+     "rashi-edition-1",
+     "rashi-edition-2",
+     "rashi-edition-3",
+     "rashi-edition-4",
+     "rashi-edition-5"
+    ]
+   }
+  }
+ },
+ "related-passages-v1": {
+  "sources": [
+   {
+    "id": "related-1",
+    "title": "Paratext Parallel Passages Database",
+    "by": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
+    "license": "CC-BY-SA-4.0",
+    "published_license": "CC BY-SA 4.0",
+    "url": "https://github.com/ubsicap/ubs-open-license/tree/main/parallel%20passages",
+    "version": "commit cead258c2b143966d9890bbe8e38d375b5fff6a7, sha256 d43e7554556c1a1c5e2464e6b5ad8a4ab9118ada11060bf6b200abf3d0d0a394",
+    "credit": "UBS Parallel Passage Database, © 2023 United Bible Societies, CC BY-SA 4.0",
+    "changes": "Marks on single words left out; groups turned into links between verses, called a quotation where they join the two Testaments and a parallel elsewhere; the Ten Commandments renumbered; links that lead only to verses absent from the SBLGNT moved last"
+   },
+   {
+    "id": "related-2",
+    "title": "Bible Cross References",
+    "by": "Cross-references from OpenBible.info, CC BY 4.0",
+    "license": "CC-BY-4.0",
+    "published_license": "CC BY 4.0",
+    "url": "https://www.openbible.info/labs/cross-references/",
+    "version": "file dated 2026-12-28, sha256 3885875828b7211fe31c3f7a08fe310a4b866e21a1a534c492b37c4882e72358",
+    "credit": "Cross-references from OpenBible.info, CC BY 4.0",
+    "changes": "Links with negative votes left out; English verse numbers turned into Hebrew and Greek ones; links from or to Philippians 1:16 or 1:17 given to both verses, whose order differs between Bibles; links that then fell together joined, keeping the higher vote; ranges over two books split; links that lead only to verses absent from the SBLGNT moved last"
+   }
+  ],
+  "files": {
+   "related-passages.sqlite.xz": {
+    "links": {
+     "published": 356982
+    },
+    "sources": [
+     "related-1",
+     "related-2"
+    ]
+   }
+  }
+ },
+ "textual-notes-v1": {
   "sources": [],
   "files": {
-   "hexapla.sqlite.xz": {}
+   "textual-notes.sqlite.xz": {
+    "links": {
+     "published": 4577
+    }
+   }
+  }
+ },
+ "who-is-he-v1": {
+  "sources": [],
+  "files": {
+   "who-is-he.sqlite.xz": {
+    "links": {
+     "published": 125666
+    }
+   }
   }
  }
 }
