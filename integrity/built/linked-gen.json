@@ -1,0 +1,67 @@
+{
+ "pack": "linked-gen",
+ "sha256": "2a16b3da5485c7cdfaa91db32722a0a5f0c17eded3592fcdc0d8839e2a0292ed",
+ "streams": {
+  "cites": {
+   "n": 1957,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 485, "David Kimhi": 1472}, "license": {"CC BY 4.0": 1957}, "maker": {"Claude (AI)": 6, "linked pipeline (src/commentaries.py)": 1951}, "method": {"ai-generated": 6, "automatic": 1951}, "source": {"sefaria-ibn-ezra-torah": 485, "sefaria-radak-genesis": 1472}, "sure": {"exact": 1244, "matched": 684, "printed": 23, "read": 6}},
+   "ids": "0b36502b150b331403d3110b6d5dc2082a0a30352b6cdb610cd4ceabe2644185",
+   "records": "54ab64d539273888ae6b51aafe397a497e98e25a5161b0fb9b506b6da6f40b54",
+   "texts": {},
+   "groups": {"ibn-ezra": [485, "f387c8b6ecfba1e1"], "radak": [1472, "61239c1e4c2b96a6"]}
+  },
+  "comments": {
+   "n": 9374,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 2509, "David Kimhi": 6865}, "license": {"CC BY 4.0": 9374}, "maker": {"linked pipeline (src/commentaries.py)": 9374}, "method": {"automatic": 9374}, "source": {"sefaria-ibn-ezra-torah": 2509, "sefaria-radak-genesis": 6865}, "sure": {"close": 114, "discussed": 1201, "exact": 7884, "verse-fallback": 175}},
+   "ids": "508b7950166a80c9207db1cbc301fbd759265d1b52ffd0dc5dc41e581d06c92b",
+   "records": "da5b58b9d07a048cab536bcc4614cc6171782f3fb9a3e8c1e417c8d7954faa84",
+   "texts": {},
+   "groups": {"ibn-ezra": [2509, "13bc073e7fc152d0"], "radak": [6865, "c69f517b50b8b1bb"]}
+  },
+  "passage": {
+   "n": 3625,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 1256, "radak": 2369}},
+   "ids": "a7376a4cf2953bf787cd96b4a9568f7ec1d38ad81b976b1f200943643d24d50d",
+   "records": "ad8488a7e847ad1fbb62e3629ac6ac6d51c48d1ef5275b9bf7635e97ea6223e0",
+   "texts": {"parent": "ff55566a30a3e9f6c439d3f3c5b8d2d24022b9add5306c5b7896af42a377b999", "verse": "0fef2000e4357fcbc1175d82c4a5a511b25e63e0727d7ba49e6618e9f229bd8d", "words": "ce01f92521d76ca78cf3e4804cf009a0dc6007f5776a471ec4e08f93702dd66a"},
+   "groups": {"ibn-ezra": [1256, "e249b9f75899d627"], "radak": [2369, "cb3aceb08fadd6f8"]}
+  },
+  "place": {
+   "n": 20604,
+   "hidden": 0,
+   "labels": {},
+   "ids": "82dfb46af5e8e3735745359611cb29bdf63acb2247ebb0b3e5245f3d5bc15b7d",
+   "records": "9299f0bc4d6a5d45a5fa2b5ff8802eeb7c28297d3044fb48b6e01364ca88b2b8",
+   "texts": {"place": "42db2b16bf3ffe13cd4737a130501f23fd6177c84c717d1bb82dc7a45cd3f43f"}
+  },
+  "source": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"license": {"CC0 1.0": 1, "Public Domain": 1}},
+   "ids": "1c894572526046787f6a4cf4d3651798fc4a6779b199bd982a674add57824b87",
+   "records": "9dcca9c9bb0a922ff6c583f80ed4a9a6725c9ab84f3c4a0051fad81237d7afe2",
+   "texts": {"author": "6d00ce5c8d8159c7ef34a08dc0af397ca234b4e84d625027099ad0bff4cbf555", "changes": "74b8c494932a6b448406487adddcaf46a89e7de4afda7406e5c894d308e7789e", "credit": "ff0cda2d20650bf13adbfddd489f7bebcb7b88607eb57aaf8bc0f0e8e257c013", "license_url": "ed3ef69c3173909828477f5b32ec21c930611765f1c20a7f0dae7667b1057dcb", "title": "64f1ce8e41509dd659723885c074cd69ba33f8882200b4f94e90aa7a2d333ae9", "url": "78f74a1749c6253443b44a78f9f03be3b690f173e102188718e4c8716cd9f450", "version": "a8a8f112c0f2073e66d8048c47dc042dea77bff7d474fe54085962d3f583981c"},
+   "groups": {"sefaria-ibn-ezra-torah": [1, "79f9f47c9ff63d33"], "sefaria-radak-genesis": [1, "23d2b54d1b1454fc"]}
+  },
+  "text": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 2}, "language": {"he": 2}, "license": {"CC0 1.0": 1, "Public Domain": 1}, "source": {"sefaria-ibn-ezra-torah": 1, "sefaria-radak-genesis": 1}},
+   "ids": "47bd78683296da4e9f1d89b4c55f9bbf5c73cf336e5c7758be046cac5ee16969",
+   "records": "d980346ef97af8154e3b1cdbf383ff973b7905a2556a4d006eec87e5c4255ebf",
+   "texts": {"title": "515830bc2350158170bef6fe12aace1bf82b29c0706b2f80d10d25793a79b9f2"},
+   "groups": {"ibn-ezra": [1, "8006b795472ef983"], "radak": [1, "59797cd9b24bfe91"]}
+  },
+  "word": {
+   "n": 20604,
+   "hidden": 0,
+   "labels": {},
+   "ids": "082938c23329310c9984f8e799bc128ca75a029d5487c8c5adb0d8244b4722d3",
+   "records": "2c170c5da011d4a9d14676f95108b46fd73a792a203033792859acca1b306c2b",
+   "texts": {}
+  }
+ }
+}

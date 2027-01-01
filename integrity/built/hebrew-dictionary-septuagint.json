@@ -1,0 +1,48 @@
+{
+ "pack": "hebrew-dictionary-septuagint",
+ "sha256": "04230714163cb483bf487e4a382c8ed4f58b49567956757da99b85587c472281",
+ "streams": {
+  "entry": {
+   "n": 1278,
+   "hidden": 0,
+   "labels": {"binyan": {"": 802, "hiphil": 90, "hishtaphel": 1, "hithpael": 9, "hophal": 7, "niphal": 57, "piel": 76, "poel": 2, "polel": 3, "pual": 10, "pulal": 1, "qal": 219, "qal passive": 1}, "language": {"hbo": 1278}, "pos": {"adjective": 82, "adverb": 10, "conjunction": 4, "noun": 669, "particle": 14, "preposition": 12, "pronoun": 11, "verb": 476}, "source": {"macula": 1278}},
+   "ids": "6841db4c25cb2b6dd6b226e86c4ebaede040a0aac09a1f1b0a81b59c27802ac4",
+   "records": "d854af173476bdea3b7a98e2b5afcc4ec31310fff0b2cb0a12d7959b78fb8c44",
+   "texts": {"lemma": "efa9f14ca952ab67cc9e5b456fb3d1c65cfdc102b99d71930d8a20dfcdde6479", "strong": "8513a5dc173908e2cf97e1c8c79aa2c2cda655841dbdbdd51cdf6ccab080727c"}
+  },
+  "meta": {
+   "n": 5,
+   "hidden": 0,
+   "labels": {},
+   "ids": "cbbc6ee32c9e19b4639ab31cbfb858792cc5de96a24b6e45d6df590abd7fe3f7",
+   "records": "e941330caef85c71894bfe6f43d2b410bbc5ce9dd7029f715e06c58ab9a666a6",
+   "texts": {"value": "19c3133c4cce575ffb53258c67896d932e83a6b55046c607c40fa7ad0f0a6f39"},
+   "groups": {"dataset": [1, "d7f0f2d79e420daf"], "id": [1, "88f9d5bf377d3aad"], "license": [1, "5a5f500bbefed9ae"], "simplified_label": [1, "0bc732c7b37fda65"], "title": [1, "222fe7a266ba6000"]}
+  },
+  "rendering": {
+   "n": 1494,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 1494}, "maker": {"linked pipeline (src/renderings.py)": 1494}, "method": {"automatic": 1494}, "source": {"lxx-morph": 1494}, "version": {"lxx": 1494}},
+   "ids": "925f1d4244b2046c28838b20b75a9fbd2230a980efd0124671cb24591f113404",
+   "records": "3991854ef2a01860c8a9099b1d787d951096419b20e5e889348548ac805b495f",
+   "texts": {"counts": "3cd2137a2d4bde90a558ddb74ca4f9d1ce04f1b1d4ae2d727d48314311466ae0", "entry": "9aa7d854ffb5891597b10b69198671b0585926fe27c82dc31a39ebaeae0c6e3b", "form": "539bd98e49191b5480c23b9340a7a99fc56dfdf4b0c8a8878e4d83f0df8356a6", "forms": "79a439cff1d6106ec5820738bfda34dfd05fe173cbeb5b5b84386baedf896bf8", "places": "9c5c9f692979063201a994b9b10c38f8f8bde7a578d0252a3f599feba15a73fc"}
+  },
+  "source": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 2}},
+   "ids": "6a40bede85a4837a9d38897b1796b914d91f77bf36c99afa2ad09aeaf28b9d6b",
+   "records": "3b39e8ce01ffab47683870a8f781413903c95730f621bb2a2ca1de929f9f42d0",
+   "texts": {"attribution": "98a6b31066e122258d016302d66fdf901aa7518d42f04bc417164c510969404c", "author": "2af89a2bc5577dab2d42bb10b8ebb305a9b3c927076298e79346679cc788997d", "changes": "1550c90cd6d86e276ed920cc9f75c71b81daeddb7bb056e88e68c9029315f103", "title": "092e1e3785b70092fd7fa68381c656b0608b9a76836834222a65180aca36e8dd", "url": "57d77858c2d59036c40835b6cc5265c4e3c385f17db7d0e3ccba30da0abb4da6", "version": "6c7909672d29ada3144004fed6fa58feb8c73d9d5ddb7c13b264656d5f864002"},
+   "groups": {"lxx-morph": [1, "2d146630f1ac0bba"], "macula": [1, "0e25829d10539f8c"]}
+  },
+  "version": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"language": {"grc": 1}, "license": {"CC BY 4.0": 1}, "source": {"lxx-morph": 1}},
+   "ids": "bb2e29398627991b0fac633e43ca1c0cb923a1953a91a9050132887f8790bfe1",
+   "records": "09478302c94d07555a0cee2311c206745ddfa63766d863c7e834b72908d60346",
+   "texts": {"title": "1ae3b5791f285405551d69d07057f2bf0648f3ab5993af87fa0e6003090bc81c"}
+  }
+ }
+}

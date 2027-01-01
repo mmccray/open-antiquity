@@ -1,0 +1,17 @@
+{
+ "pack": "atlas",
+ "channel": "atlas",
+ "sources": {},
+ "computed": ["manifest"],
+ "streams": {
+  "manifest": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 1}},
+   "ids": "9801b678bcb15feb45fde5928aeba0c942f1e5fb81c5648dedd1450bbd4c41a3",
+   "records": "09d6e82fa5df6760fdf7f39d800e696ea58ec7f3529e514255abdd04fa277068",
+   "texts": {"file": "02b85fa28c6ec46000adc73d3e74becc5cae60fa3cc579cf34d0ed974aef98a0", "plate": "4edef732b7117f0600de47c7c7167377dcb53b282a818deb391973f6292f7439", "region": "1fc09a5e32919b5f9655587f2d385fc81cd7873188f4e8c59691ab49b0e3c952", "sha256": "e4c98c25a02bb508f1355ae248905221f1f0a11fcc598b197c515310b088d2d1", "size": "ffd02e688d80266fb604ba75c24fa2383ac989dbdfcdd0fbcf0fc82457322359", "tiles": "5bdd595feab63b204eef4698e9cc35f7ac06d2645eee9d727b2297c77cd0af2f", "title": "036cc22ed54d7a0d8c864a4e6df7b3df08f407c8244f0727ba4910815d64ad02", "url": "02b85fa28c6ec46000adc73d3e74becc5cae60fa3cc579cf34d0ed974aef98a0"}
+  }
+ },
+ "allowed": {}
+}

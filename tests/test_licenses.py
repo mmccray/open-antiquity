@@ -156,7 +156,7 @@ class Repository(unittest.TestCase):
     def test_the_exceptions_are_these_and_no_more(self):
         self.assertEqual({k[0]: x for k, x in check_licenses.LEGACY_RESTRICTED.items() if k[0] != "tiles-v1"},
                          {"atlas-levant-v1": {"ODbL-1.0", "LicenseRef-Copernicus-DEM"}})
-        self.assertEqual({k[0] for k in check_licenses.LEGACY_UNCLEAR}, {"linked-v1", "linked-v2"})
+        self.assertEqual({k[0] for k in check_licenses.LEGACY_UNCLEAR}, {"linked-v1", "linked-v2", "hebrew-dictionary-septuagint-v1"})
 
     def test_first_map_is_odbl_and_credits_openstreetmap(self):
         entry = next(e for e in self.catalog["excluded"] if e["release"] == "atlas-levant-v1")
@@ -171,7 +171,7 @@ class Repository(unittest.TestCase):
 
     def test_septuagint_layer_is_not_called_clear(self):
         self.assertEqual(self.record["sources"]["lxx-morph"]["status"], "unclear")
-        self.assertEqual({d["release"] for d in self.catalog["datasets"] if d.get("license_status")}, {"linked-v1", "linked-v2"})
+        self.assertEqual({d["release"] for d in self.catalog["datasets"] if d.get("license_status")}, {"linked-v1", "linked-v2", "hebrew-dictionary-septuagint-v1"})
         self.assertEqual(oa.read_json(ROOT / "channels/linked.json")["license_status"], "unclear")
 
     def test_testflight_only_texts_are_nowhere(self):

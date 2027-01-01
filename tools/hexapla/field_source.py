@@ -7,6 +7,7 @@ files (transcription/) to be read right:
   - Entries whose lemma was not found in the Hebrew text are missing altogether.
 Only the paths in ALLOWED are ever opened: morphology/ is under another license.
 """
+import functools
 import json
 import re
 from collections import Counter, defaultdict
@@ -29,6 +30,7 @@ HEADING = re.compile(r"\s*(?:CAP\.|CAPUT\b|PSALM\.|PSALMUS\b|\[CAP\.|PROV|ADDEND
 SIGN_FORMS = str.maketrans({"∽": "÷", "⁓": "÷", "⌒": "÷"})
 SIGN_PIECE = r"\d+(?:,\s*\d+)*"
 MARK = re.compile(r"\^(\d+)")
+FORTS = "(Forts.)"  # continued from the page before
 
 
 class LicenseError(Exception):
@@ -204,6 +206,11 @@ def read_book(root, file):
                         "second": second_number(p["header"]), "parts": [page_part(page, p, missing, english, root)]}
                 entries.append(mine)
             elif mine is None:
+                # The first words of a list that goes on from the page before belong to that page's last sign.
+                lead = re.split(r"(?:^|\s)%s\.\s" % SIGN_PIECE, p["lines"][0], maxsplit=1)[0].strip() if "Forts." in p["header"] and p["lines"] else ""
+                before = [e for e in on_leaf["%04d" % (int(page["leaf"]) - 1)] if e["kind"] == "signs"]
+                if lead and before and not lead.startswith("Cap."):
+                    before[-1]["parts"].append(page_part(page, p, [lead], english, root))
                 for chapter, verse, piece in sign_pieces(p):
                     if not any(squash(piece) == squash(e["parts"][0]["text"]) for e in on_leaf[page["leaf"]]):
                         entries.append({"key": "%s@%d:%d" % (page["leaf"], chapter, verse), "missing": True,
@@ -231,11 +238,20 @@ def read_book(root, file):
         translated = None
         for (section, number), latin in page["notes"].items():
             key = "%s.%d.%d" % (page["leaf"], section, number)
-            if key not in used and not latin.startswith("(Forts.)"):
+            if key not in used and not latin.startswith(FORTS):
                 if translated is None:
                     translated = english_notes(root, english, page["leaf"])
                 loose.append((key, latin, translated.get((section, number), "")))
-    return entries, loose, moved
+    rest = continued(pages, functools.lru_cache(None)(lambda leaf: english_notes(root, english, leaf)))
+
+    def whole(key, latin, translated):
+        """A footnote with what stands on the next page."""
+        more = rest.get(key, ("", ""))
+        return key, known[key]["la"] if key in known else join_lines(latin, more[0]), join_lines(translated, more[1]) if translated else ""
+    for e in entries:
+        for part in e["parts"]:
+            part["notes"] = {n: whole(*note) for n, note in part["notes"].items()}
+    return entries, [whole(*note) for note in loose], moved
 
 
 def join(a, b):
@@ -264,6 +280,25 @@ def find(entries, p, text):
 def missing_lines(entries, lines):
     there = "|".join(squash(e["parts"][0]["text"]) for e in entries)
     return [line for line in lines if squash(line) not in there]
+
+
+def continued(pages, english_of):
+    """{key: (the rest of the Latin, the rest of the English)} of the footnotes that run over a page: "[24] (Forts.) in ...",
+    the rest of the last note before it. The source's data have the rest of the Latin, and of the English only the first page."""
+    out, last = {}, None
+    for page in pages:
+        for (section, number), latin in page["notes"].items():
+            if not latin.startswith(FORTS):
+                last = "%s.%d.%d" % (page["leaf"], section, number)
+            elif last:
+                english = english_of(page["leaf"]).get((section, number), "")
+                was = out.get(last, ("", ""))
+                out[last] = tuple(join_lines(a, b[len(FORTS):].strip() if b.startswith(FORTS) else "") for a, b in zip(was, (latin, english)))
+    return out
+
+
+def join_lines(a, b):
+    return (a + " " + b).strip()
 
 
 def english_notes(root, names, leaf):

@@ -1,0 +1,91 @@
+{
+ "pack": "linked-dan",
+ "sha256": "3a0e71e28090ca64fec1b5b85b53a99c1e60059e909939a83b390aaf332590a4",
+ "streams": {
+  "cites": {
+   "n": 398,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 290, "David and Yechiel Hillel Altschuler": 108}, "license": {"CC BY 4.0": 398}, "maker": {"linked pipeline (src/build.py)": 108, "linked pipeline (src/commentaries.py)": 290}, "method": {"automatic": 398}, "source": {"sefaria-ibn-ezra-daniel": 290, "sefaria-metzudat-zion": 108}, "sure": {"exact": 40, "matched": 358}},
+   "ids": "c6b6ac2d0e94096b8b1201aee921b6abfe2fcdc37d78f3a4330197864331149e",
+   "records": "8e9e8cf2693a58756607fc3e7f681eca4e3fde1d05ca5d0956bf6de989167051",
+   "texts": {},
+   "groups": {"ibn-ezra": [290, "853fec9b293fcfb4"], "metzudat-zion": [108, "095ea0573ffa88c1"]}
+  },
+  "comments": {
+   "n": 1103,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 831, "David and Yechiel Hillel Altschuler": 272}, "license": {"CC BY 4.0": 1103}, "maker": {"Claude (AI)": 15, "linked pipeline (src/build.py)": 257, "linked pipeline (src/commentaries.py)": 831}, "method": {"ai-generated": 15, "automatic": 1088}, "source": {"sefaria-ibn-ezra-daniel": 831, "sefaria-metzudat-zion": 272}, "sure": {"close": 67, "discussed": 2, "exact": 977, "order": 1, "read": 14, "verse-fallback": 42}},
+   "ids": "3e73d824096ea18c584c80dfcbbc3d20d592b72f8f6a285eafc2d79dcb4d72f2",
+   "records": "00fa001be751c75f9be1e258adb75ba1a3779a3f6e2c316e4ad089b851a2b82c",
+   "texts": {},
+   "groups": {"ibn-ezra": [831, "3e9d8dbd22d9d8c4"], "metzudat-zion": [272, "c25c725ec477ee9b"]}
+  },
+  "entry": {
+   "n": 418,
+   "hidden": 0,
+   "labels": {"binyan": {"": 285, "aphel": 3, "haphel": 13, "hiphil": 9, "hithpaal": 4, "hithpael": 1, "hithpeel": 3, "niphal": 7, "pael": 6, "peal": 50, "peil": 5, "piel": 2, "poel": 1, "qal": 28, "shaphel": 1}, "pos": {"adjective": 43, "adverb": 10, "noun": 232, "verb": 133}},
+   "ids": "990dabec8e1564734a18d74c368e3ce533b1da5b22711612265542f26d65cb18",
+   "records": "4c7f41b787ef2b5a5dc984228c02c8ff26a94a196ab5942d2cec4a5d409e5260",
+   "texts": {"lemma": "f26d1211583a71432c8f9dff341bb39081eadc6c96920322cade888f02c36aba", "strong": "64f918055236ee05ac3466490d4c7745e9e601f7530b3e6389e9bad796e88922"}
+  },
+  "part": {
+   "n": 3110,
+   "hidden": 0,
+   "labels": {},
+   "ids": "bcc9f5d3f6e64a789bdad02b6e71c0dcc0c605689c1c85a2de7f4a64c9147231",
+   "records": "3c5aa5cc0acabc42d19bf1b0aad309a0820e3af680c7f225cb198f57f1c1274f",
+   "texts": {"about": "d06700699c3bef5ea71b5dd15a8bbcd95f0107603092c7679c26fd7da9c49e8e", "entry": "5b985a1cf4f19de0fffce1d3e3331729e915b72507b89f6301ee0e4ecc30b969"}
+  },
+  "passage": {
+   "n": 732,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 488, "metzudat-zion": 244}},
+   "ids": "39ee2f7276c6326bf92970c2a9c5f841f7fc4bc0d1f4c7a95401219fe766cf89",
+   "records": "987ef7fe60c37b21d7d07f68966a120ccfba38b1b8ae36d1642de58faec32311",
+   "texts": {"parent": "11781e85ab80e53960f9f6850402454bd176f91a81b1192d5da4d1f73681f43b", "verse": "19e721ca9f841e0539d1f0d44e49786eb0fbf46e8d38db983f3e7ed478644e04", "words": "47a8e516fa9e12a55d96acf342273fd261a6b158fba0d6aad5159682542ef043"},
+   "groups": {"ibn-ezra": [488, "5f9bfe047e9fef7a"], "metzudat-zion": [244, "38e2f9f9e2238ba7"]}
+  },
+  "place": {
+   "n": 5874,
+   "hidden": 0,
+   "labels": {},
+   "ids": "232db65592f354aee0c681374f0dd684f6e6d267f18e56b155f08fc6bc10d585",
+   "records": "dd3142a8a687778f2424f5406dfc7449c2245c4575474756d97f47e97fc06071",
+   "texts": {"place": "f1db8e36886f22c8766af834d8de495a17334cce9e43fdc689ee036947fbe09d"}
+  },
+  "source": {
+   "n": 3,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 1, "Public Domain": 2}},
+   "ids": "e404f84a9124c91cf56c4d6036e446bc09b6829599b8757eea2b742a60099de9",
+   "records": "8775d3c7bacc877f86923f6dad68f675b04e50285469df1ed1dc15c61c9e6d11",
+   "texts": {"author": "fb3e5c1dc6779c57d05b72aa8f1c9c24d406fd5e10272e95ec8734cea0cf9bdf", "changes": "000caa1875a6d0a28313e1f16076adaeaa783477f08e5c676bcc678f7bf3eeda", "credit": "adb52a174a2dc9d99ea111e4840d44f46cba999effce43950d2edf04b32607be", "license_url": "82eabfdfa846ff7794a6a0335d9791b2bf5ed94746cf6f4b10244bde9bebc5eb", "title": "7967423a618160829885b65de3ca906b0b47534a4308163b3fd846a1169fa6b4", "url": "9bf9ed86bc08fb7fdef9714ed79867fa8c2fcb101ca9539fd55845adf07f69c6", "version": "bea8c39d5bb96feaf235dc8a0fbecec50e36a1b8cfbc60917b13b81d5e211ec6"},
+   "groups": {"macula": [1, "2f3306a37eabff0d"], "sefaria-ibn-ezra-daniel": [1, "bb3fa4e74c7dadb4"], "sefaria-metzudat-zion": [1, "9d03283cefa2dabd"]}
+  },
+  "text": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 2}, "language": {"he": 2}, "license": {"Public Domain": 2}, "source": {"sefaria-ibn-ezra-daniel": 1, "sefaria-metzudat-zion": 1}},
+   "ids": "bc4cddf4236d996123a8d8eb7a021bae91ee55d7cf592494d9f6bfc1da4fcd84",
+   "records": "5b9b61eed99a3c46b5c5b2d60853e134a2dbecb9d052e299f9d7c20bef115abf",
+   "texts": {"title": "c212f157ee70300acca6432ebb7c8abbef3fbc1589f3ff4cec2c7e6e9c0cdec7"},
+   "groups": {"ibn-ezra": [1, "82787b8b8c317480"], "metzudat-zion": [1, "d922e6634d68c7c6"]}
+  },
+  "usual": {
+   "n": 573,
+   "hidden": 0,
+   "labels": {"side": {"en": 573}},
+   "ids": "4a68f5bf9cfd4511a88ade254696142aed5ac0da7283f8adb8f9a02a182f76a3",
+   "records": "29e7c216f56811b09aa239591cce93932eac9834d7648ef1f11369ae1b213dac",
+   "texts": {"n": "b5a53cb032746e0df5c29e4d83ee58a8403e3b4c8c13496cf1ca96c1e08ab30d"}
+  },
+  "word": {
+   "n": 5874,
+   "hidden": 0,
+   "labels": {},
+   "ids": "14904cc52ffd64b53c284771c3ea86130a89830a3537616ccffa0ba3ff14e5a4",
+   "records": "f444485ac7f150eb859e5969b53664e001f53d178a68283f99e9ffee3ac857fb",
+   "texts": {}
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "pack": "philo-whole",
+ "sha256": "812a8ff9dda92092a5f60feab37eaff8bfeee09c3c4aa3f870fd03f3e6217af7",
+ "streams": {
+  "citations-inferred": {
+   "n": 867,
+   "hidden": 0,
+   "labels": {"certain": {"False": 867}, "confidence": {"high": 752, "low": 51, "medium": 64}},
+   "ids": "7080934c725f0f2431a80737975c766f42d8b84abf4c8b48f66dff7122526406",
+   "records": "666b209bf6f18dd34084044ca7d1887f63ef1150200cc2631f6f0c111367eba8",
+   "texts": {"row": "b8b8f5f386c9e93d01def9a78631ecee24e6393a43f0fa7a6872e3d2dfd868f7"}
+  },
+  "citations-source": {
+   "n": 2095,
+   "hidden": 0,
+   "labels": {"where": {"apparatus": 446, "text": 1649}},
+   "ids": "1cedccf4808271073df29b20378913b33251333858ae1c120b7f5bf2b39668d6",
+   "records": "390aded4872ec323c6f8832ab7bd1a359eeb69f37851bf74451394ab83ffb452",
+   "texts": {"row": "13c7504816fde102631f684632a4934989a11044dfc9fb8178352b7333ab1aaf"}
+  },
+  "notes": {
+   "n": 2919,
+   "hidden": 0,
+   "labels": {"type": {"None": 2, "footnote": 2853, "marginal": 64}},
+   "ids": "b00cac3570a43988df365496fb7d1dbde6a34d01dd733930b4c29ce6f40354ab",
+   "records": "5b285a5c49ee53007e0bc8dcc7d4b2e8f836467b63e97068cbd30b013dbea44f",
+   "texts": {"row": "766fda70db6f5d0acd5591d6df0dd8c676fb001d34e3c83e75e5dda153e28571"}
+  },
+  "sections": {
+   "n": 7901,
+   "hidden": 0,
+   "labels": {},
+   "ids": "01bf0ac3e3d4294aa6fb426be40e60db8752eba6f2add17b22fae7b74c742268",
+   "records": "2ea7a4e0810e6c6533eb8fae1f642dc37885251bfb1c05f7cad27d3c78ec51de",
+   "texts": {"row": "6972cbbd5effb70f8ce28ab0efacda233b5e5296d8e6b3766537ce215df282f7"}
+  },
+  "works": {
+   "n": 31,
+   "hidden": 0,
+   "labels": {"license": {"CC BY-SA 4.0": 31}},
+   "ids": "719402ec7f87fbbaece6057a538e16e03a81c5648bf5a99548629db8ab316e08",
+   "records": "3a6e59e35d09499ef63664a2f83a67ceaac6727fc77a4e021935ed64bb455866",
+   "texts": {"row": "bc53ee48ee6ba85bcd332644b1f2fbcca238042b8a7ca554624323b8ab5e3f5c"}
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "pack": "field-guide",
+ "sha256": "ce6f8c3f3e611748618659c16e244289cc1d88c8f04ad3050aabc6d772885b49",
+ "streams": {
+  "article": {
+   "n": 759,
+   "hidden": 0,
+   "labels": {},
+   "ids": "f91929e84ae24e641b1ff41ada2a977b15d02d0c399cebddd46a56d674e97f7b",
+   "records": "38e198f3dc00e2d8f77e3c70732bcf3ffd1f552c21f29278b0c1bce8b48d7421",
+   "texts": {"above": "23d1b6b70a42ccb259bf1683f314fe9a2585a07cf7d6b1c500f3208065fde83b", "title": "9f61e103ca48c6a79019ae1f6b7886d971a9f9cc095840425dc555ffe61d8c00"},
+   "groups": {"FAUNA": [113, "65b3bed355bbb45e"], "FLORA": [140, "9d32f3532d00e3b4"], "REALIA": [506, "35fae6cd59444ac6"]}
+  },
+  "article-word": {
+   "n": 1915,
+   "hidden": 0,
+   "labels": {},
+   "ids": "b0e6f4606e67c00f1fbe0593cb191ab486eaa05a1ae5b4be265ca352cb20938b",
+   "records": "37ff17704cae1935a7733f61016b8098285c0dcd1acf7288a46c54487dcd6442",
+   "texts": {"refs": "5b66fd8b5b90a86ef539bf229e7c9e0ff8b6d9ba31de131e7a508cee9334ca8c"},
+   "groups": {"FAUNA": [265, "d6e93dd58b4e3ebd"], "FLORA": [253, "f730a27c55e15ff9"], "REALIA": [1397, "69e5371e6b7e7a7e"]}
+  },
+  "dictionary-word": {
+   "n": 22148,
+   "hidden": 0,
+   "labels": {"how": {"0": 2370, "1": 19323, "2": 177, "3": 278}},
+   "ids": "6e2fd752b98e07436d7b0920fbdba77fd9846ae67bb5c0a8adf43d6834e9edf5",
+   "records": "acd8c50fa61455d960e66bb4a703a250f669e2ecdd4fa4deebb40275a9f6562e",
+   "texts": {"strongs": "0b296de5eab0a959792b2e640560a53699f2bd48db7e9ef2856834cd2e087ae1", "word": "12748a0757f163d9075265136bc462f2484d6b128093cfe8d58dd4b713345bc2"},
+   "groups": {"FAUNA": [3561, "bbd14e7027e224b7"], "FLORA": [1919, "e690fdc15bf2551a"], "REALIA": [16668, "0a7678de223fdc07"]}
+  },
+  "lemma": {
+   "n": 2205,
+   "hidden": 0,
+   "labels": {"doubtful": {"0": 2204, "1": 1}, "language": {"Aramaic": 42, "Greek": 797, "Hebrew": 1274, "Latin": 92}},
+   "ids": "0995c0522909ab6a751e9d4cd32158b794b9ca374e2dec19bfacfba7731d4f4f",
+   "records": "64161641c717969294381be81c3a9f97915821fe366e60cab4d944b217619a12",
+   "texts": {"lemma": "23816838a2620b6d04e30ff28f19e9a7b0bf613272ffe28c7625661994fc7854", "translit": "7315b515f7e08c78e8c0057bef680e2c4d6f3efb202ce04302a728cdab6847eb"},
+   "groups": {"FAUNA": [303, "78c463231a006772"], "FLORA": [283, "47660ce3d49e5413"], "REALIA": [1619, "a3eba63ad878db0c"]}
+  },
+  "mention": {
+   "n": 3688,
+   "hidden": 0,
+   "labels": {"linked": {"no": 203, "yes": 3485}},
+   "ids": "23ebbe3e96ca9eed32d6e3059baaafc4d96ccb31433a55e91929c534c8893270",
+   "records": "a891c3b6b22aa84dca0ce77e3e7d505cbbc9a036e12107eafd1f492c39f9cd13",
+   "texts": {"verse": "aa40c0d34cde5e69f0127b6c1f9ab310462e6e03bef7eec39d6754179d1054f2"},
+   "groups": {"FAUNA": [439, "282c3baff4c20d1a"], "FLORA": [1032, "7da2ddabf26c6f80"], "REALIA": [2217, "02c2aa5acafc2bb3"]}
+  },
+  "model": {
+   "n": 33,
+   "hidden": 0,
+   "labels": {},
+   "ids": "fbd357835256d4f5070e7bdee51208cbdb1760ef31001122fd01b638a11ad2f9",
+   "records": "884c0098d1afe681e422f4afbb512492948d8be5548718dc9d7b374734418f75",
+   "texts": {"lemma": "f6d0f5e450f9d6d2d9395750780913349885e251261d19f5eae1f4052ad4434f", "strongs": "7c5fa237644b7b1b991650806b7d8ae513afc3ed169aabcf91457fa1a8dad81f"},
+   "groups": {"ark=REALIA": [1, "c92b7b0849b9b192"], "bear=FAUNA": [1, "f7dba53603a19725"], "bow=REALIA": [1, "d00424a22425416a"], "bread=REALIA": [1, "0fe4b8d9e50e08f3"], "bull=FAUNA": [1, "72a3e84326870e7d"], "calf=FAUNA": [1, "804b9bbe270891bf"], "camel=FAUNA": [1, "b62d59a82ff9fa97"], "cattle=FAUNA": [1, "a2d1fe18fd83f039"], "cow=FAUNA": [1, "8c489d339cf57d6c"], "cup=REALIA": [1, "8e428061feabb003"], "dog=FAUNA": [1, "d95a11dee1b8b1fe"], "donkey=FAUNA": [1, "be831ccaf85ad07b"], "dove=FAUNA": [1, "5323b39b2dafe93f"], "frog=FAUNA": [1, "f14764b51a8e5a63"], "goat=FAUNA": [1, "cb9561d54dcbd4ad"], "horse=FAUNA": [1, "bc67fae3340bced0"], "lamb=FAUNA": [1, "1040c6631be9d6c2"], "lion=FAUNA": [1, "26dd15e2b46e48b3"], "lyre=REALIA": [1, "5d29190568a448e3"], "oil_lamp=REALIA": [1, "692ad11e205cee03"], "ram=FAUNA": [1, "a0212fc7b8010339"], "raven=FAUNA": [1, "840f9789a4fd168e"], "road=REALIA": [1, "6e948deab4e39219"], "sandal=REALIA": [1, "07ad3fa048c5bc3a"], "scroll=REALIA": [1, "b33e705b78ceb6b3"], "shofar=REALIA": [1, "74896eb92b8fb357"], "signet_ring=REALIA": [1, "a4e51e9013d28b07"], "sword=REALIA": [1, "7f7a6b2fda40a0ab"], "tent=REALIA": [1, "8e53a4703f09702d"], "throne=REALIA": [1, "6fefbfa117e2dbce"], "vineyard=FLORA": [1, "c0034eeb427507db"], "water_jar=REALIA": [1, "2a79352582a16e43"], "wheel=REALIA": [1, "4fd0b9975dd41b04"]}
+  },
+  "phrase": {
+   "n": 2205,
+   "hidden": 0,
+   "labels": {"phrase": {"0": 2094, "1": 111}},
+   "ids": "46c1ac350ce87d50604dd4ee4c924eb887871d73c5acd9f8e12edbc38ceab00c",
+   "records": "69a29f792fd97ff2b69338afddd0de4fcd3bf38033f08eec856a80d288119f73",
+   "texts": {},
+   "groups": {"FAUNA": [303, "905e5ab7fce95d8e"], "FLORA": [283, "d164346c539cbd10"], "REALIA": [1619, "07e01054df536553"]}
+  },
+  "reference": {
+   "n": 22148,
+   "hidden": 0,
+   "labels": {},
+   "ids": "e7f4535ea056f4b214341be08dd3a0a547663ab1063f38361338b2242e542643",
+   "records": "4f69540edb20beadf9a16d5ed8738a01ca644b4110cac183bd620da59faa0070",
+   "texts": {"verse": "1cdd7a57ede15e46cc718996ebc2d15be930b5aa421f914cecc0213d322194a7"},
+   "groups": {"FAUNA": [3561, "279c1dbb3914a7fb"], "FLORA": [1919, "86c964fcb3c57ce3"], "REALIA": [16668, "a103d156ee4699ce"]}
+  },
+  "section": {
+   "n": 2425,
+   "hidden": 0,
+   "labels": {"kind": {"description": 567, "discussion": 201, "other": 241, "reference": 668, "significance": 84, "translation": 585, "usage": 79}},
+   "ids": "21cff6f7480cf1f43628676b00e20ad14e59d9af3f9faf9b127d94f414e6a6e6",
+   "records": "b8c7b3b3878f7e1f7a79a91383021cf275b38699654524207f187d81d547797a",
+   "texts": {"text": "7af7eb99d29c70011e967093a568bf33b5fc01cd0935d7284cd3a13ce0571c38"},
+   "groups": {"FAUNA": [486, "c2c25d7e3ca9ec0b"], "FLORA": [538, "dd56514d1e708db2"], "REALIA": [1401, "18af04e82c750461"]}
+  },
+  "see-also": {
+   "n": 556,
+   "hidden": 0,
+   "labels": {},
+   "ids": "bcce86c97effd1aef57f52ad32f27816a18e76ff5233b1e0be5b942f55d0ecfa",
+   "records": "54fb9039a4b90a47224bcad64b61a406e482188d8fb0f875d70e3512c960e3f3",
+   "texts": {"to": "1c8a1af5c84b4058f2841634a95dbfc9d9cccb09f95b607b7c2a7b9c1c6f9549"},
+   "groups": {"FAUNA": [53, "e749d86e6cb9a4ca"], "FLORA": [93, "9a34a57f6f48f949"], "REALIA": [410, "d37d124bc8b66c33"]}
+  }
+ }
+}

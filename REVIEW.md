@@ -2,15 +2,19 @@
 
 Open questions about published data. Nothing was hidden, relabeled or removed because of them.
 
-## 1. Open license problem: the Septuagint text in the linked word studies
+## 1. Septuagint text in the linked word studies: license still unclear
 
-**This data is public now, and its license is not settled.** It is not cleared; it is a legacy issue.
+**Decision, December 31, 2026, 6:13 PM ET:** Mason decided to keep the lxx-morph Septuagint layer. Preserve existing data, private copies and this layer in future versions; do not strip it because of this unresolved license question. Check [lxx-morph issue 1](https://github.com/OpenScriptorium/lxx-morph/issues/1) and the relevant license files monthly, on the 1st of each month. This decision replaces the earlier proposal to remove the layer. New data must still be reviewed before publication.
+
+
+The license of the Septuagint layer in the public releases `linked-v1` and `linked-v2` is **not settled and has not been cleared**. The CC BY-SA 4.0 label of these releases should not be taken as clearing this layer.
 
 | Where | What |
 |---|---|
 | `channels/linked.json` | A live channel. It points at `linked-v2` |
 | Release `linked-v2` (`linked-hebrew-v2`) | 12 of the 39 files: `linked-hos`, `linked-jol`, `linked-amo`, `linked-oba`, `linked-jon`, `linked-mic`, `linked-nam`, `linked-hab`, `linked-zep`, `linked-hag`, `linked-zec` and `linked-mal` (`.sqlite.xz`). Each holds the Greek verses (table `version`, text `lxx`; 1,050 in all) and their links to the Hebrew words (table `renders`). The other 27 files have no Greek |
 | Release `linked-v1` (`linked-hebrew-v1`) | `linked-jon.sqlite.xz`: 48 Greek verses and their links. No channel points at it |
+| Release `hebrew-dictionary-septuagint-v1` | `hebrew-dictionary-septuagint.sqlite.xz`: 1,494 Septuagint renderings for the Hebrew dictionary, published under Mason's standing `lxx-morph` exception (Jan 1, 2027). No channel points at it |
 
 **The conflict** (read on December 31, 2026):
 
@@ -19,9 +23,9 @@ Open questions about published data. Nothing was hidden, relabeled or removed be
 - Someone asked lxx-morph the same question in [its issue 1](https://github.com/OpenScriptorium/lxx-morph/issues/1). It was open and unanswered.
 - That the edition of 1935 itself is in the public domain does not settle the terms of the digital text.
 
-No new release may hold this layer, or links or word lists made from it, until its source is settled. Until then it is fit for free test builds only.
+Any new release containing this layer must keep an honest note that its license is unclear.
 
-**Proposed, not done:** publish `linked-v3` with the 27 other files as they are and the 12 made again without the text `lxx`, its links, and the source `lxx-morph`; then raise `channels/linked.json` to release 3. `linked-v1` and `linked-v2` would stay online until the public-release cleanup decides about them. If lxx-morph shows an open source, the layer can come back in a later release.
+**Earlier proposal, cancelled:** The earlier plan to make a linked release without this layer is cancelled by the December 31 decision above.
 
 ## 2. who-is-he-v1 license: corrected
 
@@ -110,7 +114,7 @@ The models credited to ANE Visual Dictionary in `models-v1`, `models-v2` and `mo
 
 They are listed so that nobody adds them by mistake. Only the first is in any release.
 
-- **Anything made from lxx-morph.** `linked-v1` and `linked-v2` have it; see item 1. It may not go into a new one.
+- **lxx-morph.** Listed separately from the other sources below: Mason decided to retain this layer in linked data; see item 1. Its license remains unclear, and no new data containing it is published without review.
 - **Mishnah.** The license depends on the edition. Of the Hebrew ones Sefaria lists, Kehati is under copyright, Torat Emet 357 is CC BY-NC, and Romm, Vilna 1913 is marked public domain. No edition has been chosen.
 - **Sifrei Devarim.** Sefaria marks the text taken from Hebrew Wikisource as public domain, though Wikisource gives its texts under CC BY-SA 4.0, and marks Finkelstein's edition (JTS, 1969) as CC BY without showing who granted that.
 - **Hebrew Bible recordings of Global Bible Tools.** It states no license for them. Copies of Rabbi Dan Be'eri's readings on archive.org are marked CC BY-SA 3.0; whether they are the same recordings was not checked. The copy of Abraham Shmueloff's readings there has no license.
@@ -119,7 +123,26 @@ They are listed so that nobody adds them by mistake. Only the first is in any re
 
 In `nt-sblgnt-v1` the ids of Greek words continue the numbering of a Septuagint database made with lxx-morph. The pack holds only the numbers, and dictionary entries from STEPBible for the words that are its own. No Septuagint text, parsing or link is in it.
 
-## 16. Words of `maps-gazetteer-v1` that name one place and are linked to another
+## 16. Faults that the data integrity gate found in two releases
+
+Both are corrected in the compilers. The releases stay as they were published, and `integrity/check.py` prints their faults until the corrections are out.
+
+- **`hexapla-v1`.** 491 English footnotes and 14 Latin ones stop where their page ends, and Numbers 25:4 lacks the words after a page break. The rest is in the source. The compiler now reads on over the page, with tests. Published as `hexapla-v2` on December 31, 2026; its temporary exception was removed.
+- **`linked-v2`.** In eight books of the Twelve the Vulgate has a space before a closing mark ("suum !"). The mark was given to the next word, so that 97 links led to the wrong Latin word in an app, and ten verses lost their last mark. The app's compiler is corrected. The corrected packs still hold the Septuagint text of point 1; the layer stays under the decision in point 1; those corrected packs remain unpublished until they are reviewed with the merged word studies.
+
+## 17. What the gate cannot prove here
+
+Only Philo, the Hexapla, the English Bibles and the Hebrew dictionary are compiled in this repository, and `integrity/derive.py` derives their expectations from the pinned sources. The expectations of the other packs were derived in the app's private repository from the public sources that each release names. No open program here repeats that yet.
+
+## 18. Hebrew dictionary from Metzudat Zion
+
+- **Simplified definitions are AI-written.** All 871 use only words of the Hebrew Bible or of Metzudat Zion himself, which a program checked. DeepSeek (AI) compared every one with his wording: 838 passed, and it called 33 wrong. Claude (AI) read those 33 again and kept them, mostly because the Bible has the very form or pointing that was doubted. No person has checked any.
+- **Two meanings were corrected before the first release:** שפט (niphal) at Isaiah 66:16 is entering into judgment, not arguing, and שלו at Ezra 4:22 is negligence, not a mistake.
+- **Targum to Chronicles.** It was pulled from Sefaria, which labels this edition Public Domain and names Hebrew Wikisource as its source. Wikisource gives its own texts under CC BY-SA 4.0. The label here is Sefaria's.
+- **Septuagint.** The renderings come from lxx-morph (item 1), so they are in `hebrew-dictionary-septuagint-v1`, apart from the rest. The layer is whole. The catalog's checks refuse a new release from an unclear source; a person has to decide on it.
+- **Senses and links** were joined by programs and an AI. `basis` and `confidence` say how sure each link is.
+
+## 19. Words of `maps-gazetteer-v1` that name one place and are linked to another
 
 **Datasets:** `places-v1`, `places-mam-v1`. The links follow OpenBible.info and STEPBible's TIPNR, which agree on each, and are kept as they give them.
 
@@ -129,7 +152,7 @@ In `nt-sblgnt-v1` the ids of Greek words continue the numbering of a Septuagint 
 
 An app should not show such a Hebrew word as the place's own name. **To settle:** say in a later release, on the link itself, that the reading is not the Hebrew text's.
 
-## 17. Names of peoples and places in `maps-gazetteer-v1`
+## 20. Names of peoples and places in `maps-gazetteer-v1`
 
 **Datasets:** `places-v1`, `places-mam-v1`. Every form and link the sources give is kept. The questions are only about which name is marked as preferred. What names a people and what names a place is read from STEPBible's grammar tags.
 
@@ -137,7 +160,7 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 - **Ethiopia and Nineveh in the Greek New Testament:** only Αἰθίοψ (Acts 8:27) and Νινευίτης (Luke 11:32) are linked, both names of people. Neither is preferred.
 - **Libya, Hebrew:** STEPBible tags לוּב as a people. Its other word for the place, כּוּב (Ezekiel 30:5), is therefore the preferred name of the `tipnr` edition, though it is rare and debated.
 - **Zela (Joshua 18:28):** the word linked in the Westminster text is הָאֶלֶף, which many read as a separate town, Haeleph. The link is kept as sourced, but the word is not preferred.
-- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 16), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
+- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 19), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
 - **A name STEPBible cuts short:** מָרוֹ for `maroth`; Micah 1:12 has מָרוֹת. It is kept as the source gives it, and is that edition's only name, so it is preferred there. The names from the texts have it whole.
 - **Parts of names in STEPBible's list:** עֶגְלַת for `eglath-shelishiyah` (Isaiah 15:5 and Jeremiah 48:34 have עֶגְלַת שְׁלִשִׁיָּה) and מִפְקָד for `muster-gate` (Nehemiah 3:31 has שַׁעַר הַמִּפְקָד). They are kept, but are not preferred. The `wlc` edition has both names whole.
 - **Names without their word for mount, valley or waters:** STEPBible lists עֵיבָל for `mount-ebal`, שָׁוֵה for `valley-of-shaveh` and מֵרוֹם for `waters-of-merom`. Such a word is preferred in the `tipnr` edition where no other place of the list has it as its name.
@@ -145,7 +168,7 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 
 **To settle:** a person who reads Hebrew and Greek should check these preferred names.
 
-## 18. River points in `maps-gazetteer-v1`
+## 21. River points in `maps-gazetteer-v1`
 
 **Dataset:** `places-v1`. OpenBible.info and Wikidata give many rivers and wadis only the point where they end. Those 35 now have a point along their course instead, which is only representative: Natural Earth's line nearest to a place the river runs by, a site or structure on it, or a point up the wadi's bed traced in NASA's heights. `source_id` says whose point it is.
 

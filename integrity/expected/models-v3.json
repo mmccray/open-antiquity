@@ -1,0 +1,17 @@
+{
+ "pack": "models-v3",
+ "channel": "models-v3",
+ "sources": {},
+ "computed": ["manifest"],
+ "streams": {
+  "manifest": {
+   "n": 270,
+   "hidden": 0,
+   "labels": {"author": {"ANE Visual Dictionary": 239, "Asheraf": 1, "CeDRI": 1, "GerardoA400": 1, "MakeHuman Community": 7, "MakeHuman Community / project scripts": 3, "SleepyPineapple": 1, "Tim0": 1, "WildMesh_3D": 1, "clintonabbott.art": 1, "clintonabbott.art, nmcbc, ANE Visual Dictionary": 1, "hafil.favas": 1, "nmcbc": 1, "omarme37": 1, "raven-woods": 1, "rt699448": 2, "rt699448, victorberdugo1, GerardoA400": 1, "sebaualde": 1, "shikimika": 1, "stealth86": 1, "stealth86, Asheraf, shikimika": 1, "tinkerlane_studio": 1, "triaz686": 1}, "license": {"CC BY 4.0": 260, "CC0 1.0": 10}, "pack": {"animals": 18, "body_parts": 9, "building_parts": 12, "buildings": 19, "clothing": 13, "crafts": 1, "creatures": 10, "farm": 7, "food": 20, "ground": 8, "household": 19, "landscapes": 16, "music": 7, "objects": 13, "offerings": 7, "people": 3, "plants": 21, "sanctuary": 20, "sky": 9, "tools": 15, "trade": 16, "weapons": 7}},
+   "ids": "1eceaacd558f41c18b76461bca23b899130442957f0e5a060352aa07ecf06185",
+   "records": "1b4d68a1a2c334b6461f12dc6c7d5ad0f9360399cb92925db855071f9bf7b956",
+   "texts": {"file": "f68720bc9dbb1a5b7abe9e586c872c0bb44281533efa9343de7058b6af47c1d8", "lemmas": "28e60809fc29fc4b27444e1105f8d4194c1212a36ee461be6971a844c4f27452", "sha256": "9c141c4138d94624215f74b9f54c42d848ba2f17c6ae9356b51457345b7debf4", "size": "1b39c8c0353e660142588787ab8615caca78e39d8af203f74fb647ca54145151", "slug": "4a8394885a592197deee93ca87fef72612847c2a3fc0e1431733458315d22306", "source_url": "83ec9e6dea7f1dea19febf68c871bbcd48b97194f7209a30e4aff2959937223d", "strongs": "59835bf1728cc31464787fbf889eccd4bae7c76f7d2846c213dd07d07dec631c", "title": "eddddde081dc10dc4a4b13e35698f870a63d461d8b9f02d10187bf4441c0f087", "url": "f68720bc9dbb1a5b7abe9e586c872c0bb44281533efa9343de7058b6af47c1d8"}
+  }
+ },
+ "allowed": {}
+}

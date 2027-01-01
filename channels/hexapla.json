@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "channel": "hexapla",
-  "release": 1,
-  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v1",
+  "release": 2,
+  "base_url": "https://github.com/mmccray/open-antiquity/releases/download/hexapla-v2",
   "manifest": "manifest.tsv",
   "manifest_size": 308,
-  "manifest_sha256": "3bde74324bf98587e564e88376ea7be4b41c5e197203817d066392daae28bf92",
+  "manifest_sha256": "f448727c85c6e922fb5a3b5236a720d3969155bde727e0cbdc119ee8f316e9d3",
   "licenses": [
     "CC-BY-4.0"
   ]

@@ -1,0 +1,150 @@
+{
+  "about": "Every pack that is published, the channel that names it, and the files here that pin its sources. A pack that is not here fails the check. integrity/README.md: 'A new pack'.",
+  "modules": [
+    "english",
+    "hebrew_dictionary"
+  ],
+  "channels": {
+    "linked": {
+      "pointer": "channels/linked.json",
+      "reader": "linked",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "faulty": {
+        "manifest_sha256": "72934fe83328a5f289148dfdddd6497652f1d46a481c4e80d9938c227f189f14",
+        "date": "2026-12-31",
+        "reason": "release 2 leads some Vulgate links to the next word; the correction is made and waits to be published (REVIEW.md, 16)"
+      },
+      "sources": []
+    },
+    "linked-greek": {
+      "pointer": "channels/linked-greek.json",
+      "reader": "linked",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "sources": []
+    },
+    "rashi": {
+      "pointer": "channels/rashi.json",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "sources": []
+    },
+    "textual-notes": {
+      "pointer": "channels/textual-notes.json",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "sources": []
+    },
+    "related": {
+      "pointer": "channels/related.json",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "sources": []
+    },
+    "referents": {
+      "pointer": "channels/referents.json",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "sources": []
+    },
+    "field-guide": {
+      "pointer": "channels/field-guide.json",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "sources": []
+    },
+    "parallels": {
+      "pointer": "channels/parallels.json",
+      "from": "the app's private repository derives these expectations from the public sources that the release names",
+      "sources": []
+    },
+    "philo": {
+      "pointer": "channels/philo.json",
+      "sources": [
+        "sources/philo.json"
+      ]
+    },
+    "hexapla": {
+      "pointer": "channels/hexapla.json",
+      "sources": [
+        "tools/hexapla/sources.json",
+        "tools/hexapla/corrections.json"
+      ]
+    },
+    "new-testament": {
+      "manifest": "catalog/releases/new-testament-v1/manifest.tsv",
+      "reader": "nt",
+      "sources": [],
+      "from": "the app's private repository derives these expectations from the public sources that the release names"
+    },
+    "models": {
+      "pointer": "channels/models.json",
+      "reader": "tables",
+      "from": "the makers that each row names",
+      "sources": []
+    },
+    "atlas": {
+      "pointer": "channels/atlas.json",
+      "reader": "tables",
+      "from": "the release's own files",
+      "sources": []
+    },
+    "models-v2": {
+      "manifest": "catalog/releases/models-v2/manifest.tsv",
+      "reader": "tables",
+      "sources": [],
+      "from": "the makers that each row names"
+    },
+    "models-v3": {
+      "manifest": "catalog/releases/models-v3/manifest.tsv",
+      "reader": "tables",
+      "sources": [],
+      "from": "the makers that each row names"
+    },
+    "bsb": {
+      "manifest": "catalog/releases/bsb-v1/manifest.tsv",
+      "reader": "english",
+      "sources": [
+        "tools/english/sources.json"
+      ]
+    },
+    "kjv": {
+      "manifest": "catalog/releases/kjv-v1/manifest.tsv",
+      "reader": "english",
+      "sources": [
+        "tools/english/sources.json",
+        "tools/english/kjv-verses.tsv"
+      ]
+    },
+    "hebrew-dictionary": {
+      "manifest": "catalog/releases/hebrew-dictionary-v1/manifest.tsv",
+      "reader": "hebrew-dictionary",
+      "sources": [
+        "tools/hebrew-dictionary/sources.json"
+      ]
+    },
+    "hebrew-dictionary-septuagint": {
+      "manifest": "catalog/releases/hebrew-dictionary-septuagint-v1/manifest.tsv",
+      "reader": "hebrew-dictionary",
+      "sources": [
+        "tools/hebrew-dictionary/sources.json"
+      ]
+    }
+  },
+  "made": {
+    "philo-whole": {
+      "channel": "philo",
+      "reader": "rows",
+      "sources": [
+        "sources/philo.json"
+      ]
+    },
+    "philo-exchange": {
+      "channel": "philo",
+      "reader": "rows",
+      "sources": [
+        "sources/philo.json"
+      ]
+    }
+  },
+  "files": {},
+  "watched": [
+    "channels",
+    "catalog/releases"
+  ],
+  "not-packs": []
+}

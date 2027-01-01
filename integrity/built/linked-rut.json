@@ -1,0 +1,62 @@
+{
+ "pack": "linked-rut",
+ "sha256": "fecd6ba9f7c6f1b2c35f15229f59df4bbfc08a7c459c96a102a47798c6bec192",
+ "streams": {
+  "cites": {
+   "n": 35,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 35}, "license": {"CC BY 4.0": 35}, "maker": {"linked pipeline (src/commentaries.py)": 35}, "method": {"automatic": 35}, "source": {"sefaria-ibn-ezra": 35}, "sure": {"exact": 2, "matched": 33}},
+   "ids": "b7cbae384c7dea1bfccfdeaa09bd0ab60ce45fb111c6da860d08b3c290731403",
+   "records": "9f9819272e402b6b4341100940aeb930704a350751e8b08a8e2148553e1d643c",
+   "texts": {}
+  },
+  "comments": {
+   "n": 204,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 204}, "license": {"CC BY 4.0": 204}, "maker": {"linked pipeline (src/commentaries.py)": 204}, "method": {"automatic": 204}, "source": {"sefaria-ibn-ezra": 204}, "sure": {"close": 30, "discussed": 2, "exact": 163, "verse-fallback": 9}},
+   "ids": "aa1119defd4405521359a532feb67d585548dbb40eb91fd506d9b29b465ed332",
+   "records": "fd07bb991a9945d260c7eade33e049d6f93f3179e06d207d196c41adb533ef96",
+   "texts": {}
+  },
+  "passage": {
+   "n": 94,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 94}},
+   "ids": "e4116bdb6edc1187d402b25f21c44dc262b290fc1d31eb833d5fda960d4ed1ad",
+   "records": "4a619de01aec9887d91b32ccd82084101a15a01a8e1429121e2043a0062681fc",
+   "texts": {"parent": "100697fd1ebe3cc630a9b1a538f9dd755f0cdc6ac822c648b52cd67f3dbc12e1", "verse": "d02a7d951ea327a5572b12cc3ac828cfe63aeb383dd3bb3fed69ee7ccf83ff41", "words": "bda4cecab280b04d7d00aed93235d2506e517c5274617a9f85bac110620abffa"}
+  },
+  "place": {
+   "n": 1294,
+   "hidden": 0,
+   "labels": {},
+   "ids": "949b563a240ae50234cc3dd4c7c482dd4a758791df6058b9c1bed0fd7ac9cbd3",
+   "records": "977e3a252dbf732e3ac548016ba5e76af663bf51f32b41d152f24dc64996f485",
+   "texts": {"place": "14d5a16bdf312ef4542b358d3a5383151d1b1a54f12416ab30e2b6ed58699983"}
+  },
+  "source": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"license": {"Public Domain": 1}},
+   "ids": "1cef8723f9fcb6b4e8b61c5729438427bb4f6e2a74e2a6997040781fdc8a3e3c",
+   "records": "f9b88cb6abf5a481ad7492a69b0d7a4947ff9672c857da806ac1047e24f50e96",
+   "texts": {"author": "8ed99056640f54b38b146ebb93c821f2f647e798d8296294a54cb6cf105d951d", "changes": "4eb71578ede01d3ec5dba5db72f168d61b91b54f45b63a16f06440e4acf372a1", "credit": "6fae1c4c95fe554251815aaae4ff36843e173a823ed0875d5d47cd52db3e7ec1", "license_url": "c0ed2ec51345bfe2a8be48d37bb16dcfbb0a507a3e9ce105117df14ac5d44fd2", "title": "8fe6339d3047c5835fdb63afe687ccdeeb4ad89aaa9f776f178ba3580ccd9e24", "url": "16e5ff8cb866f2ce92946460e05a2a3f50e526b6f7d851ac56603d8b966e4a6d", "version": "bd623614a8f98c3bad4569ddd33f27ecd2b24a79a5b3e607cc4913d6a6b860ea"}
+  },
+  "text": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 1}, "language": {"he": 1}, "license": {"Public Domain": 1}, "source": {"sefaria-ibn-ezra": 1}},
+   "ids": "2f2ee801ab94d8a56e7e35a7ee47cc96a8c805018a94c34d2d47be3e011fad1e",
+   "records": "7f458e9f71ebf404ac2bbfe5fe008afb918325d52adf33d3a215105b59d11f71",
+   "texts": {"title": "40a3aafa674f7817b69b110902f8ce4d26475645eaf98579e7cf08a0c0429995"}
+  },
+  "word": {
+   "n": 1294,
+   "hidden": 0,
+   "labels": {},
+   "ids": "8d43a9f54a225ef288a4d75cd307315d5ccfc7dbcbc7adfc4f8d51b46e4e3683",
+   "records": "e03ba1ec82a2d854ebe3aecc86551d36190c0c738586c5272b869e2e8c87fec0",
+   "texts": {}
+  }
+ }
+}

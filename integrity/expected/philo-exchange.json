@@ -1,0 +1,33 @@
+{
+ "pack": "philo-exchange",
+ "channel": "philo",
+ "sources": {"sources/philo.json": "f60f3a85e4eeb779253fcd724fd02797b89a92493b7cb11ea91b60e7cef953a0"},
+ "computed": ["citations-inferred", "citations-source", "notes", "philo", "sections", "works"],
+ "streams": {
+  "citations-inferred": {
+   "n": 34,
+   "hidden": 0,
+   "labels": {"kind": {"inferred": 34}},
+   "ids": "6d9fcef0564cf8b0db62d6342f81eae418892a5d1fd97ae4a561d9d73fcd4f13",
+   "records": "608903d65929886dc6b2260fb50bbe9755e34c1696f22778866bbf052d460b68",
+   "texts": {"row": "9994c33c06f47599a0af733742d593bd0c91752e778e2b5a3830e4dad8046961"}
+  },
+  "citations-source": {
+   "n": 2426,
+   "hidden": 0,
+   "labels": {"kind": {"source": 2426}},
+   "ids": "acacd8962bd8cef365be9a6f0f76af2d97b9414cfe2ba81906cec890bf11ee6d",
+   "records": "be09b45abb6f36f8cfc596b46ddcc5f5ea0ce7aebd8859e100ce049c16bf8946",
+   "texts": {"row": "8f508076da869972e488e3d2d977ee9cb7988e1ee56a52880a22ebf44ecb6992"}
+  },
+  "philo": {
+   "n": 7901,
+   "hidden": 0,
+   "labels": {},
+   "ids": "67e1747c69fbe3940684836f8a1e9ed50135b54137d50fc7616c303f6c5942b5",
+   "records": "927e9f905e43987ba76acd604ac4d389f0324fb426ef171ee0ab4539d07320f7",
+   "texts": {"row": "e4e9bc8f1501c35052b5e2c139631433932b268a03daac8d9bde5338d1df29b0"}
+  }
+ },
+ "allowed": {}
+}

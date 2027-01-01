@@ -1,0 +1,81 @@
+{
+ "pack": "hebrew-dictionary",
+ "sha256": "ab27291cc08134e9420a6ff55ad1f529867555f3fada3478dcea4d936b829539",
+ "streams": {
+  "entry": {
+   "n": 8764,
+   "hidden": 0,
+   "labels": {"binyan": {"": 5935, "aphel": 5, "haphel": 18, "hiphil": 430, "hishtaphel": 1, "hithpaal": 6, "hithpael": 139, "hithpalpel": 7, "hithpeel": 8, "hithpoel": 2, "hithpolel": 34, "hophal": 79, "hothpaal": 1, "ithpaal": 1, "ithpeel": 1, "ithpoel": 1, "niphal": 368, "nithpael": 2, "pael": 15, "palel": 2, "peal": 57, "pealal": 3, "peil": 9, "piel": 372, "pilpel": 18, "poal": 4, "poel": 31, "polal": 5, "polel": 28, "polpal": 2, "pual": 135, "pulal": 1, "qal": 1028, "qal passive": 10, "saphel": 1, "shaphel": 3, "tiphil": 2}, "language": {"arc": 390, "hbo": 8374}, "pos": {"adjective": 361, "adverb": 54, "conjunction": 12, "noun": 5391, "particle": 56, "preposition": 32, "pronoun": 29, "verb": 2829}, "source": {"macula": 8764}},
+   "ids": "3e1efc33a59a1325abfa4fad482622828059569b562e60904b49a8585530d13d",
+   "records": "49494ad361c4d66566a57c9f70ed13cf6f2ec7aca4960d47c0e0ac7c7af1b27a",
+   "texts": {"lemma": "391b6bd11ee6b1ff91d5114678c438a2b8cab28c5134d4e9edf6ef6338dff06d", "strong": "ba5094d4b28781f0393b8d0c51a8ab1df211164830d6b88cc96e89e12bdd0047"}
+  },
+  "explains": {
+   "n": 16649,
+   "hidden": 0,
+   "labels": {"confidence": {"exact": 13057, "matched": 2202, "read": 1390}, "license": {"CC BY 4.0": 16649}, "maker": {"Claude (AI)": 1390, "linked pipeline (src/build.py)": 15259}, "method": {"ai-generated": 1390, "automatic": 15259}},
+   "ids": "a9172eeae989b934b5b1159ac88a4892d74bbea850fb81773f861f7c5cfcac5e",
+   "records": "2b5080ef3f9c0fd3298aacfb8a9fd6d766edc7d02445b317661e03789c85eefe",
+   "texts": {"basis": "4475267db20e8c518e708b18911a1667cab1fede185e2a33a2dbc68d3095fd8a", "from": "0ec143f0755d1b0cf42fe2b26a07867b93d4902278976a7e15823b7bf3e2027a", "quote": "1251b8838f255b16cb9b55ed9b3aa79f421da438524d3b542536f286bac50545", "to": "5422e3c6917688a5a2ad46ae3f4f8f1b61eca855dc343f35190bc4275c118e88"}
+  },
+  "fits": {
+   "n": 16964,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 16964}, "maker": {"linked pipeline (src/build.py)": 16964}, "method": {"automatic": 16964}},
+   "ids": "cfc889688f73351e46b9c51ef465ca8c3e96bcad51f90fc6675be086ba3f8bf7",
+   "records": "766aa830e82c450b2444236a44c46f816ff49e9f6d1f58778938c8f35030e936",
+   "texts": {"basis": "196ee3bbcb98295933c84bda2148cb1aded2c4894d2996993aa2ddb722cdc797", "from": "27c469be8b9325bf149ac134a3979a5bd3e8cb962ce940fdb385f5249e107e2b", "to": "1f69f9e4d626a7b7befc7070e592031c05c69b8b449dcea6c2c66180ab5fa989"}
+  },
+  "meta": {
+   "n": 5,
+   "hidden": 0,
+   "labels": {},
+   "ids": "cbbc6ee32c9e19b4639ab31cbfb858792cc5de96a24b6e45d6df590abd7fe3f7",
+   "records": "27fa4d12ba79f5a4e1387d61d97da123555324d661e6e51f90d0cd85a08c4c61",
+   "texts": {"value": "0afec9c9c224ac583b9cf2975cad47635956ed3ef22c758d54d0a72a229e9426"},
+   "groups": {"dataset": [1, "d7f0f2d79e420daf"], "id": [1, "fe67dcffe90c6108"], "license": [1, "7fca791b487363fb"], "simplified_label": [1, "7fa0537be53eff17"], "title": [1, "5236b0a4057923d9"]}
+  },
+  "rendering": {
+   "n": 18047,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 18047}, "maker": {"linked pipeline (src/renderings.py)": 18047}, "method": {"automatic": 18047}, "source": {"sefaria-targum-chronicles": 2439, "sefaria-targum-jonathan": 5609, "sefaria-targum-writings": 2315, "vulgate-clementine": 7684}, "version": {"targum-chronicles": 2439, "targum-jonathan": 5609, "targum-writings": 2315, "vulgate": 7684}},
+   "ids": "36def04ab2bd6a6b3768c05db95b7ebf5ae2cbc85958f52ac24630f4cab89950",
+   "records": "8121c8a7b0f74e0b27ce9e9e8c8cd9cb794f902c41940a791f63ebb1dac1f11b",
+   "texts": {"counts": "bba7e7b4327646ea4d16fc4157998eca36e59bac84f93fc60fdf187733ba0195", "entry": "9683bbc5f71936c90c995a9d06ea56372e0bc9a4a58276b36d6669ffb413c972", "form": "92ccd66c3fa6e559e6a4ea7e4e6b58e3f269440966e53a7f30cb0abbef9988e8", "forms": "633f6987eb613d14fbc149bfe7b59eb47549d86bed543e20d3cf594e6b27d15f", "places": "a4d17eb2cca530c61009e72f9202e6a062384c4642fc4bd5b62c172173867e0d"}
+  },
+  "sense": {
+   "n": 8712,
+   "hidden": 0,
+   "labels": {"kind": {"derivation": 1706, "meaning": 7006}, "license": {"Public Domain": 8712}, "source": {"sefaria-metzudat-zion": 8712}},
+   "ids": "b45d8e63ca62f2f5d83d964f1fbada3c86000ae34ae1137584e80894e7591b6b",
+   "records": "acb8e55a3e3b6fbf407b3d2545ad13c4e9abc160e690ca91ace3cf26163db947",
+   "texts": {"definition": "bcd4de1107eee48643ba8d4b934092f79b5282ab75004159f217959dbd647f5d", "entry": "a79ebc2f0510fcb15a988ab9e3049dee356ceff8447ede95b7d2936bcd09f122", "n": "1f065fb522dcb34dc04e8467ea8ca2cc76e1217c1670fcf9b81f05f13bc020c6", "wordings": "83da84693dd5d4d4e6555fb293bb0cbf3ac0d4d514f800b0a2d01c17dc015885"}
+  },
+  "simplified": {
+   "n": 871,
+   "hidden": 0,
+   "labels": {"label": {"Simplified definition written by AI from Metzudat Zion's explanation. These are not his words.": 871}, "license": {"CC BY 4.0": 871}, "maker": {"Claude (AI)": 871}, "method": {"ai-generated": 871}},
+   "ids": "a78da85acae3bb46ae38688e80781ff3925e60f54ef9886183b2d1388403f893",
+   "records": "2d6b89f818c63b2009fbdda1438daf443840192747661ea97ea75efba229e12e",
+   "texts": {"sense": "7ae492d6d8a86f5a309814ade1bca1789b343566d8a25d37db6a569aaaccd278", "text": "619f682bce3ca974188ff331c91cacc3d7a866073aac35131fb9006fbe9fa53e"}
+  },
+  "source": {
+   "n": 7,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 2, "Public Domain": 5}},
+   "ids": "30aa6fd16d455c4b32f5c856cd5af0dc50d26c1f20f41b970beaa7b03390b0a1",
+   "records": "d07c8e3fe940b0e970bc17cbb3d3b8a99987f0c0ee96cdd5e62cae4d85321dac",
+   "texts": {"attribution": "8dd66d722083159b05deca38b0d9ddd3780c21889710b1373db2fc0faab16cc9", "author": "4f5ce25a305984f58d67a5f59b0e9f59c964afb85b8c36130b76e9f9e328bb9c", "changes": "cf609ce0d5f1f20b35030ab5b613f0d79858d72bb7f23ad4d1ed97821d06e129", "title": "488ed5378de9fd05c47b9ffde4e50e4cba5f007c630aa1d8d76b7b5487c264cb", "url": "0071a57e6eb7b7b0967214cb3e783a11249693aea30a4302332f0753829fb988", "version": "cda1d99ac0cfcdc581297ff69b44adb3ad840116d7bcf7699e26adce74096153"},
+   "groups": {"linked": [1, "8ca9f170e74e1b42"], "macula": [1, "0e25829d10539f8c"], "sefaria-metzudat-zion": [1, "cc484221768bb9ca"], "sefaria-targum-chronicles": [1, "cebe5d799715e19e"], "sefaria-targum-jonathan": [1, "72302c4bdbe1b660"], "sefaria-targum-writings": [1, "325f0c9e17e3c79a"], "vulgate-clementine": [1, "f61741acf037dcb6"]}
+  },
+  "version": {
+   "n": 4,
+   "hidden": 0,
+   "labels": {"language": {"arc": 3, "la": 1}, "license": {"Public Domain": 4}, "source": {"sefaria-targum-chronicles": 1, "sefaria-targum-jonathan": 1, "sefaria-targum-writings": 1, "vulgate-clementine": 1}},
+   "ids": "ec762d84bfad9b4c02b467fad446c17c26eb2f38ee79a1e9f181973d29ebc77c",
+   "records": "4308ffa9d591a6721ea796df90867e54db479eb36dc9bef2e4255779d77c19aa",
+   "texts": {"title": "8c010e9fb8d4654a6771dcaf580e02e27864d20b7d7456a4be15323ec00bb281"},
+   "groups": {"targum-chronicles": [1, "7caa953152b05bff"], "targum-jonathan": [1, "f01a8caea9deeb5e"], "targum-writings": [1, "0ffa2618c708039e"], "vulgate": [1, "c649b7b111fa5b75"]}
+  }
+ }
+}

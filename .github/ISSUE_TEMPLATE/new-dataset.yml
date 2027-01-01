@@ -1,0 +1,44 @@
+name: New dataset proposal
+description: Propose a new open dataset or a set of 3D models.
+title: "[New dataset]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What is the dataset?
+      description: Contents, languages, coverage and format.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source and version
+      description: Who made it, where it is published, and which version you mean.
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      description: Public domain, CC0, CC BY and CC BY-SA are accepted.
+      multiple: true
+      options:
+        - Public domain
+        - CC0
+        - CC BY
+        - CC BY-SA
+        - Other or not sure
+    validations:
+      required: true
+  - type: input
+    id: license-url
+    attributes:
+      label: Where does the source state its license?
+    validations:
+      required: true
+  - type: textarea
+    id: preparation
+    attributes:
+      label: How would you prepare it?
+      description: Any changes, and whether you would contribute a compiler. Keep this repository free of private data.

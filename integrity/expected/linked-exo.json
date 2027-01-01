@@ -1,0 +1,88 @@
+{
+ "pack": "linked-exo",
+ "channel": "linked",
+ "sources": {},
+ "computed": ["entry", "names", "part", "place", "source", "text", "usual"],
+ "streams": {
+  "cites": {
+   "n": 2042,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 2042}, "license": {"CC BY 4.0": 2042}, "maker": {"Claude (AI)": 18, "linked pipeline (src/commentaries.py)": 2024}, "method": {"ai-generated": 18, "automatic": 2024}, "source": {"sefaria-ibn-ezra-short-exodus": 915, "sefaria-ibn-ezra-short-exodus-prague": 3, "sefaria-ibn-ezra-torah": 1124}, "sure": {"exact": 707, "matched": 1313, "printed": 4, "read": 18}},
+   "ids": "d888f97eef70af5785d7caf0fcaf61f50bf8540064933e05669da3926856d9ac",
+   "records": "23b08a130840e357a68628ec6486e74aaeb1804562a4e53e7b3266231a1c3fbf",
+   "texts": {},
+   "groups": {"ibn-ezra": [1124, "5ef2ca9ce873c481"], "ibn-ezra-short": [918, "c4bdbf761fcd1ed5"]}
+  },
+  "comments": {
+   "n": 5474,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 5474}, "license": {"CC BY 4.0": 5474}, "maker": {"linked pipeline (src/commentaries.py)": 5474}, "method": {"automatic": 5474}, "source": {"sefaria-ibn-ezra-short-exodus": 2299, "sefaria-ibn-ezra-short-exodus-prague": 73, "sefaria-ibn-ezra-torah": 3102}, "sure": {"close": 225, "discussed": 140, "exact": 4796, "verse-fallback": 313}},
+   "ids": "9ebda1787af575ad914b11b9f1c9abcf482c081cad3243bf085c0ea3e5796f55",
+   "records": "234d9909e220baeb11d0e12ea72df09ce0a0c5bcac29e8ad95425260e36f9a0e",
+   "texts": {},
+   "groups": {"ibn-ezra": [3102, "710766495f6c0764"], "ibn-ezra-short": [2372, "b24632c082b4b386"]}
+  },
+  "left-out": {
+   "n": 836,
+   "hidden": 0,
+   "labels": {"kind": {"explains": 759, "tag": 77}},
+   "ids": "f98b73271c82dc2f7569bee4fe939116043eaa33581197fa8e5d80327739da6b",
+   "records": "f1087389fbf823357f7092b01204eb01cd6830633c5d9ea15aca6aa08cd9cdbd",
+   "texts": {},
+   "groups": {"l": [759, "6a3f90583bae24f3"], "tag": [77, "86c8e331c049fe41"]}
+  },
+  "passage": {
+   "n": 2717,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 1652, "ibn-ezra-short": 1065}},
+   "ids": "3b24398c288105c25b4847dcbf920434b31fa29f4cb0e5b3805c61459c1b88fc",
+   "records": "7521f156e7e16aae761f74dac3563d0e09efd92d112892be8d911b5c733bcfe0",
+   "texts": {"parent": "4888a0fedfbac4f26753d7640ce20ae1b1fbf70d4350271a4d4a2cf27983cec7", "verse": "92eedc7cd727e8dc3266e444993dc47d64d63895a9bb90490d66eaf060d90d04", "words": "a1a48e47cb6f0032394edc0139ed18ab4ffbf0361db467cb82b76d205886f12d"},
+   "groups": {"ibn-ezra": [1652, "8865c5db936d9404"], "ibn-ezra-short": [1065, "ecbc2b7b5473d6a9"]}
+  },
+  "place": {
+   "n": 16709,
+   "hidden": 0,
+   "labels": {},
+   "ids": "00e5d889daa0bf128af4c090592fecfc1760f844036f4ef336672b2ac4b3ad7d",
+   "records": "2adf813e1a3a65dc7dee498382d9a8a665e942a05a6eb4064a441507e657d0b7",
+   "texts": {"place": "e1fe139698135a2c89a805c90944f950fb609ae0d7850d33d8e9777edb0cd5eb"}
+  },
+  "source": {
+   "n": 3,
+   "hidden": 0,
+   "labels": {"license": {"Public Domain": 3}},
+   "ids": "91aab1080e40e1231bd667dd83e7dd10c89e7c7a5f64d88af6cc14686796b997",
+   "records": "4a90a13e3f48beaa6b2e3e176857f359169a315a5380f9243d7bfa75cadccbc4",
+   "texts": {"author": "ab2dabe5559b28ffa1b8dae7dbb74bf50591241056e643713c771a96d1987efb", "changes": "647082f1a29aa4de18a5ed331c5e65886c681ec2f19e03198eba677f6c409512", "credit": "1895d7864463e92c2f99993c448f3d4d3e980f462f33e590d59a91c719f23722", "license_url": "5da5e751c3aef1b3e131961505c7eefa0a27a49d3a0c44666328a1c883ba341d", "title": "88490adebf886bf7fa4fae49a705ff7578c1334eefae1ccfe3c8c165e92ad340", "url": "1ce540402155be4e69406eb4b9375db3296821b0554a111d1be73bb18b997e0e", "version": "4e4d9ff25a83dc2e052807572c9277d508abddf11f644b46bfaead2d39e74d94"},
+   "groups": {"sefaria-ibn-ezra-short-exodus": [1, "39dc93a001321295"], "sefaria-ibn-ezra-short-exodus-prague": [1, "96ba19219e206ee1"], "sefaria-ibn-ezra-torah": [1, "79f9f47c9ff63d33"]}
+  },
+  "text": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 2}, "language": {"he": 2}, "license": {"Public Domain": 2}, "source": {"sefaria-ibn-ezra-short-exodus": 1, "sefaria-ibn-ezra-torah": 1}},
+   "ids": "1712f8ac899b7ff398c69492d8c0d210683a99cafdd49c29de455d4822dea106",
+   "records": "37348ee913b5da2d6df824bf604df5e08081a92d2c31c9c026c1a7751a1b7d4b",
+   "texts": {"title": "320fc25e2118353afe675da2f9f3ffc44d566b6c7d8ffe535891be9120c51d3e"},
+   "groups": {"ibn-ezra": [1, "8006b795472ef983"], "ibn-ezra-short": [1, "b72dd753cc86e0a9"]}
+  },
+  "word": {
+   "n": 16714,
+   "hidden": 0,
+   "labels": {},
+   "ids": "0d79e5c7947f2aa372e3ea2a5a28acf82a4e3e9bf46d34b1ba29c3a45f8daa2c",
+   "records": "1dfb51b3a2d1568ba1557023485154045400515a237e95bdfcf06368b7b7b9ac",
+   "texts": {}
+  }
+ },
+ "allowed": {
+  "linked-tag-on-no-word": {
+   "removed": {"left-out": {"n": 836, "hidden": 0, "labels": {"kind": {"explains": 759, "tag": 77}}, "ids": "f98b73271c82dc2f7569bee4fe939116043eaa33581197fa8e5d80327739da6b", "records": "f1087389fbf823357f7092b01204eb01cd6830633c5d9ea15aca6aa08cd9cdbd", "texts": {}}},
+   "added": {}
+  },
+  "linked-word-not-in-text": {
+   "removed": {"word": {"n": 5, "hidden": 0, "labels": {}, "ids": "dba62132135f6f89bc2178af5832228115bcb66341ff2e3de276b6802373c5f1", "records": "dedf38fae38d6a83319b370d5d926440733668284b2071d870188852a95132e9", "texts": {}}},
+   "added": {}
+  }
+ }
+}

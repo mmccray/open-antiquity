@@ -129,6 +129,45 @@ class Import(unittest.TestCase):
         self.assertIn("vol. I, p. 8 (scan origenhexapla01unknuoft, leaf 0120), at GEN 1:4", row["source_ref"])
         self.assertTrue(row["note"].startswith("[") and "[11] " in row["note"])
 
+    def test_a_footnote_that_runs_over_the_page_keeps_its_end_in_both_languages(self):
+        pages = [{"leaf": "0557", "notes": {(0, 35): "Cod. 58.", (0, 36): "Sic Comp., Arm. 1, Syro-"}},
+                 {"leaf": "0558", "notes": {(0, 36): "(Forts.) hex., Vet. Lat.", (0, 1): "Cod. 108."}}]
+        english = {"0557": {(0, 36): "So Comp., Arm. 1, Syro-"}, "0558": {(0, 36): "(Forts.) hex., Old Latin."}}
+        self.assertEqual(field_source.continued(pages, english.get), {"0557.0.36": ("hex., Vet. Lat.", "hex., Old Latin.")})
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            unit = {"s": 0, "e": 0, "h": "דבר", "l": "", "t": "Ο΄. α.^1", "leaf": "1000", "pg": "9", "fn": ["1000.0.1"], "field": "1:1"}
+            for name, text in {
+                "data/Jonah.json": json.dumps({"verses": {"1:1": [unit]}, "notes": {"1000.0.1": {"la": "Sic Syro- hex.", "en": "So Syro-"}}}),
+                "transcription/jonah/1000.txt": "S. 9\n--- Text\n@ 1:1\nH: דבר\nΟ΄. α.^1\n--- Fußnoten\n[1] Sic Syro-\n[2] Vide",
+                "transcription/jonah/1001.txt": "S. 10\n--- Text\n--- Fußnoten\n[2] (Forts.) infra.",
+                "footnotes-en/jonah/1000.txt": "--- Fußnoten\n[1] So Syro-\n[2] See",
+                "footnotes-en/jonah/1001.txt": "--- Fußnoten\n[2] (Forts.) below.",
+            }.items():
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                (root / name).write_text(text, encoding="utf-8")
+            entries, loose, _ = field_source.read_book(root, "Jonah")
+            self.assertEqual(entries[0]["parts"][0]["notes"], {1: ("1000.0.1", "Sic Syro- hex.", "So Syro-")})
+            self.assertEqual(loose, [("1000.0.2", "Vide infra.", "See below.")])
+
+    def test_a_list_of_signs_that_runs_over_the_page_keeps_the_words_after_the_break(self):
+        """Numbers 25:4, "※ τῷ ↙ κυρίῳ": the sign is the last thing on its page."""
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            unit = lambda verse, text, leaf, notes: {"s": 0, "e": 0, "h": "", "l": "", "t": text, "leaf": leaf, "pg": "9", "fn": notes, "field": verse, "signs": True}
+            for name, text in {
+                "data/Numbers.json": json.dumps({"verses": {"25:4": [unit("25:4", "※", "0369", [])], "25:7": [unit("25:7", "χειρὶ ※ αὐτοῦ ↙.^15", "0370", ["0370.0.15"])]},
+                                                 "notes": {"0370.0.14": {"la": "Sic.", "en": "So."}, "0370.0.15": {"la": "Idem.", "en": "The same."}}}),
+                "transcription/numbers/0369.txt": "S. 257\n--- Text\n@ 25 (Zeichenliste)\nCap. XXV. 4. ※\n--- Fußnoten",
+                "transcription/numbers/0370.txt": "S. 258\n--- Text\n@ 25 (Zeichenliste) (Forts.)\nτῷ ↙ κυρίῳ.^14 7. χειρὶ ※ αὐτοῦ ↙.^15\n--- Fußnoten\n[14] Sic.\n[15] Idem.",
+                "footnotes-en/numbers/0370.txt": "--- Fußnoten\n[14] So.\n[15] The same.",
+            }.items():
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                (root / name).write_text(text, encoding="utf-8")
+            entries, loose, _ = field_source.read_book(root, "Numbers")
+            self.assertEqual([[p["text"] for p in e["parts"]] for e in entries], [["※", "τῷ ↙ κυρίῳ.^14"], ["χειρὶ ※ αὐτοῦ ↙.^15"]])
+            self.assertEqual((entries[0]["parts"][1]["notes"], loose), ({14: ("0370.0.14", "Sic.", "So.")}, []))
+
     def test_rows_have_exactly_the_agreed_fields(self):
         fields = ["id", "book", "chapter", "verse", "translator", "text", "note", "source_ref", "verified"]
         for name in ("hexapla.jsonl", "unmapped.jsonl"):

@@ -1,0 +1,128 @@
+{
+ "pack": "linked-psa",
+ "channel": "linked",
+ "sources": {},
+ "computed": ["entry", "names", "part", "place", "source", "text", "usual"],
+ "streams": {
+  "cites": {
+   "n": 3520,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 1288, "David Kimhi": 1477, "David and Yechiel Hillel Altschuler": 755}, "license": {"CC BY 4.0": 3520}, "maker": {"Claude (AI)": 14, "linked pipeline (src/build.py)": 744, "linked pipeline (src/commentaries.py)": 2762}, "method": {"ai-generated": 14, "automatic": 3506}, "source": {"sefaria-ibn-ezra": 1288, "sefaria-metzudat-zion": 755, "sefaria-radak-psalms-1-41": 1054, "sefaria-radak-psalms-42-150": 423}, "sure": {"exact": 1078, "matched": 2421, "printed": 7, "read": 14}},
+   "ids": "63a9188fec62fa0631b6f9ced22d93da685c501937e9c9fbf225b5ce55048898",
+   "records": "30edbd9cf5cf1f19bc4d7187892bedd1613d937f5e261a11e956a8e97c1b6225",
+   "texts": {},
+   "groups": {"ibn-ezra": [1288, "68533b4628329058"], "metzudat-zion": [755, "5e7f088e6f296e26"], "radak": [1477, "6a1b79c85e73209a"]}
+  },
+  "comments": {
+   "n": 19595,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 6072, "David Kimhi": 11352, "David and Yechiel Hillel Altschuler": 2171}, "license": {"CC BY 4.0": 19591, "CC BY-SA 4.0": 4}, "maker": {"Claude (AI)": 47, "linked pipeline (src/build.py)": 2124, "linked pipeline (src/commentaries.py)": 17424}, "method": {"ai-generated": 47, "automatic": 19548}, "source": {"sefaria-ibn-ezra": 6068, "sefaria-ibn-ezra-psalms-gedolot": 4, "sefaria-metzudat-zion": 2171, "sefaria-radak-psalms-1-41": 5423, "sefaria-radak-psalms-42-150": 5929}, "sure": {"close": 920, "discussed": 839, "exact": 17484, "order": 5, "read": 47, "verse-fallback": 300}},
+   "ids": "2263275fd8a79980f89048f3a22cf991ac7456bb2153480401d8b279f1d2ad04",
+   "records": "706987652862a4adb86465652a9ca7c3877fd5c9b5da1693d8e9e9dc9d58f61e",
+   "texts": {},
+   "groups": {"ibn-ezra": [6072, "092dfb6d2c69d5db"], "metzudat-zion": [2171, "acb97133278db523"], "radak": [11352, "ba821ac4d46b19ae"]}
+  },
+  "entry": {
+   "n": 874,
+   "hidden": 0,
+   "labels": {"binyan": {"": 578, "hiphil": 57, "hishtaphel": 1, "hithpael": 5, "hithpalpel": 1, "hithpolel": 2, "niphal": 19, "piel": 34, "poel": 1, "polel": 2, "pual": 3, "qal": 171}, "pos": {"adjective": 70, "adverb": 15, "noun": 491, "particle": 1, "preposition": 1, "verb": 296}},
+   "ids": "b90e4393c911077d9c98157dbe85fb4a6a2ae4991b391b2d2290cfdbf8a74df9",
+   "records": "a12249e635f26dd0c3d371d50346e4f1d61100acb64548e3fca2c0943f7b929a",
+   "texts": {"lemma": "24222bbf8d564e49750c242b8e71c24e5f4e2dfac18cc9fab807c4ac24360e22", "strong": "e3d359bc95d8c94fbb3020fd500596803fa70feb107575d442f74b6fdabd99b0"}
+  },
+  "left-out": {
+   "n": 47191,
+   "hidden": 0,
+   "labels": {"kind": {"adaptation": 180, "cites": 579, "comments": 9, "defines": 1937, "depicts": 8, "explains": 1613, "media": 8, "passage": 615, "sense": 40165, "sense-of": 1953, "tag": 124}},
+   "ids": "a5d09656a02ed337fb7655ed162d5f9c2deeb2d9cd510084be09b472df85dd59",
+   "records": "82c7a105f78e80fb57a292cf697a2f3e7bbb36ac67bed014a4f3b8446c39b7f2",
+   "texts": {},
+   "groups": {"bdb": [14160, "dfa32569e6b854a4"], "l": [6099, "f95d50bcd6b8a523"], "model": [8, "e521fdf8db2d40b1"], "mz": [8598, "5aa3ca4e48b30fc5"], "simple": [180, "fb24854cc0dff1e4"], "tag": [124, "c54c7e84ff2fee0e"], "ubs": [17407, "aa19b964ebb336ff"], "uhg": [580, "685b63fc2f8e791b"], "uta": [35, "971b41653aeba6ae"]}
+  },
+  "part": {
+   "n": 12487,
+   "hidden": 0,
+   "labels": {},
+   "ids": "89dbcfcc51918178355069c866485e4eed5820cfea06bd8b38f4349f7a6b5221",
+   "records": "c3153261f82aa32f1df3f91a059a5995d2160fbe7f6e17c50e6a3052cdc77717",
+   "texts": {"about": "f4a2c1d5180bf569cbf31ebedbf92cae887bb67c0bc47b310b5e73ec3b77b524", "entry": "2ef347748f191b7294ba86eae3e4fea352abe30d9345bffe25fe2c40d511bec4"}
+  },
+  "passage": {
+   "n": 10631,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 4005, "metzudat-zion": 2028, "radak": 4598}},
+   "ids": "441af4a6ad21c99f4e6dc637f70257cd7c27a0e895481bf66a28f43e9084a8f2",
+   "records": "a885b7c1cf28f2fac6ebaa5bef34cf0e5a212083504d7fdc29fe7a430a4a4e86",
+   "texts": {"parent": "a79547662a22a55fa36adfbe5c1197990919409e59d39755c03830677248d7bc", "verse": "33b97c5eea1c86b51121cb433de164f6f810d06166bca46a35e5776a653dfd71", "words": "303650ff77ccfe0d4c446f6cfc6e7d3e0bfa3b8e8f2d4c486513b67f02e14140"},
+   "groups": {"ibn-ezra": [4005, "435f0dd31b596700"], "metzudat-zion": [2028, "0183b9e5c763aa04"], "radak": [4598, "63a2f008ec6be1f5"]}
+  },
+  "place": {
+   "n": 19582,
+   "hidden": 0,
+   "labels": {},
+   "ids": "aee40654cdf794f0cadcdcb48c83a66ed03b3e8437616957e4271ac929f948cd",
+   "records": "8373bb3cb032a6eec9ecfec09902cff93259cd65322456132790b7b346a1164f",
+   "texts": {"place": "f8c7f2418acfd83f511dfda4cafbe86b746733076c00ea0e438fb44c84892eae"}
+  },
+  "source": {
+   "n": 6,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 1, "CC BY-SA 4.0": 1, "Public Domain": 4}},
+   "ids": "9cccf59bf1ba0fb75b3aad265521901a344c10c97826a1779f75df260b28bf4e",
+   "records": "08868cd4c66981cddfd22164d08e52e85ade08d1ffb8f99ec6eef0f956e99e08",
+   "texts": {"author": "56cb9bd5e322ca628c078d70c187830b3a2d1db77b0568b30d93428e854f8cd5", "changes": "8683611ce8082f1009812e5a9f2a8ee0a1d9d72ac5a0334a0376a07d65618642", "credit": "0078ac607e12cbb5e35683317fc252b11a6b9445d06abefc878fc0d454e41804", "license_url": "4419e482edc476502a01b2358db425a1cc4c63d056e1c5fb0184b41d2ec60b76", "title": "dc1002fcb82c73f0590068557f0f463c379bcf8e8cc7ed0c8d1798f7b79f679a", "url": "fd91d82d0268434f37c97a5dda696cdf31dcee571081efdf72f085110ffa6fb7", "version": "2b1f86a166068d7c0b1ec2a38e33c8b7a2cfbd71806f3cadd2d72fb03fbee369"},
+   "groups": {"macula": [1, "2f3306a37eabff0d"], "sefaria-ibn-ezra": [1, "f9b88cb6abf5a481"], "sefaria-ibn-ezra-psalms-gedolot": [1, "b299facd045357b2"], "sefaria-metzudat-zion": [1, "9d03283cefa2dabd"], "sefaria-radak-psalms-1-41": [1, "2248d7f61d44e8e5"], "sefaria-radak-psalms-42-150": [1, "6db4fe7a8a8cc2e9"]}
+  },
+  "text": {
+   "n": 3,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 3}, "language": {"he": 3}, "license": {"Public Domain": 3}, "source": {"sefaria-ibn-ezra": 1, "sefaria-metzudat-zion": 1, "sefaria-radak-psalms-42-150": 1}},
+   "ids": "d4db6e5aaa6f9b0a54482cf85119ead7459a2009b320d8a06ab36e30381189cf",
+   "records": "739e182d3062937ace1da93b7eadd067e540fa2113214f3bda08504f108f4bb9",
+   "texts": {"title": "d2c77719aa70cd7486ca2923cb2e8a8ac1238f900f65a953d56a9b471643ff24"},
+   "groups": {"ibn-ezra": [1, "7f458e9f71ebf404"], "metzudat-zion": [1, "d922e6634d68c7c6"], "radak": [1, "1b35a32a710dd7af"]}
+  },
+  "usual": {
+   "n": 1524,
+   "hidden": 0,
+   "labels": {"side": {"en": 1524}},
+   "ids": "040a2cd1c7b671855230bee8ff9ca1ee7e6a77052e52954d33346f1456905bad",
+   "records": "1cb70ede86c68aeef291f85665496c2b589071f489d58bab41bdfdbdbea099e8",
+   "texts": {"n": "484da10815fa6212615a14e2cf16ea44513935444a24ac2a6d8de7f629e062d4"}
+  },
+  "word": {
+   "n": 19589,
+   "hidden": 0,
+   "labels": {},
+   "ids": "9c4cccb54fc0aabafa64fa066515c64e2cc11d7d7d044c4c81dd4e0f157263a4",
+   "records": "80f0269082b1100f229d292a0e6aa83804400e53356a506e196a0f42fc1dd6c3",
+   "texts": {}
+  }
+ },
+ "allowed": {
+  "linked-dictionary-not-read": {
+   "removed": {"left-out": {"n": 24711, "hidden": 0, "labels": {"kind": {"sense": 22758, "sense-of": 1953}}, "ids": "33fe28a6e18eb8c0d6fafe05f1edf5c73408043c0e74af513cf39201503b6421", "records": "586d4b4014e11be7597ede50dcfe75737c0ffcbb7038234e63b771926619cc81", "texts": {}}},
+   "added": {}
+  },
+  "linked-grammar-nothing-leads-to": {
+   "removed": {"left-out": {"n": 1194, "hidden": 0, "labels": {"kind": {"cites": 579, "passage": 615}}, "ids": "8f1309f6ff16650849069fc3b1c000f0c0813f68b2a40204f1f73c0f5fc94ef1", "records": "d8c2bc9700d540f00bea8e4744cf3d0da3f94bb87545722b3105cde3346137b0", "texts": {}}},
+   "added": {}
+  },
+  "linked-in-a-pack-of-its-own": {
+   "removed": {"left-out": {"n": 17423, "hidden": 0, "labels": {"kind": {"depicts": 8, "media": 8, "sense": 17407}}, "ids": "6847a6f567ae09c91eebcb8209c3f97939ead725f798732d98ee96528a0c8a35", "records": "0fa3b4afef9208610e9291fd228250865e852bee8ce25f4fd414770013ad2a16", "texts": {}}},
+   "added": {}
+  },
+  "linked-kinds-without-a-place": {
+   "removed": {"left-out": {"n": 2117, "hidden": 0, "labels": {"kind": {"adaptation": 180, "defines": 1937}}, "ids": "b2fe21e09cedc23ceac0dc0b0b4227d09b8b5c71aa4b27f96562a62a48e98e02", "records": "5facc561719f87507dafc93a64b4f41bfe60b34090a98621ff4df5f2e9f8d9df", "texts": {}}},
+   "added": {}
+  },
+  "linked-tag-on-no-word": {
+   "removed": {"left-out": {"n": 1737, "hidden": 0, "labels": {"kind": {"explains": 1613, "tag": 124}}, "ids": "dc523884c50c57bc438f20a3353154d2834838844bf7656c9ba58a72ce3a8ba0", "records": "d8fccbc2ac6874b335da588184d1d9d335ae5a007467e74895a53358247f8398", "texts": {}}},
+   "added": {}
+  },
+  "linked-word-not-in-text": {
+   "removed": {"left-out": {"n": 9, "hidden": 0, "labels": {"kind": {"comments": 9}}, "ids": "eb27625df5e191ac8e38eff32847f2c7e0a703191e5d4e9af5281f728e508670", "records": "094a535ad43e1fbf301c727e3ba35e47c91db508f04d6de0a72ed883af992c34", "texts": {}}, "word": {"n": 7, "hidden": 0, "labels": {}, "ids": "5b4565fcb6ccb84e208cdbcd8e80f4271bd767ee87e2dff13d8f4481e55bebec", "records": "4f2419b0a038708de6f00a520b376c5ca7c1fd96895d5bce2869a0d8ca62f83f", "texts": {}}},
+   "added": {}
+  }
+ }
+}

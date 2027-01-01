@@ -1,0 +1,699 @@
+[
+  {
+   "id": "field-guide-model-of-another-thing",
+   "channel": "field-guide",
+   "packs": [
+    "field-guide"
+   ],
+   "effect": "drop",
+   "category": "wrong-link",
+   "where": "links from an article to a 3D model",
+   "records": 27,
+   "reason": "The model shows another thing than the article is about.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/field-guide-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "field-guide-other-word",
+   "channel": "field-guide",
+   "packs": [
+    "field-guide"
+   ],
+   "effect": "drop",
+   "category": "wrong-link",
+   "where": "references of an article to a word",
+   "records": 61,
+   "reason": "The UBS dictionary has another word at the place the handbook names, so the reference is to the wrong word.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/field-guide-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "field-guide-picture-links",
+   "channel": "field-guide",
+   "packs": [
+    "field-guide"
+   ],
+   "effect": "drop",
+   "category": "not-carried",
+   "where": "links that say \"see the picture\"",
+   "records": 30,
+   "reason": "The pack has no pictures, so there is nothing for these to lead to.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/field-guide-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "field-guide-picture-pointers",
+   "channel": "field-guide",
+   "packs": [
+    "field-guide"
+   ],
+   "effect": "text",
+   "category": "not-carried",
+   "where": "words that point at a picture",
+   "records": 50,
+   "reason": "Only the words that point at a picture are taken out, for the pack has no pictures.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/field-guide-v1/ATTRIBUTION.md",
+   "fields": [
+    "section.text"
+   ]
+  },
+  {
+   "id": "field-guide-pictures",
+   "channel": "field-guide",
+   "packs": [
+    "field-guide"
+   ],
+   "effect": "drop",
+   "category": "licence-hold",
+   "where": "pictures and their captions",
+   "records": 758,
+   "reason": "The pictures of the handbooks have other owners and terms, and are not under the licence of the text.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/field-guide-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "kjv-strongs-tags",
+   "channel": "kjv",
+   "packs": [
+    "kjv"
+   ],
+   "effect": "text",
+   "category": "licence-hold",
+   "where": "Strong's number word tags in eBible.org eng-kjv2006 USFM",
+   "records": 66,
+   "fields": [
+    "usfm.usfm"
+   ],
+   "reason": "The Strong's numbers in eBible.org eng-kjv2006 have no stated license apart from the text's, so \\w ...\\w* tags are stripped while all words remain.",
+   "date": "2026-12-31",
+   "document": "docs/ENGLISH.md"
+  },
+  {
+   "id": "linked-dictionary-not-read",
+   "channel": "linked",
+   "packs": [
+    "linked-1ch",
+    "linked-1ki",
+    "linked-1sa",
+    "linked-2ch",
+    "linked-2ki",
+    "linked-2sa",
+    "linked-amo",
+    "linked-dan",
+    "linked-ecc",
+    "linked-ezk",
+    "linked-ezr",
+    "linked-hab",
+    "linked-hag",
+    "linked-hos",
+    "linked-isa",
+    "linked-jdg",
+    "linked-jer",
+    "linked-job",
+    "linked-jol",
+    "linked-jos",
+    "linked-mal",
+    "linked-mic",
+    "linked-nam",
+    "linked-neh",
+    "linked-oba",
+    "linked-pro",
+    "linked-psa",
+    "linked-sng",
+    "linked-zec",
+    "linked-zep"
+   ],
+   "effect": "drop",
+   "category": "uncertain-link",
+   "where": "dictionary links of books whose links nobody has read against their headwords",
+   "records": 699796,
+   "reason": "The links of these books from a word to a sense were made by a program and nobody has read them; the word shows its usual renderings until then.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-grammar-nothing-leads-to",
+   "channel": "linked",
+   "packs": [
+    "linked-1ch",
+    "linked-1ki",
+    "linked-1sa",
+    "linked-2ch",
+    "linked-2ki",
+    "linked-2sa",
+    "linked-amo",
+    "linked-dan",
+    "linked-ecc",
+    "linked-ezk",
+    "linked-ezr",
+    "linked-hab",
+    "linked-hag",
+    "linked-hos",
+    "linked-isa",
+    "linked-jdg",
+    "linked-jer",
+    "linked-job",
+    "linked-jol",
+    "linked-jos",
+    "linked-mal",
+    "linked-mic",
+    "linked-nam",
+    "linked-neh",
+    "linked-oba",
+    "linked-pro",
+    "linked-psa",
+    "linked-sng",
+    "linked-zec",
+    "linked-zep"
+   ],
+   "effect": "drop",
+   "category": "not-carried",
+   "where": "articles of the grammar",
+   "records": 23071,
+   "reason": "No tag and no article of the book leads to these, so the app has no way to open them.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-greek-no-such-verse",
+   "channel": "linked-greek",
+   "packs": [
+    "linked-act",
+    "linked-luk",
+    "linked-mat",
+    "linked-mrk",
+    "linked-rom"
+   ],
+   "effect": "drop",
+   "category": "no-place",
+   "where": "notes of the translators' handbook",
+   "records": 73,
+   "reason": "The verse is not in the SBLGNT, so the note has nothing to stand beside.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-greek-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-greek-sense-without-a-word",
+   "channel": "linked-greek",
+   "packs": [
+    "linked-1co",
+    "linked-1jn",
+    "linked-1pe",
+    "linked-1th",
+    "linked-1ti",
+    "linked-2co",
+    "linked-2jn",
+    "linked-2pe",
+    "linked-2th",
+    "linked-2ti",
+    "linked-3jn",
+    "linked-act",
+    "linked-col",
+    "linked-eph",
+    "linked-gal",
+    "linked-heb",
+    "linked-jas",
+    "linked-jhn",
+    "linked-jud",
+    "linked-luk",
+    "linked-mat",
+    "linked-mrk",
+    "linked-php",
+    "linked-rev",
+    "linked-rom"
+   ],
+   "effect": "drop",
+   "category": "no-place",
+   "where": "places where the UBS Greek dictionary uses a sense",
+   "records": 1004,
+   "reason": "The dictionary counts the words of another edition, and the SBLGNT does not have the word there.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-greek-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-in-a-pack-of-its-own",
+   "channel": "linked",
+   "packs": [
+    "linked-1ch",
+    "linked-1ki",
+    "linked-1sa",
+    "linked-2ch",
+    "linked-2ki",
+    "linked-2sa",
+    "linked-amo",
+    "linked-dan",
+    "linked-ecc",
+    "linked-ezk",
+    "linked-ezr",
+    "linked-hab",
+    "linked-hag",
+    "linked-hos",
+    "linked-isa",
+    "linked-jdg",
+    "linked-jer",
+    "linked-job",
+    "linked-jol",
+    "linked-jon",
+    "linked-jos",
+    "linked-mal",
+    "linked-mic",
+    "linked-nam",
+    "linked-neh",
+    "linked-oba",
+    "linked-pro",
+    "linked-psa",
+    "linked-sng",
+    "linked-zec",
+    "linked-zep"
+   ],
+   "effect": "drop",
+   "category": "not-carried",
+   "where": "Rashi, related passages, who is meant, 3D models, the UBS dictionary",
+   "records": 557027,
+   "reason": "The app has these from packs of their own, which are checked by themselves, or in itself.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-kinds-without-a-place",
+   "channel": "linked",
+   "packs": [
+    "linked-1ch",
+    "linked-1ki",
+    "linked-1sa",
+    "linked-2ch",
+    "linked-2ki",
+    "linked-2sa",
+    "linked-amo",
+    "linked-dan",
+    "linked-ecc",
+    "linked-ezk",
+    "linked-ezr",
+    "linked-hab",
+    "linked-hag",
+    "linked-hos",
+    "linked-isa",
+    "linked-jdg",
+    "linked-jer",
+    "linked-job",
+    "linked-jol",
+    "linked-jon",
+    "linked-jos",
+    "linked-mal",
+    "linked-mic",
+    "linked-nam",
+    "linked-neh",
+    "linked-oba",
+    "linked-pro",
+    "linked-psa",
+    "linked-sng",
+    "linked-zec",
+    "linked-zep"
+   ],
+   "effect": "drop",
+   "category": "not-carried",
+   "where": "links of the kinds \"defines\", \"adds\" and \"adaptation\"",
+   "records": 22460,
+   "reason": "The tables of the pack have never had a place for these kinds of link.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-misprinted-verse",
+   "channel": "linked",
+   "packs": [
+    "linked-amo",
+    "linked-hab",
+    "linked-hag",
+    "linked-hos",
+    "linked-jol",
+    "linked-jon",
+    "linked-mal",
+    "linked-mic",
+    "linked-nam",
+    "linked-oba",
+    "linked-zec",
+    "linked-zep"
+   ],
+   "effect": "drop",
+   "category": "wrong-link",
+   "where": "a link of a comment to a verse",
+   "records": 12,
+   "reason": "The verse that the printed comment names does not exist, so the link leads nowhere; the comment itself is kept whole.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-tag-on-no-word",
+   "channel": "linked",
+   "packs": [
+    "linked-1ch",
+    "linked-1ki",
+    "linked-1sa",
+    "linked-2ch",
+    "linked-2ki",
+    "linked-2sa",
+    "linked-amo",
+    "linked-dan",
+    "linked-deu",
+    "linked-ecc",
+    "linked-est",
+    "linked-exo",
+    "linked-ezk",
+    "linked-ezr",
+    "linked-gen",
+    "linked-hab",
+    "linked-hag",
+    "linked-hos",
+    "linked-isa",
+    "linked-jdg",
+    "linked-jer",
+    "linked-job",
+    "linked-jol",
+    "linked-jos",
+    "linked-lam",
+    "linked-lev",
+    "linked-mal",
+    "linked-mic",
+    "linked-nam",
+    "linked-neh",
+    "linked-num",
+    "linked-oba",
+    "linked-pro",
+    "linked-psa",
+    "linked-rut",
+    "linked-sng",
+    "linked-zec",
+    "linked-zep"
+   ],
+   "effect": "drop",
+   "category": "no-place",
+   "where": "tags of the grammar",
+   "records": 14814,
+   "reason": "The tag is on no word of the book that has a place in the reader's text.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-unsure-alignment",
+   "channel": "linked",
+   "packs": [
+    "linked-amo",
+    "linked-hab",
+    "linked-hos",
+    "linked-jol",
+    "linked-mal",
+    "linked-mic",
+    "linked-nam",
+    "linked-zec",
+    "linked-zep"
+   ],
+   "effect": "drop",
+   "category": "uncertain-link",
+   "where": "renderings of the ancient versions on the Twelve",
+   "records": 3365,
+   "reason": "The aligner itself gives the pair less than nine chances in ten, and nobody has read it.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "linked-word-not-in-text",
+   "channel": "linked",
+   "packs": [
+    "linked-1ch",
+    "linked-1sa",
+    "linked-2ch",
+    "linked-2ki",
+    "linked-2sa",
+    "linked-dan",
+    "linked-deu",
+    "linked-ecc",
+    "linked-exo",
+    "linked-ezk",
+    "linked-ezr",
+    "linked-gen",
+    "linked-isa",
+    "linked-jer",
+    "linked-job",
+    "linked-jos",
+    "linked-lev",
+    "linked-mal",
+    "linked-neh",
+    "linked-pro",
+    "linked-psa",
+    "linked-rut"
+   ],
+   "effect": "drop",
+   "category": "no-place",
+   "where": "words of the Westminster text",
+   "records": 211,
+   "reason": "The word is not in the reader's text, which follows another manuscript there.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/linked-v2/ATTRIBUTION.md"
+  },
+  {
+   "id": "notes-french",
+   "channel": "textual-notes",
+   "packs": [
+    "textual-notes"
+   ],
+   "effect": "drop",
+   "category": "not-carried",
+   "where": "the French of the notes",
+   "records": 4480,
+   "reason": "The pack is the English side of the report; the French says the same in another language.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/textual-notes-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "notes-modern-translations",
+   "channel": "textual-notes",
+   "packs": [
+    "textual-notes"
+   ],
+   "effect": "drop",
+   "category": "licence-hold",
+   "where": "the wording of five modern translations",
+   "records": 20912,
+   "reason": "The wording of RSV, NEB, BJ, LUT and TOB is not UBS's own to license; which of them has a reading is kept.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/textual-notes-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "notes-reading-again-in-french",
+   "channel": "textual-notes",
+   "packs": [
+    "textual-notes"
+   ],
+   "effect": "hide",
+   "category": "duplicate",
+   "where": "readings of three notes",
+   "records": 3,
+   "reason": "The source has the same reading again in French; the pack keeps it, marked as French.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/textual-notes-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "notes-swapped-suggestion",
+   "channel": "textual-notes",
+   "packs": [
+    "textual-notes"
+   ],
+   "effect": "text",
+   "category": "correction",
+   "where": "the suggestion of note 2712",
+   "records": 1,
+   "reason": "The source has the English and the French in each other's field, and they are read from there.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/textual-notes-v1/ATTRIBUTION.md",
+   "fields": [
+    "note.suggestion"
+   ]
+  },
+  {
+   "id": "parallels-notes-in-their-own-pack",
+   "channel": "parallels",
+   "packs": [
+    "parallel-passages"
+   ],
+   "effect": "drop",
+   "category": "not-carried",
+   "where": "notes of the Hebrew Old Testament Text Project",
+   "records": 9111,
+   "reason": "The app has them from the pack textual-notes, which is checked by itself.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/parallels-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "parallels-verse-pairs-in-lines",
+   "channel": "parallels",
+   "packs": [
+    "parallel-passages"
+   ],
+   "effect": "drop",
+   "category": "duplicate",
+   "where": "the text of the verses that are joined",
+   "records": 11232,
+   "reason": "The reader has the text of both verses itself, and the pair is kept.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/parallels-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "philo-doubtful-citations",
+   "channel": "philo",
+   "packs": [
+    "philo"
+   ],
+   "effect": "hide",
+   "category": "uncertain-link",
+   "where": "citations of the Bible in Philo",
+   "records": 246,
+   "reason": "They have no sure section or no sure verse; the pack keeps every one in the table \"doubtful\" with its reason.",
+   "date": "2026-12-31",
+   "document": "REVIEW.md"
+  },
+  {
+   "id": "rashi-community-copied",
+   "channel": "rashi",
+   "packs": [
+    "rashi"
+   ],
+   "effect": "drop",
+   "category": "licence-hold",
+   "where": "English of the Sefaria Community Translation",
+   "records": 355,
+   "reason": "The words are those of a published translation, or too close to one, so the CC0 that the page states cannot cover them.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/rashi-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "rashi-community-not-the-comment",
+   "channel": "rashi",
+   "packs": [
+    "rashi"
+   ],
+   "effect": "drop",
+   "category": "wrong-link",
+   "where": "English of the Sefaria Community Translation",
+   "records": 54,
+   "reason": "The text there is no English of that comment: it stands under another comment, breaks off, is a note, is not English, or says something else than the Hebrew.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/rashi-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "rashi-english-in-step",
+   "channel": "rashi",
+   "packs": [
+    "rashi"
+   ],
+   "effect": "add",
+   "category": "correction",
+   "where": "the English of a comment on Exodus 33:8",
+   "records": 1,
+   "reason": "The English of the third comment is that of the fourth Hebrew one, and stands beside it.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/rashi-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "rashi-english-out-of-step",
+   "channel": "rashi",
+   "packs": [
+    "rashi"
+   ],
+   "effect": "drop",
+   "category": "correction",
+   "where": "the English of comments on Exodus 20:6 and 33:8",
+   "records": 2,
+   "reason": "The source numbers them otherwise than the Hebrew: one has no Hebrew comment, and the other is moved to its own.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/rashi-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "rashi-held-volumes",
+   "channel": "rashi",
+   "packs": [
+    "rashi"
+   ],
+   "effect": "drop",
+   "category": "licence-hold",
+   "where": "Leviticus, Numbers and Deuteronomy of Rosenbaum and Silbermann",
+   "records": 7978,
+   "reason": "These volumes are held until their copyright is cleared; Rashi stands there in another edition meanwhile.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/rashi-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "referents-left-unsaid",
+   "channel": "referents",
+   "packs": [
+    "who-is-he"
+   ],
+   "effect": "drop",
+   "category": "no-place",
+   "where": "links of a verb to its subject",
+   "records": 6,
+   "reason": "The subject is a word that the clause leaves unsaid, so there is no word to lead to.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/who-is-he-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "referents-to-themselves",
+   "channel": "referents",
+   "packs": [
+    "who-is-he"
+   ],
+   "effect": "drop",
+   "category": "wrong-link",
+   "where": "links of a word to itself",
+   "records": 26,
+   "reason": "The link leads from a word to the same word and so says nothing.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/who-is-he-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "referents-word-not-in-text",
+   "channel": "referents",
+   "packs": [
+    "who-is-he"
+   ],
+   "effect": "drop",
+   "category": "no-place",
+   "where": "links with a word of the Westminster text or of another Greek edition",
+   "records": 75,
+   "reason": "A word that the link names is not in the reader's text.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/who-is-he-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "related-voted-down",
+   "channel": "related",
+   "packs": [
+    "related-passages"
+   ],
+   "effect": "drop",
+   "category": "uncertain-link",
+   "where": "cross-references of OpenBible.info",
+   "records": 1158,
+   "reason": "The readers of the source voted these down below nothing, which is the source's own measure of a doubtful link.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/related-passages-v1/ATTRIBUTION.md"
+  },
+  {
+   "id": "salkinson-point-on-no-letter",
+   "channel": "new-testament",
+   "packs": [
+    "nt-salkinson"
+   ],
+   "effect": "text",
+   "category": "correction",
+   "where": "Acts 9:6 in Salkinson and Ginsburg",
+   "records": 1,
+   "reason": "A vowel point stands on no letter in the source, which has lost a letter there; the point is left out and no word is changed.",
+   "date": "2026-12-31",
+   "document": "catalog/releases/new-testament-v1/ATTRIBUTION.md",
+   "fields": [
+    "verse.text"
+   ]
+  }
+]

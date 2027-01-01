@@ -1,0 +1,84 @@
+{
+ "pack": "linked-est",
+ "channel": "linked",
+ "sources": {},
+ "computed": ["entry", "names", "part", "place", "source", "text", "usual"],
+ "streams": {
+  "cites": {
+   "n": 108,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 108}, "license": {"CC BY 4.0": 108}, "maker": {"linked pipeline (src/commentaries.py)": 108}, "method": {"automatic": 108}, "source": {"sefaria-ibn-ezra-esther": 53, "sefaria-ibn-ezra-second-esther": 55}, "sure": {"matched": 108}},
+   "ids": "a91d561c75961094068150ce8b73486bdd266e81fc63d8de71f6e6dd656f801a",
+   "records": "983c81799a0d08c23020d7db1acd8021fc41c101943b92f396be3cb22a6ed66a",
+   "texts": {},
+   "groups": {"ibn-ezra": [53, "e7917db1ab6df81b"], "ibn-ezra-second": [55, "b0ab03c7ee9f10a7"]}
+  },
+  "comments": {
+   "n": 1188,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 1188}, "license": {"CC BY 4.0": 1188}, "maker": {"linked pipeline (src/commentaries.py)": 1188}, "method": {"automatic": 1188}, "source": {"sefaria-ibn-ezra-esther": 364, "sefaria-ibn-ezra-second-esther": 824}, "sure": {"close": 16, "discussed": 83, "exact": 1076, "verse-fallback": 13}},
+   "ids": "5c060db65954524304f9147099cab434d1a86e44110a5fd4774c97e26f174bbb",
+   "records": "c1dff4b9339815100b7471979831efbbd5af8d30e10ac459dfa0bf4622d00047",
+   "texts": {},
+   "groups": {"ibn-ezra": [364, "e909774ef4d97289"], "ibn-ezra-second": [824, "d8d67d6a3ebea286"]}
+  },
+  "left-out": {
+   "n": 249,
+   "hidden": 0,
+   "labels": {"kind": {"explains": 172, "tag": 77}},
+   "ids": "68339fe9726608106aa44a787dc054ba91af4265ad8bfc697a80e1ad2feac6d2",
+   "records": "2d3397918d9b48457874015a4bd1e6c0d579e9338dc5eac387850ff051eb82c4",
+   "texts": {},
+   "groups": {"l": [172, "a66ab45fcd514a03"], "tag": [77, "86c8e331c049fe41"]}
+  },
+  "passage": {
+   "n": 515,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 179, "ibn-ezra-second": 336}},
+   "ids": "2998119269df3d6b6de891dc50f5133d70ec59f9db03b903dea2c02643b4a261",
+   "records": "5b66bf8a8e468771266f86cc457f34ccb948a53d98b7eb3339cd55d00fa483d1",
+   "texts": {"parent": "25450b55e6a5fd43130c13e6b1753b28c6bf9f88959edf3b6c7bb0aa5c1133a4", "verse": "663eeb86ad17b5af2fe16b31f8164157a23aabb81abea0fb3dfcdb3e88c730bd", "words": "b220c08ed2bbe1df711179b5cbe3c0d4efb8d4f0c8e50e9db2146d4ddd061bb7"},
+   "groups": {"ibn-ezra": [179, "7a53c8be33fdf437"], "ibn-ezra-second": [336, "e112f6cc5a489339"]}
+  },
+  "place": {
+   "n": 3045,
+   "hidden": 0,
+   "labels": {},
+   "ids": "af52c7f07c68c2f83f14fbdbe5c4d6e2b4db7b181c558678b024cce65ee0192a",
+   "records": "4e9d647526179f236466bf2c71c2854652a71682be3253420a75f0de11e01728",
+   "texts": {"place": "9e18c0539c252eb2817ae803c5f587e861cb6815531c82e0684020aaa87b82a0"}
+  },
+  "source": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"license": {"Public Domain": 2}},
+   "ids": "f77d62a12200af6910dd11be45c8b481faab8b801d780e7707e2a0c3819b4380",
+   "records": "fe701556b66184da0e6fbdb9a21dde594aa22168cb90258bddd3fb7aa25e10ac",
+   "texts": {"author": "c42ad6701c69a5509a2e4caa38f9bf30ae1632479a172dbdd310383b8787e098", "changes": "9560ebe305257adcc2e62b03382cbcd7e010c8888c8b76c0d020ba46993423ba", "credit": "e38d897992bfaba9663804029cbcdac0ad052fbe3b2458e31a4692c7566a4c94", "license_url": "3d9f8caf74eb348711539817ecbdef8115f70a21aa65ce5bd2abc264d528b11d", "title": "4b4aadc62bfb8a8090dd6ae8f0885253851b030c0f7f9732a8a61b8da2cccd38", "url": "e2128be8dfdeacb26eaa95fc8ffd7e1527caf5af358620d1e0269ddef6a2a357", "version": "f4baec926ac9948b7f0f10fdb0fa00529e17f1f0ba0ec96e26b7355d38dfeab0"},
+   "groups": {"sefaria-ibn-ezra-esther": [1, "e9f536437d7795e2"], "sefaria-ibn-ezra-second-esther": [1, "147adf1338e9eef7"]}
+  },
+  "text": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 2}, "language": {"he": 2}, "license": {"Public Domain": 2}, "source": {"sefaria-ibn-ezra-esther": 1, "sefaria-ibn-ezra-second-esther": 1}},
+   "ids": "b70774f81059f038800b07bda133a15ed6beac62511047b766bb7636f6ffd40d",
+   "records": "60bf64ee589b26285bf28e452b40000b86c8afbe5a193ffa0955198c29388ec5",
+   "texts": {"title": "f8f600392e0727521915f4fc6486f52ea0385c60daa5d42eb62b47aa394561d4"},
+   "groups": {"ibn-ezra": [1, "30410a746639f39d"], "ibn-ezra-second": [1, "307e5a79f261328a"]}
+  },
+  "word": {
+   "n": 3045,
+   "hidden": 0,
+   "labels": {},
+   "ids": "1aa8d23729fc1b120f7de497847768f9c32e967ab3c3f06283e063cc25125a39",
+   "records": "d3bb14f90a4d5d8edf120dd707f46e249f2e19bf2bd9fec26f89dad7d4b48181",
+   "texts": {}
+  }
+ },
+ "allowed": {
+  "linked-tag-on-no-word": {
+   "removed": {"left-out": {"n": 249, "hidden": 0, "labels": {"kind": {"explains": 172, "tag": 77}}, "ids": "68339fe9726608106aa44a787dc054ba91af4265ad8bfc697a80e1ad2feac6d2", "records": "2d3397918d9b48457874015a4bd1e6c0d579e9338dc5eac387850ff051eb82c4", "texts": {}}},
+   "added": {}
+  }
+ }
+}

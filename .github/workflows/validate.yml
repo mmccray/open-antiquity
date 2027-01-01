@@ -13,4 +13,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/validate_catalog.py --strict
+      - run: python3 integrity/check.py
       - run: python3 -m unittest discover -s tests

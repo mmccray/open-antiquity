@@ -357,5 +357,38 @@ class Small(unittest.TestCase):
         self.assertIn("read %d verses" % len(table), said)
 
 
+class IntegrityGate(unittest.TestCase):
+    """The English integrity reader catches dropped, relabeled, and reworded records."""
+
+    def test_dropped_or_changed_records_fail(self):
+        sys.path.insert(0, str(ROOT / "integrity"))
+        import check  # noqa: E402
+        import gate  # noqa: E402
+        import readers  # noqa: E402
+        check.Gate(ROOT)
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            sources, miqra = lay_out(tmp)
+            out = tmp / "out"
+            english.build(tmp / "bsb", tmp / "kjv", miqra, out, sources=sources, read=None)
+            with check.unpacked(out / "bsb-v1/bsb.sqlite.xz") as db_path:
+                baseline = gate.finished(gate.summary(readers.records("english", db_path)))
+                self.assertEqual(gate.differences("bsb", baseline, baseline), [])
+
+                def mutate(sql, expected_msg):
+                    copy = tmp / "mutated.sqlite"
+                    copy.write_bytes(db_path.read_bytes())
+                    with closing(sqlite3.connect(copy)) as con:
+                        con.execute(sql)
+                        con.commit()
+                    after = gate.finished(gate.summary(readers.records("english", copy)))
+                    diffs = gate.differences("bsb", baseline, after)
+                    self.assertTrue(any(expected_msg in d for d in diffs), f"{expected_msg!r} not in {diffs}")
+
+                mutate("DELETE FROM verse WHERE id = (SELECT MIN(id) FROM verse)", "some were dropped")
+                mutate("UPDATE verse SET text = 'changed words' WHERE id = (SELECT MIN(id) FROM verse)", "words of its text are not those of its sources")
+                mutate("UPDATE word SET language = 'arc' WHERE id = (SELECT MIN(id) FROM word)", "language =")
+
+
 if __name__ == "__main__":
     unittest.main()

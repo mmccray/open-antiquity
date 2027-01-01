@@ -1,0 +1,79 @@
+{
+ "pack": "linked-lam",
+ "channel": "linked",
+ "sources": {},
+ "computed": ["entry", "names", "part", "place", "source", "text", "usual"],
+ "streams": {
+  "cites": {
+   "n": 93,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 93}, "license": {"CC BY 4.0": 93}, "maker": {"linked pipeline (src/commentaries.py)": 93}, "method": {"automatic": 93}, "source": {"sefaria-ibn-ezra-lamentations": 93}, "sure": {"exact": 74, "matched": 19}},
+   "ids": "0c925a2e90531f15069966ca010767beae00418a2e79e05fd023d3e1c8dca12e",
+   "records": "9efcc234ec9c7331821c540806179ef7a21133fa50de537fdf966c599dd87652",
+   "texts": {}
+  },
+  "comments": {
+   "n": 244,
+   "hidden": 0,
+   "labels": {"claimant": {"Abraham ibn Ezra": 244}, "license": {"CC BY 4.0": 244}, "maker": {"linked pipeline (src/commentaries.py)": 244}, "method": {"automatic": 244}, "source": {"sefaria-ibn-ezra-lamentations": 244}, "sure": {"close": 6, "discussed": 2, "exact": 229, "verse-fallback": 7}},
+   "ids": "82b44884a3d774ca2e5f171ac54ea72935d935fce13ad9cb166fb462658d2db1",
+   "records": "1149b46b735f935e6ac7bdd9e7826451b8b3f27b3c6b2f85216f6ed0d6785da5",
+   "texts": {}
+  },
+  "left-out": {
+   "n": 145,
+   "hidden": 0,
+   "labels": {"kind": {"explains": 68, "tag": 77}},
+   "ids": "0b4cf177b981f526f1f067d6298ca966ed49c5f539be1f049a823fb61a21fa9b",
+   "records": "db43b4b0df9743b6c9512c9996fde8f5cb5433b4e6c0345243b61cb5417e7c17",
+   "texts": {},
+   "groups": {"l": [68, "547ad17f1f4d4574"], "tag": [77, "86c8e331c049fe41"]}
+  },
+  "passage": {
+   "n": 192,
+   "hidden": 0,
+   "labels": {"text": {"ibn-ezra": 192}},
+   "ids": "fe7adfcd478210103ad9b116a4acaea4feddd0c65c788832c0d57f3bf503c381",
+   "records": "84c55eaa3c8c5f6fb7531e2c2f965136aaf10ced175fe8798319d0883d788991",
+   "texts": {"parent": "4de86e0cdf96d34f21a2d16b8654500bf9e21702885afa8c0f28e61cd9fe4e23", "verse": "488721decd6c3249c41c8d0dee51692922561555551c4f7325f96bb82d9e50e3", "words": "58e8e71af11e1069bbd5f7afa7aab293d285c49a896acb9a7e4f3255e12458fd"}
+  },
+  "place": {
+   "n": 1540,
+   "hidden": 0,
+   "labels": {},
+   "ids": "162bc78f288da11eb72a537fe7f2a0e35f46fb0c9130959cd8142c16ed08f532",
+   "records": "2e38bdcccda157437bcc1113ec06deb70d40c8acd04e9433d69006261533b705",
+   "texts": {"place": "1de9604deaf851f7e0ca36160789dd72aad7b31070b3e2cd50ac18534600ab38"}
+  },
+  "source": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"license": {"Public Domain": 1}},
+   "ids": "819ec3b145fde6da2d564f590896fc3567dfd315e9828a48f06df939e89fcece",
+   "records": "da9caaeac1c2089c690299f5b77ff44ec874e216d56f52c1d761926c2344048d",
+   "texts": {"author": "ea9b73699f92d4c03f7b9b546bd4a8cc3b0f23d0ceffd6c4ffef9286d4698edd", "changes": "2aeaf3e0925868cd2249bfd52b9358a0731b236e3ca0f0eb3256f13d4d987bbb", "credit": "598e849d1280b62fa78d5c212e5331c6c7c5ab97d6d456825f2d553fdf59a913", "license_url": "4c2d1dca97c70c54322d91ecea346b57ad8f23f1f24d1633864e12e87be78c26", "title": "d983073c564368e47a5688a1617d44568208b615a56f6374f7fb59c0b8d9cd90", "url": "4a14a932287c90ec3ec00c8b2e01c36702f755fa8a8647da3457258d6b270c6c", "version": "32909bb9dd947645c779cc8806676bba91f7712f26abb21eebb1a2892577e09a"}
+  },
+  "text": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"commentary": 1}, "language": {"he": 1}, "license": {"Public Domain": 1}, "source": {"sefaria-ibn-ezra-lamentations": 1}},
+   "ids": "2f2ee801ab94d8a56e7e35a7ee47cc96a8c805018a94c34d2d47be3e011fad1e",
+   "records": "1bfe7243abd2d9d932393e23cab8cc0ebc6cd3ae7fb7df359fb3c294b222de7b",
+   "texts": {"title": "40a3aafa674f7817b69b110902f8ce4d26475645eaf98579e7cf08a0c0429995"}
+  },
+  "word": {
+   "n": 1540,
+   "hidden": 0,
+   "labels": {},
+   "ids": "56df189f3de5947960436611202874ae94759809ed426c18ccc40f409abaa047",
+   "records": "de61367e48f79b19529b977ce90cd780333ed5b4b15e91584612244b28a8716a",
+   "texts": {}
+  }
+ },
+ "allowed": {
+  "linked-tag-on-no-word": {
+   "removed": {"left-out": {"n": 145, "hidden": 0, "labels": {"kind": {"explains": 68, "tag": 77}}, "ids": "0b4cf177b981f526f1f067d6298ca966ed49c5f539be1f049a823fb61a21fa9b", "records": "db43b4b0df9743b6c9512c9996fde8f5cb5433b4e6c0345243b61cb5417e7c17", "texts": {}}},
+   "added": {}
+  }
+ }
+}
