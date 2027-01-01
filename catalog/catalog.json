@@ -14175,7 +14175,7 @@
      "by": "Hebrew Wikisource contributors, edited by Avi Kadish; by way of Sefaria",
      "license": "CC-BY-SA-4.0",
      "url": "https://www.sefaria.org/texts/Tanakh",
-     "version": "Sefaria's text of December 2024, as put into one file on 2026-12-30; file sha256 a8f84bff96b8eb67d821945e1991ae24ce80a1ed6eca37ddf052357ca6963fb5",
+     "version": "Sefaria's text of December 2024, as put into one file on 2026-12-30; file sha256 cd16e646428c77f65a0e4dbb6b123eb805ce46a542ef37093a895f92f68c5231",
      "credit": "Miqra according to the Masorah, by way of Sefaria, CC BY-SA 4.0",
      "changes": "Only the forms and places of words that name a place, some of them joined into one name, and its verse numbers; stress marks removed; words told apart by STEPBible's Strong's numbers (CC BY 4.0)",
      "role": "Name forms, word positions and verse numbering"
@@ -14213,7 +14213,7 @@
      "title": "Words that name each place in Miqra according to the Masorah",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1/place-links-mam.zip",
      "size": 956489,
-     "sha256": "a926fd6c8b765a4b8d7bc6916d7587eb9414974370d37cf4d775fb2055387384",
+     "sha256": "3f9c27db2d8954062bbf54838f0c63fde20ea84ad945ae8cb80207e68e8f7e14",
      "licenses": [
       "CC-BY-SA-4.0"
      ]
@@ -14223,7 +14223,7 @@
      "title": "Names of the places in Miqra according to the Masorah",
      "url": "https://github.com/mmccray/open-antiquity/releases/download/maps-gazetteer-v1/place-names-mam.zip",
      "size": 133928,
-     "sha256": "6121a8e72d4afc5ad84bc2b060eab65aee645ffbd20e8b75940be9f132a05716",
+     "sha256": "0d6ab914cf68674550bc658694894ad9aeb79c964e59b7e217a230d8acaeaa5a",
      "licenses": [
       "CC-BY-SA-4.0"
      ]

@@ -4096,17 +4096,17 @@
     {
      "name": "manifest.json",
      "size": 1704,
-     "sha256": "d16f1d20fe54f9fbf8c5bf8bc752b94e87f915c46060b8e2896cd1deccdc7cf6"
+     "sha256": "e0477c40d3e08b5ae693aba94a6a84b1a82425776716e5126b144631fd59a3d7"
     },
     {
      "name": "manifest.tsv",
      "size": 950,
-     "sha256": "bc677f2dd4fcf24f7e3d723348a4d7d42d6ada02f272c5be95dfd7d373e3e5a5"
+     "sha256": "40bd305ff73c2ab61eb4e580eec8df23a0b8426ea6ff4fd000f45c3ccb6bd18d"
     },
     {
      "name": "place-links-mam.zip",
      "size": 956489,
-     "sha256": "a926fd6c8b765a4b8d7bc6916d7587eb9414974370d37cf4d775fb2055387384"
+     "sha256": "3f9c27db2d8954062bbf54838f0c63fde20ea84ad945ae8cb80207e68e8f7e14"
     },
     {
      "name": "place-links.zip",
@@ -4116,7 +4116,7 @@
     {
      "name": "place-names-mam.zip",
      "size": 133928,
-     "sha256": "6121a8e72d4afc5ad84bc2b060eab65aee645ffbd20e8b75940be9f132a05716"
+     "sha256": "0d6ab914cf68674550bc658694894ad9aeb79c964e59b7e217a230d8acaeaa5a"
     },
     {
      "name": "place-names.zip",
