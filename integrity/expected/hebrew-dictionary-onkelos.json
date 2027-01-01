@@ -1,0 +1,51 @@
+{
+ "pack": "hebrew-dictionary-onkelos",
+ "channel": "hebrew-dictionary",
+ "sources": {"tools/hebrew-dictionary/sources.json": "d970b74cf5effdfd6a38d481ea07ec61ba39c78c87c8bd64078190bf7b149121"},
+ "computed": [],
+ "streams": {
+  "entry": {
+   "n": 2097,
+   "hidden": 0,
+   "labels": {"binyan": {"": 1326, "hiphil": 148, "hithpael": 28, "hithpalpel": 1, "hithpolel": 2, "hophal": 14, "niphal": 96, "piel": 101, "pilpel": 1, "poel": 2, "polel": 3, "pual": 12, "qal": 363}, "language": {"hbo": 2097}, "pos": {"adjective": 125, "adverb": 22, "conjunction": 6, "noun": 1119, "particle": 21, "preposition": 19, "pronoun": 14, "verb": 771}, "source": {"macula": 2097}},
+   "ids": "3262da6ab28eedc58d7b91f658a9b57fbf3cb7f3cd38f2a871be5a937f157de1",
+   "records": "58fa4e2ac9cb5a65a820c004ee444cb571defce5203f874426ada7b7d41daf3f",
+   "texts": {"lemma": "54bb1af10b4154ea9c5376cc0bb5980ee0128d27dd6b6b938d47353e2443346b", "strong": "ca79bea385dff9162e5f00a9c8034c11ea49350da4ef35384d255c3667478235"}
+  },
+  "meta": {
+   "n": 5,
+   "hidden": 0,
+   "labels": {},
+   "ids": "cbbc6ee32c9e19b4639ab31cbfb858792cc5de96a24b6e45d6df590abd7fe3f7",
+   "records": "cda5eefd572f391658cfcdc2ca62cb6a52c503bb03ffc10929f3ad0bce4e063d",
+   "texts": {"value": "b9cbba3e1db411ea26aa18d4c914517554cc74ac1556dcfa806207797a6d0b71"},
+   "groups": {"dataset": [1, "d7f0f2d79e420daf"], "id": [1, "92b2439143abfa25"], "license": [1, "1ef45631644566f1"], "simplified_label": [1, "0bc732c7b37fda65"], "title": [1, "38472f9b5d7befea"]}
+  },
+  "rendering": {
+   "n": 2370,
+   "hidden": 0,
+   "labels": {"license": {"CC BY-SA 4.0": 2370}, "maker": {"linked pipeline (src/renderings.py)": 2370}, "method": {"automatic": 2370}, "source": {"sefaria-onkelos": 2370}, "version": {"onkelos": 2370}},
+   "ids": "09e3dca700fa76167b0832f4719a555d4c3a8001e7efd8e1bbe72467843bbc55",
+   "records": "a63dc194bac16452bbabd406335098c268b43933bef5f4ef932abf7741fd1479",
+   "texts": {"counts": "99aba6343cda5083100d6ec8503b71c1c5dacc41e2cd34325b92a72bc6db0bb0", "entry": "5b251e88906778472807b85432bc13de637e744552158601a58e3eb552a652c3", "form": "e8f1ba1cb105f2109e048d0d12ccee87bd974e57e72a9ef709bf52c08d78c74e", "forms": "97acb6f70c5bf541b9befd310574a56eca2d3d0e0066830a964afd7b5279c242", "places": "925c06d790436235f7189efbd63eaf9444179c97eece236a943b8bcad0d15ac3"}
+  },
+  "source": {
+   "n": 2,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 1, "CC BY-SA 4.0": 1}},
+   "ids": "dac84e060c3d30c30eec7989626beb2dc2d167e40d99b798b465727fdbe746b4",
+   "records": "9e5b7deaafe3c637490c6dc4f6bb8688bedd74aaef9c45c61f8320391a1beff5",
+   "texts": {"attribution": "70ccc0ca4c2b350a988094c35f41cfa79ed397ccb619ab90d1e2ef3abecaad5f", "author": "cc626ddfa59f7256f815852005762eb76aa7cd5fc2fcf01f5f5e6fe133a010b5", "changes": "7ff3ec9cf947a16a0743facc59115915b8a539860cd578a8558e4592671c1d4d", "title": "7c9032f139678cd23e8988a17009882e6604be42b92d06a8a5453f1b4b359a86", "url": "18002215608eadcadb32a80039d16f33287b5c91e9514a0e33b7cfb2b90cb09a", "version": "a237c1f0b75c9fb90422cfe3696e61fbd1b17c65309fcc5b4705fda6d9244b48"},
+   "groups": {"macula": [1, "0e25829d10539f8c"], "sefaria-onkelos": [1, "9035fb4d9f9026aa"]}
+  },
+  "version": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"language": {"arc": 1}, "license": {"CC BY-SA 4.0": 1}, "source": {"sefaria-onkelos": 1}},
+   "ids": "3e9684dac15530d7d86fcbbcfe81843858bbebf6eb0daba393d93dbcff3ff7cd",
+   "records": "6d5e40e9affec079fe932aa829504def545382aa31179a9775ce4a7de99915d4",
+   "texts": {"title": "da9f0c0e27c47bdfe84fb890b8aa5e6ae79018cd36575f4770fc4c9268498490"}
+  }
+ },
+ "allowed": {}
+}

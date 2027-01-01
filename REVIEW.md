@@ -132,4 +132,12 @@ Both are corrected in the compilers. The releases stay as they were published, a
 
 ## 17. What the gate cannot prove here
 
-Only Philo and the Hexapla are compiled in this repository, and `integrity/derive.py` derives their expectations from the pinned sources. The expectations of the other packs were derived in the app's private repository from the public sources that each release names. No open program here repeats that yet.
+Only Philo, the Hexapla, the English Bibles and the Hebrew dictionary are compiled in this repository, and `integrity/derive.py` derives their expectations from the pinned sources. The expectations of the other packs were derived in the app's private repository from the public sources that each release names. No open program here repeats that yet.
+
+## 18. Hebrew dictionary from Metzudat Zion
+
+- **Simplified definitions are AI-written.** All 871 use only words of the Hebrew Bible or of Metzudat Zion himself, which a program checked. DeepSeek (AI) compared every one with his wording: 838 passed, and it called 33 wrong. Claude (AI) read those 33 again and kept them, mostly because the Bible has the very form or pointing that was doubted. No person has checked any.
+- **Two meanings were corrected before the first release:** שפט (niphal) at Isaiah 66:16 is entering into judgment, not arguing, and שלו at Ezra 4:22 is negligence, not a mistake.
+- **Targum to Chronicles.** It was pulled from Sefaria, which labels this edition Public Domain and names Hebrew Wikisource as its source. Wikisource gives its own texts under CC BY-SA 4.0. The label here is Sefaria's.
+- **Septuagint.** The renderings come from lxx-morph (item 1), so they are in `hebrew-dictionary-septuagint-v1`, apart from the rest. The layer is whole. The catalog's checks refuse a new release from an unclear source; a person has to decide on it.
+- **Senses and links** were joined by programs and an AI. `basis` and `confidence` say how sure each link is.

@@ -1,0 +1,3 @@
+id	title	file	url	sha256	size	unpacked_sha256	unpacked	license
+hebrew-dictionary	Hebrew dictionary from Metzudat Zion	hebrew-dictionary.sqlite.xz	hebrew-dictionary.sqlite.xz	ec2069b62ed84381b3f149f1df4acfdd2366e65ef961692ac7af88e1de41bd24	2644624	ab27291cc08134e9420a6ff55ad1f529867555f3fada3478dcea4d936b829539	17137664	Public domain; CC BY 4.0
+hebrew-dictionary-onkelos	Hebrew dictionary: renderings of Targum Onkelos	hebrew-dictionary-onkelos.sqlite.xz	hebrew-dictionary-onkelos.sqlite.xz	c7472db4b5850c774baea9b36a2b7a074da90ac585cc1113ab0c37029467f92b	179920	2be62d1c382401001c864f7d7f56c9e3dcb584dafbbdaa8325a1b00b4e8fca47	1150976	CC BY-SA 4.0

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "hebrew-dictionary",
+      "title": "Hebrew dictionary from Metzudat Zion",
+      "file": "hebrew-dictionary.sqlite.xz",
+      "url": "hebrew-dictionary.sqlite.xz",
+      "sha256": "ec2069b62ed84381b3f149f1df4acfdd2366e65ef961692ac7af88e1de41bd24",
+      "size": 2644624,
+      "unpacked_sha256": "ab27291cc08134e9420a6ff55ad1f529867555f3fada3478dcea4d936b829539",
+      "unpacked": 17137664,
+      "license": "Public domain; CC BY 4.0"
+    },
+    {
+      "id": "hebrew-dictionary-onkelos",
+      "title": "Hebrew dictionary: renderings of Targum Onkelos",
+      "file": "hebrew-dictionary-onkelos.sqlite.xz",
+      "url": "hebrew-dictionary-onkelos.sqlite.xz",
+      "sha256": "c7472db4b5850c774baea9b36a2b7a074da90ac585cc1113ab0c37029467f92b",
+      "size": 179920,
+      "unpacked_sha256": "2be62d1c382401001c864f7d7f56c9e3dcb584dafbbdaa8325a1b00b4e8fca47",
+      "unpacked": 1150976,
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

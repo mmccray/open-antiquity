@@ -2,6 +2,9 @@
 atlas	4962dd74719ce1c91c96cfd5fe0086730cedca1be4fe0257859094acca5de697	2026-12-31	First expectations, derived from the pinned sources of every published pack
 bsb	e7a658fec43956dcdd3e6883b83ca8b1f4d8cfef654b39a46ea7050e74c18b5f	2026-12-31	Register BSB and KJV public releases from pinned sources
 field-guide	e257d20940335e885fa92ad03556521ec315447f0ec9f0765b752dd1942d1721	2026-12-31	First expectations, derived from the pinned sources of every published pack
+hebrew-dictionary	3497a415a35c92d6fd7a1ad170c2ab986f560ce1c13be3fb09a0d7812d65a076	2027-01-01	Register the Hebrew dictionary from Metzudat Zion from its pinned dataset
+hebrew-dictionary-onkelos	ae396904bf002a0b2a94766c4a8d1b429aeb88c1d9a31a0d4a0532bb7d14bb8f	2027-01-01	Register the Hebrew dictionary from Metzudat Zion from its pinned dataset
+hebrew-dictionary-septuagint	b992d46c3cfd1b083712498745d0276ac35ab5e1080e51c689932aba35da06cc	2027-01-01	Register the Hebrew dictionary from Metzudat Zion from its pinned dataset
 hexapla	e6b341f0e061392b56c9414af566ebb38371ec13e4c480299d2d35e9c8d6de26	2026-12-31	First expectations, derived from the pinned sources of every published pack
 kjv	176c4a50605bcc0537c738f48f039b6263678ae23bcee669d0055432c3c22189	2026-12-31	Register BSB and KJV public releases from pinned sources
 linked-1ch	04405e770287e15241f2080a7e09804528503a5d8f846dc1a91a4b3f12332b1b	2026-12-31	First expectations, derived from the pinned sources of every published pack

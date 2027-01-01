@@ -1,0 +1,17 @@
+Hebrew dictionary from Metzudat Zion
+====================================
+
+PUBLIC DOMAIN
+  Metzudat Zion (Sefaria.org, edition "On Your Way", labeled Public Domain).
+  Targum Jonathan and Targum to the Writings (Sefaria.org, "Mikraot Gedolot", labeled Public Domain).
+  Targum to Chronicles (pulled from Sefaria.org, which labels this edition Public Domain; Sefaria names
+  Hebrew Wikisource as its source).
+  Clementine Vulgate, 1598 (eBible.org, latVUC).
+
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/legalcode
+  MACULA Hebrew Linguistic Datasets, (c) 2022-2024 Biblica, Inc.
+  Links, counts and simplified definitions: Open Antiquity linked dataset.
+  The simplified definitions are written by AI. They are not Metzudat Zion's words.
+
+CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/legalcode
+  The pack hebrew-dictionary-onkelos: renderings of Targum Onkelos.

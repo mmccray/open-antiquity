@@ -55,6 +55,7 @@ reason is refused, and so is one that only seems to. The list of words is in `ga
 | `philo-whole`, `philo-exchange` | here | | every row of the importer's own two forms; proof: every section has the edition's words, every note is in it, every citation is on a section |
 | `hexapla` | here, `derive.py hexapla` | footnotes in Latin and English (Field's pages) | entries, readings, translators; proof: their words stand on their page |
 | `linked-*`, `rashi*`, `textual-notes`, `related-passages`, `who-is-he`, `field-guide`, `parallel-passages`, `nt-*` | in the app's private repository, from the public sources each release names | text, labels, notes, links | places of words in the app's text, dictionary matches |
+| `hebrew-dictionary*` | here, `derive.py hebrew-dictionary` and `hebrew-dictionary-septuagint` (`hebrew_dictionary.py`) | senses, simplified definitions with their label, links, renderings, credits (the dataset's lines) | |
 | `models*`, `atlas` | here | | the release's row for each file: maker, licence, address, hash |
 
 ## A new pack

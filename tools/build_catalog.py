@@ -307,6 +307,13 @@ def database_facts(c):
                 "select file, title, url, retrieved, sha256, license, credit from source order by file"):
             rows.append(source_row(file, title, credit, lic, url, "retrieved " + retrieved, credit,
                                    pins=[{"name": file, "url": url, "sha256": sha}]))
+    elif meta.get("id") in ("hebrew-dictionary", "hebrew-dictionary-onkelos", "hebrew-dictionary-septuagint"):
+        for t in ("explains", "fits", "rendering"):
+            for method, n in c.execute("select method, count(*) from %s group by method" % t):
+                links[METHOD_NAMES.get(method, "unstated")] += n
+        for i, title, by, lic, url, version, credit, changes in c.execute(
+                "select id, title, author, license, url, version, attribution, changes from source order by id"):
+            rows.append(source_row(i, title, by, lic, url, version, credit, changes))
     elif meta.get("id") == "field-guide":
         for how, n in c.execute("select how, count(*) from ref group by how"):
             links["automatic" if how else "published"] += n

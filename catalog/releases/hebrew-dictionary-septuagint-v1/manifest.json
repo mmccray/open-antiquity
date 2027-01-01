@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release": 1,
+  "packs": [
+    {
+      "id": "hebrew-dictionary-septuagint",
+      "title": "Hebrew dictionary: renderings of the Septuagint",
+      "file": "hebrew-dictionary-septuagint.sqlite.xz",
+      "url": "hebrew-dictionary-septuagint.sqlite.xz",
+      "sha256": "89fc4ee9027b1a8ecec36a37538ba70237e843d41451cf76f4d21db00f2091d3",
+      "size": 87600,
+      "unpacked_sha256": "04230714163cb483bf487e4a382c8ed4f58b49567956757da99b85587c472281",
+      "unpacked": 565248,
+      "license": "CC BY 4.0"
+    }
+  ]
+}
