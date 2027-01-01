@@ -9,6 +9,7 @@ Nothing here writes the expectations. derive.py does, when a person runs it with
 import argparse
 import csv
 import fnmatch
+import gzip
 import importlib
 import lzma
 import re
@@ -50,7 +51,7 @@ class Gate:
                 out[channel] = {"channel": channel, "reader": "tables", "sources": c["sources"], "file": str(Path(self.path(channel)).parent)}
                 continue
             for row in self.manifest(channel):
-                pack = row["file"].split(".sqlite")[0]
+                pack = re.sub(r"\.(sqlite(\.xz)?|jsonl(\.gz)?)$", "", row["file"])
                 out[pack] = {"channel": channel, "reader": c.get("reader", pack), "sources": c["sources"],
                                   "sha256": row["unpacked_sha256"], "path": c.get("folder")}
         for name, f in self.registry["files"].items():
@@ -190,8 +191,11 @@ class Gate:
         """Where the repository itself holds the pack, if it does."""
         if "file" in p:
             return self.root / p["file"]
-        found = self.root / (p.get("path") or "no folder") / f"{pack}.sqlite.xz"
-        return found if found.is_file() else None
+        for ext in (".sqlite.xz", ".jsonl.gz"):
+            found = self.root / (p.get("path") or "no folder") / f"{pack}{ext}"
+            if found.is_file():
+                return found
+        return None
 
     # -- packs themselves --------------------------------------------------------------------
 
@@ -225,20 +229,21 @@ def digest_of(path):
 @contextmanager
 def unpacked(path):
     path = Path(path)
-    if path.suffix != ".xz":
+    if path.suffix not in (".xz", ".gz"):
         yield path
         return
     with tempfile.TemporaryDirectory() as folder:
         out = Path(folder) / path.stem
-        out.write_bytes(lzma.decompress(path.read_bytes()))
+        data = lzma.decompress(path.read_bytes()) if path.suffix == ".xz" else gzip.decompress(path.read_bytes())
+        out.write_bytes(data)
         yield out
 
 
 def pack_files(folder):
     found = {}
     for path in sorted(Path(folder).iterdir()):
-        if path.name.endswith((".sqlite", ".sqlite.xz")):
-            found.setdefault(path.name.split(".sqlite")[0], path)
+        if path.name.endswith((".sqlite", ".sqlite.xz", ".jsonl", ".jsonl.gz")):
+            found.setdefault(re.sub(r"\.(sqlite(\.xz)?|jsonl(\.gz)?)$", "", path.name), path)
     return found
 
 

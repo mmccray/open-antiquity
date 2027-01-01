@@ -142,3 +142,9 @@ Only Philo, the Hexapla, the English Bibles and the Hebrew dictionary are compil
 - **Targum to Chronicles.** It was pulled from Sefaria, which labels this edition Public Domain and names Hebrew Wikisource as its source. Wikisource gives its own texts under CC BY-SA 4.0. The label here is Sefaria's.
 - **Septuagint.** The renderings come from lxx-morph (item 1), so they are in `hebrew-dictionary-septuagint-v1`, apart from the rest. The layer is whole. The catalog's checks refuse a new release from an unclear source; a person has to decide on it.
 - **Senses and links** were joined by programs and an AI. `basis` and `confidence` say how sure each link is.
+
+## 19. Syriac New Testament (Peshitta)
+
+- **Provenance of the digital text (`peshitta-v1`).** The Syriac text was pulled from CrossWire (`Peshitta` 2.0, courtesy of John Richards) under CrossWire's Public Domain label. The underlying printed edition (British and Foreign Bible Society, 1905–1920) is in the public domain, though Open Library rejects CrossWire's digital text because it lacks digitization provenance demonstrating independence from The Way International (1986) or SEDRA. No claim by either was found. **Decision (Mason, December 31, 2026):** Miqra is not being sold; mark the text as pulled from CrossWire under CrossWire's Public Domain label and record this provenance concern here.
+- **No person has checked the lemmas or automatic meanings.** Programs and an AI (Claude) produced them, and every gloss carries `"label": "automatic"`.
+- **Vowels are from another edition** (Mosul 1891, via Open Library, CC0 1.0), kept in `vowels` alongside the plain text so readers must leave them off by default and allow users to turn them on.

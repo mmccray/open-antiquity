@@ -1,0 +1,31 @@
+{
+ "pack": "peshitta-nt",
+ "sha256": "705f59b4ac30092ebf9e3eea179ae6646508d7949d47f7053ee4bbea43ef27b6",
+ "streams": {
+  "about": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"gloss_label": {"automatic": 1}, "language": {"syc": 1}, "license": {"CC BY 4.0": 1}, "release": {"peshitta-v1": 1}, "text_license": {"Public Domain": 1}},
+   "ids": "7cc57f31af05b79e8e0aaf7379804bc2c7a619c92099aa36b9370a09e2c2a92b",
+   "records": "1da243093b4a4750f911a2b5aa0aa1b9a9d5530541acaee3e96ceb649e9f9267",
+   "texts": {"attribution": "4b1c101b2f0af9abd3e384bd89f168cf06805a526faf0e3323777ca34211e842", "books": "d32d2cf3b019ac6dc6ff5bd28f8a2a0ddb4336fb0a19df524767c0c107bfa57a", "glosses": "bc6f532e7d78c044354f0f4396280bdb6980715b8324cdfe76eec399388904cf", "not_in_this_edition": "8103daa572c9ac160f456a3c1afe4c285d2c3b593d75db3d5025015ad324a6dd", "notice": "cac4c7123bb65f341f77aff631c2d5270a2786bc453550207eb003e5a31846c1", "title": "225b1688f171e81f6156cf6fee7934711f9264c41e539891d3a35527e1f06450", "verses": "ab311fc42d929f0622a2453cc66d32deb2806bf4029e78792edb4cf7b3c69302", "words": "bb1db635647fe406bd5cd816d729362c1c04c74e3ae9eefd84ba5cfdce7bbca6"}
+  },
+  "gloss": {
+   "n": 3726,
+   "hidden": 0,
+   "labels": {"by": {"ai": 2767, "lexicon": 550, "list": 409}, "label": {"automatic": 3726}, "part": {"": 2403, "adjective": 23, "adverb": 21, "conjunction": 13, "demonstrative": 5, "interjection": 2, "name": 497, "negative": 1, "noun": 156, "number": 12, "particle": 6, "preposition": 17, "pronoun": 13, "question word": 3, "verb": 554}, "sure": {"entry": 2695, "list": 123, "no entry": 908}},
+   "ids": "0e78a34cfe34a0c1a1054fb9f33d0072d1b2b27623576ae68a5324c5e4a25e03",
+   "records": "78249242c7b1a08cd204390528330a8e3c134883ec267801d7f72f500bc875fc",
+   "texts": {"entry": "8daeccc0ab1d83e726d1caa505cce69b5674fa61f3762b7347c7a548f42083e5", "gloss": "2be2e60625d10eb10a29fb11821ee2a2f12a3b478c69c9721dfaa4cc0e1e5f4d", "hebrew": "ff74a3dcaf47ebbc08c6789ddb6f5166ade6c199210f7c67212d491245157be7", "lemma": "87a5f3a5c079de305017651641bd707d87bc6e67c78d1395691d73ca44e65b3b"}
+  },
+  "verse": {
+   "n": 7440,
+   "hidden": 0,
+   "labels": {"after": {"": 7422, "ACT.15.33": 1, "ACT.24.6": 1, "ACT.28.28": 1, "ACT.8.36": 1, "JHN.5.3": 1, "LUK.17.35": 1, "LUK.23.16": 1, "MAT.17.20": 1, "MAT.18.10": 1, "MAT.23.13": 1, "MRK.11.25": 1, "MRK.15.27": 1, "MRK.7.15": 1, "MRK.9.43": 1, "MRK.9.45": 1, "ROM.16.24": 3}, "mark": {"": 7423, "bracketed": 14, "footnote": 3}, "miqra": {"*distinct": 7438, "*sum": "a2d1c64080ccaaef3a0d17b76166c17ff2bb7c92220d25c9d024f6cfa15e1e84"}, "number": {"*distinct": 7438, "*sum": "46a25b4439a075bdbac1ac28bd31ceb53e14c02306c3f83467660432db79060d"}},
+   "ids": "c1b0c92403865a1774c586061e912f36242c67644e7f45e34e881bb21893548a",
+   "records": "2f708c1e742457d2d3d801ebccf5c9c21c13be447014d5066dfd64f3fa0417c8",
+   "texts": {"changes": "d855ef5381c2258818db273c5dac023971e129f9679ec3fadd2209efd966c98b", "greek": "51a3e84a227d9e191a84e60a3a9d46074cdc58cabc47375d539f0ad32f43c614", "hebrew": "c9bf96d741cee54c30bc15d5deeee902c2f33d52c949cbc34fbe531bd3917d7b", "mapping": "bbfbc8bdba06520792daca6ae26f5a17a11d6152e2454db2abfc62e7dbd32d43", "note": "cec32e2c8d36749445b56c18912ebec98fe7d5cfedb876da101084d8c3d0bc86", "source": "311c3a532c7ee60e7596654d4a240bcc6f3a3bc46aeff6e6a56f2771ac7696cb", "syriac": "08b42dc3803bf857bb63878d642ea92688c2cf7dd2385c5908536a77abc1f087", "words": "0a3ce65bea0237a14e63011ea377574da55109cbd04b6d5239f26926a9a03ab8"},
+   "groups": {"1CO": [437, "2bf8a9a2121cac7a"], "1JN": [105, "189f5f542fd0d8a8"], "1PE": [105, "513ac63a9aba03c3"], "1TH": [89, "aecf4e54a2c062f2"], "1TI": [113, "a1fbfdc86b6761ca"], "2CO": [257, "6223c3761c98f0a3"], "2TH": [47, "a9225e899facc2a3"], "2TI": [83, "15e1d148ab258f7f"], "ACT": [1007, "b441fdce1a818537"], "COL": [95, "c4f9c992a3fc094d"], "EPH": [155, "ac27c81d573d72ea"], "GAL": [149, "e4df21a3eb52e54e"], "HEB": [303, "d789f71712c6ed65"], "JAS": [108, "3592778943f174b7"], "JHN": [879, "b401008436ea5abc"], "LUK": [1151, "054c7cdc642e6430"], "MAT": [1071, "bd270efe8fe99f7a"], "MRK": [678, "b33a593cc77e37a1"], "PHM": [25, "4cd6695fa59845b0"], "PHP": [104, "56fa4febc84a4d66"], "ROM": [433, "02b12101e89caae4"], "TIT": [46, "401a9ddc8123aa89"]}
+  }
+ }
+}

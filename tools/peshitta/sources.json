@@ -1,0 +1,24 @@
+{
+  "about": "Pinned inputs of the Syriac New Testament (Peshitta) reading edition (peshitta-v1).",
+  "crosswire_peshitta": {
+    "module": "Peshitta",
+    "version": "2.0",
+    "date": "2020-02-08",
+    "license": "Public Domain",
+    "sha256": "badce0aa0a9b70a9c81891ed48d5a9e86de1e24d12ad4ad378e060e03cabc7b9"
+  },
+  "open_library": {
+    "repository": "https://github.com/future-church-company/open-library",
+    "commit": "fbf649860e1bd2da011623bca6a8abbbe9b0ba95",
+    "license": "CC0 1.0"
+  },
+  "raw_sha256": {
+    "crosswire/Peshitta.zip": "badce0aa0a9b70a9c81891ed48d5a9e86de1e24d12ad4ad378e060e03cabc7b9",
+    "open-library/lexicon/jennings-1926.tsv": "bf737dd33a2d19d5ecfe30ab1444aa2ca9ba870cf0fd07e30483075cc8f912b7",
+    "open-library/lexicon/payne-smith-1903.tsv": "e702710b4b78d9cf7002e11316d521110acfa69372d40e0a4da229f1bcb879cc",
+    "open-library/peshitta-nt-mosul1891.tsv": "891ebcb94ce29748d7442e150c1550fbc32b2917ecfd5417e8ba24c0317c0fa",
+    "open-library/mosul-nt-fixes.json": "38a3a8ab5c7819aa2dcbe7a4310eeecb919792df3465569f1f0f348d94b39be",
+    "open-library/syriac-lexicon-overrides.tsv": "b46f407ab2cf932e852f12292fc654162beac2d59d88b0d970cd1b26bc9a5818",
+    "miqra/verses.tsv": "63c05e7f0614a800f2c102227314b6ecd346d0e11d57008ad3a036de21479829"
+  }
+}

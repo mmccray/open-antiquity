@@ -37,6 +37,7 @@ ALLOWED_PATHS = [re.compile(p) for p in (
     r"tools/hexapla/[a-z_]+\.(py|json|tsv)|tools/hexapla/release/(ATTRIBUTION\.md|LICENSES\.txt)",
     r"tools/english/[a-z_-]+\.(py|json|tsv)|tools/english/release/(bsb|kjv)/(ATTRIBUTION\.md|LICENSES\.txt)",
     r"tools/hebrew-dictionary/[a-z_]+\.(py|json)|tools/hebrew-dictionary/release/[a-z-]+/(ATTRIBUTION\.md|LICENSES\.txt)",
+    r"tools/peshitta/[a-z_]+\.(py|json)",
     r"tools/(import_philo|philo_quotes|scripture_refs|tei_flow)\.py",
     r"integrity/(README\.md|[a-z_]+\.py|(registry|allowlist)\.json|expectations\.tsv|(expected|built)/[a-z0-9-]+\.json)",
     r"sources/[a-z0-9-]+\.json",  # pinned source files: address, commit and checksums, never their contents
@@ -47,7 +48,7 @@ ALLOWED_PATHS = [re.compile(p) for p in (
     r"\.github/ISSUE_TEMPLATE/(data-error|new-dataset)\.yml|\.github/pull_request_template\.md",
 )]
 JOB_FILES = {"PROGRESS.md"}
-PACK_NAMES = re.compile(r"\.(usdz|sqlite\.xz|zip)$")
+PACK_NAMES = re.compile(r"\.(usdz|sqlite\.xz|zip|jsonl\.gz)$")
 PRIVATE_CONTENT = [(label, re.compile(p, re.M)) for label, p in (
     ("private key", r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
     ("access token", r"\bgh[pousr]_[A-Za-z0-9]{30,}|\bgithub_pat_[A-Za-z0-9_]{30,}|\bsk-[a-z]+-[A-Za-z0-9_-]{20,}"
