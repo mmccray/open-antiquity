@@ -174,3 +174,12 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 
 - Four of the Natural Earth lines used have no name there: the Karun, the Khabur, the Mujib and the Diyala. They were identified by the towns and dams they run through.
 - Six sites that OpenBible.info itself places at a river's mouth stay there, among them Shihor-libnath ("mouth of the Kishon River") and Shoa ("mouth of the Tigris River").
+
+## 22. What `maps-gazetteer-v1` leaves out, and what the gate proves of it
+
+**Datasets:** `places-v1`, `places-mam-v1`. `integrity/gazetteer.py` derives the packs' expectations from the pinned sources by code of its own.
+
+- **57 places of OpenBible.info have no verse**, for it lists them from other ancient writings; they are not in the packs (`places-without-verse` in `integrity/allowlist.json`). They are: Abila, Abila Lysaniou, Adasa, Adulis, Ama, Amate, Arbela, Arsinoe, Batanea, Belamon, Bether 2, Carthage, Chalcis, Charmande, Eridu, Etruria, Gath-padalla, Gergesa, Gutium, Halahha, Harhar, Hatti, Heracleopolis Magna, Heracleopolis Parva, Herod’s palace, Hilakku, Janua, Kumidi, Laash, Lydia, Madiama, Magdala, Magdalsenna, Magdolum, Merom, Nahuru, Nuhashe, Pitru, Punt, Ragmat, Salona, Saparda, Saparre, Scythia, Sparta, Sutu, Tartessos, Tegarama, Thapsacus, Thelme, Thisbe, Tjaru, Umman Manda, Upu, Uqnu, Ur 2 and Ura.
+- **Four verses are not linked**, because none of the ten translations that OpenBible.info compares names the place there: Isaiah 63:11 (`red-sea-1`) and Joshua 15:19 (`gulloth-mayim`, `lower-gulloth`, `upper-gulloth`). The places themselves are in the packs.
+- **Stated by the sources, and compared record by record:** every other place, its Pleiades and Wikidata ids, its English names, its verses and in how many translations of ten, and the verse numbers of the editions.
+- **Worked out by the compiler:** points, the choice of a preferred name, names in Hebrew and Greek, and links to words. A check proves that each point is an open source's and not OpenStreetMap's, that no site with an open point is missing, that each name stands in its source where it says, and that each linked word has a number that STEPBible gives to a place in that verse. It does not prove that the choice between two places was right; points 19 to 21 have the doubts.

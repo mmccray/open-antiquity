@@ -1,0 +1,34 @@
+{
+ "pack": "place-names-mam",
+ "channel": "maps",
+ "sources": {},
+ "computed": ["credit", "name", "pack"],
+ "streams": {
+  "credit": {
+   "n": 4,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 3, "CC BY-SA 4.0": 1}},
+   "ids": "e20dec3e5d9241e63e52ef61c9704f0696d886d37a4f83b1c8c5df0eb5078120",
+   "records": "e10831ab2ea3ac7c1d8a931141a29284174c0c536b488552a3e91666ae5e9e63",
+   "texts": {"attribution": "3bd7438e30f659e7f7a286dd647cfaf5394cb262e2c6192ac0dff10e79712a20", "changes": "47ef41a7cd50acb667212c79147f61604f99dc7ebaaae0ebb4ef5fc89b11d8f9", "title": "0a709ecd8ec1a4a2261cf1f8a27ccd314170a0676fbe69686a96439355930889", "url": "208c055fe64fae8dfbf901f7c5946e43a03f28fedde5bb1dc9397bd80cda30ae", "version": "a66cd3d029789743d69fde99ff83ceaa579649595288a372d26d70301307d9c1"},
+   "groups": {"macula-hebrew": [1, "1cc582e339bc4bfb"], "mam": [1, "55fc9910928246ea"], "openbible": [1, "66976fa23b92b5e1"], "stepbible": [1, "07aea61526d263b4"]}
+  },
+  "name": {
+   "n": 823,
+   "hidden": 0,
+   "labels": {"edition": {"mam": 823}, "language": {"arc": 7, "hbo": 816}, "preferred": {"no": 215, "yes": 608}, "source": {"mam": 823}},
+   "ids": "348842b18fb62de4ab8d9c4ebf0bf500b827dabc12b10401653fed8bc726c927",
+   "records": "0344587b0ec030c223507bcb5860e0d3954f988eccc2a5c77e1ef800528b3cc2",
+   "texts": {"where": "0e630e1de93ce85016340f5c94541a1abe75ded0afb3ad4fdcbda9b141a349bc"}
+  },
+  "pack": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"names": 1}, "license": {"CC BY-SA 4.0": 1}},
+   "ids": "d8dec7add3f220726d781ee7d72b9ce689d8c88675216659310b238b355bbb7a",
+   "records": "4001df1cb465690fb1240b5187aaa9e1fb2f21278d3438abd15b89d9f1cd8be2",
+   "texts": {"attribution": "fca4aef31ab82a7464c8c9e4c242e2dcc57d778bb26732fb8959533b322ed5d7", "changes": "0910226678eed7df9c5ddd3fbc04571948005a0b64ef695efc3955090a42ee5a", "title": "2facc4d0fab481dfc622975f0020fb82a7f4067886668212029edeed3e4f0940"}
+  }
+ },
+ "allowed": {}
+}

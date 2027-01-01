@@ -56,6 +56,7 @@ reason is refused, and so is one that only seems to. The list of words is in `ga
 | `hexapla` | here, `derive.py hexapla` | footnotes in Latin and English (Field's pages) | entries, readings, translators; proof: their words stand on their page |
 | `linked-*`, `rashi*`, `textual-notes`, `related-passages`, `who-is-he`, `field-guide`, `parallel-passages`, `nt-*` | in the app's private repository, from the public sources each release names | text, labels, notes, links | places of words in the app's text, dictionary matches |
 | `hebrew-dictionary*` | here, `derive.py hebrew-dictionary` and `hebrew-dictionary-septuagint` (`hebrew_dictionary.py`) | senses, simplified definitions with their label, links, renderings, credits (the dataset's lines) | |
+| `places`, `place-names`, `place-links`, `place-names-mam`, `place-links-mam` | here, `derive.py maps` (the two `-mam` packs need the app's file of the Hebrew text) | OpenBible.info: places, other ids, English names, verses with their share of ten translations; STEPBible's tagged texts: verse numbers (`gazetteer.py`) | points, preferred names, names in Hebrew and Greek, linked words; proof: each point is an open source's, each name stands in its source where it says, each word has the number of a place there |
 | `models*`, `atlas` | here | | the release's row for each file: maker, licence, address, hash |
 
 ## A new pack
@@ -72,4 +73,4 @@ BSB, KJV or any other. Until this is done the check fails, for `channels/` or `c
 A new release of an old pack takes step 6 if its sources changed, else `python3 integrity/check.py --record FOLDER`, with the downloaded packs in `FOLDER`.
 Earlier releases of a channel need nothing more.
 
-`gate.py`, `check.py` and `readers.py` are the same files here and in the app's repository: change both.
+`gate.py`, `check.py`, `readers.py` and `gazetteer.py` are the same files here and in the app's repository: change both.

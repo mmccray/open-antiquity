@@ -2,7 +2,7 @@
 """The data integrity check: whether every pack holds what its sources say. README.md explains it.
 
   python3 integrity/check.py                   what CI runs: a few seconds, no network, no model
-  python3 integrity/check.py --packs FOLDER    also reads the packs in FOLDER, record by record (NAME.sqlite, NAME.sqlite.xz)
+  python3 integrity/check.py --packs FOLDER    also reads the packs in FOLDER, record by record (NAME.sqlite, NAME.sqlite.xz, NAME.zip of maps)
   python3 integrity/check.py --record FOLDER   the same, and writes built/ for the packs that are what they should be
 
 Nothing here writes the expectations. derive.py does, when a person runs it with the sources."""
@@ -14,6 +14,7 @@ import lzma
 import re
 import sys
 import tempfile
+import zipfile
 from concurrent.futures import ProcessPoolExecutor
 from contextlib import contextmanager
 from pathlib import Path
@@ -50,9 +51,9 @@ class Gate:
                 out[channel] = {"channel": channel, "reader": "tables", "sources": c["sources"], "file": str(Path(self.path(channel)).parent)}
                 continue
             for row in self.manifest(channel):
-                pack = row["file"].split(".sqlite")[0]
+                pack = named_by(row["file"])
                 out[pack] = {"channel": channel, "reader": c.get("reader", pack), "sources": c["sources"],
-                                  "sha256": row["unpacked_sha256"], "path": c.get("folder")}
+                                  "sha256": row.get("unpacked_sha256") or row["sha256"], "path": c.get("folder")}
         for name, f in self.registry["files"].items():
             out[name] = {"channel": f.get("channel", name), "reader": f["reader"], "sources": f["sources"], "file": f["path"]}
         # What a compiler here makes and no channel names.
@@ -234,11 +235,24 @@ def unpacked(path):
         yield out
 
 
+def named_by(file):
+    """The pack that a file is."""
+    return file.removesuffix(".zip").split(".sqlite")[0]
+
+
+def is_maps_pack(path):
+    """A pack of maps is a ZIP that says of itself what it is made from."""
+    if path.suffix != ".zip":
+        return False
+    with zipfile.ZipFile(path) as z:
+        return "pack.json" in z.namelist()
+
+
 def pack_files(folder):
     found = {}
     for path in sorted(Path(folder).iterdir()):
-        if path.name.endswith((".sqlite", ".sqlite.xz")):
-            found.setdefault(path.name.split(".sqlite")[0], path)
+        if path.name.endswith((".sqlite", ".sqlite.xz")) or is_maps_pack(path):
+            found.setdefault(named_by(path.name), path)
     return found
 
 

@@ -1,0 +1,39 @@
+{
+ "pack": "place-names",
+ "sha256": "95789d33cd9fa650b3be584eea85e352416642debec418d0715584efb5fc7ed8",
+ "streams": {
+  "credit": {
+   "n": 4,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 4}},
+   "ids": "56f8255d38d7f4ae33cd0ec5d38790aca74fe074f4d39ac6a2e44651db9d2b99",
+   "records": "8b8b03a767b4927f9a62c4f99723dec0d58609d30137dc9e9462b519445949af",
+   "texts": {"attribution": "1803cad4556f18ab7f48d2be663305233945d379ffab5d8b0686aade2c860d91", "changes": "473b12976c249b458999e02e3452cb63e53fb514b9573da057a5e08e7b473467", "title": "ff4d1730ebf89cb34d11bb266c6fc8249b41563197785aeb2e150e8ddbcc06fa", "url": "51a17bf50b09a5da034772de714fa57d6a9eaef1c9822213e4051625b116ca34", "version": "80830904809503af20835b505d2509843fd8f8294c6dabab4a6e098de26353de"},
+   "groups": {"macula-greek": [1, "007f6b0ccb932cee"], "macula-hebrew": [1, "1cc582e339bc4bfb"], "openbible": [1, "66976fa23b92b5e1"], "stepbible": [1, "07aea61526d263b4"]}
+  },
+  "english": {
+   "n": 3233,
+   "hidden": 0,
+   "labels": {"edition": {"openbible": 3233}, "language": {"eng": 3233}, "preferred": {"no": 1948, "yes": 1285}, "source": {"openbible": 3233}},
+   "ids": "b256d2991c38b6fcac2691a83e114304c0aa0b6026177e08c4e0bba3e4c13eea",
+   "records": "08b86b98b33e519e922b2c9ff52f95c2322bdfb5f77e7bfe209fce2804037dca",
+   "texts": {"where": "e31ecec702c5f679d402b0dff729d5468275bcd177436b7c80303d9b2aecf159"}
+  },
+  "name": {
+   "n": 2356,
+   "hidden": 0,
+   "labels": {"edition": {"sblgnt": 181, "tipnr": 1355, "wlc": 820}, "language": {"arc": 18, "eng": 8, "grc": 373, "hbo": 1957}, "preferred": {"no": 459, "yes": 1897}, "source": {"macula-greek": 181, "macula-hebrew": 820, "stepbible": 1355}},
+   "ids": "cdf5b9a32ff8630183ed3fd5a8342116f4025524b87ca59f9f0448124009ea40",
+   "records": "e035e02ea0ecbe69e3955d0544f5ff687c5a4ed353f46b0e454d72a8c826457d",
+   "texts": {"where": "19ae7acff4a399d4e3ad575ac37272cfa7d574a9b5b0f9ccc2dd62012a29c4ab"}
+  },
+  "pack": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"names": 1}, "license": {"CC BY 4.0": 1}},
+   "ids": "2e6fa30d26ae48cffd725c08f67ffb5c80297e414b109aaf2db474491e8ace68",
+   "records": "c432bc352c5eae6527ac85e3b1955d84b266827935e6255e8674759bbb4d32ce",
+   "texts": {"attribution": "ab096ee560e866e7d8c6513226ca255abae3052871bd423aab1508938e51af74", "changes": "372dc4d8ab871433d5457ff711755cf646a135a10181a6b72c8aa42872d330eb", "title": "2f4d4b8b1c0dcb6a12f469d4ec5f00c1db02836f4561e222e6a784c8f9ae9b89"}
+  }
+ }
+}

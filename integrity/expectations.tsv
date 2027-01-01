@@ -82,6 +82,11 @@ parallel-passages	39dd542af43fdab994fa89c2d49e49baceec7a22c6f78019cb4a956db3e49c
 philo	c22686cf6ba7a532d0d2124caf9e3dae6bd125e75ef2f3127408cb12bcfc116b	2026-12-31	First expectations, derived from the pinned sources of every published pack
 philo-exchange	ff33098ad9882a75537bf04b1e01cae9c0db801e75c38ddeb7f3a6abb9aa7d13	2026-12-31	First expectations, derived from the pinned sources of every published pack
 philo-whole	345f03076e71f76cd4e9a9256cd2e12ae87e091aa43b7ea747bc4cc6cb03d8d1	2026-12-31	First expectations, derived from the pinned sources of every published pack
+place-links	6c57071a79333ed7f5697117c4b0ade60ba99a5fd6708210dc38e3e5f045f3c2	2027-01-01	Register the gazetteer of places from its pinned sources
+place-links-mam	c7db377eca5e642eb739033f1036dc9c6d34ca09ee528b971cd7a2580b7a210b	2027-01-01	Register the gazetteer of places from its pinned sources
+place-names	3d7872d8d3a14120dfe9bb33b5610f5e9cf599c9c3ded5beb4c24d175bef299f	2027-01-01	Register the gazetteer of places from its pinned sources
+place-names-mam	dfff5ac57e1e838788f3870899390e95b294d4b5a875b6ef6a6222792820562a	2027-01-01	Register the gazetteer of places from its pinned sources
+places	cda195245064a03221f263839fe333239c84714fc56139cf096c95c3f33cd5ff	2027-01-01	Register the gazetteer of places from its pinned sources
 rashi	970f7590cf041f3185fb12e28d80e8fd70768bbbb54435cf6301ee4eae4ff177	2026-12-31	First expectations, derived from the pinned sources of every published pack
 rashi-words	2d1fe809baee84ba99ee952287f6c5f8908c552a40ad1d0884f23a207f22436d	2026-12-31	First expectations, derived from the pinned sources of every published pack
 related-passages	531a2e405314594fea12e9812c4771144d32a3ed4ecb7414646f74e17fdbfce2	2026-12-31	First expectations, derived from the pinned sources of every published pack

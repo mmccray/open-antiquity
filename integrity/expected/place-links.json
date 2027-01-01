@@ -1,0 +1,67 @@
+{
+ "pack": "place-links",
+ "channel": "maps",
+ "sources": {},
+ "computed": ["credit", "pack", "unlisted-verse", "word"],
+ "streams": {
+  "credit": {
+   "n": 4,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 4}},
+   "ids": "56f8255d38d7f4ae33cd0ec5d38790aca74fe074f4d39ac6a2e44651db9d2b99",
+   "records": "8b8b03a767b4927f9a62c4f99723dec0d58609d30137dc9e9462b519445949af",
+   "texts": {"attribution": "1803cad4556f18ab7f48d2be663305233945d379ffab5d8b0686aade2c860d91", "changes": "473b12976c249b458999e02e3452cb63e53fb514b9573da057a5e08e7b473467", "title": "ff4d1730ebf89cb34d11bb266c6fc8249b41563197785aeb2e150e8ddbcc06fa", "url": "51a17bf50b09a5da034772de714fa57d6a9eaef1c9822213e4051625b116ca34", "version": "80830904809503af20835b505d2509843fd8f8294c6dabab4a6e098de26353de"},
+   "groups": {"macula-greek": [1, "007f6b0ccb932cee"], "macula-hebrew": [1, "1cc582e339bc4bfb"], "openbible": [1, "66976fa23b92b5e1"], "stepbible": [1, "07aea61526d263b4"]}
+  },
+  "numbering": {
+   "n": 1993,
+   "hidden": 0,
+   "labels": {"edition": {"sblgnt": 19, "wlc": 1974}},
+   "ids": "780c59243caa8fd5ae6217403c933c0a96447bdd3c85dec2a36f23ab51de9e0e",
+   "records": "c9f89120eb88a9fbdb7da4d2cf9dbf923be24c4ac3bd380629f12d59f5aa7ad9",
+   "texts": {"there": "66389b730c9c35aa8482ecd429854d63e3cd74a00b90d31ac5a57b41cbd06570"},
+   "groups": {"1Chr": [118, "35e7f59e690dc48c"], "1Kgs": [46, "a072753dcbd6b19e"], "1Sam": [39, "10ea65cbed8bfc23"], "2Chr": [33, "8e39f5f6f3cd4104"], "2Kgs": [22, "83d68b28b94d642a"], "2Sam": [44, "978d79cff1bdfeaf"], "Acts": [5, "b29256dcc729bb9e"], "Dan": [66, "f34ee4c91856855f"], "Deut": [74, "3e3af1e0949a24e2"], "Eccl": [20, "cefd0582bd0ad7d1"], "Exod": [63, "97e39bff4ac3a287"], "Ezek": [37, "dfb644948fd8fb65"], "Gen": [33, "728705744cd4ccc2"], "Hos": [50, "6c5f53088fbdd382"], "Isa": [33, "dc5729e46935195b"], "Jer": [26, "e6e3dd8fdc80cfed"], "Job": [34, "c1c6b30bf7519f9c"], "Joel": [26, "9c6dabad03581693"], "John": [1, "efd3f003565e4be4"], "Jonah": [11, "cc48a240fcdabacc"], "Lev": [30, "ca8a7e59de583a5e"], "Luke": [2, "425274a67a57d37a"], "Mal": [6, "aaa50e3445ecdcad"], "Mark": [5, "e5db4ad4ad892275"], "Matt": [3, "6b2b81459496d122"], "Mic": [15, "e66a5e2608f8309e"], "Nah": [14, "5df6474c96a0849a"], "Neh": [69, "b5ed17c70087da1f"], "Num": [46, "42f3b9c796bb7de2"], "Ps": [988, "a560895edacaeffe"], "Rom": [3, "30425e378c54c69a"], "Song": [14, "de2813d034c0209a"], "Zech": [17, "585b2146fad9af30"]}
+  },
+  "pack": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"verse-links": 1}, "license": {"CC BY 4.0": 1}},
+   "ids": "b98ca8b0e716aa590aaf959dea877d2c8b1749520dc10f1cae4c69fa22d4d6ae",
+   "records": "a74a9f0bb05dbe2ff42e4415124025153eccae44e50418ac01991e36f5c876ac",
+   "texts": {"attribution": "15a01febf49236b136fe2562f88cdc664e8ca7e4d6124dabff17493614438c9c", "changes": "a05255dddd5653e572348720b9860546d6567ed837ee8af01a9fc8897753608c", "title": "a8e8472361812942918b55a216b3745c92395a8ef57107a6790a2aae2d2afe2b"}
+  },
+  "unlisted-verse": {
+   "n": 9,
+   "hidden": 0,
+   "labels": {"source": {"stepbible": 9}, "tenths": {"1": 9}},
+   "ids": "cef5cc4959d67c6c41e243452d091139de413e9956aa647fcdd8caa01172b51f",
+   "records": "454ec629f657535fc03cbf990732d275dfe877c146bae17a7f94a63d088305b3",
+   "texts": {},
+   "groups": {"1Sam": [2, "cb10b67df277e1d2"], "1Tim": [1, "ef43b5f3df8fdaf4"], "2Sam": [2, "0c2b03d2753e2b37"], "Deut": [1, "3193d0ac537d8e8c"], "Isa": [1, "0131ea1f014f84eb"], "Mark": [1, "1747255fdbd7e815"], "Matt": [1, "34c275ba7e6c6fd4"]}
+  },
+  "verse": {
+   "n": 8742,
+   "hidden": 0,
+   "labels": {"source": {"openbible": 8742}, "tenths": {"0": 4, "1": 577, "10": 7316, "2": 126, "3": 59, "4": 57, "5": 36, "6": 60, "7": 51, "8": 103, "9": 353}},
+   "ids": "b3ad665cdbc2a9ba7faf4967ec36ed1bc42d014d9bfa93715582543e96f16da1",
+   "records": "dff4b9cc15d0f24777ea19f38f2265849cebaf45c4fe101dd18551a4c3a0e1f0",
+   "texts": {},
+   "groups": {"1Chr": [370, "0685c467e43357fc"], "1Cor": [9, "af261d787c14bb28"], "1Kgs": [310, "081a151b62c5b799"], "1Pet": [7, "92611ca38bd45998"], "1Sam": [295, "29364bd811f9170f"], "1Thess": [10, "2ca1cb812477a8cf"], "1Tim": [2, "c45cd526c6b7e27a"], "2Chr": [394, "5d8dd84cc4fcb2e9"], "2Cor": [21, "478c7559cb278285"], "2Kgs": [462, "77391789cbca39f3"], "2Pet": [3, "43fbfcd22c9de614"], "2Sam": [306, "36b9e3e76b7d8aaa"], "2Thess": [1, "f1732ce9a52efbc2"], "2Tim": [13, "a6d3040c9f78f7d0"], "Acts": [425, "9ceec8e1b0566023"], "Amos": [80, "8e9e1dee94eb54d9"], "Col": [6, "7566dde3e55a7ef1"], "Dan": [89, "cb824abcecf7428e"], "Deut": [277, "d5dd77b8d1a23fdc"], "Eccl": [5, "a06bde93656c689d"], "Eph": [1, "de3ea93ef2450ef1"], "Esth": [33, "b8b16a88d68dfaeb"], "Exod": [229, "718c84ab52461afb"], "Ezek": [386, "99541be1a27575e6"], "Ezra": [145, "d738f11c5b37224f"], "Gal": [15, "b5697397186c3678"], "Gen": [429, "3d9a8cdbaf49157e"], "Hab": [6, "cc3745940843162f"], "Hag": [1, "db2a8af9371fe519"], "Heb": [23, "7063e7ef59763c60"], "Hos": [63, "015b973fd5dbffb9"], "Isa": [510, "358c87bd42d1324f"], "Jer": [769, "d11a21c1b17c3e6a"], "Job": [14, "c2b4630cde051433"], "Joel": [26, "d2349a5f11767551"], "John": [92, "4688ae2fe21d468b"], "Jonah": [11, "b6df0b1c6a3233b3"], "Josh": [932, "844d4c8edecfd70f"], "Jude": [3, "6c4bda5006766021"], "Judg": [427, "fe8ff9b6f1745497"], "Lam": [37, "e5d20a8cdf93292f"], "Lev": [33, "252bc0c55444a621"], "Luke": [132, "6ed83acf1df43f9e"], "Mal": [4, "dced63c3be2d39e0"], "Mark": [77, "8636835526a6dca0"], "Matt": [113, "0bb3824e013469d3"], "Mic": [56, "e31367e401badf96"], "Nah": [27, "3b65505809f2f8a9"], "Neh": [191, "249e65a80343f4f3"], "Num": [397, "5d0ab3416cc785f0"], "Obad": [25, "458e00b0c0de3894"], "Phil": [3, "5fa7e830e2ebff16"], "Prov": [1, "dc61263aaed30360"], "Ps": [210, "529582fd543733ec"], "Rev": [38, "f84cb3c3674a96fe"], "Rom": [20, "f10f0f8296d64a30"], "Ruth": [15, "c36ebc3e6c6cd33d"], "Song": [31, "32d1b52e0e5c4cfb"], "Titus": [3, "fce2643af176aba4"], "Zech": [99, "5afbba3104c44e56"], "Zeph": [30, "c1c440bc22e7ab77"]}
+  },
+  "word": {
+   "n": 7380,
+   "hidden": 0,
+   "labels": {"edition": {"sblgnt": 800, "wlc": 6580}, "source": {"macula-greek": 800, "macula-hebrew": 6580}, "tenths": {"10": 7380}},
+   "ids": "d78787321aa23e2fe2991fc16be46631e7e51444567398da7a873dc8cd8ffabb",
+   "records": "fa3e27d547c9efd1add94c388cce3a66ef1814afdfd74a6022010ef90da3571c",
+   "texts": {},
+   "groups": {"1Chr": [282, "99cf29eb1984d3fc"], "1Cor": [9, "f0d9c89cecf19f86"], "1Kgs": [256, "78aa20d59239df64"], "1Pet": [7, "3376f3bcf43f56a8"], "1Sam": [277, "f8d04a603b9dc74a"], "1Thess": [8, "b7e412bc63520172"], "1Tim": [2, "2417620bfb6dc35a"], "2Chr": [336, "d386a4383815ae92"], "2Cor": [17, "f928060e563fc44e"], "2Kgs": [446, "eab61ff15cc92cbf"], "2Pet": [2, "4b1fd15d32d10523"], "2Sam": [228, "fb995d51fb5e8836"], "2Tim": [13, "878e2ba745fb7375"], "Acts": [334, "f0b8015dc9559ccf"], "Amos": [76, "ce50710917b59ef6"], "Col": [6, "6ad202b291aa720d"], "Dan": [55, "08f3e983a739506c"], "Deut": [242, "98f200a8b69abd0b"], "Eccl": [5, "49ffe23488f44b75"], "Eph": [1, "e8195394a200ef5a"], "Esth": [34, "7cd1608a6feeca0e"], "Exod": [228, "b40fb043640913c6"], "Ezek": [287, "8f68b023881eee21"], "Ezra": [116, "75c4894102c8aa7e"], "Gal": [15, "f65e643ca1dcb9d5"], "Gen": [386, "83a424ef615948cc"], "Hab": [6, "583f39dae3458a7f"], "Hag": [1, "e979b938b5096ac8"], "Heb": [10, "0de015e561aed67b"], "Hos": [56, "58418a1798d6fc05"], "Isa": [420, "c587ef5ae71536e7"], "Jer": [667, "5a75111fd2b572e4"], "Job": [8, "d0c4dbb9de786f22"], "Joel": [19, "248c916b8b939f91"], "John": [80, "0ee5aeb82dd4bcab"], "Jonah": [14, "c66b06e07130d027"], "Josh": [833, "70b849683a97b2f3"], "Jude": [2, "a6f2c3c8d59997b3"], "Judg": [404, "e3c8e2a3c568ff2f"], "Lam": [28, "2cb277b421dc7dc9"], "Lev": [19, "ff3cd3ff148928f2"], "Luke": [93, "b2c2a0aa7a5174ac"], "Mal": [4, "9590bd732c099df7"], "Mark": [56, "fed41a6cd53bf9e6"], "Matt": [91, "1c581994d2f9008c"], "Mic": [46, "40f42330d081b092"], "Nah": [10, "ec77204d34e275b3"], "Neh": [125, "50ed16fb2ff38b0b"], "Num": [345, "13c9abd0c321b8b2"], "Obad": [15, "16ed1c4f96397eec"], "Phil": [3, "056305a2ecf3963f"], "Prov": [1, "8688dc842f09a2a7"], "Ps": [155, "603146f6b0c2c64b"], "Rev": [32, "de54726862414f22"], "Rom": [17, "82c23bbb19d5eb20"], "Ruth": [15, "5f9fa6b8b949557c"], "Song": [29, "82bbf1da2c333548"], "Titus": [2, "7d4822ab56554681"], "Zech": [85, "5830b84ef5a64f64"], "Zeph": [21, "ef9de33daa5b5cae"]}
+  }
+ },
+ "allowed": {
+  "places-without-verse": {
+   "removed": {"verse": {"n": 4, "hidden": 0, "labels": {"source": {"openbible": 4}, "tenths": {"0": 4}}, "ids": "c0b4d3c1cc7aa8e78c6c04bb30541c8f15bd9833d66b483024622eaf33ac0a96", "records": "37998831da8530e4aad763425bf9f6bca544386fb7322e975aba53295f5d609f", "texts": {}}},
+   "added": {}
+  }
+ }
+}

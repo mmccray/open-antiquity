@@ -1,0 +1,41 @@
+{
+ "pack": "place-links-mam",
+ "sha256": "3f9c27db2d8954062bbf54838f0c63fde20ea84ad945ae8cb80207e68e8f7e14",
+ "streams": {
+  "credit": {
+   "n": 4,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 3, "CC BY-SA 4.0": 1}},
+   "ids": "e20dec3e5d9241e63e52ef61c9704f0696d886d37a4f83b1c8c5df0eb5078120",
+   "records": "e10831ab2ea3ac7c1d8a931141a29284174c0c536b488552a3e91666ae5e9e63",
+   "texts": {"attribution": "3bd7438e30f659e7f7a286dd647cfaf5394cb262e2c6192ac0dff10e79712a20", "changes": "47ef41a7cd50acb667212c79147f61604f99dc7ebaaae0ebb4ef5fc89b11d8f9", "title": "0a709ecd8ec1a4a2261cf1f8a27ccd314170a0676fbe69686a96439355930889", "url": "208c055fe64fae8dfbf901f7c5946e43a03f28fedde5bb1dc9397bd80cda30ae", "version": "a66cd3d029789743d69fde99ff83ceaa579649595288a372d26d70301307d9c1"},
+   "groups": {"macula-hebrew": [1, "1cc582e339bc4bfb"], "mam": [1, "55fc9910928246ea"], "openbible": [1, "66976fa23b92b5e1"], "stepbible": [1, "07aea61526d263b4"]}
+  },
+  "numbering": {
+   "n": 2002,
+   "hidden": 0,
+   "labels": {"edition": {"mam": 2002}},
+   "ids": "64a327b8a0ac6fd5c49f1dd2ca208e53fabe21e95acc3f6b6e6f16ac50356b2d",
+   "records": "b2dd7f3210e3fe32dc51f30e2d422a5cf11a5ef5c7bc4553eb84812b35972236",
+   "texts": {"there": "d93e8ec793532e6e2b83ac162adf1ffe74b8ab844e6ab17b01443e70f1ff1233"},
+   "groups": {"1Chr": [118, "97087bd9ffd6cb8e"], "1Kgs": [46, "bd20981705179aec"], "1Sam": [39, "fccb1a215a42c8ad"], "2Chr": [33, "7fe864b497b36387"], "2Kgs": [22, "38319331bf9f063e"], "2Sam": [44, "0f4a034693c20440"], "Dan": [66, "062a1eb76043fa81"], "Deut": [90, "2edb1f48e0451d01"], "Eccl": [20, "9c0d16141d9c8c30"], "Exod": [76, "5dff31a31dfb785e"], "Ezek": [37, "76ddae81d99cec2b"], "Gen": [33, "edb8eac895afff6e"], "Hos": [50, "66b2939deb2d7617"], "Isa": [33, "e8c5777f78fc1f04"], "Jer": [26, "ec2dffd6d09c6b6a"], "Job": [34, "477ce8fc6420dd7a"], "Joel": [26, "5ed94627727737f8"], "Jonah": [11, "11a81ed1a09fd06b"], "Lev": [30, "8034e3172292648c"], "Mal": [6, "5a5555c78258f360"], "Mic": [15, "c059f4d393d829e7"], "Nah": [14, "5a65206118a6dde5"], "Neh": [69, "c83e148c2195a76b"], "Num": [45, "e47dac09ab2944bb"], "Ps": [988, "5bcd46b21edd0ce2"], "Song": [14, "b73615b6f3a8a4b0"], "Zech": [17, "5e3072f4fe83757e"]}
+  },
+  "pack": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"verse-links": 1}, "license": {"CC BY-SA 4.0": 1}},
+   "ids": "306c67d1e2a9ba3a1e8fa907f5bab0f689e09af7073d1c511f8111eb06f3005a",
+   "records": "66fa1a568411a73d8ce72603a4fd32e5edc3184abb5ec754d557662e31658ca2",
+   "texts": {"attribution": "39ea08415085bda583adfae1cc489ca8c028ad201f119a7a8e1b71619c5005e1", "changes": "54920cc9d5dcd13968668a527ac85865251b8365e0bebe5266c08fa2602f2931", "title": "d093a8196aaa16b98eb6a2cab4fbc3c810378c46b181739e147909280810ce90"}
+  },
+  "word": {
+   "n": 6500,
+   "hidden": 0,
+   "labels": {"edition": {"mam": 6500}, "source": {"mam": 6500}, "tenths": {"10": 6500}},
+   "ids": "069f1a480739d877c72d767f0ee5f057aef69baa9cafae12f227b208e10eec1c",
+   "records": "e5536fc34f93c5f758ef5014d5666b41f85acd195b1ef20651f7d1d4eadb23b6",
+   "texts": {},
+   "groups": {"1Chr": [274, "942bcdfa602f4c12"], "1Kgs": [255, "78e3d4f10feeb274"], "1Sam": [264, "2f00ba5aeddc2978"], "2Chr": [336, "16e6abddbda6da5d"], "2Kgs": [446, "24d71caafac16951"], "2Sam": [218, "8778d786d714d349"], "Amos": [76, "8bccc1972afff1f6"], "Dan": [55, "4c9b822ba3e09ad5"], "Deut": [241, "9e40825cdda6c7ba"], "Eccl": [5, "d4fb232d16f0b7de"], "Esth": [34, "f9deafa9abf21265"], "Exod": [219, "af400e9c78e97e1a"], "Ezek": [285, "1b5783e85e7407a3"], "Ezra": [116, "15ecc499c5dbc331"], "Gen": [378, "8aa97cf03fd45d62"], "Hab": [6, "6110d3809d5ebe7c"], "Hag": [1, "4d912c025c827a9f"], "Hos": [56, "06e5b547e3dc05e7"], "Isa": [414, "e57de5e51b22714b"], "Jer": [662, "1a5e54b9c21b2fc6"], "Job": [8, "629955965c0e3b5b"], "Joel": [19, "a9290b19f24d5308"], "Jonah": [14, "3580556ecd499cd7"], "Josh": [822, "b996883b459193a7"], "Judg": [401, "b6a7c02614707fba"], "Lam": [28, "474417da80b2c508"], "Lev": [19, "d89727afeb253205"], "Mal": [4, "e886879d9df0d203"], "Mic": [46, "c1277214089ca915"], "Nah": [10, "d7b9ce174f64b903"], "Neh": [125, "81b658e2c0e28238"], "Num": [342, "60ac4319d72a8a26"], "Obad": [15, "8f8c8ec180978c00"], "Prov": [1, "69bb1dde3a303e82"], "Ps": [155, "b0df0f5765c79cf8"], "Ruth": [15, "beed05548f85b74c"], "Song": [29, "c79a18f48f832560"], "Zech": [85, "0d012b8a1e01e1b3"], "Zeph": [21, "0d226e638d9145ca"]}
+  }
+ }
+}

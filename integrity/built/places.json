@@ -1,0 +1,64 @@
+{
+ "pack": "places",
+ "sha256": "1a33a8f4378fa1f9735c059aa3001025752662f97e294dcb71b848815c328c07",
+ "streams": {
+  "also": {
+   "n": 721,
+   "hidden": 0,
+   "labels": {"system": {"pleiades": 111, "wikidata": 610}},
+   "ids": "264aa3962cbfa191d7f7efd3763c1ef74ce11661303e2f67ba528474e13e0a99",
+   "records": "0bfd8ad19b38f90073972fea1d06980fafc25975940cb1ec0a02c4904eec8a97",
+   "texts": {"ids": "baa257a446c8a95cf0db81551eb23285710a42a4996b32e01f70e2ad0494a946"}
+  },
+  "credit": {
+   "n": 5,
+   "hidden": 0,
+   "labels": {"license": {"CC BY 4.0": 2, "CC0 1.0": 1, "Public domain": 2}},
+   "ids": "e6d690cce3bfea63b93b1badef18b9fa18c0c7e8754133f4e95a9df96736c8b5",
+   "records": "c6f0155dfbde4bfb10f6258b9795d2c7967a24ac8c9a760f4ee7cb84951e6315",
+   "texts": {"attribution": "e3e43181537df9d85ea61ae0d382cca8faf412db30c1af2143731e34a1140a56", "changes": "12a7716aae1708577863ceddbfb54e052be1be4d3701b1cc25b2e89bc81bdc4d", "title": "f4bba9c3e785e89277c040b0f6b078e6e77041cc357ed4a1ca21b3ee299b6a28", "url": "e92023d124e4cd4877dafda2519de9fc9fc3af1775258bd924c65c5ffdf65ec5", "version": "edf1ee4a22c3dff603a14731b0e667a6cb2bff2d131f8247da41fce6710a02ab"},
+   "groups": {"natural-earth": [1, "82ed6c6d01bbea8d"], "openbible": [1, "66976fa23b92b5e1"], "srtm": [1, "4558bc3c4e3c3820"], "stepbible": [1, "07aea61526d263b4"], "wikidata": [1, "9063d6fd49810fb7"]}
+  },
+  "joined": {
+   "n": 982,
+   "hidden": 0,
+   "labels": {},
+   "ids": "6781af08f8f25cd5c51bae84c1cc17b2f1ac36e487c09c8e7c9f5b292e28af9b",
+   "records": "800715d544bca73ebec91a601da0e32f692419cfaa9ee0a2c55d0654e0346846",
+   "texts": {"tipnr": "124a00ed8dee69dc067259faf62485103ce3a7dee786f6351d7b2d2e9238c281"}
+  },
+  "pack": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"kind": {"places": 1}, "license": {"CC BY 4.0": 1}},
+   "ids": "6f7b4a5822d7a6579a65cc7f023191be37b9f55d4ea991d7d9d219713f76b5d5",
+   "records": "1d608dfa8fd1593bef1d872ce2ec6c871dbd5e2cef0dcce758bffb8efa6f7b88",
+   "texts": {"attribution": "ec2730fabc51ec6f131a4b1af1f28235a56a0df4d3fcce12940517c9fc9c2fa4", "changes": "325caecb0f825f99d5ca2498e96b74322dcea52222fa769a905709df2a160f8a", "title": "90d70c3574d10f4127420ee8deecf791a266ac35b6786fa9e3b1ec9f35e1702d"}
+  },
+  "place": {
+   "n": 1285,
+   "hidden": 0,
+   "labels": {},
+   "ids": "e5759cc151d9990be0444359f5b7e8b3d03f509b66bcdec3f253caa448f80711",
+   "records": "d36ba83ee26f292989bd43e4d9c9d2971c106b84ed4ce671b8bc68b37b0ee485",
+   "texts": {"openbible": "512da6cac83fa4a65e91cf3150ef514568774f0efa99c8ef6d68d4794b51d76f"}
+  },
+  "site": {
+   "n": 1293,
+   "hidden": 0,
+   "labels": {"certainty": {"certain": 475, "probable": 368, "uncertain": 375, "unknown": 75}, "kind": {"mountain": 62, "region": 222, "settlement": 834, "site": 106, "water": 69}, "source": {"natural-earth": 10, "openbible": 1196, "srtm": 8, "stepbible": 8, "wikidata": 71}},
+   "ids": "e5595f8a3539c09603b4406f151307725c1041c00fd8eabafcfee0674e722423",
+   "records": "91fbb65597096e117fc0dc9c5f0095bfb0fa54efe5932bce93b222f589d14dbd",
+   "texts": {"at": "724ea1e82a971e5eceea1076a0edfffb1cf1fd5e4f0bd01b6f06b712727d72a5", "name": "eb64f5aa83d91177bc0c24689de27722bcb2f814dfe8d490795d897fd6a1642a", "others": "91fe9bb69ad335aded711115066a98c9f28d2276396b952a246eb191c5accf9d"}
+  },
+  "unlisted": {
+   "n": 8,
+   "hidden": 0,
+   "labels": {"source": {"stepbible": 8}},
+   "ids": "12571d0d8392c42fb2164180657da85ad477af47ee27224e8bdb99a74021c1c9",
+   "records": "b53b16f9c0502367f5f572fcf7f8ec63b5ffc1593bd59bca1c2f8236d2f1eb96",
+   "texts": {},
+   "groups": {"abel-great-stone": [1, "11a6a8a0d31a9dce"], "bajith": [1, "ea270ce7d92078cf"], "beth-ashtoreth": [1, "1a9925479f3f46ba"], "beth-merhak": [1, "08ebdd8461d7bc13"], "bithron": [1, "bda3efa52eb0cba6"], "corban": [1, "e1808d4782e51e48"], "hazerim": [1, "7918b4cea1349ad2"], "pacatiana": [1, "7dab2ce9c0338539"]}
+  }
+ }
+}

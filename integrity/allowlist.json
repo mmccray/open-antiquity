@@ -695,5 +695,21 @@
    "fields": [
     "verse.text"
    ]
+  },
+  {
+   "id": "places-without-verse",
+   "channel": "maps",
+   "packs": [
+    "place-links",
+    "place-names",
+    "places"
+   ],
+   "effect": "drop",
+   "category": "no-place",
+   "where": "places of OpenBible.info, with their names and ids, and verses of a place",
+   "records": 164,
+   "reason": "None of the ten translations that OpenBible.info compares names these 57 places in any verse, nor four other places in one verse each, so there is no verse to link them to.",
+   "date": "2027-01-01",
+   "document": "REVIEW.md"
   }
 ]
