@@ -3,7 +3,8 @@
   "modules": [
     "english",
     "hebrew_dictionary",
-    "gazetteer"
+    "gazetteer",
+    "peshitta"
   ],
   "channels": {
     "linked": {
@@ -130,6 +131,13 @@
       "reader": "gazetteer",
       "sources": [],
       "from": "OpenBible.info 7eb18a5, STEPBible-Data 5de0a47, MACULA Hebrew 47db250 and Greek 8423afe, Wikidata, Natural Earth 5.1.2, NASA SRTM; Miqra according to the Masorah, from Sefaria. Each pack's pack.json pins every file"
+    },
+    "peshitta": {
+      "pointer": "channels/peshitta.json",
+      "reader": "peshitta",
+      "sources": [
+        "tools/peshitta/sources.json"
+      ]
     }
   },
   "made": {

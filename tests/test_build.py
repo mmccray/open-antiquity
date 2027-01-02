@@ -28,7 +28,7 @@ class Build(unittest.TestCase):
 
     def test_ai_links_are_declared(self):
         for d in oa.read_json(ROOT / "catalog/catalog.json")["datasets"]:
-            self.assertEqual("ai" in d["links"]["made_by"], d["id"].startswith(("linked-hebrew", "parallels", "kjv", "hebrew-dictionary-v1")), d["id"])
+            self.assertEqual("ai" in d["links"]["made_by"], d["id"].startswith(("linked-hebrew", "parallels", "kjv", "hebrew-dictionary-v1", "peshitta-v1")), d["id"])
 
 
 class Facts(unittest.TestCase):

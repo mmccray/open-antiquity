@@ -57,6 +57,7 @@ reason is refused, and so is one that only seems to. The list of words is in `ga
 | `linked-*`, `rashi*`, `textual-notes`, `related-passages`, `who-is-he`, `field-guide`, `parallel-passages`, `nt-*` | in the app's private repository, from the public sources each release names | text, labels, notes, links | places of words in the app's text, dictionary matches |
 | `hebrew-dictionary*` | here, `derive.py hebrew-dictionary` and `hebrew-dictionary-septuagint` (`hebrew_dictionary.py`) | senses, simplified definitions with their label, links, renderings, credits (the dataset's lines) | |
 | `places`, `place-names`, `place-links`, `place-names-mam`, `place-links-mam` | here, `derive.py maps` (the two `-mam` packs need the app's file of the Hebrew text) | OpenBible.info: places, other ids, English names, verses with their share of ten translations; STEPBible's tagged texts: verse numbers (`gazetteer.py`) | points, preferred names, names in Hebrew and Greek, linked words; proof: each point is an open source's, each name stands in its source where it says, each word has the number of a place there |
+| `peshitta*` | here, `derive.py peshitta` (`peshitta.py`) | Syriac verse words (CrossWire `Peshitta` 2.0 and `text-fixes.tsv`) | `about` metadata, `gloss` entries, transliteration, vowels, and verse mapping; proof: verse set and Syriac words match source |
 | `models*`, `atlas` | here | | the release's row for each file: maker, licence, address, hash |
 
 ## A new pack

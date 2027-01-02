@@ -9,6 +9,7 @@ Nothing here writes the expectations. derive.py does, when a person runs it with
 import argparse
 import csv
 import fnmatch
+import gzip
 import importlib
 import lzma
 import re
@@ -191,8 +192,11 @@ class Gate:
         """Where the repository itself holds the pack, if it does."""
         if "file" in p:
             return self.root / p["file"]
-        found = self.root / (p.get("path") or "no folder") / f"{pack}.sqlite.xz"
-        return found if found.is_file() else None
+        for ext in (".sqlite.xz", ".jsonl.gz"):
+            found = self.root / (p.get("path") or "no folder") / f"{pack}{ext}"
+            if found.is_file():
+                return found
+        return None
 
     # -- packs themselves --------------------------------------------------------------------
 
@@ -226,18 +230,20 @@ def digest_of(path):
 @contextmanager
 def unpacked(path):
     path = Path(path)
-    if path.suffix != ".xz":
+    if path.suffix not in (".xz", ".gz"):
         yield path
         return
     with tempfile.TemporaryDirectory() as folder:
         out = Path(folder) / path.stem
-        out.write_bytes(lzma.decompress(path.read_bytes()))
+        data = lzma.decompress(path.read_bytes()) if path.suffix == ".xz" else gzip.decompress(path.read_bytes())
+        out.write_bytes(data)
         yield out
 
 
 def named_by(file):
     """The pack that a file is."""
-    return file.removesuffix(".zip").split(".sqlite")[0]
+    name = file.removesuffix(".zip").split(".sqlite")[0]
+    return re.sub(r"\.jsonl(\.gz)?$", "", name)
 
 
 def is_maps_pack(path):
@@ -251,7 +257,7 @@ def is_maps_pack(path):
 def pack_files(folder):
     found = {}
     for path in sorted(Path(folder).iterdir()):
-        if path.name.endswith((".sqlite", ".sqlite.xz")) or is_maps_pack(path):
+        if path.name.endswith((".sqlite", ".sqlite.xz", ".jsonl", ".jsonl.gz")) or is_maps_pack(path):
             found.setdefault(named_by(path.name), path)
     return found
 

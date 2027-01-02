@@ -1,0 +1,34 @@
+{
+ "pack": "peshitta-appendix",
+ "channel": "peshitta",
+ "sources": {"tools/peshitta/sources.json": "c3d9f424d65f19053a1a42b11d44ff4cf35104ae1f6ed24b25f666b5309bab75"},
+ "computed": ["about", "gloss", "verse"],
+ "streams": {
+  "about": {
+   "n": 1,
+   "hidden": 0,
+   "labels": {"gloss_label": {"automatic": 1}, "language": {"syc": 1}, "license": {"CC BY 4.0": 1}, "release": {"peshitta-v1": 1}, "text_license": {"Public Domain": 1}},
+   "ids": "c4091981085139d652c99a60f699c4425baa2723389c13125610d0f62e036dd8",
+   "records": "32638d5138b55929480bffce4c260eb1ec2ad82cd39bd26984ee140823292364",
+   "texts": {"attribution": "d4e136e979706212fec0bb842d6f45feb70dd615b35717e3bc477ba997de6ab8", "books": "96581e082e2fbfd35c20b63b9470f9b1588517920f1c24f502c1e488a0e17611", "glosses": "fad99c6160f4273d5e0a619348b86ae779bc2ad917986472f64fcef10a101c4a", "not_in_this_edition": "c5993aa7acd19f10aada0456c6f9f475051af9f3d8ec3330e3720415eee873d8", "notice": "49bc7b1d4500e63354f710170572802cf6ed5a0b85db3ef98b3fb5f7018a6ff6", "title": "4bea5163a3bcb0a6064e8aba68886ac92a31dd035bac2ca9d4f769bf982cef0d", "verses": "59b420f7b0ec3277171f4d6714aba380867c4341895661d91d5317fb3bceda2f", "words": "6373fadc0ae2e454f194652a744ec550e47cc133f30aaa0ea9bd532d9b794a51"}
+  },
+  "gloss": {
+   "n": 1224,
+   "hidden": 0,
+   "labels": {"by": {"ai": 730, "lexicon": 158, "list": 336}, "label": {"automatic": 1224}, "part": {"": 735, "adjective": 20, "adverb": 20, "conjunction": 11, "demonstrative": 5, "interjection": 2, "name": 57, "negative": 1, "noun": 122, "number": 12, "particle": 5, "preposition": 15, "pronoun": 13, "question word": 3, "verb": 203}, "sure": {"entry": 954, "list": 89, "no entry": 181}},
+   "ids": "3351c4662650b2cde2b0bcb129c1fbd73c4b1a7b3c9884073b3e135f3a422404",
+   "records": "715ce6d0c65234eaf846dbdf38c65f4c9e65e059ecb5e9a31e4c23e9454b5976",
+   "texts": {"entry": "2a557087613eab62ce7873cca965cc461cc0d8a7f85047912d99dc2359f975b3", "gloss": "00c06dad3ef62f58009001a8bb9dfc278570faec9da35f5d32edb000bd195394", "hebrew": "bbe161f06eece2121a425edc97c38cb0487309f4c6234854ea4b5aeaba50cda0", "lemma": "e0f3af36bba265ae175aeebf85cec2b86c0284ea8184e80a94888b017eb928e6"}
+  },
+  "verse": {
+   "n": 518,
+   "hidden": 0,
+   "labels": {"after": {"": 518}, "mark": {"": 518}, "miqra": {"*distinct": 518, "*sum": "a42096896f2c2697124fc0763ea8852577088570f49382f0136dd5c5e1919fae"}, "number": {"*distinct": 518, "*sum": "dbc7ece4b2ddfbdd92f0ed710ce0fa11b7cad9f9194ea8561aba5acb38a6da0c"}},
+   "ids": "17d8fb474b2b2f038852e006b837fe3a5c809fd6acbcdd77f822b02c58eac480",
+   "records": "dc7c74aa6456fd86892068611da02c8fd5f1a44bb494744c093ec2b32f3d6c54",
+   "texts": {"changes": "ec27ba60057a7749f82da7d0b12e6879de6d2749c13d193d75c19cebdd7f9169", "greek": "4cdaae7af67ba8835f27c9e46daa45931e3ed27f3948d3201b8b2c0268a6ba6b", "hebrew": "3405c1a331f62b5e5cada4b665c55f8f1dbcf51c85df3682864c56aa20a3648c", "mapping": "f38a3a77f5ad7388c0dfc5d5c7bb9eeb3b45aaea881cbd91de51c60961706066", "note": "92b08d5b7ce2bf08747e51a92fc743919d6b028bab82c89cbfb2f4e9dfc79ac2", "source": "6e95f7606a915ae2c1dadeafd2b1b27b298b4c1857ee76bfdee57296175b6b56", "syriac": "f16c5f6cf6c9359637d90d958a07c9ebd3c23a76d5ab90dc9fe25b398f1609fe", "words": "e7947cb766a64135601848bf5db862961a733832cdcc02827104a93630158223"},
+   "groups": {"2JN": [13, "cb941eb22474e88c"], "2PE": [61, "39d9890fb659fc36"], "3JN": [15, "109df740387e5d81"], "JUD": [25, "5b47667588c96e70"], "REV": [404, "6b296f32c8404cd0"]}
+  }
+ },
+ "allowed": {}
+}

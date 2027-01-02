@@ -1258,6 +1258,52 @@
    "notes": [
     "Kept apart from places-v1 because its text is share-alike."
    ]
+  },
+  {
+   "id": "peshitta-v1",
+   "title": "Syriac New Testament (Peshitta)",
+   "category": "text",
+   "release": "peshitta-v1",
+   "description": "The Syriac New Testament (Peshitta): 22 canonical books in peshitta-nt.jsonl.gz and the five appendix books (2 Peter, 2–3 John, Jude, Revelation) in peshitta-appendix.jsonl.gz, with Hebrew-script transliteration, Mosul 1891 vowels (off by default), and automatic lemma glosses.",
+   "edition": "British and Foreign Bible Society (Gospels 1905, whole 1920), pulled from CrossWire Peshitta 2.0",
+   "languages": [
+    "syc"
+   ],
+   "coverage": {
+    "books": 27,
+    "verses": 7958,
+    "summary": "7,440 verses (101,548 words) in the 22 canonical books of the Peshitta, and 518 verses (8,179 words) in the 5 appendix books"
+   },
+   "license_note": "The Syriac text was pulled from CrossWire under CrossWire's Public Domain label (see REVIEW.md, item 19). Lexicons and Mosul 1891 vowels from Open Library are CC0 1.0. Word/verse mapping, transliteration, and automatic glosses are CC BY 4.0.",
+   "attribution": "Text: British and Foreign Bible Society (1905–1920), pulled from CrossWire module Peshitta 2.0 (2020; courtesy of John Richards) under CrossWire's Public Domain label. Lexicons and Mosul 1891 vowels: Open Library (Future Church), CC0 1.0. Word and verse data: Open Antiquity, CC BY 4.0.",
+   "sources": [
+    {
+     "id": "crosswire-peshitta",
+     "title": "Syriac New Testament (Peshitta), British and Foreign Bible Society (1905–1920), module Peshitta 2.0",
+     "by": "CrossWire Bible Society (courtesy of John Richards)",
+     "license": "Public-Domain",
+     "url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta",
+     "version": "2.0 (2020-02-08)",
+     "credit": "CrossWire Bible Society, module Peshitta 2.0 (courtesy of John Richards), Public Domain"
+    },
+    {
+     "id": "open-library-syriac",
+     "title": "Jennings (1926), Payne Smith (1903), and Mosul 1891 Syriac New Testament",
+     "by": "Open Library (Future Church)",
+     "license": "CC0-1.0",
+     "url": "https://github.com/future-church-company/open-library",
+     "version": "commit fbf649860e1bd2da011623bca6a8abbbe9b0ba95",
+     "credit": "Open Library (Future Church), CC0 1.0"
+    }
+   ],
+   "links": {
+    "made_by": [
+     "automatic",
+     "ai"
+    ],
+    "reviewed": false,
+    "note": "Programs and an AI (Claude) made the lemmas and automatic glosses. No person has checked them."
+   }
   }
  ],
  "excluded": [

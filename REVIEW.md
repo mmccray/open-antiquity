@@ -142,7 +142,13 @@ Only Philo, the Hexapla, the English Bibles and the Hebrew dictionary are compil
 - **Septuagint.** The renderings come from lxx-morph (item 1), so they are in `hebrew-dictionary-septuagint-v1`, apart from the rest. The layer is whole. The catalog's checks refuse a new release from an unclear source; a person has to decide on it.
 - **Senses and links** were joined by programs and an AI. `basis` and `confidence` say how sure each link is.
 
-## 19. Words of `maps-gazetteer-v1` that name one place and are linked to another
+## 19. Syriac New Testament (Peshitta)
+
+- **Provenance of the digital text (`peshitta-v1`).** The Syriac text was pulled from CrossWire (`Peshitta` 2.0, courtesy of John Richards) under CrossWire's Public Domain label. The underlying printed edition (British and Foreign Bible Society, 1905–1920) is in the public domain, though Open Library rejects CrossWire's digital text because it lacks digitization provenance demonstrating independence from The Way International (1986) or SEDRA. No claim by either was found. **Decision (Mason, December 31, 2026):** Miqra is not being sold; mark the text as pulled from CrossWire under CrossWire's Public Domain label and record this provenance concern here.
+- **No person has checked the lemmas or automatic meanings.** Programs and an AI (Claude) produced them, and every gloss carries `"label": "automatic"`.
+- **Vowels are from another edition** (Mosul 1891, via Open Library, CC0 1.0), kept in `vowels` alongside the plain text so readers must leave them off by default and allow users to turn them on.
+
+## 20. Words of `maps-gazetteer-v1` that name one place and are linked to another
 
 **Datasets:** `places-v1`, `places-mam-v1`. The links follow OpenBible.info and STEPBible's TIPNR, which agree on each, and are kept as they give them.
 
@@ -152,7 +158,7 @@ Only Philo, the Hexapla, the English Bibles and the Hebrew dictionary are compil
 
 An app should not show such a Hebrew word as the place's own name. **To settle:** say in a later release, on the link itself, that the reading is not the Hebrew text's.
 
-## 20. Names of peoples and places in `maps-gazetteer-v1`
+## 21. Names of peoples and places in `maps-gazetteer-v1`
 
 **Datasets:** `places-v1`, `places-mam-v1`. Every form and link the sources give is kept. The questions are only about which name is marked as preferred. What names a people and what names a place is read from STEPBible's grammar tags.
 
@@ -160,7 +166,7 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 - **Ethiopia and Nineveh in the Greek New Testament:** only Αἰθίοψ (Acts 8:27) and Νινευίτης (Luke 11:32) are linked, both names of people. Neither is preferred.
 - **Libya, Hebrew:** STEPBible tags לוּב as a people. Its other word for the place, כּוּב (Ezekiel 30:5), is therefore the preferred name of the `tipnr` edition, though it is rare and debated.
 - **Zela (Joshua 18:28):** the word linked in the Westminster text is הָאֶלֶף, which many read as a separate town, Haeleph. The link is kept as sourced, but the word is not preferred.
-- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 19), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
+- **Names STEPBible lists that look wrong:** גִּלְגָּל for `galilee-2` (see point 20), יָמָּה, "westward", for `ephron-1` (Joshua 15:9), and κέδρος, "cedar", for `kidron`. They are kept as that edition's names.
 - **A name STEPBible cuts short:** מָרוֹ for `maroth`; Micah 1:12 has מָרוֹת. It is kept as the source gives it, and is that edition's only name, so it is preferred there. The names from the texts have it whole.
 - **Aramaic names in STEPBible's list:** נְהַר for `euphrates` means only "river", and it is that edition's only Aramaic name, so it is preferred there. Of its two for `jerusalem`, the commoner, יְרוּשָׁלִַם, has Hebrew vowels and is preferred before יְרוּשְׁלֵם. The `wlc` edition has יְרוּשְׁלֶם.
 - **Dan at Ezekiel 27:19:** both sources link וְדָן to `dan`; many read another place there, Vedan. The link is kept, and the form is not preferred.
@@ -170,18 +176,18 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 
 **To settle:** a person who reads Hebrew and Greek should check these preferred names.
 
-## 21. River points in `maps-gazetteer-v1`
+## 22. River points in `maps-gazetteer-v1`
 
 **Dataset:** `places-v1`. OpenBible.info and Wikidata give many rivers and wadis only the point where they end. Those 35 now have a point along their course instead, which is only representative: Natural Earth's line nearest to a place the river runs by, a site or structure on it, or a point up the wadi's bed traced in NASA's heights. `source_id` says whose point it is.
 
 - Four of the Natural Earth lines used have no name there: the Karun, the Khabur, the Mujib and the Diyala. They were identified by the towns and dams they run through.
 - Six sites that OpenBible.info itself places at a river's mouth stay there, among them Shihor-libnath ("mouth of the Kishon River") and Shoa ("mouth of the Tigris River").
 
-## 22. What `maps-gazetteer-v1` leaves out, and what the gate proves of it
+## 23. What `maps-gazetteer-v1` leaves out, and what the gate proves of it
 
 **Datasets:** `places-v1`, `places-mam-v1`. `integrity/gazetteer.py` derives the packs' expectations from the pinned sources by code of its own.
 
 - **57 places of OpenBible.info have no verse**, for it lists them from other ancient writings; they are not in the packs (`places-without-verse` in `integrity/allowlist.json`). They are: Abila, Abila Lysaniou, Adasa, Adulis, Ama, Amate, Arbela, Arsinoe, Batanea, Belamon, Bether 2, Carthage, Chalcis, Charmande, Eridu, Etruria, Gath-padalla, Gergesa, Gutium, Halahha, Harhar, Hatti, Heracleopolis Magna, Heracleopolis Parva, Herod’s palace, Hilakku, Janua, Kumidi, Laash, Lydia, Madiama, Magdala, Magdalsenna, Magdolum, Merom, Nahuru, Nuhashe, Pitru, Punt, Ragmat, Salona, Saparda, Saparre, Scythia, Sparta, Sutu, Tartessos, Tegarama, Thapsacus, Thelme, Thisbe, Tjaru, Umman Manda, Upu, Uqnu, Ur 2 and Ura.
 - **Four verses are not linked**, because none of the ten translations that OpenBible.info compares names the place there: Isaiah 63:11 (`red-sea-1`) and Joshua 15:19 (`gulloth-mayim`, `lower-gulloth`, `upper-gulloth`). The places themselves are in the packs.
 - **Stated by the sources, and compared record by record:** every other place, its Pleiades and Wikidata ids, its English names, its verses and in how many translations of ten, and the verse numbers of the editions.
-- **Worked out by the compiler:** points, the choice of a preferred name, names in Hebrew and Greek, and links to words. A check proves that each point is an open source's and not OpenStreetMap's, that no site with an open point is missing, that each name stands in its source where it says, and that each linked word has a number that STEPBible gives to a place in that verse. It does not prove that the choice between two places was right; points 19 to 21 have the doubts.
+- **Worked out by the compiler:** points, the choice of a preferred name, names in Hebrew and Greek, and links to words. A check proves that each point is an open source's and not OpenStreetMap's, that no site with an open point is missing, that each name stands in its source where it says, and that each linked word has a number that STEPBible gives to a place in that verse. It does not prove that the choice between two places was right; points 20 to 22 have the doubts.

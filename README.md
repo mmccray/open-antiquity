@@ -55,6 +55,7 @@ python3 tools/open_antiquity.py download models-v2 --file lion.usdz
 - [hebrew-dictionary-septuagint-v1](https://github.com/mmccray/open-antiquity/releases/tag/hebrew-dictionary-septuagint-v1): the usual Greek words of the Septuagint for entries of the Hebrew dictionary (`lxx-morph`, maker's label CC BY 4.0; upstream license unclear, see [REVIEW.md](REVIEW.md)); it has no channel.
 - [bsb-v1](https://github.com/mmccray/open-antiquity/releases/tag/bsb-v1): the Berean Standard Bible, with the Hebrew, Aramaic or Greek word behind each piece of the English (public domain), and with every verse and word placed in Hebrew and Greek verse numbers (CC BY-SA 4.0); it has no channel. [docs/ENGLISH.md](docs/ENGLISH.md) describes the data and how to build it.
 - [kjv-v1](https://github.com/mmccray/open-antiquity/releases/tag/kjv-v1): the King James Version in the standardized text of 1769 (public domain; in the United Kingdom, printing it needs permission from the Crown), with every verse placed in Hebrew and Greek verse numbers (CC BY-SA 4.0); it has no channel. [docs/ENGLISH.md](docs/ENGLISH.md) describes it too.
+- [peshitta-v1](https://github.com/mmccray/open-antiquity/releases/tag/peshitta-v1): the Syriac New Testament (Peshitta, BFBS 1905–1920, pulled from CrossWire under CrossWire's Public Domain label), with Hebrew-script transliteration, Mosul 1891 vowels (CC0 1.0, off by default), and automatic lemma glosses (CC BY 4.0); current release: channels/peshitta.json.
 
 ### Maps
 

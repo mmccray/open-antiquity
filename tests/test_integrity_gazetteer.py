@@ -79,6 +79,17 @@ class MapsPack(unittest.TestCase):
                 z.writestr(held, "{}")
         self.assertEqual(list(check.pack_files(self.folder)), ["places"])
 
+    def test_a_maps_zip_and_a_jsonl_pack_are_both_named(self):
+        with zipfile.ZipFile(self.folder / "places.zip", "w") as z:
+            z.writestr("pack.json", "{}")
+        (self.folder / "peshitta-nt.jsonl.gz").write_bytes(b"")
+        (self.folder / "notes.jsonl").write_text("{}\n")
+        found = check.pack_files(self.folder)
+        self.assertEqual(sorted(found), ["notes", "peshitta-nt", "places"])
+        self.assertEqual(check.named_by("peshitta-nt.jsonl.gz"), "peshitta-nt")
+        self.assertEqual(check.named_by("places.zip"), "places")
+        self.assertEqual(check.named_by("linked-1ch.sqlite.xz"), "linked-1ch")
+
 
 if __name__ == "__main__":
     unittest.main()

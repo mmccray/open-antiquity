@@ -46,7 +46,7 @@ def records(kind, path):
     """The records of a pack, as its reader sees them."""
     if kind not in READERS:
         raise KeyError(kind)
-    if Path(path).is_dir() or Path(path).suffix in (".txt", ".zip"):
+    if Path(path).is_dir() or Path(path).suffix in (".txt", ".zip", ".jsonl"):
         yield from READERS[kind](Path(path))
         return
     tables = Tables(path)

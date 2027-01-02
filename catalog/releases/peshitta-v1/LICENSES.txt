@@ -1,0 +1,15 @@
+Syriac New Testament (Peshitta)
+==============================
+
+PUBLIC DOMAIN
+  British and Foreign Bible Society, The New Testament in Syriac (Gospels 1905, whole 1920).
+  Digital text pulled from CrossWire Bible Society, module Peshitta 2.0 (2020), courtesy of
+  John Richards, under CrossWire's Public Domain label.
+
+CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/legalcode
+  Open Library (Future Church): W. Jennings (1926), J. Payne Smith (1903), and Mosul 1891
+  Syriac New Testament transcription and analyser.
+
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/legalcode
+  Open Antiquity linked dataset: word and verse mapping, Hebrew-script transliteration,
+  lemma/dictionary linking, and automatic glosses.
