@@ -191,3 +191,15 @@ An app should not show such a Hebrew word as the place's own name. **To settle:*
 - **Four verses are not linked**, because none of the ten translations that OpenBible.info compares names the place there: Isaiah 63:11 (`red-sea-1`) and Joshua 15:19 (`gulloth-mayim`, `lower-gulloth`, `upper-gulloth`). The places themselves are in the packs.
 - **Stated by the sources, and compared record by record:** every other place, its Pleiades and Wikidata ids, its English names, its verses and in how many translations of ten, and the verse numbers of the editions.
 - **Worked out by the compiler:** points, the choice of a preferred name, names in Hebrew and Greek, and links to words. A check proves that each point is an open source's and not OpenStreetMap's, that no site with an open point is missing, that each name stands in its source where it says, and that each linked word has a number that STEPBible gives to a place in that verse. It does not prove that the choice between two places was right; points 20 to 22 have the doubts.
+
+## 24. Second sample of `maps-gazetteer-v1` after the merge with main
+
+**Datasets:** `places-v1`, `places-mam-v1`. Nothing here was hidden, relabeled or removed. The final Opus review is still pending.
+
+Seed 20270102. Sample size 40, plus flags F1–F4. Reviewed ids: F1, F2, F3, F4, 001–040. A separate grok-4.7 pass read the same ids. Only records both passes called right are accepted.
+
+- **Agreed right:** 001, 002, 003, 005, 006, 007, 008, 009, 010, 011, 012, 016, 017, 018, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029, 030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040.
+- **Agreed uncertain, kept and flagged:** F1 and 013, יְרוּשְׁלֵם, STEPBible's second Aramaic name of Jerusalem, not shown first; the pointed text has יְרוּשְׁלֶם. F4, וְדָן at Ezekiel 27:19, kept on Dan and not shown first. 004, Assyria at 2 Kings 19:37 in 1 of 10 translations. 019, חֶצְרוֹן on Hezron, standing at TIPNR's Hazor@Jos.11.1-2Ki.
+- **Disagreement, kept and not accepted:** F2, נְהַר shown first for the Euphrates in STEPBible's Aramaic. F3, יְרוּשָׁלִַם shown first for Jerusalem in that edition. 014, שׇׁמְרָיִן for Samaria; the pointed text has שָׁמְרָיִן. 015, Pacatiana at 1 Timothy 6:21, which STEPBible gives from the KJV and the TR.
+
+The Seeker run `2027-01-01-191141-maps-02-gazetteer-fix6-merge2` stopped at its weekly usage limit and checked nothing.
