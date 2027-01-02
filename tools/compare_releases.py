@@ -494,3 +494,464 @@ def load_records_for_target(desc, root, explicit_reader=None, verify_checksums=T
         "notices": notices,
         "verified_files": verified_files,
     }
+
+
+def _preview(text, limit=TEXT_PREVIEW_LEN):
+    s = " ".join(str(text or "").split())
+    if len(s) <= limit:
+        return s
+    return s[: limit - 3] + "..."
+
+
+def _summarize_record(rec):
+    return {
+        "stream": rec.stream,
+        "id": rec.ident,
+        "pack": rec.pack,
+        "shown": rec.shown,
+        "labels": dict(sorted(rec.labels.items())),
+        "texts": {k: _preview(v) for k, v in sorted(rec.texts.items())},
+    }
+
+
+def _diff_dicts(old_d, new_d):
+    changed = {}
+    for k in sorted(set(old_d) | set(new_d)):
+        ov = old_d.get(k)
+        nv = new_d.get(k)
+        if ov != nv:
+            changed[k] = {"old": ov, "new": nv}
+    return changed
+
+
+def _is_speaker_record(rec):
+    if rec.stream in ("tag", "tagged") and (
+        rec.labels.get("kind") == "speaker"
+        or str(rec.labels.get("tag", "")).startswith("speaker:")
+        or ":speaker:" in rec.ident
+        or rec.ident.startswith("speaker:")
+    ):
+        return True
+    if rec.stream in ("link", "on-the-page") and any(k in rec.labels for k in ("on", "to")):
+        return True
+    return False
+
+
+def classify_change(old_rec, new_rec):
+    """Return sorted list of change categories between two versions of the same (stream, id)."""
+    cats = []
+    text_diff = _diff_dicts(old_rec.texts, new_rec.texts)
+    label_diff = _diff_dicts(old_rec.labels, new_rec.labels)
+
+    if text_diff:
+        cats.append("text_changed")
+    if label_diff:
+        cats.append("label_changed")
+
+    changed_label_keys = set(label_diff)
+    changed_text_keys = set(text_diff)
+
+    if (changed_label_keys & SPEAKER_KEYS) or (
+        (label_diff or text_diff) and (_is_speaker_record(old_rec) or _is_speaker_record(new_rec))
+    ):
+        cats.append("speaker_changed")
+
+    if old_rec.shown != new_rec.shown:
+        cats.append("visibility_changed")
+
+    if (changed_label_keys & UNCERTAINTY_KEYS) or new_rec.stream == "doubtful" or old_rec.stream == "doubtful":
+        if label_diff or text_diff:
+            cats.append("uncertainty_changed")
+
+    if changed_label_keys & REVIEW_KEYS:
+        cats.append("review_changed")
+
+    if (
+        (changed_label_keys & LICENSE_SOURCE_KEYS)
+        or (changed_text_keys & LICENSE_SOURCE_KEYS)
+        or old_rec.stream in ("source", "about")
+        or new_rec.stream in ("source", "about")
+    ):
+        cats.append("license_attribution_source_changed")
+
+    return sorted(set(cats))
+
+
+def needs_review_reasons(rec):
+    """Return list of reasons a record needs human review, or empty list."""
+    reasons = []
+    if not rec.shown:
+        reasons.append("hidden")
+    if rec.stream == "doubtful":
+        reasons.append("doubtful-stream")
+    for k in sorted(UNCERTAINTY_KEYS & set(rec.labels)):
+        val = rec.labels[k].strip().lower()
+        if val in UNCERTAIN_VALUES:
+            reasons.append(f"{k}:{val}")
+    method = rec.labels.get("method", "").strip().lower()
+    if method in AI_UNSTATED_METHODS:
+        reasons.append(f"method:{method}")
+    reviewed = rec.labels.get("reviewed", "").strip().lower()
+    if reviewed in ("0", "false", "no"):
+        reasons.append("unreviewed")
+    return reasons
+
+
+def diff_catalog_and_manifests(old_desc, new_desc, old_data, new_data):
+    """Compare catalog entries, manifest rows, and notices."""
+    oe = old_desc.get("entry") or {}
+    ne = new_desc.get("entry") or {}
+
+    def _sources_map(entry):
+        return {s["id"]: s for s in entry.get("sources") or [] if isinstance(s, dict) and "id" in s}
+
+    osrc = _sources_map(oe)
+    nsrc = _sources_map(ne)
+    sources_added = sorted(set(nsrc) - set(osrc))
+    sources_removed = sorted(set(osrc) - set(nsrc))
+    sources_changed = []
+    for sid in sorted(set(osrc) & set(nsrc)):
+        diffs = {}
+        for field in ("license", "version", "url", "credit", "title", "by"):
+            if osrc[sid].get(field) != nsrc[sid].get(field):
+                diffs[field] = {"old": osrc[sid].get(field), "new": nsrc[sid].get(field)}
+        if diffs:
+            sources_changed.append({"id": sid, "changes": diffs})
+
+    def _files_map(rows):
+        out = {}
+        for r in rows:
+            key = r.get("file") or r.get("slug") or r.get("id") or ""
+            if key:
+                out[key] = r
+        return out
+
+    om = _files_map(old_data.get("manifest_rows") or [])
+    nm = _files_map(new_data.get("manifest_rows") or [])
+    files_added = sorted(set(nm) - set(om))
+    files_removed = sorted(set(om) - set(nm))
+    files_changed = []
+    for fn in sorted(set(om) & set(nm)):
+        diffs = {}
+        for field in ("sha256", "size", "unpacked_sha256", "license", "author", "url"):
+            if om[fn].get(field) != nm[fn].get(field):
+                diffs[field] = {"old": om[fn].get(field), "new": nm[fn].get(field)}
+        if diffs:
+            files_changed.append({"file": fn, "changes": diffs})
+
+    notice_diffs = _diff_dicts(old_data.get("notices") or {}, new_data.get("notices") or {})
+
+    return {
+        "old_id": old_desc["target"],
+        "new_id": new_desc["target"],
+        "old_release": old_desc.get("release"),
+        "new_release": new_desc.get("release"),
+        "licenses": {
+            "old": oe.get("licenses"),
+            "new": ne.get("licenses"),
+            "changed": bool(oe and ne and oe.get("licenses") != ne.get("licenses")),
+            "old_published_license": oe.get("published_license"),
+            "new_published_license": ne.get("published_license"),
+            "old_status": oe.get("license_status"),
+            "new_status": ne.get("license_status"),
+            "old_note": oe.get("license_note"),
+            "new_note": ne.get("license_note"),
+        },
+        "attribution": {
+            "old": oe.get("attribution"),
+            "new": ne.get("attribution"),
+            "changed": bool(oe and ne and oe.get("attribution") != ne.get("attribution")),
+        },
+        "links": {
+            "old": oe.get("links"),
+            "new": ne.get("links"),
+            "changed": bool(oe and ne and oe.get("links") != ne.get("links")),
+        },
+        "sources": {
+            "added": sources_added,
+            "removed": sources_removed,
+            "changed": sources_changed,
+        },
+        "manifest_files": {
+            "added": files_added,
+            "removed": files_removed,
+            "changed": files_changed,
+        },
+        "notices": notice_diffs,
+    }
+
+
+def diff_records(old_data, new_data):
+    """Compare all records between old_data and new_data deterministically."""
+    old_recs = old_data["records"]
+    new_recs = new_data["records"]
+    old_dups = old_data["duplicates"]
+    new_dups = new_data["duplicates"]
+
+    ambiguous_keys = sorted(set(old_dups) | set(new_dups))
+    ambiguous_items = []
+    for key in ambiguous_keys:
+        ambiguous_items.append({
+            "stream": key[0],
+            "id": key[1],
+            "old_count": len(old_dups.get(key, [])) or (1 if key in old_recs else 0),
+            "new_count": len(new_dups.get(key, [])) or (1 if key in new_recs else 0),
+        })
+
+    skip = set(ambiguous_keys)
+    all_keys = sorted((set(old_recs) | set(new_recs)) - skip)
+
+    added = []
+    removed = []
+    modified_by_cat = {
+        "text_changed": [],
+        "label_changed": [],
+        "speaker_changed": [],
+        "visibility_changed": [],
+        "uncertainty_changed": [],
+        "review_changed": [],
+        "license_attribution_source_changed": [],
+    }
+    newly_hidden = []
+    newly_shown = []
+    added_hidden = []
+    unchanged_count = 0
+    modified_count = 0
+    per_stream = {}
+
+    def _stream_bucket(stream):
+        return per_stream.setdefault(stream, {
+            "old": 0, "new": 0, "added": 0, "removed": 0, "modified": 0, "unchanged": 0, "needs_review": 0,
+        })
+
+    for key in all_keys:
+        o = old_recs.get(key)
+        n = new_recs.get(key)
+        sb = _stream_bucket(key[0])
+        if o is not None:
+            sb["old"] += 1
+        if n is not None:
+            sb["new"] += 1
+
+        if o is None:
+            item = _summarize_record(n)
+            added.append(item)
+            sb["added"] += 1
+            if not n.shown:
+                added_hidden.append(item)
+        elif n is None:
+            item = _summarize_record(o)
+            removed.append(item)
+            sb["removed"] += 1
+        else:
+            cats = classify_change(o, n)
+            if not cats:
+                unchanged_count += 1
+                sb["unchanged"] += 1
+            else:
+                modified_count += 1
+                sb["modified"] += 1
+                entry = {
+                    "stream": key[0],
+                    "id": key[1],
+                    "categories": cats,
+                    "old_pack": o.pack,
+                    "new_pack": n.pack,
+                    "shown": {"old": o.shown, "new": n.shown},
+                    "label_diff": _diff_dicts(o.labels, n.labels),
+                    "text_diff": {
+                        k: {"old": _preview(v["old"]), "new": _preview(v["new"])}
+                        for k, v in _diff_dicts(o.texts, n.texts).items()
+                    },
+                }
+                for c in cats:
+                    modified_by_cat[c].append(entry)
+                if o.shown and not n.shown:
+                    newly_hidden.append(entry)
+                elif not o.shown and n.shown:
+                    newly_shown.append(entry)
+
+    # Always report records in new that need human review
+    needs_review = []
+    needs_review_by_reason = collections.Counter()
+    for key in sorted(new_recs):
+        if key in skip:
+            continue
+        rec = new_recs[key]
+        reasons = needs_review_reasons(rec)
+        if reasons:
+            _stream_bucket(rec.stream)["needs_review"] += 1
+            for r in reasons:
+                needs_review_by_reason[r] += 1
+            item = _summarize_record(rec)
+            item["reasons"] = reasons
+            needs_review.append(item)
+
+    counts = {
+        "old_total": sum(1 for _ in old_recs) + sum(len(v) for v in old_dups.values()),
+        "new_total": sum(1 for _ in new_recs) + sum(len(v) for v in new_dups.values()),
+        "unchanged": unchanged_count,
+        "added": len(added),
+        "removed": len(removed),
+        "modified": modified_count,
+        "ambiguous_duplicates": len(ambiguous_items),
+        "text_changed": len(modified_by_cat["text_changed"]),
+        "label_changed": len(modified_by_cat["label_changed"]),
+        "speaker_changed": len(modified_by_cat["speaker_changed"]),
+        "visibility_changed": len(modified_by_cat["visibility_changed"]),
+        "newly_hidden": len(newly_hidden),
+        "newly_shown": len(newly_shown),
+        "added_hidden": len(added_hidden),
+        "uncertainty_changed": len(modified_by_cat["uncertainty_changed"]),
+        "review_changed": len(modified_by_cat["review_changed"]),
+        "license_attribution_source_changed": len(modified_by_cat["license_attribution_source_changed"]),
+        "needs_review": len(needs_review),
+    }
+
+    return {
+        "counts": counts,
+        "per_stream": dict(sorted(per_stream.items())),
+        "needs_review_by_reason": dict(sorted(needs_review_by_reason.items())),
+        "items": {
+            "added": added,
+            "removed": removed,
+            "ambiguous_duplicate": ambiguous_items,
+            "newly_hidden": newly_hidden,
+            "newly_shown": newly_shown,
+            "added_hidden": added_hidden,
+            "needs_review": needs_review,
+            **modified_by_cat,
+        },
+    }
+
+
+def evaluate_integrity_flags(catalog_diff, record_diff):
+    """Evaluate open-antiquity integrity and policy rules; return list of failure flags."""
+    flags = []
+    counts = record_diff["counts"]
+    items = record_diff["items"]
+
+    if counts["removed"] > 0:
+        flags.append({
+            "code": "unexplained-drop",
+            "severity": "error",
+            "count": counts["removed"],
+            "message": f"{counts['removed']} record(s) removed between old and new versions",
+            "sample_ids": [f"{x['stream']}:{x['id']}" for x in items["removed"][:5]],
+        })
+
+    hidden_count = counts["newly_hidden"] + counts["added_hidden"]
+    if hidden_count > 0:
+        sample = [f"{x['stream']}:{x['id']}" for x in (items["newly_hidden"] + items["added_hidden"])[:5]]
+        flags.append({
+            "code": "hidden-record",
+            "severity": "error",
+            "count": hidden_count,
+            "message": f"{hidden_count} record(s) hidden or added as hidden (newly_hidden={counts['newly_hidden']}, added_hidden={counts['added_hidden']})",
+            "sample_ids": sample,
+        })
+
+    if counts["label_changed"] > 0 or counts["speaker_changed"] > 0:
+        sample = [f"{x['stream']}:{x['id']}" for x in (items["speaker_changed"] or items["label_changed"])[:5]]
+        flags.append({
+            "code": "relabeling",
+            "severity": "error",
+            "count": counts["label_changed"],
+            "message": f"{counts['label_changed']} record(s) relabeled (speaker_changed={counts['speaker_changed']})",
+            "sample_ids": sample,
+        })
+
+    lic_reasons = []
+    if catalog_diff["licenses"]["changed"]:
+        lic_reasons.append(f"dataset licenses {catalog_diff['licenses']['old']} -> {catalog_diff['licenses']['new']}")
+    if catalog_diff["attribution"]["changed"]:
+        lic_reasons.append("dataset attribution changed")
+    if catalog_diff["sources"]["removed"]:
+        lic_reasons.append(f"sources removed: {', '.join(catalog_diff['sources']['removed'])}")
+    for sc in catalog_diff["sources"]["changed"]:
+        if "license" in sc["changes"] or "credit" in sc["changes"]:
+            lic_reasons.append(f"source {sc['id']} license/credit changed")
+    for fc in catalog_diff["manifest_files"]["changed"]:
+        if "license" in fc["changes"]:
+            lic_reasons.append(f"manifest file {fc['file']} license changed")
+    if counts["license_attribution_source_changed"] > 0:
+        lic_reasons.append(f"{counts['license_attribution_source_changed']} record(s) changed license/attribution/source")
+    if lic_reasons:
+        flags.append({
+            "code": "license-change",
+            "severity": "error",
+            "count": max(1, counts["license_attribution_source_changed"]),
+            "message": "; ".join(lic_reasons),
+            "sample_ids": [f"{x['stream']}:{x['id']}" for x in items["license_attribution_source_changed"][:5]],
+        })
+
+    if counts["ambiguous_duplicates"] > 0:
+        flags.append({
+            "code": "ambiguous-duplicate",
+            "severity": "error",
+            "count": counts["ambiguous_duplicates"],
+            "message": f"{counts['ambiguous_duplicates']} ambiguous duplicate identifier(s) found",
+            "sample_ids": [f"{x['stream']}:{x['id']}" for x in items["ambiguous_duplicate"][:5]],
+        })
+
+    return flags
+
+
+def stratified_sample(record_diff, seed=DEFAULT_SEED, max_total=DEFAULT_SAMPLE_SIZE):
+    """Build a bounded, reproducible stratified sample across change/review categories and streams."""
+    rng = random.Random(seed)
+    strata_order = (
+        "ambiguous_duplicate",
+        "removed",
+        "speaker_changed",
+        "visibility_changed",
+        "license_attribution_source_changed",
+        "uncertainty_changed",
+        "review_changed",
+        "label_changed",
+        "text_changed",
+        "added",
+        "needs_review",
+    )
+    items_map = record_diff["items"]
+    non_empty = [s for s in strata_order if items_map.get(s)]
+    if not non_empty or max_total <= 0:
+        return {"seed": seed, "max_total": max_total, "sampled_count": 0, "strata": {}, "items": []}
+
+    per_stratum_base = max(1, max_total // len(non_empty))
+    remainder = max(0, max_total - per_stratum_base * len(non_empty))
+
+    sampled = []
+    strata_counts = {}
+    for idx, stratum in enumerate(non_empty):
+        quota = per_stratum_base + (1 if idx < remainder else 0)
+        if len(sampled) >= max_total:
+            break
+        quota = min(quota, max_total - len(sampled))
+        pool = list(items_map[stratum])
+        by_stream = collections.defaultdict(list)
+        for item in pool:
+            by_stream[item["stream"]].append(item)
+
+        chosen = []
+        streams = sorted(by_stream)
+        for st in streams:
+            rng.shuffle(by_stream[st])
+
+        # Round-robin across streams so smaller streams are represented
+        while len(chosen) < quota and any(by_stream[st] for st in streams):
+            for st in streams:
+                if by_stream[st] and len(chosen) < quota:
+                    chosen.append(by_stream[st].pop())
+
+        strata_counts[stratum] = len(chosen)
+        for item in chosen:
+            sampled.append({"stratum": stratum, **item})
+
+    return {
+        "seed": seed,
+        "max_total": max_total,
+        "sampled_count": len(sampled),
+        "strata": strata_counts,
+        "items": sampled,
+    }
