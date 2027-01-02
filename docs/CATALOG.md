@@ -21,6 +21,17 @@ The channel files, manifests and releases are not affected by it. Apps that read
 
 `download` and `verify` take `--file NAME` for a single file (may be repeated) and `--dest FOLDER`. `download` also takes `--unpack`, which unpacks `.xz` files and checks the result, and `--force`, which replaces a file that differs from the published one. A file appears under its own name only after its size and SHA-256 are right, and files that are already right are not downloaded again. The tool stops with exit code 1 if anything is wrong.
 
+### Comparing two versions
+
+`tools/compare_releases.py` compares two versions of a dataset offline (by catalog ID, release tag, or local pack directory) and produces a deterministic JSON report (`--json-out`) and a readable Markdown review report (`--md-out`) with a reproducible stratified sample (`--seed`, `--sample-size`):
+
+```sh
+python3 tools/compare_releases.py models-v1 models-v2 --json-out /tmp/models.json --md-out /tmp/models.md
+python3 tools/compare_releases.py linked-v1 linked-v2 --old-packs open-antiquity-data/linked-v1 --new-packs open-antiquity-data/linked-v2
+```
+
+It supports split packs, verifies checksums and archive path safety, never modifies input datasets, always surfaces records needing review, and exits with code `2` when integrity rules are violated (unexplained drops, hidden records, relabeling, license changes, or ambiguous duplicates) or `1` on checksum/path errors.
+
 ## Format
 
 The top level holds `schema` (now `1`), `repository`, `datasets` and `excluded`. Readers ignore a schema they do not know and fields they do not know. New fields may be added without a new `schema`.
