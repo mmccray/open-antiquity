@@ -473,6 +473,8 @@ def load_records_for_target(desc, root, explicit_reader=None, verify_checksums=T
         used_packs.append(ppath.name)
         exp_usha = unpacked_sha_map.get(ppath.name) if verify_checksums else None
         with unpacked_readonly(ppath, expected_unpacked_sha=exp_usha) as readable:
+            if Path(readable).is_dir() and reader_name not in ("tables", "rows"):
+                raise CompareError(f"reader {reader_name!r} expects a pack file, not directory {readable}")
             for stream, ident, labels, shown, texts in integrity_readers.records(reader_name, readable):
                 key = (stream, str(ident))
                 norm_labels = {str(k): str(v) for k, v in (labels or {}).items()}
@@ -481,6 +483,10 @@ def load_records_for_target(desc, root, explicit_reader=None, verify_checksums=T
                 if key in duplicates:
                     duplicates[key].append(rec)
                 elif key in records:
+                    prev = records[key]
+                    # Across different split packs, identical shared metadata/source records are not ambiguous.
+                    if prev.pack != rec.pack and (prev.labels, prev.shown, prev.texts) == (rec.labels, rec.shown, rec.texts):
+                        continue
                     duplicates[key] = [records.pop(key), rec]
                 else:
                     records[key] = rec

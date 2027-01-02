@@ -7,12 +7,13 @@ Job: /Users/masonmccray/miqra-review-tmp/queue-refill-0101/0102-oa-release-compa
 - Step 3: Implemented `diff_catalog_and_manifests`, `diff_records`, `classify_change`, `needs_review_reasons`, `evaluate_integrity_flags`, and `stratified_sample`.
 - Step 4: Implemented `build_report`, `render_markdown`, `main()` CLI in `tools/compare_releases.py`, updated `ALLOWED_PATHS` in `tools/validate_catalog.py`.
 - Step 5: Added offline fixture tests in `tests/test_compare_releases.py` (5/5 passing) and documented the tool in `docs/CATALOG.md`.
+- Step 6: Ran `compare_releases.py` on `models-v1` vs `models-v2`, `atlas-levant-v1` vs `atlas-levant-v2`, and `linked-v1` vs `linked-v2`; ran `validate_catalog.py` (0 errors, 1 `job-file` warning for `PROGRESS.md`), `integrity/check.py`, and all 174 unit tests (`OK`).
 
 ## Current Step
-- Step 6: Run all tests, integrity gates, and local comparisons on available pairs of published/staged versions; write `JOB-REPORT.md` and `READY.json`.
+- Done.
 
 ## Steps Left
-- None after Step 6.
+- None.
 
 ## Decisions
 - Cross-pack identical shared records (such as `source` rows repeated across split packs) are deduplicated cleanly; within-pack duplicates or conflicting cross-pack duplicates are flagged as `ambiguous-duplicate`.
