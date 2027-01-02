@@ -203,3 +203,9 @@ Seed 20270102. Sample size 40, plus flags F1–F4. Reviewed ids: F1, F2, F3, F4,
 - **Disagreement, kept and not accepted:** F2, נְהַר shown first for the Euphrates in STEPBible's Aramaic. F3, יְרוּשָׁלִַם shown first for Jerusalem in that edition. 014, שׇׁמְרָיִן for Samaria; the pointed text has שָׁמְרָיִן. 015, Pacatiana at 1 Timothy 6:21, which STEPBible gives from the KJV and the TR.
 
 The Seeker run `2027-01-01-191141-maps-02-gazetteer-fix6-merge2` stopped at its weekly usage limit and checked nothing.
+
+## 25. Merge with current main (January 2, 2027)
+
+**Datasets:** `places-v1`, `places-mam-v1`. Nothing here was hidden, relabeled or removed. The packs did not change. This checkout holds `origin/main` `8a34ca7`. The final Opus review is still pending.
+
+The flags of point 24 stay: F1, F4, 004, 013 and 019 uncertain; F2, F3, 014 and 015 disagreed between the two review passes. Source values are unchanged. No new sample was drawn, because the records did not change.
