@@ -955,3 +955,207 @@ def stratified_sample(record_diff, seed=DEFAULT_SEED, max_total=DEFAULT_SAMPLE_S
         "strata": strata_counts,
         "items": sampled,
     }
+
+
+def build_report(
+    old_target,
+    new_target,
+    catalog_path=None,
+    old_packs=None,
+    new_packs=None,
+    reader=None,
+    verify_checksums=True,
+    seed=DEFAULT_SEED,
+    sample_size=DEFAULT_SAMPLE_SIZE,
+    root=ROOT,
+):
+    """Run the full offline comparison and return the deterministic report dict."""
+    cat_path = Path(catalog_path) if catalog_path else Path(root) / "catalog/catalog.json"
+    catalog = load_catalog(cat_path)
+
+    old_desc = resolve_target(old_target, old_packs, catalog, Path(root), "old")
+    new_desc = resolve_target(new_target, new_packs, catalog, Path(root), "new")
+
+    old_data = load_records_for_target(old_desc, Path(root), explicit_reader=reader, verify_checksums=verify_checksums)
+    new_data = load_records_for_target(new_desc, Path(root), explicit_reader=reader, verify_checksums=verify_checksums)
+
+    catalog_diff = diff_catalog_and_manifests(old_desc, new_desc, old_data, new_data)
+    record_diff = diff_records(old_data, new_data)
+    flags = evaluate_integrity_flags(catalog_diff, record_diff)
+    sample = stratified_sample(record_diff, seed=seed, max_total=sample_size)
+
+    return {
+        "schema": 1,
+        "old": {
+            "target": old_target,
+            "release": old_desc.get("release"),
+            "packs_dir": str(old_desc["packs_dir"]) if old_desc.get("packs_dir") else None,
+            "readers": old_data["reader_names"],
+            "pack_files": old_data["pack_files"],
+            "verified_files": old_data["verified_files"],
+        },
+        "new": {
+            "target": new_target,
+            "release": new_desc.get("release"),
+            "packs_dir": str(new_desc["packs_dir"]) if new_desc.get("packs_dir") else None,
+            "readers": new_data["reader_names"],
+            "pack_files": new_data["pack_files"],
+            "verified_files": new_data["verified_files"],
+        },
+        "status": "fail" if flags else "pass",
+        "integrity_flags": flags,
+        "catalog_diff": catalog_diff,
+        "counts": record_diff["counts"],
+        "per_stream": record_diff["per_stream"],
+        "needs_review_by_reason": record_diff["needs_review_by_reason"],
+        "needs_review": record_diff["items"]["needs_review"][:200],
+        "ambiguous_duplicates": record_diff["items"]["ambiguous_duplicate"],
+        "sample": sample,
+    }
+
+
+def render_markdown(report):
+    """Render a short, readable Markdown review report."""
+    lines = [
+        f"# Release Comparison: `{report['old']['target']}` -> `{report['new']['target']}`",
+        "",
+        f"- **Status:** `{report['status'].upper()}` ({len(report['integrity_flags'])} integrity flag(s))",
+        f"- **Old release:** `{report['old']['release']}` (packs: {len(report['old']['pack_files'])}, readers: {', '.join(report['old']['readers']) or 'none'})",
+        f"- **New release:** `{report['new']['release']}` (packs: {len(report['new']['pack_files'])}, readers: {', '.join(report['new']['readers']) or 'none'})",
+        f"- **Sample:** {report['sample']['sampled_count']} item(s) (seed `{report['sample']['seed']}`, max {report['sample']['max_total']})",
+        "",
+        "## Integrity Flags",
+        "",
+    ]
+    if not report["integrity_flags"]:
+        lines.append("None.")
+    else:
+        for f in report["integrity_flags"]:
+            lines.append(f"- **`{f['code']}`** ({f['severity']}, count={f['count']}): {f['message']}")
+            if f.get("sample_ids"):
+                lines.append(f"  - Examples: {', '.join(f'`{x}`' for x in f['sample_ids'])}")
+
+    cd = report["catalog_diff"]
+    lines += [
+        "",
+        "## Catalog, License, and Source Changes",
+        "",
+        f"- **Licenses:** `{cd['licenses']['old']}` -> `{cd['licenses']['new']}` (changed: {cd['licenses']['changed']})",
+        f"- **Attribution changed:** {cd['attribution']['changed']}",
+        f"- **Links metadata changed:** {cd['links']['changed']}",
+        f"- **Sources:** +{len(cd['sources']['added'])} / -{len(cd['sources']['removed'])} / ~{len(cd['sources']['changed'])}",
+        f"- **Manifest files:** +{len(cd['manifest_files']['added'])} / -{len(cd['manifest_files']['removed'])} / ~{len(cd['manifest_files']['changed'])}",
+        f"- **Notice file diffs:** {', '.join(sorted(cd['notices'])) or 'none'}",
+        "",
+        "## Record Counts",
+        "",
+        "| Category | Count |",
+        "|---|---:|",
+    ]
+    for k, v in report["counts"].items():
+        lines.append(f"| `{k}` | {v} |")
+
+    if report["per_stream"]:
+        lines += [
+            "",
+            "## Per-Stream Breakdown",
+            "",
+            "| Stream | Old | New | Added | Removed | Modified | Unchanged | Needs Review |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|",
+        ]
+        for st, sb in report["per_stream"].items():
+            lines.append(
+                f"| `{st}` | {sb['old']} | {sb['new']} | {sb['added']} | {sb['removed']} | {sb['modified']} | {sb['unchanged']} | {sb['needs_review']} |"
+            )
+
+    if report["needs_review_by_reason"]:
+        lines += [
+            "",
+            "## Records Needing Review",
+            "",
+            "| Reason | Count |",
+            "|---|---:|",
+        ]
+        for reason, cnt in report["needs_review_by_reason"].items():
+            lines.append(f"| `{reason}` | {cnt} |")
+
+    lines += [
+        "",
+        f"## Stratified Sample (seed `{report['sample']['seed']}`)",
+        "",
+    ]
+    if not report["sample"]["items"]:
+        lines.append("No changed, duplicate, or review-flagged records to sample.")
+    else:
+        for item in report["sample"]["items"]:
+            stratum = item["stratum"]
+            ident = f"{item['stream']}:{item['id']}"
+            if stratum == "ambiguous_duplicate":
+                lines.append(f"- **[{stratum}]** `{ident}` (old_count={item['old_count']}, new_count={item['new_count']})")
+            elif "categories" in item:
+                cats = ", ".join(item["categories"])
+                lines.append(f"- **[{stratum}]** `{ident}` ({cats})")
+            elif "reasons" in item:
+                reasons = ", ".join(item["reasons"])
+                lines.append(f"- **[{stratum}]** `{ident}` (reasons: {reasons})")
+            else:
+                lines.append(f"- **[{stratum}]** `{ident}` (pack: `{item.get('pack', '')}`)")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("old", help="old dataset ID, release tag, or pack directory")
+    p.add_argument("new", help="new dataset ID, release tag, or pack directory")
+    p.add_argument("--catalog", type=Path, default=ROOT / "catalog/catalog.json", help="path to catalog.json")
+    p.add_argument("--old-packs", type=Path, help="directory containing old pack files")
+    p.add_argument("--new-packs", type=Path, help="directory containing new pack files")
+    p.add_argument("--reader", help="override integrity reader name")
+    p.add_argument("--skip-checksums", action="store_true", help="skip checksum verification against manifest/catalog")
+    p.add_argument("--seed", type=int, default=DEFAULT_SEED, help="PRNG seed for stratified sampling")
+    p.add_argument("--sample-size", type=int, default=DEFAULT_SAMPLE_SIZE, help="max stratified sample size")
+    p.add_argument("--json-out", type=Path, help="write deterministic JSON report to this path")
+    p.add_argument("--md-out", type=Path, help="write Markdown report to this path")
+    p.add_argument("--no-fail-on-flags", action="store_true", help="exit 0 even when integrity flags are raised")
+    args = p.parse_args(argv)
+
+    try:
+        report = build_report(
+            args.old,
+            args.new,
+            catalog_path=args.catalog,
+            old_packs=args.old_packs,
+            new_packs=args.new_packs,
+            reader=args.reader,
+            verify_checksums=not args.skip_checksums,
+            seed=args.seed,
+            sample_size=args.sample_size,
+            root=ROOT,
+        )
+    except CompareError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+
+    md_text = render_markdown(report)
+    json_text = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+
+    if args.json_out:
+        args.json_out.parent.mkdir(parents=True, exist_ok=True)
+        args.json_out.write_text(json_text, encoding="utf-8")
+    if args.md_out:
+        args.md_out.parent.mkdir(parents=True, exist_ok=True)
+        args.md_out.write_text(md_text, encoding="utf-8")
+
+    if not args.json_out and not args.md_out:
+        print(md_text, end="")
+    elif not args.md_out:
+        print(md_text, end="")
+
+    if report["integrity_flags"] and not args.no_fail_on_flags:
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

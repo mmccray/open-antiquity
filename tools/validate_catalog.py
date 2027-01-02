@@ -33,7 +33,7 @@ ALLOWED_PATHS = [re.compile(p) for p in (
     r"catalog/(catalog|datasets|facts|licenses|releases)\.json",
     r"catalog/releases/[a-z0-9-]+/(ATTRIBUTION\.md|LICENSES\.txt|manifest\.(json|tsv))",
     r"docs/[A-Za-z0-9_-]+\.md",
-    r"tools/(build_catalog|check_licenses|oalib|open_antiquity|validate_catalog)\.py",
+    r"tools/(build_catalog|check_licenses|compare_releases|oalib|open_antiquity|validate_catalog)\.py",
     r"tools/hexapla/[a-z_]+\.(py|json|tsv)|tools/hexapla/release/(ATTRIBUTION\.md|LICENSES\.txt)",
     r"tools/english/[a-z_-]+\.(py|json|tsv)|tools/english/release/(bsb|kjv)/(ATTRIBUTION\.md|LICENSES\.txt)",
     r"tools/hebrew-dictionary/[a-z_]+\.(py|json)|tools/hebrew-dictionary/release/[a-z-]+/(ATTRIBUTION\.md|LICENSES\.txt)",
